@@ -219,25 +219,31 @@ export default function App() {
       <Coach saved={saved} total={totalWords} />
 
       <nav className="tracks">
-        <button
-          className={field === "all-specialist" ? "active" : ""}
-          onClick={() => { setField("all-specialist"); setLimit(60); }}
-        >
-          <b>مسارات الشغل والطب</b>
-          <small dir="ltr">
-            {manifest ? manifest.tracks.filter(t => t.id !== "general").reduce((s, t) => s + t.count, 0) : 0} كلمة جاهزة
-          </small>
-          <progress
-            value={manifest ? manifest.tracks.filter(t => t.id !== "general").reduce((s, t) => s + t.count, 0) : 0}
-            max={5400}
-          />
-        </button>
+        {(() => {
+          const specialistTracks = manifest ? manifest.tracks.filter(t => t.id !== "general") : [];
+          const specCount = specialistTracks.reduce((s, t) => s + t.count, 0);
+          const specGoal = specialistTracks.reduce((s, t) => s + t.goal, 0) || 5800;
+          return (
+            <button
+              className={field === "all-specialist" ? "active" : ""}
+              title="يجمع كل كلمات الـ 8 مسارات المتخصصة (العمل + الطب) بدون الكلمات العامة"
+              onClick={() => { setField("all-specialist"); setLimit(60); }}
+            >
+              <b>كل المسارات المتخصصة</b>
+              <small>
+                <span dir="ltr">{specCount} / {specGoal}</span> مراجَعة
+              </small>
+              <progress value={specCount} max={specGoal} />
+            </button>
+          );
+        })()}
 
         <button
           className={field === "all" ? "active" : ""}
+          title="يعرض كل الكلمات المتخصصة بالإضافة إلى الكلمات العامة (general)"
           onClick={() => { setField("all"); setLimit(60); }}
         >
-          <b>كل الكلمات</b>
+          <b>القاموس كامل (مع العام)</b>
           <small dir="ltr">{totalWords} / {totalGoal}</small>
           <progress value={totalWords} max={totalGoal} />
         </button>
