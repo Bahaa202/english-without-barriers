@@ -41,3 +41,42 @@ polishing,تلميع الأسنان,noun,medical,dentistry
 veneer,عدسة تجميلية للأسنان,noun,medical,dentistry
 retainer,مثبّت بعد التقويم,noun,medical,dentistry
 occlusion,إطباق الفكين,noun,medical,dentistry
+amalgam,حشوة الأملغم الفضية,noun,medical,dentistry
+composite,حشوة الكمبوزيت التجميلية البيضاء,noun,medical,dentistry
+root canal,علاج عصب / قناة الجذر,noun,medical,dentistry
+wisdom tooth,ضرس العقل,noun,medical,dentistry
+milk tooth,سن لبني عند الأطفال,noun,medical,dentistry
+bridge,جسر أسنان تعويضي,noun,medical,dentistry
+aligner,قالب تقويم شفاف,noun,medical,dentistry
+archwire,سلك تقويم الأسنان,noun,medical,dentistry
+bracket,فص / قطعة تقويم الأسنان,noun,medical,dentistry
+forceps,كلّابة خلع الأسنان,noun,medical,dentistry
+elevator,رافعة جراحية للأسنان,noun,medical,dentistry
+probe,مسبار فحص اللثة,noun,medical,dentistry
+suction tip,شفاط اللعاب الطبي,noun,medical,dentistry
+rubber dam,حاجز مطاطي لعزل السن,noun,medical,dentistry
+burs,حفّارات / رؤوس توربين الأسنان,noun,medical,dentistry
+handpiece,قبضة حفر الأسنان,noun,medical,dentistry
+bleaching,تبييض الأسنان العلاجي,noun,medical,dentistry
+bonding,ترميم تجميلي بلون السن,noun,medical,dentistry
+cement,لاصق طبي للتركيبات والتيجان,noun,medical,dentistry
+crown lengthening,إطالة تاج السن جراحيًا,noun,medical,dentistry
+curettage,تجريف وتنظيف جيوب اللثة,noun,medical,dentistry
+debonding,إزالة التقويم بعد انتهاء العلاج,noun,medical,dentistry
+edentulous,فاقد للأسنان,adjective,medical,dentistry
+erosion,تآكل كيميائي لمينا الأسنان,noun,medical,dentistry
+exodontia,علم خلع الأسنان,noun,medical,dentistry
+fissure,شق / أخدود سطحي بالضرس,noun,medical,dentistry
+gingivectomy,استئصال جزء من اللثة,noun,medical,dentistry
+impacted,ضرس مدفون تحت العظم أو اللثة,adjective,medical,dentistry
+inlay,حشوة داخلية مصبوبة,noun,medical,dentistry
+mandible,الفك السفلي,noun,medical,dentistry
+maxilla,الفك العلوي,noun,medical,dentistry
+occlusal,السطح الطاحن للسن,adjective,medical,dentistry
+onlay,تركيبة جزئية تغطي سطح الضرس,noun,medical,dentistry
+overbite,بروز الأسنان العلوية للأمام,noun,medical,dentistry
+periodontal,خاص بأنسجة ودواعم السن,adjective,medical,dentistry
+sealant,مادة سادة لشقوق الأضراس,noun,medical,dentistry
+socket,تجويف العظم بعد خلع السن,noun,medical,dentistry
+temporomandibular,المفصل الفكي الصدغي (TMJ),adjective,medical,dentistry
+underbite,تقدّم الفك السفلي على العلوي,noun,medical,dentistry

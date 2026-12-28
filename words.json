@@ -60752,23 +60752,6 @@
     "auto_classified": false
   },
   {
-    "word": "slide",
-    "meaning": "الهبوط",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈslaɪd",
-      "ar": "سلَايد"
-    },
-    "uk": {
-      "ipa": "ˈslaɪd",
-      "ar": "سلَايد"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "ultimate",
     "meaning": "نهائي",
     "pos": "",
@@ -69964,23 +69947,6 @@
     "auto_classified": false
   },
   {
-    "word": "puppy",
-    "meaning": "الجرو",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈpəpi",
-      "ar": "پَپِي"
-    },
-    "uk": {
-      "ipa": "ˈpʌpi",
-      "ar": "پَپِي"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "louder",
     "meaning": "أعلى",
     "pos": "",
@@ -74585,23 +74551,6 @@
     "uk": {
       "ipa": "ˈmɑːʃəl",
       "ar": "مَاشَل"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "controlled",
-    "meaning": "مسيطر عليه",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "kənˈtroʊld",
-      "ar": "كَنترُولد"
-    },
-    "uk": {
-      "ipa": "kənˈtrəʊld",
-      "ar": "كَنترُولد"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -125396,5 +125345,5044 @@
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": false
+  },
+  {
+    "word": "aneurysm",
+    "meaning": "تمدد الأوعية الدموية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈænjʊˌrɪzəm",
+      "ar": "أَنيُرِزَم"
+    },
+    "uk": {
+      "ipa": "ˈænjuːˌrɪzəm",
+      "ar": "أَنيُورِزَم"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "angina",
+    "meaning": "ذبحة صدرية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ænˈdʒaɪnə",
+      "ar": "أَندجَاينَه"
+    },
+    "uk": {
+      "ipa": "ˈæŋɡaɪnə",
+      "ar": "أَنجَاينَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "appendicitis",
+    "meaning": "التهاب الزائدة الدودية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "əˌpɛnˌdɪˈsaɪtɪz",
+      "ar": "أَپِندِسَايتِز"
+    },
+    "uk": {
+      "ipa": "əˌpɛndɪˈsaɪtɪs",
+      "ar": "أَپِندِسَايتِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "arthritis",
+    "meaning": "التهاب المفاصل",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ɑrˈθraɪtəs",
+      "ar": "آرثرَايدَس"
+    },
+    "uk": {
+      "ipa": "ɑːˈθraɪtɪs",
+      "ar": "آثرَايتِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "bronchitis",
+    "meaning": "التهاب الشعب الهوائية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "brɑŋˈkaɪtəs",
+      "ar": "برَانكَايدَس"
+    },
+    "uk": {
+      "ipa": "brənˈkaɪtɪs",
+      "ar": "برَنكَايتِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "cataract",
+    "meaning": "إعتام عدسة العين / المياه البيضاء",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkætɝækt",
+      "ar": "كَادِرَاكت"
+    },
+    "uk": {
+      "ipa": "ˈkætəˌrækt",
+      "ar": "كَاتَرَاكت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "celiac",
+    "meaning": "حساسية القمح المزمنة",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "cirrhosis",
+    "meaning": "تليّف الكبد",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "sɝˈoʊsəs",
+      "ar": "سِرُوسَس"
+    },
+    "uk": {
+      "ipa": "sɜːˈrəʊsɪs",
+      "ar": "سِيرُوسِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "colitis",
+    "meaning": "التهاب القولون",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "kəˈlaɪtɪs",
+      "ar": "كَلَايتِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "conjunctivitis",
+    "meaning": "التهاب ملتحمة العين",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "kənˌdʒʌŋktɪˈvaɪtɪs",
+      "ar": "كَندجَنكتِڤَايتِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "constipation",
+    "meaning": "إمساك",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌkɑnstəˈpeɪʃən",
+      "ar": "كَانستَپِيْشَن"
+    },
+    "uk": {
+      "ipa": "ˌkɒnstɪˈpeɪʃən",
+      "ar": "كُنستِپِيْشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "dermatitis",
+    "meaning": "التهاب الجلد",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌdɝməˈtaɪtɪs",
+      "ar": "دِرمَتَايتِس"
+    },
+    "uk": {
+      "ipa": "ˌdɜːməˈtaɪtɪs",
+      "ar": "دِيمَتَايتِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "diarrhea",
+    "meaning": "إسهال",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌdaɪɝˈiə",
+      "ar": "دَايِرِيَه"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "embolus",
+    "meaning": "جلطة متحركة في الدم",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ɛmˈbɒləs",
+      "ar": "إِمبُلَس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "epilepsy",
+    "meaning": "الصرع",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɛpəˌlɛpsi",
+      "ar": "إِپَلِپسِي"
+    },
+    "uk": {
+      "ipa": "ˈɛpɪˌlɛpsi",
+      "ar": "إِپِلِپسِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "gallstone",
+    "meaning": "حصوة بالمرارة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɡɔlˌstoʊn",
+      "ar": "جُولستُون"
+    },
+    "uk": {
+      "ipa": "ˈɡælstəʊn",
+      "ar": "جَالستُون"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "gastritis",
+    "meaning": "التهاب المعدة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ɡæˈstraɪtəs",
+      "ar": "جَاسترَايدَس"
+    },
+    "uk": {
+      "ipa": "ɡɑːˈstraɪtɪs",
+      "ar": "جَاسترَايتِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "glaucoma",
+    "meaning": "المياه الزرقاء / ارتفاع ضغط العين",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ɡlɔˈkoʊmə",
+      "ar": "جلُوكُومَه"
+    },
+    "uk": {
+      "ipa": "ɡlɔːˈkəʊmə",
+      "ar": "جلُوكُومَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "gout",
+    "meaning": "النقرس",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɡaʊt",
+      "ar": "جَاوت"
+    },
+    "uk": {
+      "ipa": "ˈɡaʊt",
+      "ar": "جَاوت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "hemorrhage",
+    "meaning": "نزيف حاد",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈhɛmɝɪdʒ",
+      "ar": "هِمِرِدج"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "hepatitis",
+    "meaning": "التهاب الكبد",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌhɛpəˈtaɪtəs",
+      "ar": "هِپَتَايدَس"
+    },
+    "uk": {
+      "ipa": "ˌhɛpəˈtaɪtɪs",
+      "ar": "هِپَتَايتِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "hypoglycemia",
+    "meaning": "هبوط سكر الدم",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌhaɪpoʊɡlaɪˈsimiə",
+      "ar": "هَايپُوجلَايسِيمِيَه"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "hypotension",
+    "meaning": "انخفاض ضغط الدم",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌhaɪpoʊˈtɛnʃən",
+      "ar": "هَايپُوتِنشَن"
+    },
+    "uk": {
+      "ipa": "ˌhaɪpəʊˈtɛnʃən",
+      "ar": "هَايپُوتِنشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "hypothermia",
+    "meaning": "انخفاض حرارة الجسم",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌhaɪpəˈθɝmiə",
+      "ar": "هَايپَثِرمِيَه"
+    },
+    "uk": {
+      "ipa": "ˌhaɪpəʊˈθɜːmiə",
+      "ar": "هَايپُوثِيمِيَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "insomnia",
+    "meaning": "أرق وصعوبة في النوم",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌɪnˈsɑmniə",
+      "ar": "إِنسَامنِيَه"
+    },
+    "uk": {
+      "ipa": "ɪnˈsɒmniə",
+      "ar": "إِنسُمنِيَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "laryngitis",
+    "meaning": "التهاب الحنجرة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌlɑrɪnˈdʒaɪtəs",
+      "ar": "لَارِندجَايدَس"
+    },
+    "uk": {
+      "ipa": "ˌlærɪnˈdʒaɪtɪs",
+      "ar": "لَارِندجَايتِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "meningitis",
+    "meaning": "التهاب السحايا",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌmɛnənˈdʒaɪtəs",
+      "ar": "مِنَندجَايدَس"
+    },
+    "uk": {
+      "ipa": "ˌmɛnɪnˈdʒaɪtɪs",
+      "ar": "مِنِندجَايتِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "neuralgia",
+    "meaning": "ألم عصبي حاد",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "njuːˈrældʒə",
+      "ar": "نيُورَالدجَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "neuropathy",
+    "meaning": "اعتلال الأعصاب الطرفية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈnjʊroʊˌpæθi",
+      "ar": "نيُرُوپَاثِي"
+    },
+    "uk": {
+      "ipa": "njuːˈrɒpəθi",
+      "ar": "نيُورُپَثِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "obesity",
+    "meaning": "السمنة المفرطة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "əˈbisəti",
+      "ar": "أَبِيسَتِي"
+    },
+    "uk": {
+      "ipa": "əʊˈbiːsəˌti",
+      "ar": "أُوبِيسَتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "osteoporosis",
+    "meaning": "هشاشة العظام",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌɔstiˌɑpɝˈoʊsɪs",
+      "ar": "أُوستِيَاپِرُوسِس"
+    },
+    "uk": {
+      "ipa": "ˌɒstɪˌɒpɔːˈrəʊsɪs",
+      "ar": "أُستُِپُورُوسِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "otitis",
+    "meaning": "التهاب الأذن",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "pancreatitis",
+    "meaning": "التهاب البنكرياس",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˌpænkriːˈeɪˈtaɪtɪs",
+      "ar": "پَانكرِيِيْتَايتِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "paralysis",
+    "meaning": "شلل",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "pɝˈæləsəs",
+      "ar": "پِرَالَسَس"
+    },
+    "uk": {
+      "ipa": "pəˈræləˌsɪs",
+      "ar": "پَرَالَسِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "pharyngitis",
+    "meaning": "التهاب البلعوم والحلق",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˌfɑːrɪnˈdʒaɪtɪs",
+      "ar": "فَارِندجَايتِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "pleurisy",
+    "meaning": "التهاب الغشاء البلوري للرئة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈplʊrəsi",
+      "ar": "پلُرَسِي"
+    },
+    "uk": {
+      "ipa": "ˈplɜːrəsi",
+      "ar": "پلِيرَسِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "psoriasis",
+    "meaning": "الصدفية الجلدية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "sɝˈaɪəsəs",
+      "ar": "سِرَايَسَس"
+    },
+    "uk": {
+      "ipa": "ˈsɔːrɪˌæsiz",
+      "ar": "سُورَِاسِيز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "rheumatism",
+    "meaning": "الروماتيزم",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈruməˌtɪzəm",
+      "ar": "رُومَتِزَم"
+    },
+    "uk": {
+      "ipa": "ˈruːməˌtɪzəm",
+      "ar": "رُومَتِزَم"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "sinusitis",
+    "meaning": "التهاب الجيوب الأنفية",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˌsɪnjuːˈsaɪtɪs",
+      "ar": "سِنيُوسَايتِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "tonsillitis",
+    "meaning": "التهاب اللوزتين",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˌtɒnsɪˈlaɪtɪs",
+      "ar": "تُنسِلَايتِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "tuberculosis",
+    "meaning": "مرض الدرن / السل",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "təˌbɝkjəˈloʊsɪs",
+      "ar": "تَبِركيَلُوسِس"
+    },
+    "uk": {
+      "ipa": "ˌtjuːbəkjʊˈləʊsɪs",
+      "ar": "تيُوبَكيُلُوسِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "blood pressure",
+    "meaning": "ضغط الدم",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈbləd ˈprɛʃɝ",
+      "ar": "بلَد پرِشِر"
+    },
+    "uk": {
+      "ipa": "ˈblʌd ˈprɛʃə",
+      "ar": "بلَد پرِشَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "heart rate",
+    "meaning": "معدل ضربات القلب",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈhɑrt ˈreɪt",
+      "ar": "هَارت رِيْت"
+    },
+    "uk": {
+      "ipa": "ˈhɑːt ˈreɪt",
+      "ar": "هَات رِيْت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "chest pain",
+    "meaning": "ألم في الصدر",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈtʃɛst ˈpeɪn",
+      "ar": "تشِست پِيْن"
+    },
+    "uk": {
+      "ipa": "ˈtʃɛst ˈpeɪn",
+      "ar": "تشِست پِيْن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "shortness of breath",
+    "meaning": "ضيق في التنفس",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈʃɔrtnəs ˈəv ˈbrɛθ",
+      "ar": "شُورتنَس أَڤ برِث"
+    },
+    "uk": {
+      "ipa": "ˈʃɔːtnəs ˈɒv ˈbrɛθ",
+      "ar": "شُوتنَس أُڤ برِث"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "physical exam",
+    "meaning": "فحص إكلينيكي / بدني",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈfɪzɪkəl ɪɡˈzæm",
+      "ar": "فِزِكَل إِجزَام"
+    },
+    "uk": {
+      "ipa": "ˈfɪzɪkəl ɛɡˈzæm",
+      "ar": "فِزِكَل إِجزَام"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "differential",
+    "meaning": "تشخيص تفريقي بين عدة احتمالات",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌdɪfɝˈɛnʃəl",
+      "ar": "دِفِرِنشَل"
+    },
+    "uk": {
+      "ipa": "ˌdɪfəˈrɛnʃəl",
+      "ar": "دِفَرِنشَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
+  },
+  {
+    "word": "amalgam",
+    "meaning": "حشوة الأملغم الفضية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "əˈmælɡəm",
+      "ar": "أَمَالجَم"
+    },
+    "uk": {
+      "ipa": "əˈmælɡæm",
+      "ar": "أَمَالجَام"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "composite",
+    "meaning": "حشوة الكمبوزيت التجميلية البيضاء",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "kɑmˈpɑzət",
+      "ar": "كَامپَازَت"
+    },
+    "uk": {
+      "ipa": "ˈkɒmpəˌsɪt",
+      "ar": "كُمپَسِت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "root canal",
+    "meaning": "علاج عصب / قناة الجذر",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈrut kəˈnæl",
+      "ar": "رُوت كَنَال"
+    },
+    "uk": {
+      "ipa": "ˈruːt kəˈnæl",
+      "ar": "رُوت كَنَال"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "wisdom tooth",
+    "meaning": "ضرس العقل",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈwɪzdəm ˈtuθ",
+      "ar": "وِزدَم تُوث"
+    },
+    "uk": {
+      "ipa": "ˈwɪsdəm ˈtuːθ",
+      "ar": "وِسدَم تُوث"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "milk tooth",
+    "meaning": "سن لبني عند الأطفال",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈmɪlk ˈtuθ",
+      "ar": "مِلك تُوث"
+    },
+    "uk": {
+      "ipa": "ˈmɪlk ˈtuːθ",
+      "ar": "مِلك تُوث"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "bridge",
+    "meaning": "جسر أسنان تعويضي",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈbrɪdʒ",
+      "ar": "برِدج"
+    },
+    "uk": {
+      "ipa": "ˈbrɪdʒ",
+      "ar": "برِدج"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "aligner",
+    "meaning": "قالب تقويم شفاف",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "archwire",
+    "meaning": "سلك تقويم الأسنان",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "bracket",
+    "meaning": "فص / قطعة تقويم الأسنان",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈbrækɪt",
+      "ar": "برَاكِت"
+    },
+    "uk": {
+      "ipa": "ˈbrækɪt",
+      "ar": "برَاكِت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "forceps",
+    "meaning": "كلّابة خلع الأسنان",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈfɔrsɛps",
+      "ar": "فُورسِپس"
+    },
+    "uk": {
+      "ipa": "ˈfɔːsɛps",
+      "ar": "فُوسِپس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "elevator",
+    "meaning": "رافعة جراحية للأسنان",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɛləˌveɪtɝ",
+      "ar": "إِلَڤِيْدِر"
+    },
+    "uk": {
+      "ipa": "ˈɛlɪˌveɪtə",
+      "ar": "إِلِڤِيْتَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "probe",
+    "meaning": "مسبار فحص اللثة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈproʊb",
+      "ar": "پرُوب"
+    },
+    "uk": {
+      "ipa": "ˈprəʊb",
+      "ar": "پرُوب"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "suction tip",
+    "meaning": "شفاط اللعاب الطبي",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈsəkʃən ˈtɪp",
+      "ar": "سَكشَن تِپ"
+    },
+    "uk": {
+      "ipa": "ˈsʌkʃən ˈtɪp",
+      "ar": "سَكشَن تِپ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "rubber dam",
+    "meaning": "حاجز مطاطي لعزل السن",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈrəbɝ ˈdæm",
+      "ar": "رَبِر دَام"
+    },
+    "uk": {
+      "ipa": "ˈrʌbə ˈdæm",
+      "ar": "رَبَه دَام"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "burs",
+    "meaning": "حفّارات / رؤوس توربين الأسنان",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˈbɜːz",
+      "ar": "بِيز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "handpiece",
+    "meaning": "قبضة حفر الأسنان",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "bleaching",
+    "meaning": "تبييض الأسنان العلاجي",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈblitʃɪŋ",
+      "ar": "بلِيتشِن"
+    },
+    "uk": {
+      "ipa": "ˈbliːtʃɪŋ",
+      "ar": "بلِيتشِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "bonding",
+    "meaning": "ترميم تجميلي بلون السن",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈbɑndɪŋ",
+      "ar": "بَاندِن"
+    },
+    "uk": {
+      "ipa": "ˈbɒndɪŋ",
+      "ar": "بُندِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "cement",
+    "meaning": "لاصق طبي للتركيبات والتيجان",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "səˈmɛnt",
+      "ar": "سَمِنت"
+    },
+    "uk": {
+      "ipa": "sɪˈmɛnt",
+      "ar": "سِمِنت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "crown lengthening",
+    "meaning": "إطالة تاج السن جراحيًا",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkraʊn ˈlɛŋkθənɪŋ",
+      "ar": "كرَاون لِنكثَنِن"
+    },
+    "uk": {
+      "ipa": "ˈkraʊn ˈlɛŋθənɪŋ",
+      "ar": "كرَاون لِنثَنِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "curettage",
+    "meaning": "تجريف وتنظيف جيوب اللثة",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "debonding",
+    "meaning": "إزالة التقويم بعد انتهاء العلاج",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "edentulous",
+    "meaning": "فاقد للأسنان",
+    "pos": "adjective",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "erosion",
+    "meaning": "تآكل كيميائي لمينا الأسنان",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ɪˈroʊʒən",
+      "ar": "إِرُوچَن"
+    },
+    "uk": {
+      "ipa": "ɪˈrəʊʒən",
+      "ar": "إِرُوچَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "exodontia",
+    "meaning": "علم خلع الأسنان",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "fissure",
+    "meaning": "شق / أخدود سطحي بالضرس",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈfɪʃɝ",
+      "ar": "فِشِر"
+    },
+    "uk": {
+      "ipa": "ˈfɪʃə",
+      "ar": "فِشَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "gingivectomy",
+    "meaning": "استئصال جزء من اللثة",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "impacted",
+    "meaning": "ضرس مدفون تحت العظم أو اللثة",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɪmˌpæktɪd",
+      "ar": "إِمپَاكتِد"
+    },
+    "uk": {
+      "ipa": "ˈɪmpæktɪd",
+      "ar": "إِمپَاكتِد"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "inlay",
+    "meaning": "حشوة داخلية مصبوبة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɪnˌleɪ",
+      "ar": "إِنلِيْ"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "mandible",
+    "meaning": "الفك السفلي",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈmændəbəl",
+      "ar": "مَاندَبَل"
+    },
+    "uk": {
+      "ipa": "ˈmændəbəl",
+      "ar": "مَاندَبَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "maxilla",
+    "meaning": "الفك العلوي",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "mækˈsɪlə",
+      "ar": "مَاكسِلَه"
+    },
+    "uk": {
+      "ipa": "mækˈsɪlə",
+      "ar": "مَاكسِلَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "occlusal",
+    "meaning": "السطح الطاحن للسن",
+    "pos": "adjective",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "onlay",
+    "meaning": "تركيبة جزئية تغطي سطح الضرس",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "overbite",
+    "meaning": "بروز الأسنان العلوية للأمام",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˌəʊvəˈbaɪt",
+      "ar": "أُوڤَبَايت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "periodontal",
+    "meaning": "خاص بأنسجة ودواعم السن",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌpɛriəˈdɑnəl",
+      "ar": "پِرِيَدَانَل"
+    },
+    "uk": {
+      "ipa": "ˈpiərɪəˌdɒntəl",
+      "ar": "پِيَرِيَدُنتَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "sealant",
+    "meaning": "مادة سادة لشقوق الأضراس",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈsilənt",
+      "ar": "سِيلَنت"
+    },
+    "uk": {
+      "ipa": "ˈsiːlənt",
+      "ar": "سِيلَنت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "socket",
+    "meaning": "تجويف العظم بعد خلع السن",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈsɑkət",
+      "ar": "سَاكَت"
+    },
+    "uk": {
+      "ipa": "ˈsɒkɪt",
+      "ar": "سُكِت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "temporomandibular",
+    "meaning": "المفصل الفكي الصدغي (TMJ)",
+    "pos": "adjective",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "underbite",
+    "meaning": "تقدّم الفك السفلي على العلوي",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˌʌndəˈbaɪt",
+      "ar": "أَندَبَايت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
+  },
+  {
+    "word": "agonist",
+    "meaning": "مادة تنشّط المستقبل الدوائي",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈæɡənɪst",
+      "ar": "أَجَنِست"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "antagonist",
+    "meaning": "مادة تثبّط المستقبل الدوائي",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ænˈtæɡənəst",
+      "ar": "أَنتَاجَنَست"
+    },
+    "uk": {
+      "ipa": "ænˈtæɡəˌnɪst",
+      "ar": "أَنتَاجَنِست"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "antacid",
+    "meaning": "مضاد لحموضة المعدة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ænˈtæsəd",
+      "ar": "أَنتَاسَد"
+    },
+    "uk": {
+      "ipa": "ˈæntəˌsɪd",
+      "ar": "أَنتَسِد"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "antidepressant",
+    "meaning": "مضاد للاكتئاب",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌæntidɪˈprɛsənt",
+      "ar": "أَنتِيدِپرِسَنت"
+    },
+    "uk": {
+      "ipa": "ˌæntɪdɪˈprɛsənt",
+      "ar": "أَنتِدِپرِسَنت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "antidiabetic",
+    "meaning": "خافض لسكر الدم",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "antihypertensive",
+    "meaning": "خافض لضغط الدم",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "antiseptic",
+    "meaning": "مطهّر موضعي للجروح",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌæntəˈsɛptɪk",
+      "ar": "أَنتَسِپتِك"
+    },
+    "uk": {
+      "ipa": "ˌæntɪˈsɛptɪk",
+      "ar": "أَنتِسِپتِك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "anxiolytic",
+    "meaning": "مهدّئ / مضاد للقلق",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "ampoule",
+    "meaning": "أمبول زجاجي للحقن",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˈæmpuːl",
+      "ar": "أَمپُول"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "vial",
+    "meaning": "عبوة دوائية للحقن (فيال)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈvaɪəl",
+      "ar": "ڤَايَل"
+    },
+    "uk": {
+      "ipa": "ˈvaɪəl",
+      "ar": "ڤَايَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "blister pack",
+    "meaning": "شريط كبسولات أو أقراص",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈblɪstɝ ˈpæk",
+      "ar": "بلِستِر پَاك"
+    },
+    "uk": {
+      "ipa": "ˈblɪstə ˈpæk",
+      "ar": "بلِستَه پَاك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "sublingual",
+    "meaning": "تحت اللسان (سريع الامتصاص)",
+    "pos": "adjective",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˈsʌblɪŋɡwəl",
+      "ar": "سَبلِنجوَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "buccal",
+    "meaning": "بين الخد واللثة",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈbjukəl",
+      "ar": "بيُوكَل"
+    },
+    "uk": {
+      "ipa": "ˈbʌkəl",
+      "ar": "بَكَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "intramuscular",
+    "meaning": "حقن عضلي (IM)",
+    "pos": "adjective",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˌɪntrəˈmʌskjʊlə",
+      "ar": "إِنترَمَسكيُلَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "intravenous",
+    "meaning": "حقن وريدي (IV)",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌɪntrəˈvinəs",
+      "ar": "إِنترَڤِينَس"
+    },
+    "uk": {
+      "ipa": "ˈɪntrəvənəs",
+      "ar": "إِنترَڤَنَس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "subcutaneous",
+    "meaning": "حقن تحت الجلد (SC)",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "səbˌkjuˈteɪniəs",
+      "ar": "سَبكيُوتِيْنِيَس"
+    },
+    "uk": {
+      "ipa": "ˌsʌbkjuːˈteɪniəs",
+      "ar": "سَبكيُوتِيْنِيَس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "transdermal",
+    "meaning": "لاصقة علاجية عبر الجلد",
+    "pos": "adjective",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "trænsˈdɜːməl",
+      "ar": "ترَانسدِيمَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "ophthalmic",
+    "meaning": "قطرة أو مرهم للعين",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "ɑfˈθælmɪk",
+      "ar": "آفثَالمِك"
+    },
+    "uk": {
+      "ipa": "ɒfˈθælmɪk",
+      "ar": "أُفثَالمِك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "otic",
+    "meaning": "قطرة للأذن",
+    "pos": "adjective",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˈɒtɪk",
+      "ar": "أُتِك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "nasal spray",
+    "meaning": "بخّاخ للأنف",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈneɪzəl ˈspreɪ",
+      "ar": "نِيْزَل سپرِيْ"
+    },
+    "uk": {
+      "ipa": "ˈneɪzəl ˈspreɪ",
+      "ar": "نِيْزَل سپرِيْ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "controlled",
+    "meaning": "دواء خاضع للرقابة والجدول",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "kənˈtroʊld",
+      "ar": "كَنترُولد"
+    },
+    "uk": {
+      "ipa": "kənˈtrəʊld",
+      "ar": "كَنترُولد"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "otc",
+    "meaning": "دواء يُصرف بدون روشتة",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "bioequivalence",
+    "meaning": "التكافؤ الحيوي بين الدواء الأصلي والبديل",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "distribution",
+    "meaning": "توزيع الدواء في أنسجة الجسم",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌdɪstrəbˈjuʃən",
+      "ar": "دِسترَبيُوشَن"
+    },
+    "uk": {
+      "ipa": "ˌdɪstrɪˈbjuːʃən",
+      "ar": "دِسترِبيُوشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "excretion",
+    "meaning": "إخراج الدواء من الجسم",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ɪksˈkriʃən",
+      "ar": "إِكسكرِيشَن"
+    },
+    "uk": {
+      "ipa": "ɛkˈskrɛʃən",
+      "ar": "إِكسكرِشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "efficacy",
+    "meaning": "فاعلية الدواء الإكلينيكية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɛfɪˌkæsi",
+      "ar": "إِفِكَاسِي"
+    },
+    "uk": {
+      "ipa": "ˈɛfɪkəsi",
+      "ar": "إِفِكَسِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "potency",
+    "meaning": "قوة تركيز الدواء وتأثيره",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈpoʊtənsi",
+      "ar": "پُودَنسِي"
+    },
+    "uk": {
+      "ipa": "ˈpəʊtənsi",
+      "ar": "پُوتَنسِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "toxicity",
+    "meaning": "سميّة الدواء عند زيادة الجرعة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "tɑkˈsɪsəti",
+      "ar": "تَاكسِسَتِي"
+    },
+    "uk": {
+      "ipa": "tɒkˈsɪsɪti",
+      "ar": "تُكسِسِتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "tolerance",
+    "meaning": "تكيّف الجسم وضعف الاستجابة للجرعة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈtɑlɝəns",
+      "ar": "تَالِرَنس"
+    },
+    "uk": {
+      "ipa": "ˈtɒlərəns",
+      "ar": "تُلَرَنس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "withdrawal",
+    "meaning": "أعراض انسحاب الدواء",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "wɪðˈdrɔəl",
+      "ar": "وِذدرُوَل"
+    },
+    "uk": {
+      "ipa": "wɪðˈdrɔːl",
+      "ar": "وِذدرُول"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "shelf life",
+    "meaning": "مدة صلاحية الدواء للتخزين",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈʃɛlf ˈlaɪf",
+      "ar": "شِلف لَايف"
+    },
+    "uk": {
+      "ipa": "ˈʃɛlf ˈlaɪf",
+      "ar": "شِلف لَايف"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "cold chain",
+    "meaning": "سلسلة التبريد لحفظ اللقاحات والأدوية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkoʊld ˈtʃeɪn",
+      "ar": "كُولد تشِيْن"
+    },
+    "uk": {
+      "ipa": "ˈkəʊld ˈtʃeɪn",
+      "ar": "كُولد تشِيْن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "active ingredient",
+    "meaning": "المادة الفعّالة بالدواء",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈæktɪv ˌɪnˈɡridiənt",
+      "ar": "أَكتِڤ إِنجرِيدِيَنت"
+    },
+    "uk": {
+      "ipa": "ˈæktɪv ɪnˈɡriːdiənt",
+      "ar": "أَكتِڤ إِنجرِيدِيَنت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "drug class",
+    "meaning": "المجموعة أو الفئة الدوائية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈdrəɡ ˈklæs",
+      "ar": "درَج كلَاس"
+    },
+    "uk": {
+      "ipa": "ˈdrʌɡ ˈklɑːs",
+      "ar": "درَج كلَاس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "loading dose",
+    "meaning": "جرعة تحميل أولية عالية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈloʊdɪŋ ˈdoʊs",
+      "ar": "لُودِن دُوس"
+    },
+    "uk": {
+      "ipa": "ˈləʊdɪŋ ˈdəʊs",
+      "ar": "لُودِن دُوس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "maintenance dose",
+    "meaning": "جرعة مداومة واستمرار",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈmeɪntənəns ˈdoʊs",
+      "ar": "مِيْنتَنَنس دُوس"
+    },
+    "uk": {
+      "ipa": "ˈmeɪntənəns ˈdəʊs",
+      "ar": "مِيْنتَنَنس دُوس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "half life",
+    "meaning": "عمر النصف لبقاء الدواء بالدم",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈhæf ˈlaɪf",
+      "ar": "هَاف لَايف"
+    },
+    "uk": {
+      "ipa": "ˈhɑːf ˈlaɪf",
+      "ar": "هَاف لَايف"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "prescription pad",
+    "meaning": "دفتر روشتات الطبيب",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "prəsˈkrɪpʃən ˈpæd",
+      "ar": "پرَسكرِپشَن پَاد"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "pharmacopeia",
+    "meaning": "دستور الأدوية المعتمد",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "stabilizer",
+    "meaning": "مادة مثبّتة للتركيبة الدوائية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈsteɪbəˌlaɪzɝ",
+      "ar": "ستِيْبَلَايزِر"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "preservative",
+    "meaning": "مادة حافظة للدواء",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "priˈzɝvətɪv",
+      "ar": "پرِيزِرڤَتِڤ"
+    },
+    "uk": {
+      "ipa": "prɪˈsɜːvəˌtɪv",
+      "ar": "پرِسِيڤَتِڤ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "solvent",
+    "meaning": "مذيب دوائي",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈsɑlvənt",
+      "ar": "سَالڤَنت"
+    },
+    "uk": {
+      "ipa": "ˈsɒlvənt",
+      "ar": "سُلڤَنت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "reconstitution",
+    "meaning": "إذابة بودرة الدواء قبل الاستخدام",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˌriːˌkɒnstɪˈtjuːʃən",
+      "ar": "رِيكُنستِتيُوشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
+  },
+  {
+    "word": "deworming",
+    "meaning": "علاج طارد للديدان",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "distemper",
+    "meaning": "مرض النُكاف أو الديستمبر بالكلاب",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "dɪˈstɛmpɝ",
+      "ar": "دِستِمپِر"
+    },
+    "uk": {
+      "ipa": "dɪˈstɛmpə",
+      "ar": "دِستِمپَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "parvovirus",
+    "meaning": "فيروس البارفو المعوي بالكلاب",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "ringworm",
+    "meaning": "الفطريات الجلدية (السعفة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˈrɪŋwɜːm",
+      "ar": "رِنوِيم"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "brucellosis",
+    "meaning": "الحمى المالطية في الماشية",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˌbruːsɪˈləʊsɪs",
+      "ar": "برُوسِلُوسِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "foot and mouth",
+    "meaning": "الحمى القلاعية بالماشية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈfʊt ˈænd ˈmaʊθ",
+      "ar": "فُت أَند مَاوث"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "anthrax",
+    "meaning": "الجمرة الخبيثة الحيوانية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈænθræks",
+      "ar": "أَنثرَاكس"
+    },
+    "uk": {
+      "ipa": "ˈænθræks",
+      "ar": "أَنثرَاكس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "colic",
+    "meaning": "مغص حاد بالخيول والحيوانات",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˈkɒlɪk",
+      "ar": "كُلِك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "laminitis",
+    "meaning": "التهاب صفيحة حافر الخيل",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˌlæmɪˈnaɪtɪs",
+      "ar": "لَامِنَايتِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "scabies",
+    "meaning": "الجرب الجلدي الطفيلي",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˈskeɪbɪz",
+      "ar": "سكِيْبِز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "coccidiosis",
+    "meaning": "عدوى الكوكسيديا في الدواجن",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "newcastle",
+    "meaning": "مرض نيوكاسل الفيروسي بالدواجن",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈnuˌkæsəl",
+      "ar": "نُوكَاسَل"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "insemination",
+    "meaning": "تلقيح صناعي للماشية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌɪnˌsɛməˈneɪʃən",
+      "ar": "إِنسِمَنِيْشَن"
+    },
+    "uk": {
+      "ipa": "ɪnˌsɛmɪˈneɪʃən",
+      "ar": "إِنسِمِنِيْشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "gestation",
+    "meaning": "فترة الحمل في الحيوانات",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "dʒɛˈsteɪʃən",
+      "ar": "دجِستِيْشَن"
+    },
+    "uk": {
+      "ipa": "dʒɛˈsteɪʃən",
+      "ar": "دجِستِيْشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "parturition",
+    "meaning": "عملية الولادة عند الحيوان",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "dystocia",
+    "meaning": "عسر ولادة في الحيوانات",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "rumen",
+    "meaning": "الكرش في الحيوانات المجترة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈrumən",
+      "ar": "رُومَن"
+    },
+    "uk": {
+      "ipa": "ˈruːmɛn",
+      "ar": "رُومِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "cud",
+    "meaning": "الطعام المُجتر للمضغ",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˈkʌd",
+      "ar": "كَد"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "udder",
+    "meaning": "ضرع الأبقار والأغنام",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˈʌdə",
+      "ar": "أَدَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "teat",
+    "meaning": "حلمة ضرع الماشية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈtit",
+      "ar": "تِيت"
+    },
+    "uk": {
+      "ipa": "ˈtiːt",
+      "ar": "تِيت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "muzzle guard",
+    "meaning": "واقي فم الحيوان أثناء الفحص",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈməzəl ˈɡɑrd",
+      "ar": "مَزَل جَارد"
+    },
+    "uk": {
+      "ipa": "ˈmʌzəl ˈɡɑːd",
+      "ar": "مَزَل جَاد"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "hoof trim",
+    "meaning": "تقليم حوافر الماشية أو الخيل",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈhuf ˈtrɪm",
+      "ar": "هُوف ترِم"
+    },
+    "uk": {
+      "ipa": "ˈhuːf ˈtrɪm",
+      "ar": "هُوف ترِم"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "farrier",
+    "meaning": "مختص حدوة وحوافر الخيول",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈfɛriɝ",
+      "ar": "فِرِيِر"
+    },
+    "uk": {
+      "ipa": "ˈfærɪə",
+      "ar": "فَارِيَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "pasture",
+    "meaning": "مرعى طبيعي للماشية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈpæstʃɝ",
+      "ar": "پَاستشِر"
+    },
+    "uk": {
+      "ipa": "ˈpɑːstʃə",
+      "ar": "پَاستشَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "fodder",
+    "meaning": "علف غذائي للحيوانات",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈfɑdɝ",
+      "ar": "فَادِر"
+    },
+    "uk": {
+      "ipa": "ˈfɒdə",
+      "ar": "فُدَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "silage",
+    "meaning": "علف مخمّر محفوظ (سيلاج)",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˈsaɪlɪdʒ",
+      "ar": "سَايلِدج"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "biosecurity",
+    "meaning": "الأمن الحيوي بالمزارع ضد الأوبئة",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "abattoir",
+    "meaning": "مجزر حيوانات تحت إشراف بيطري",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌæbətˈwɑr",
+      "ar": "أَبَتوَار"
+    },
+    "uk": {
+      "ipa": "ˈæbəˌtwɑː",
+      "ar": "أَبَتوَا"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "carcass",
+    "meaning": "ذبيحة الحيوان بعد الذبح",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkɑrkəs",
+      "ar": "كَاركَس"
+    },
+    "uk": {
+      "ipa": "ˈkɑːkəs",
+      "ar": "كَاكَس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "meat inspection",
+    "meaning": "فحص اللحوم بيطريًا قبل التوزيع",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈmit ˌɪnˈspɛkʃən",
+      "ar": "مِيت إِنسپِكشَن"
+    },
+    "uk": {
+      "ipa": "ˈmiːt ɪnˈspɛkʃən",
+      "ar": "مِيت إِنسپِكشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "milk hygiene",
+    "meaning": "سلامة وجودة الحليب",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈmɪlk ˈhaɪˌdʒin",
+      "ar": "مِلك هَايدجِين"
+    },
+    "uk": {
+      "ipa": "ˈmɪlk ˈhaɪdʒiːn",
+      "ar": "مِلك هَايدجِين"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "hatchery",
+    "meaning": "مفرخة كتاكيت ودواجن",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈhætʃɝi",
+      "ar": "هَاتشِرِي"
+    },
+    "uk": {
+      "ipa": "ˈhætʃəri",
+      "ar": "هَاتشَرِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "flock",
+    "meaning": "سرب دواجن أو قطيع أغنام",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈflɑk",
+      "ar": "فلَاك"
+    },
+    "uk": {
+      "ipa": "ˈflɒk",
+      "ar": "فلُك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "litter",
+    "meaning": "مجموعة صغار من ولادة واحدة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈlɪtɝ",
+      "ar": "لِدِر"
+    },
+    "uk": {
+      "ipa": "ˈlɪtə",
+      "ar": "لِتَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "foal",
+    "meaning": "مهر صغير (صغير الحصان)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈfoʊl",
+      "ar": "فُول"
+    },
+    "uk": {
+      "ipa": "ˈfəʊl",
+      "ar": "فُول"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "calf",
+    "meaning": "عجل صغير (صغير البقرة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkæf",
+      "ar": "كَاف"
+    },
+    "uk": {
+      "ipa": "ˈkɑːf",
+      "ar": "كَاف"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "kitten",
+    "meaning": "قطة صغيرة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkɪtən",
+      "ar": "كِدَن"
+    },
+    "uk": {
+      "ipa": "ˈkɪtən",
+      "ar": "كِتَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "puppy",
+    "meaning": "جرو كلب صغير",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈpəpi",
+      "ar": "پَپِي"
+    },
+    "uk": {
+      "ipa": "ˈpʌpi",
+      "ar": "پَپِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "pet carrier",
+    "meaning": "صندوق نقل آمن للحيوانات الأليفة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈpɛt ˈkæriɝ",
+      "ar": "پِت كَارِيِر"
+    },
+    "uk": {
+      "ipa": "ˈpɛt ˈkærɪə",
+      "ar": "پِت كَارِيَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "euthanize",
+    "meaning": "يُجري إنهاءً رحيمًا لمعاناة الحيوان",
+    "pos": "verb",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈjuθəˌnaɪz",
+      "ar": "يُوثَنَايز"
+    },
+    "uk": {
+      "ipa": "ˈjuːθəˌnaɪz",
+      "ar": "يُوثَنَايز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
+  },
+  {
+    "word": "range of motion",
+    "meaning": "المدى الحركي للمفصل",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈreɪndʒ ˈəv ˈmoʊʃən",
+      "ar": "رِيْندج أَڤ مُوشَن"
+    },
+    "uk": {
+      "ipa": "ˈreɪndʒ ˈɒv ˈməʊʃən",
+      "ar": "رِيْندج أُڤ مُوشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "mobilization",
+    "meaning": "تحريك وتليين المفاصل يدويًا",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌmoʊbələˈzeɪʃən",
+      "ar": "مُوبَلَزِيْشَن"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "manipulation",
+    "meaning": "تحريك مفصلي علاجي سريع",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "məˌnɪpjəˈleɪʃən",
+      "ar": "مَنِپيَلِيْشَن"
+    },
+    "uk": {
+      "ipa": "məˌnɪpjʊˈleɪʃən",
+      "ar": "مَنِپيُلِيْشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "isometric",
+    "meaning": "تمرين ثبات عضلي بدون حركة",
+    "pos": "adjective",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˌaɪsəʊˈmɛtrɪk",
+      "ar": "آيسُومِترِك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "isotonic",
+    "meaning": "تمرين انقباض وتطويل عضلي",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌaɪsəˈtɑnɪk",
+      "ar": "آيسَتَانِك"
+    },
+    "uk": {
+      "ipa": "ˌaɪsəˈtɒnɪk",
+      "ar": "آيسَتُنِك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "eccentric",
+    "meaning": "انقباض عضلي أثناء الإطالة",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌɛkˈsɛntrɪk",
+      "ar": "إِكسِنترِك"
+    },
+    "uk": {
+      "ipa": "ɛkˈsɛntrɪk",
+      "ar": "إِكسِنترِك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "concentric",
+    "meaning": "انقباض عضلي أثناء القِصر",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "kənˈsɛntrɪk",
+      "ar": "كَنسِنترِك"
+    },
+    "uk": {
+      "ipa": "kənˈsɛntrɪk",
+      "ar": "كَنسِنترِك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "core stability",
+    "meaning": "ثبات عضلات الجذع والبطن",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkɔr stəˈbɪlɪti",
+      "ar": "كُور ستَبِلِتِي"
+    },
+    "uk": {
+      "ipa": "ˈkɔː stəˈbɪlɪti",
+      "ar": "كُو ستَبِلِتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "balance board",
+    "meaning": "لوح تدريب التوازن",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈbæləns ˈbɔrd",
+      "ar": "بَالَنس بُورد"
+    },
+    "uk": {
+      "ipa": "ˈbæləns ˈbɔːd",
+      "ar": "بَالَنس بُود"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "resistance band",
+    "meaning": "رباط مطاطي للمقاومة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "riˈzɪstəns ˈbænd",
+      "ar": "رِيزِستَنس بَاند"
+    },
+    "uk": {
+      "ipa": "rɪˈsɪstəns ˈbænd",
+      "ar": "رِسِستَنس بَاند"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "foam roller",
+    "meaning": "أسطوانة فوم لإرخاء العضلات",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈfoʊm ˈroʊlɝ",
+      "ar": "فُوم رُولِر"
+    },
+    "uk": {
+      "ipa": "ˈfəʊm ˈrəʊlə",
+      "ar": "فُوم رُولَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "dry needling",
+    "meaning": "الإبر الجافة لإرخاء العقد العضلية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈdraɪ ˈnidlɪŋ",
+      "ar": "درَاي نِيدلِن"
+    },
+    "uk": {
+      "ipa": "ˈdraɪ ˈniːdlɪŋ",
+      "ar": "درَاي نِيدلِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "cupping",
+    "meaning": "الحجامة العلاجية الجافة",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˈkʌpɪŋ",
+      "ar": "كَپِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "taping",
+    "meaning": "اللاصق الطبي الرياضي (كينيزيو)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈteɪpɪŋ",
+      "ar": "تِيْپِن"
+    },
+    "uk": {
+      "ipa": "ˈteɪpɪŋ",
+      "ar": "تِيْپِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "trigger point",
+    "meaning": "نقطة تحفيز / عقدة ألم بالعضلة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈtrɪɡɝ ˈpɔɪnt",
+      "ar": "ترِجِر پُوينت"
+    },
+    "uk": {
+      "ipa": "ˈtrɪɡə ˈpɔɪnt",
+      "ar": "ترِجَه پُوينت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "fascia",
+    "meaning": "الغلاف الليفي المحيط بالعضلات",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˈfeɪʃiə",
+      "ar": "فِيْشِيَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "myofascial",
+    "meaning": "خاص بالعضلات وأغلفتها الليفية",
+    "pos": "adjective",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "radiculopathy",
+    "meaning": "ألم عصب من جذور الفقرات",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "disc herniation",
+    "meaning": "انزلاق غضروفي بالظهر أو الرقبة",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "whiplash",
+    "meaning": "إصابة ارتدادية بالرقبة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈhwɪˌplæʃ",
+      "ar": "هوِپلَاش"
+    },
+    "uk": {
+      "ipa": "ˈwɪplæʃ",
+      "ar": "وِپلَاش"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "frozen shoulder",
+    "meaning": "تجمّد وتيبّس مفصل الكتف",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈfroʊzən ˈʃoʊldɝ",
+      "ar": "فرُوزَن شُولدِر"
+    },
+    "uk": {
+      "ipa": "ˈfrəʊzən ˈʃəʊldə",
+      "ar": "فرُوزَن شُولدَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "tennis elbow",
+    "meaning": "التهاب مرفق التنس",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈtɛnəs ˈɛlˌboʊ",
+      "ar": "تِنَس إِلبُو"
+    },
+    "uk": {
+      "ipa": "ˈtɛnɪs ˈɛlbəʊ",
+      "ar": "تِنِس إِلبُو"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "carpal tunnel",
+    "meaning": "متلازمة النفق الرسغي باليد",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkɑrpəl ˈtənəl",
+      "ar": "كَارپَل تَنَل"
+    },
+    "uk": {
+      "ipa": "ˈkɑːpəl ˈtʌnəl",
+      "ar": "كَاپَل تَنَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "plantar fasciitis",
+    "meaning": "التهاب اللفافة الأخمصية بالقدم",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "flat foot",
+    "meaning": "القدم المسطحة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈflæt ˈfʊt",
+      "ar": "فلَات فُت"
+    },
+    "uk": {
+      "ipa": "ˈflæt ˈfʊt",
+      "ar": "فلَات فُت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "knock knees",
+    "meaning": "تقارب الركبتين للداخل",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈnɑk ˈniz",
+      "ar": "نَاك نِيز"
+    },
+    "uk": {
+      "ipa": "ˈnɒk ˈniːz",
+      "ar": "نُك نِيز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "bow legs",
+    "meaning": "تقوّس الساقين للخارج",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈbaʊ ˈlɛɡz",
+      "ar": "بَاو لِجز"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "lymphedema",
+    "meaning": "تورّم لمفاوي في الأطراف",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "hemiplegia",
+    "meaning": "شلل نصفي طولي",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌhɛməˈplidʒiə",
+      "ar": "هِمَپلِيدجِيَه"
+    },
+    "uk": {
+      "ipa": "ˌhɛmɪˈpliːdʒə",
+      "ar": "هِمِپلِيدجَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "paraplegia",
+    "meaning": "شلل نصفي سفلي",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌpɛrəˈplidʒiə",
+      "ar": "پِرَپلِيدجِيَه"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "quadriplegia",
+    "meaning": "شلل رباعي بالأطراف الأربعة",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "cerebral palsy",
+    "meaning": "الشلل الدماغي عند الأطفال",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈsɛrəbrəl ˈpɔlzi",
+      "ar": "سِرَبرَل پُولزِي"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "neurorehab",
+    "meaning": "التأهيل العصبي بعد الجلطات",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "gait training",
+    "meaning": "تدريب وتقويم طريقة المشي",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɡeɪt ˈtreɪnɪŋ",
+      "ar": "جِيْت ترِيْنِن"
+    },
+    "uk": {
+      "ipa": "ˈɡeɪt ˈtreɪnɪŋ",
+      "ar": "جِيْت ترِيْنِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "transfer training",
+    "meaning": "تدريب المريض على الانتقال والحركة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈtrænsfɝ ˈtreɪnɪŋ",
+      "ar": "ترَانسفِر ترِيْنِن"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "stair training",
+    "meaning": "تدريب صعود ونزول السلالم",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈstɛr ˈtreɪnɪŋ",
+      "ar": "ستِر ترِيْنِن"
+    },
+    "uk": {
+      "ipa": "ˈsteə ˈtreɪnɪŋ",
+      "ar": "ستِيَه ترِيْنِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "posture correction",
+    "meaning": "تصحيح قوام ووضعية الجسم",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈpɑstʃɝ kɝˈɛkʃən",
+      "ar": "پَاستشِر كِرِكشَن"
+    },
+    "uk": {
+      "ipa": "ˈpɒstʃə kəˈrɛkʃən",
+      "ar": "پُستشَه كَرِكشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "heat pack",
+    "meaning": "كمادة حرارة علاجية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈhit ˈpæk",
+      "ar": "هِيت پَاك"
+    },
+    "uk": {
+      "ipa": "ˈhiːt ˈpæk",
+      "ar": "هِيت پَاك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "ice pack",
+    "meaning": "كمادة ثلج لتقليل التورم",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈaɪs ˈpæk",
+      "ar": "آيس پَاك"
+    },
+    "uk": {
+      "ipa": "ˈaɪs ˈpæk",
+      "ar": "آيس پَاك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "goniometer",
+    "meaning": "جهاز قياس زوايا حركة المفاصل",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌɡoʊniˈɑmətɝ",
+      "ar": "جُونِيَامَدِر"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
+  },
+  {
+    "word": "blood draw",
+    "meaning": "سحب عينة دم",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈbləd ˈdrɔ",
+      "ar": "بلَد درُو"
+    },
+    "uk": {
+      "ipa": "ˈblʌd ˈdrɔː",
+      "ar": "بلَد درُو"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "venipuncture",
+    "meaning": "ثقب الوريد لسحب الدم أو التركيب",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "iv line",
+    "meaning": "خط وريدي لتوصيل السوائل",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "drip rate",
+    "meaning": "معدل تنقيط المحلول الوريدي",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈdrɪp ˈreɪt",
+      "ar": "درِپ رِيْت"
+    },
+    "uk": {
+      "ipa": "ˈdrɪp ˈreɪt",
+      "ar": "درِپ رِيْت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "saline",
+    "meaning": "محلول ملحي وريدي",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "səˈlin",
+      "ar": "سَلِين"
+    },
+    "uk": {
+      "ipa": "ˈseɪlaɪn",
+      "ar": "سِيْلَاين"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "tourniquet",
+    "meaning": "رباط ضاغط لإظهار الوريد",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈtɝˌnɪkɪt",
+      "ar": "تِرنِكِت"
+    },
+    "uk": {
+      "ipa": "ˈtɔːnɪˌkeɪ",
+      "ar": "تُونِكِيْ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "gauze",
+    "meaning": "شاش طبي معقّم",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɡɔz",
+      "ar": "جُوز"
+    },
+    "uk": {
+      "ipa": "ˈɡɔːz",
+      "ar": "جُوز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "adhesive tape",
+    "meaning": "لاصق طبي للضمادات",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ædˈhisɪv ˈteɪp",
+      "ar": "أَدهِيسِڤ تِيْپ"
+    },
+    "uk": {
+      "ipa": "ədˈhiːsɪv ˈteɪp",
+      "ar": "أَدهِيسِڤ تِيْپ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "alcohol swab",
+    "meaning": "مسحة كحولية لتعقيم الجلد",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈælkəˌhɑl ˈswɑb",
+      "ar": "أَلكَهَال سوَاب"
+    },
+    "uk": {
+      "ipa": "ˈælkəˌhɒl ˈswɒb",
+      "ar": "أَلكَهُل سوُب"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "wound care",
+    "meaning": "العناية بالجروح والغيار عليها",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈwaʊnd ˈkɛr",
+      "ar": "وَاوند كِر"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "suture removal",
+    "meaning": "فك الغرز الجراحية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈsutʃɝ rɪˈmuvəl",
+      "ar": "سُوتشِر رِمُوڤَل"
+    },
+    "uk": {
+      "ipa": "ˈsuːtʃə rɪˈmuːvəl",
+      "ar": "سُوتشَه رِمُوڤَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "pressure ulcer",
+    "meaning": "قرحة ضغط / فراش",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈprɛʃɝ ˈəlsɝ",
+      "ar": "پرِشِر أَلسِر"
+    },
+    "uk": {
+      "ipa": "ˈprɛʃə ˈʌlsə",
+      "ar": "پرِشَه أَلسَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "bed bath",
+    "meaning": "تحميم المريض على السرير",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈbɛd ˈbæθ",
+      "ar": "بِد بَاث"
+    },
+    "uk": {
+      "ipa": "ˈbɛd ˈbɑːθ",
+      "ar": "بِد بَاث"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "turning schedule",
+    "meaning": "جدول تقليب المريض لمنع التقرحات",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈtɝnɪŋ ˈskɛdʒul",
+      "ar": "تِرنِن سكِدجُول"
+    },
+    "uk": {
+      "ipa": "ˈtɜːnɪŋ ˈʃɛdjuːl",
+      "ar": "تِينِن شِديُول"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "fall risk",
+    "meaning": "خطر سقوط المريض",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈfɑl ˈrɪsk",
+      "ar": "فَال رِسك"
+    },
+    "uk": {
+      "ipa": "ˈfɔːl ˈrɪsk",
+      "ar": "فُول رِسك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "call bell",
+    "meaning": "جرس استدعاء الممرض/ة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkɔl ˈbɛl",
+      "ar": "كُول بِل"
+    },
+    "uk": {
+      "ipa": "ˈkɔːl ˈbɛl",
+      "ar": "كُول بِل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "bedside",
+    "meaning": "بجانب سرير المريض",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈbɛdˌsaɪd",
+      "ar": "بِدسَايد"
+    },
+    "uk": {
+      "ipa": "ˈbɛdsaɪd",
+      "ar": "بِدسَايد"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "care plan",
+    "meaning": "خطة الرعاية التمريضية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkɛr ˈplæn",
+      "ar": "كِر پلَان"
+    },
+    "uk": {
+      "ipa": "ˈkeə ˈplæn",
+      "ar": "كِيَه پلَان"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "vital signs",
+    "meaning": "العلامات الحيوية الأساسية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈvaɪtəl ˈsaɪnz",
+      "ar": "ڤَايدَل سَاينز"
+    },
+    "uk": {
+      "ipa": "ˈvaɪtəl ˈsaɪnz",
+      "ar": "ڤَايتَل سَاينز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "respiratory rate",
+    "meaning": "معدل التنفس في الدقيقة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈrɛspɝəˌtɔri ˈreɪt",
+      "ar": "رِسپِرَتُورِي رِيْت"
+    },
+    "uk": {
+      "ipa": "rɪˈspɪrətəˌri ˈreɪt",
+      "ar": "رِسپِرَتَرِي رِيْت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "pain scale",
+    "meaning": "مقياس تقييم شدة الألم",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈpeɪn ˈskeɪl",
+      "ar": "پِيْن سكِيْل"
+    },
+    "uk": {
+      "ipa": "ˈpeɪn ˈskeɪl",
+      "ar": "پِيْن سكِيْل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "intake output",
+    "meaning": "حساب السوائل الداخلة والخارجة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɪnˌteɪk ˈaʊtˌpʊt",
+      "ar": "إِنتِيْك آوتپُت"
+    },
+    "uk": {
+      "ipa": "ˈɪnteɪk ˈaʊtpʊt",
+      "ar": "إِنتِيْك آوتپُت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "foley catheter",
+    "meaning": "قسطرة بولية مرنة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈfoʊli ˈkæθətɝ",
+      "ar": "فُولِي كَاثَدِر"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "nasogastric",
+    "meaning": "أنبوب تغذية أنفي معدي",
+    "pos": "adjective",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "tracheostomy",
+    "meaning": "فتحة تنفس بالقصبة الهوائية",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "trəkɪˈɒstəmi",
+      "ar": "ترَكُِستَمِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "ppe",
+    "meaning": "مهمات الوقاية الشخصية الطبية",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "face shield",
+    "meaning": "واقي وجه بلاستيكي شفاف",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈfeɪs ˈʃild",
+      "ar": "فِيْس شِيلد"
+    },
+    "uk": {
+      "ipa": "ˈfeɪs ˈʃiːld",
+      "ar": "فِيْس شِيلد"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "gown",
+    "meaning": "روب طبي واقٍ",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɡaʊn",
+      "ar": "جَاون"
+    },
+    "uk": {
+      "ipa": "ˈɡaʊn",
+      "ar": "جَاون"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "sharps bin",
+    "meaning": "صندوق آمن للتخلص من الإبر",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈʃɑrps ˈbɪn",
+      "ar": "شَارپس بِن"
+    },
+    "uk": {
+      "ipa": "ˈʃɑːps ˈbɪn",
+      "ar": "شَاپس بِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "code blue",
+    "meaning": "نداء طوارئ لتوقف القلب/التنفس",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkoʊd ˈblu",
+      "ar": "كُود بلُو"
+    },
+    "uk": {
+      "ipa": "ˈkəʊd ˈbluː",
+      "ar": "كُود بلُو"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "cpr",
+    "meaning": "الإنعاش القلبي الرئوي (CPR)",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "crash cart",
+    "meaning": "عربة الطوارئ والإنعاش",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkræʃ ˈkɑrt",
+      "ar": "كرَاش كَارت"
+    },
+    "uk": {
+      "ipa": "ˈkræʃ ˈkɑːt",
+      "ar": "كرَاش كَات"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "recovery room",
+    "meaning": "غرفة الإفاقة بعد الجراحة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "rɪˈkəvɝi ˈrum",
+      "ar": "رِكَڤِرِي رُوم"
+    },
+    "uk": {
+      "ipa": "rɪˈkʌvəri ˈruːm",
+      "ar": "رِكَڤَرِي رُوم"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "icu",
+    "meaning": "وحدة العناية المركزة (ICU)",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "er",
+    "meaning": "قسم الطوارئ والاستقبال (ER)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ɝ",
+      "ar": "إِر"
+    },
+    "uk": {
+      "ipa": "ˈɜː",
+      "ar": "إي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "consent form",
+    "meaning": "استمارة موافقة المريض المستنيرة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "kənˈsɛnt ˈfɔrm",
+      "ar": "كَنسِنت فُورم"
+    },
+    "uk": {
+      "ipa": "kənˈsɛnt ˈfɔːm",
+      "ar": "كَنسِنت فُوم"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "medication chart",
+    "meaning": "جدول مواعيد إعطاء الأدوية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌmɛdəˈkeɪʃən ˈtʃɑrt",
+      "ar": "مِدَكِيْشَن تشَارت"
+    },
+    "uk": {
+      "ipa": "ˌmɛdɪˈkeɪʃən ˈtʃɑːt",
+      "ar": "مِدِكِيْشَن تشَات"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "shift report",
+    "meaning": "تقرير تسليم الشيفت التمريضي",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈʃɪft riˈpɔrt",
+      "ar": "شِفت رِيپُورت"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
+  },
+  {
+    "word": "complete blood count",
+    "meaning": "صورة دم كاملة (CBC)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "kəmˈplit ˈbləd ˈkaʊnt",
+      "ar": "كَمپلِيت بلَد كَاونت"
+    },
+    "uk": {
+      "ipa": "kəmˈpliːt ˈblʌd ˈkaʊnt",
+      "ar": "كَمپلِيت بلَد كَاونت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "blood smear",
+    "meaning": "مسحة دم لفحصها تحت الميكروسكوب",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈbləd ˈsmɪr",
+      "ar": "بلَد سمِر"
+    },
+    "uk": {
+      "ipa": "ˈblʌd ˈsmiə",
+      "ar": "بلَد سمِيَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "coagulation",
+    "meaning": "تجلّط وتخثّر الدم",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "koʊˈæɡjəˈleɪʃən",
+      "ar": "كُوَاجيَلِيْشَن"
+    },
+    "uk": {
+      "ipa": "kəʊˌæɡjʊˈleɪʃən",
+      "ar": "كُوَاجيُلِيْشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "ferritin level",
+    "meaning": "مستوى مخزون الحديد",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˈfɛrɪˌtɪn ˈlɛvəl",
+      "ar": "فِرِتِن لِڤَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "thyroid panel",
+    "meaning": "تحاليل وظائف الغدة الدرقية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈθaɪrɔɪd ˈpænəl",
+      "ar": "ثَايرُويد پَانَل"
+    },
+    "uk": {
+      "ipa": "ˈθaɪrɔɪd ˈpænəl",
+      "ar": "ثَايرُويد پَانَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "liver enzymes",
+    "meaning": "إنزيمات الكبد",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈlɪvɝ ˈɛnˌzaɪmz",
+      "ar": "لِڤِر إِنزَايمز"
+    },
+    "uk": {
+      "ipa": "ˈlɪvə ˈɛnzaɪmz",
+      "ar": "لِڤَه إِنزَايمز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "kidney function",
+    "meaning": "تحاليل وظائف الكلى",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkɪdni ˈfəŋkʃən",
+      "ar": "كِدنِي فَنكشَن"
+    },
+    "uk": {
+      "ipa": "ˈkɪdni ˈfʌŋkʃən",
+      "ar": "كِدنِي فَنكشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "lipid profile",
+    "meaning": "تحليل دهون الدم الكامل",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈlaɪpəd ˈproʊˌfaɪl",
+      "ar": "لَايپَد پرُوفَايل"
+    },
+    "uk": {
+      "ipa": "ˈlɪpɪd ˈprəʊfaɪl",
+      "ar": "لِپِد پرُوفَايل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "fasting glucose",
+    "meaning": "تحليل سكر صائم",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈfæstɪŋ ˈɡluˌkoʊs",
+      "ar": "فَاستِن جلُوكُوس"
+    },
+    "uk": {
+      "ipa": "ˈfɑːstɪŋ ˈɡluːkəʊs",
+      "ar": "فَاستِن جلُوكُوس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "hba1c",
+    "meaning": "تحليل السكر التراكمي (HbA1c)",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "urinalysis",
+    "meaning": "تحليل بول كامل",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌjɝəˈnæləsɪs",
+      "ar": "يِرَنَالَسِس"
+    },
+    "uk": {
+      "ipa": "ˌjɔːrɪˈnæləˌsɪs",
+      "ar": "يُورِنَالَسِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "stool analysis",
+    "meaning": "تحليل براز",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈstul əˈnæləsəs",
+      "ar": "ستُول أَنَالَسَس"
+    },
+    "uk": {
+      "ipa": "ˈstuːl əˈnæləˌsɪs",
+      "ar": "ستُول أَنَالَسِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "blood culture",
+    "meaning": "مزرعة دم للكشف عن بكتيريا",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈbləd ˈkəltʃɝ",
+      "ar": "بلَد كَلتشِر"
+    },
+    "uk": {
+      "ipa": "ˈblʌd ˈkʌltʃə",
+      "ar": "بلَد كَلتشَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "sensitivity test",
+    "meaning": "اختبار حساسية البكتيريا للمضادات",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌsɛnsɪˈtɪvɪti ˈtɛst",
+      "ar": "سِنسِتِڤِتِي تِست"
+    },
+    "uk": {
+      "ipa": "ˌsɛnsɪˈtɪvɪti ˈtɛst",
+      "ar": "سِنسِتِڤِتِي تِست"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "pcr test",
+    "meaning": "تحليل تفاعل البوليميراز (PCR)",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "elisa",
+    "meaning": "تحليل إليزا المناعي",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "əˈlisə",
+      "ar": "أَلِيسَه"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "antibody",
+    "meaning": "جسم مضاد في الدم",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈæntiˌbɑdi",
+      "ar": "أَنتِيبَادِي"
+    },
+    "uk": {
+      "ipa": "ˈæntɪˌbɒdi",
+      "ar": "أَنتِبُدِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "antigen",
+    "meaning": "مستضد يحفّز الجهاز المناعي",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈæntədʒən",
+      "ar": "أَنتَدجَن"
+    },
+    "uk": {
+      "ipa": "ˈæntɪˌdʒɛn",
+      "ar": "أَنتِدجِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "reference range",
+    "meaning": "المعدل الطبيعي المرجعي للتحليل",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈrɛfɝəns ˈreɪndʒ",
+      "ar": "رِفِرَنس رِيْندج"
+    },
+    "uk": {
+      "ipa": "ˈrɛfrəns ˈreɪndʒ",
+      "ar": "رِفرَنس رِيْندج"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "false positive",
+    "meaning": "نتيجة إيجابية خاطئة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈfɔls ˈpɑzətɪv",
+      "ar": "فُولس پَازَتِڤ"
+    },
+    "uk": {
+      "ipa": "ˈfɒls ˈpɒzɪˌtɪv",
+      "ar": "فُلس پُزِتِڤ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "false negative",
+    "meaning": "نتيجة سلبية خاطئة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈfɔls ˈnɛɡətɪv",
+      "ar": "فُولس نِجَتِڤ"
+    },
+    "uk": {
+      "ipa": "ˈfɒls ˈnɛɡəˌtɪv",
+      "ar": "فُلس نِجَتِڤ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "hemolysis",
+    "meaning": "تكسّر خلايا الدم داخل العينة",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "anticoagulant tube",
+    "meaning": "أنبوبة سحب بها مانع تجلط",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˌæntɪkəʊˈæɡjʊlənt ˈtjuːb",
+      "ar": "أَنتِكُوَاجيُلَنت تيُوب"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "slide",
+    "meaning": "شريحة زجاجية للميكروسكوب",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈslaɪd",
+      "ar": "سلَايد"
+    },
+    "uk": {
+      "ipa": "ˈslaɪd",
+      "ar": "سلَايد"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "staining",
+    "meaning": "صبغ العينة للفحص المجهري",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈsteɪnɪŋ",
+      "ar": "ستِيْنِن"
+    },
+    "uk": {
+      "ipa": "ˈsteɪnɪŋ",
+      "ar": "ستِيْنِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "incubator",
+    "meaning": "حضّانة مخبرية لنمو المزارع",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɪŋkjəˌbeɪtɝ",
+      "ar": "إِنكيَبِيْدِر"
+    },
+    "uk": {
+      "ipa": "ˈɪnkjuːˌbeɪtə",
+      "ar": "إِنكيُوبِيْتَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "autoclave",
+    "meaning": "جهاز تعقيم بالبخار والضغط",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɔtoʊˌkleɪv",
+      "ar": "أُوتُوكلِيْڤ"
+    },
+    "uk": {
+      "ipa": "ˌɔːtəʊˈkleɪv",
+      "ar": "أُوتُوكلِيْڤ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "x ray",
+    "meaning": "أشعة سينية (إكس راي)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɛks ˈreɪ",
+      "ar": "إِكس رِيْ"
+    },
+    "uk": {
+      "ipa": "ˈɛks ˈreɪ",
+      "ar": "إِكس رِيْ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "ct scan",
+    "meaning": "أشعة مقطعية (CT)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkɔrt ˈskæn",
+      "ar": "كُورت سكَان"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "mri",
+    "meaning": "أشعة رنين مغناطيسي (MRI)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌɛˌmɑˈraɪ",
+      "ar": "إِمَارَاي"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "pet scan",
+    "meaning": "فحص مسح ذري مقطعي (PET)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈpɛt ˈskæn",
+      "ar": "پِت سكَان"
+    },
+    "uk": {
+      "ipa": "ˈpɛt ˈskæn",
+      "ar": "پِت سكَان"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "echocardiogram",
+    "meaning": "أشعة إيكو / موجات للقلب",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "doppler",
+    "meaning": "أشعة دوبلر للأوعية الدموية",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈdɑplɝ",
+      "ar": "دَاپلِر"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "bone density",
+    "meaning": "قياس كثافة العظام (DEXA)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈboʊn ˈdɛnsəti",
+      "ar": "بُون دِنسَتِي"
+    },
+    "uk": {
+      "ipa": "ˈbəʊn ˈdɛnsɪti",
+      "ar": "بُون دِنسِتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "radiation dose",
+    "meaning": "جرعة الإشعاع المستخدمة بالفحص",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌreɪdiˈeɪʃən ˈdoʊs",
+      "ar": "رِيْدِيِيْشَن دُوس"
+    },
+    "uk": {
+      "ipa": "ˌreɪdɪˈeɪʃən ˈdəʊs",
+      "ar": "رِيْدِِيْشَن دُوس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "lead apron",
+    "meaning": "مئزر رصاصي للحماية من الأشعة",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈlɛd ˈeɪprən",
+      "ar": "لِد إيْپرَن"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "imaging plane",
+    "meaning": "مستوى مقطع التصوير الطبي",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɪmɪdʒɪŋ ˈpleɪn",
+      "ar": "إِمِدجِن پلِيْن"
+    },
+    "uk": {
+      "ipa": "ˈɪmɪdʒɪŋ ˈpleɪn",
+      "ar": "إِمِدجِن پلِيْن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "axial",
+    "meaning": "مقطع عرضي أفقي في الأشعة",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈæksiəl",
+      "ar": "أَكسِيَل"
+    },
+    "uk": {
+      "ipa": "ˈæksɪəl",
+      "ar": "أَكسِيَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "coronal",
+    "meaning": "مقطع أمامي طولي في الأشعة",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "kɝˈoʊnəl",
+      "ar": "كِرُونَل"
+    },
+    "uk": {
+      "ipa": "ˈkɒrɒnəl",
+      "ar": "كُرُنَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
+  },
+  {
+    "word": "sagittal",
+    "meaning": "مقطع جانبي في الأشعة",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈsædʒətəl",
+      "ar": "سَادجَدَل"
+    },
+    "uk": {
+      "ipa": "ˈsædʒɪtəl",
+      "ar": "سَادجِتَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   }
 ]

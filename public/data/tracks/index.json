@@ -1,16 +1,16 @@
 {
-  "total_words": 7591,
+  "total_words": 7875,
   "total_goal": 11200,
   "tracks": [
     {
       "id": "general",
       "name": "عام",
       "goal": 5400,
-      "count": 5105,
+      "count": 5102,
       "needs_review": 609,
-      "unreviewed_meanings": 5104,
+      "unreviewed_meanings": 5101,
       "file": "data/tracks/general.json",
-      "bytes": 1168725
+      "bytes": 1168017
     },
     {
       "id": "customer-service",
@@ -86,11 +86,11 @@
       "id": "medical",
       "name": "المجال الطبي",
       "goal": 800,
-      "count": 343,
-      "needs_review": 100,
+      "count": 630,
+      "needs_review": 196,
       "unreviewed_meanings": 0,
       "file": "data/tracks/medical.json",
-      "bytes": 108524,
+      "bytes": 204968,
       "subtracks_index": "data/tracks/medical/index.json"
     }
   ]

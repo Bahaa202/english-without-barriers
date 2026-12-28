@@ -46,3 +46,43 @@ prosthesis,طرف صناعي تعويضي,noun,medical,physiotherapy
 walker,مشّاية مساعدة للمشي,noun,medical,physiotherapy
 wheelchair,كرسي متحرك,noun,medical,physiotherapy
 ergonomics,تهيئة وضعية العمل لحماية الجسم,noun,medical,physiotherapy
+range of motion,المدى الحركي للمفصل,noun,medical,physiotherapy
+mobilization,تحريك وتليين المفاصل يدويًا,noun,medical,physiotherapy
+manipulation,تحريك مفصلي علاجي سريع,noun,medical,physiotherapy
+isometric,تمرين ثبات عضلي بدون حركة,adjective,medical,physiotherapy
+isotonic,تمرين انقباض وتطويل عضلي,adjective,medical,physiotherapy
+eccentric,انقباض عضلي أثناء الإطالة,adjective,medical,physiotherapy
+concentric,انقباض عضلي أثناء القِصر,adjective,medical,physiotherapy
+core stability,ثبات عضلات الجذع والبطن,noun,medical,physiotherapy
+balance board,لوح تدريب التوازن,noun,medical,physiotherapy
+resistance band,رباط مطاطي للمقاومة,noun,medical,physiotherapy
+foam roller,أسطوانة فوم لإرخاء العضلات,noun,medical,physiotherapy
+dry needling,الإبر الجافة لإرخاء العقد العضلية,noun,medical,physiotherapy
+cupping,الحجامة العلاجية الجافة,noun,medical,physiotherapy
+taping,اللاصق الطبي الرياضي (كينيزيو),noun,medical,physiotherapy
+trigger point,نقطة تحفيز / عقدة ألم بالعضلة,noun,medical,physiotherapy
+fascia,الغلاف الليفي المحيط بالعضلات,noun,medical,physiotherapy
+myofascial,خاص بالعضلات وأغلفتها الليفية,adjective,medical,physiotherapy
+radiculopathy,ألم عصب من جذور الفقرات,noun,medical,physiotherapy
+disc herniation,انزلاق غضروفي بالظهر أو الرقبة,noun,medical,physiotherapy
+whiplash,إصابة ارتدادية بالرقبة,noun,medical,physiotherapy
+frozen shoulder,تجمّد وتيبّس مفصل الكتف,noun,medical,physiotherapy
+tennis elbow,التهاب مرفق التنس,noun,medical,physiotherapy
+carpal tunnel,متلازمة النفق الرسغي باليد,noun,medical,physiotherapy
+plantar fasciitis,التهاب اللفافة الأخمصية بالقدم,noun,medical,physiotherapy
+flat foot,القدم المسطحة,noun,medical,physiotherapy
+knock knees,تقارب الركبتين للداخل,noun,medical,physiotherapy
+bow legs,تقوّس الساقين للخارج,noun,medical,physiotherapy
+lymphedema,تورّم لمفاوي في الأطراف,noun,medical,physiotherapy
+hemiplegia,شلل نصفي طولي,noun,medical,physiotherapy
+paraplegia,شلل نصفي سفلي,noun,medical,physiotherapy
+quadriplegia,شلل رباعي بالأطراف الأربعة,noun,medical,physiotherapy
+cerebral palsy,الشلل الدماغي عند الأطفال,noun,medical,physiotherapy
+neurorehab,التأهيل العصبي بعد الجلطات,noun,medical,physiotherapy
+gait training,تدريب وتقويم طريقة المشي,noun,medical,physiotherapy
+transfer training,تدريب المريض على الانتقال والحركة,noun,medical,physiotherapy
+stair training,تدريب صعود ونزول السلالم,noun,medical,physiotherapy
+posture correction,تصحيح قوام ووضعية الجسم,noun,medical,physiotherapy
+heat pack,كمادة حرارة علاجية,noun,medical,physiotherapy
+ice pack,كمادة ثلج لتقليل التورم,noun,medical,physiotherapy
+goniometer,جهاز قياس زوايا حركة المفاصل,noun,medical,physiotherapy

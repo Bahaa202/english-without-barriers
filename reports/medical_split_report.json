@@ -1,64 +1,64 @@
 {
-  "haven_restored": true,
-  "total_words": 7297,
-  "general_count": 5117,
-  "medical_total": 343,
+  "haven_restored": false,
+  "total_words": 7875,
+  "general_count": 5102,
+  "medical_total": 630,
   "specialties": [
     {
       "id": "medicine",
       "name": "طب بشري",
-      "count": 80,
-      "needs_review": 16,
+      "count": 127,
+      "needs_review": 29,
       "file": "data/tracks/medical/medicine.json",
-      "bytes": 25807
+      "bytes": 41674
     },
     {
       "id": "dentistry",
       "name": "أسنان",
-      "count": 42,
-      "needs_review": 15,
+      "count": 81,
+      "needs_review": 30,
       "file": "data/tracks/medical/dentistry.json",
-      "bytes": 12488
+      "bytes": 24630
     },
     {
       "id": "pharmacy",
       "name": "صيدلة",
-      "count": 55,
-      "needs_review": 17,
+      "count": 98,
+      "needs_review": 32,
       "file": "data/tracks/medical/pharmacy.json",
-      "bytes": 17479
+      "bytes": 31848
     },
     {
       "id": "veterinary",
       "name": "بيطري",
-      "count": 39,
-      "needs_review": 9,
+      "count": 79,
+      "needs_review": 25,
       "file": "data/tracks/medical/veterinary.json",
-      "bytes": 12176
+      "bytes": 24959
     },
     {
       "id": "physiotherapy",
       "name": "علاج طبيعي",
-      "count": 47,
-      "needs_review": 18,
+      "count": 87,
+      "needs_review": 34,
       "file": "data/tracks/medical/physiotherapy.json",
-      "bytes": 15434
+      "bytes": 29576
     },
     {
       "id": "nursing",
       "name": "تمريض",
-      "count": 41,
-      "needs_review": 9,
+      "count": 79,
+      "needs_review": 19,
       "file": "data/tracks/medical/nursing.json",
-      "bytes": 12824
+      "bytes": 25626
     },
     {
       "id": "labs",
       "name": "تحاليل وأشعة",
-      "count": 39,
-      "needs_review": 16,
+      "count": 79,
+      "needs_review": 27,
       "file": "data/tracks/medical/labs.json",
-      "bytes": 12322
+      "bytes": 26661
     }
   ]
 }

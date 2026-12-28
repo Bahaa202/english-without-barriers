@@ -79,3 +79,50 @@ neonatology,طب حديثي الولادة,noun,medical,medicine
 geriatrics,طب المسنين,noun,medical,medicine
 epidemiology,علم الأوبئة,noun,medical,medicine
 immunology,علم المناعة,noun,medical,medicine
+aneurysm,تمدد الأوعية الدموية,noun,medical,medicine
+angina,ذبحة صدرية,noun,medical,medicine
+appendicitis,التهاب الزائدة الدودية,noun,medical,medicine
+arthritis,التهاب المفاصل,noun,medical,medicine
+bronchitis,التهاب الشعب الهوائية,noun,medical,medicine
+cataract,إعتام عدسة العين / المياه البيضاء,noun,medical,medicine
+celiac,حساسية القمح المزمنة,noun,medical,medicine
+cirrhosis,تليّف الكبد,noun,medical,medicine
+colitis,التهاب القولون,noun,medical,medicine
+conjunctivitis,التهاب ملتحمة العين,noun,medical,medicine
+constipation,إمساك,noun,medical,medicine
+dermatitis,التهاب الجلد,noun,medical,medicine
+diarrhea,إسهال,noun,medical,medicine
+embolus,جلطة متحركة في الدم,noun,medical,medicine
+epilepsy,الصرع,noun,medical,medicine
+gallstone,حصوة بالمرارة,noun,medical,medicine
+gastritis,التهاب المعدة,noun,medical,medicine
+glaucoma,المياه الزرقاء / ارتفاع ضغط العين,noun,medical,medicine
+gout,النقرس,noun,medical,medicine
+hemorrhage,نزيف حاد,noun,medical,medicine
+hepatitis,التهاب الكبد,noun,medical,medicine
+hypoglycemia,هبوط سكر الدم,noun,medical,medicine
+hypotension,انخفاض ضغط الدم,noun,medical,medicine
+hypothermia,انخفاض حرارة الجسم,noun,medical,medicine
+insomnia,أرق وصعوبة في النوم,noun,medical,medicine
+laryngitis,التهاب الحنجرة,noun,medical,medicine
+meningitis,التهاب السحايا,noun,medical,medicine
+neuralgia,ألم عصبي حاد,noun,medical,medicine
+neuropathy,اعتلال الأعصاب الطرفية,noun,medical,medicine
+obesity,السمنة المفرطة,noun,medical,medicine
+osteoporosis,هشاشة العظام,noun,medical,medicine
+otitis,التهاب الأذن,noun,medical,medicine
+pancreatitis,التهاب البنكرياس,noun,medical,medicine
+paralysis,شلل,noun,medical,medicine
+pharyngitis,التهاب البلعوم والحلق,noun,medical,medicine
+pleurisy,التهاب الغشاء البلوري للرئة,noun,medical,medicine
+psoriasis,الصدفية الجلدية,noun,medical,medicine
+rheumatism,الروماتيزم,noun,medical,medicine
+sinusitis,التهاب الجيوب الأنفية,noun,medical,medicine
+tonsillitis,التهاب اللوزتين,noun,medical,medicine
+tuberculosis,مرض الدرن / السل,noun,medical,medicine
+blood pressure,ضغط الدم,noun,medical,medicine
+heart rate,معدل ضربات القلب,noun,medical,medicine
+chest pain,ألم في الصدر,noun,medical,medicine
+shortness of breath,ضيق في التنفس,noun,medical,medicine
+physical exam,فحص إكلينيكي / بدني,noun,medical,medicine
+differential,تشخيص تفريقي بين عدة احتمالات,noun,medical,medicine

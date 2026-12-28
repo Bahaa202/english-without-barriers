@@ -38,3 +38,43 @@ kennel,بيت أو مأوى الكلاب,noun,medical,veterinary
 colostrum,لبن السرسوب الأول للمولود,noun,medical,veterinary
 weaning,فطام الصغار,noun,medical,veterinary
 rumination,اجترار الطعام في الماشية,noun,medical,veterinary
+deworming,علاج طارد للديدان,noun,medical,veterinary
+distemper,مرض النُكاف أو الديستمبر بالكلاب,noun,medical,veterinary
+parvovirus,فيروس البارفو المعوي بالكلاب,noun,medical,veterinary
+ringworm,الفطريات الجلدية (السعفة),noun,medical,veterinary
+brucellosis,الحمى المالطية في الماشية,noun,medical,veterinary
+foot and mouth,الحمى القلاعية بالماشية,noun,medical,veterinary
+anthrax,الجمرة الخبيثة الحيوانية,noun,medical,veterinary
+colic,مغص حاد بالخيول والحيوانات,noun,medical,veterinary
+laminitis,التهاب صفيحة حافر الخيل,noun,medical,veterinary
+scabies,الجرب الجلدي الطفيلي,noun,medical,veterinary
+coccidiosis,عدوى الكوكسيديا في الدواجن,noun,medical,veterinary
+newcastle,مرض نيوكاسل الفيروسي بالدواجن,noun,medical,veterinary
+insemination,تلقيح صناعي للماشية,noun,medical,veterinary
+gestation,فترة الحمل في الحيوانات,noun,medical,veterinary
+parturition,عملية الولادة عند الحيوان,noun,medical,veterinary
+dystocia,عسر ولادة في الحيوانات,noun,medical,veterinary
+rumen,الكرش في الحيوانات المجترة,noun,medical,veterinary
+cud,الطعام المُجتر للمضغ,noun,medical,veterinary
+udder,ضرع الأبقار والأغنام,noun,medical,veterinary
+teat,حلمة ضرع الماشية,noun,medical,veterinary
+muzzle guard,واقي فم الحيوان أثناء الفحص,noun,medical,veterinary
+hoof trim,تقليم حوافر الماشية أو الخيل,noun,medical,veterinary
+farrier,مختص حدوة وحوافر الخيول,noun,medical,veterinary
+pasture,مرعى طبيعي للماشية,noun,medical,veterinary
+fodder,علف غذائي للحيوانات,noun,medical,veterinary
+silage,علف مخمّر محفوظ (سيلاج),noun,medical,veterinary
+biosecurity,الأمن الحيوي بالمزارع ضد الأوبئة,noun,medical,veterinary
+abattoir,مجزر حيوانات تحت إشراف بيطري,noun,medical,veterinary
+carcass,ذبيحة الحيوان بعد الذبح,noun,medical,veterinary
+meat inspection,فحص اللحوم بيطريًا قبل التوزيع,noun,medical,veterinary
+milk hygiene,سلامة وجودة الحليب,noun,medical,veterinary
+hatchery,مفرخة كتاكيت ودواجن,noun,medical,veterinary
+flock,سرب دواجن أو قطيع أغنام,noun,medical,veterinary
+litter,مجموعة صغار من ولادة واحدة,noun,medical,veterinary
+foal,مهر صغير (صغير الحصان),noun,medical,veterinary
+calf,عجل صغير (صغير البقرة),noun,medical,veterinary
+kitten,قطة صغيرة,noun,medical,veterinary
+puppy,جرو كلب صغير,noun,medical,veterinary
+pet carrier,صندوق نقل آمن للحيوانات الأليفة,noun,medical,veterinary
+euthanize,يُجري إنهاءً رحيمًا لمعاناة الحيوان,verb,medical,veterinary

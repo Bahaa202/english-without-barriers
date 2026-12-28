@@ -38,3 +38,43 @@ mammography,أشعة الثدي (ماموجرام),noun,medical,labs
 radiograph,صورة أشعة سينية,noun,medical,labs
 contrast,صبغة تباين للأشعة,noun,medical,labs
 artifact,تشوّه غير حقيقي بصورة الأشعة,noun,medical,labs
+complete blood count,صورة دم كاملة (CBC),noun,medical,labs
+blood smear,مسحة دم لفحصها تحت الميكروسكوب,noun,medical,labs
+coagulation,تجلّط وتخثّر الدم,noun,medical,labs
+ferritin level,مستوى مخزون الحديد,noun,medical,labs
+thyroid panel,تحاليل وظائف الغدة الدرقية,noun,medical,labs
+liver enzymes,إنزيمات الكبد,noun,medical,labs
+kidney function,تحاليل وظائف الكلى,noun,medical,labs
+lipid profile,تحليل دهون الدم الكامل,noun,medical,labs
+fasting glucose,تحليل سكر صائم,noun,medical,labs
+hba1c,تحليل السكر التراكمي (HbA1c),noun,medical,labs
+urinalysis,تحليل بول كامل,noun,medical,labs
+stool analysis,تحليل براز,noun,medical,labs
+blood culture,مزرعة دم للكشف عن بكتيريا,noun,medical,labs
+sensitivity test,اختبار حساسية البكتيريا للمضادات,noun,medical,labs
+pcr test,تحليل تفاعل البوليميراز (PCR),noun,medical,labs
+elisa,تحليل إليزا المناعي,noun,medical,labs
+antibody,جسم مضاد في الدم,noun,medical,labs
+antigen,مستضد يحفّز الجهاز المناعي,noun,medical,labs
+reference range,المعدل الطبيعي المرجعي للتحليل,noun,medical,labs
+false positive,نتيجة إيجابية خاطئة,noun,medical,labs
+false negative,نتيجة سلبية خاطئة,noun,medical,labs
+hemolysis,تكسّر خلايا الدم داخل العينة,noun,medical,labs
+anticoagulant tube,أنبوبة سحب بها مانع تجلط,noun,medical,labs
+slide,شريحة زجاجية للميكروسكوب,noun,medical,labs
+staining,صبغ العينة للفحص المجهري,noun,medical,labs
+incubator,حضّانة مخبرية لنمو المزارع,noun,medical,labs
+autoclave,جهاز تعقيم بالبخار والضغط,noun,medical,labs
+x ray,أشعة سينية (إكس راي),noun,medical,labs
+ct scan,أشعة مقطعية (CT),noun,medical,labs
+mri,أشعة رنين مغناطيسي (MRI),noun,medical,labs
+pet scan,فحص مسح ذري مقطعي (PET),noun,medical,labs
+echocardiogram,أشعة إيكو / موجات للقلب,noun,medical,labs
+doppler,أشعة دوبلر للأوعية الدموية,noun,medical,labs
+bone density,قياس كثافة العظام (DEXA),noun,medical,labs
+radiation dose,جرعة الإشعاع المستخدمة بالفحص,noun,medical,labs
+lead apron,مئزر رصاصي للحماية من الأشعة,noun,medical,labs
+imaging plane,مستوى مقطع التصوير الطبي,noun,medical,labs
+axial,مقطع عرضي أفقي في الأشعة,adjective,medical,labs
+coronal,مقطع أمامي طولي في الأشعة,adjective,medical,labs
+sagittal,مقطع جانبي في الأشعة,adjective,medical,labs

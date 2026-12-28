@@ -40,3 +40,41 @@ restraint,تقييد طبي مؤقت لحماية المريض,noun,medical,nurs
 bedpan,أداة قضاء حاجة لمريض السرير,noun,medical,nursing
 suction,شفط إفرازات مجرى التنفس,noun,medical,nursing
 nebula,رذاذ طبي للتنفس,noun,medical,nursing
+blood draw,سحب عينة دم,noun,medical,nursing
+venipuncture,ثقب الوريد لسحب الدم أو التركيب,noun,medical,nursing
+iv line,خط وريدي لتوصيل السوائل,noun,medical,nursing
+drip rate,معدل تنقيط المحلول الوريدي,noun,medical,nursing
+saline,محلول ملحي وريدي,noun,medical,nursing
+tourniquet,رباط ضاغط لإظهار الوريد,noun,medical,nursing
+gauze,شاش طبي معقّم,noun,medical,nursing
+adhesive tape,لاصق طبي للضمادات,noun,medical,nursing
+alcohol swab,مسحة كحولية لتعقيم الجلد,noun,medical,nursing
+wound care,العناية بالجروح والغيار عليها,noun,medical,nursing
+suture removal,فك الغرز الجراحية,noun,medical,nursing
+pressure ulcer,قرحة ضغط / فراش,noun,medical,nursing
+bed bath,تحميم المريض على السرير,noun,medical,nursing
+turning schedule,جدول تقليب المريض لمنع التقرحات,noun,medical,nursing
+fall risk,خطر سقوط المريض,noun,medical,nursing
+call bell,جرس استدعاء الممرض/ة,noun,medical,nursing
+bedside,بجانب سرير المريض,adjective,medical,nursing
+care plan,خطة الرعاية التمريضية,noun,medical,nursing
+vital signs,العلامات الحيوية الأساسية,noun,medical,nursing
+respiratory rate,معدل التنفس في الدقيقة,noun,medical,nursing
+pain scale,مقياس تقييم شدة الألم,noun,medical,nursing
+intake output,حساب السوائل الداخلة والخارجة,noun,medical,nursing
+foley catheter,قسطرة بولية مرنة,noun,medical,nursing
+nasogastric,أنبوب تغذية أنفي معدي,adjective,medical,nursing
+tracheostomy,فتحة تنفس بالقصبة الهوائية,noun,medical,nursing
+ppe,مهمات الوقاية الشخصية الطبية,noun,medical,nursing
+face shield,واقي وجه بلاستيكي شفاف,noun,medical,nursing
+gown,روب طبي واقٍ,noun,medical,nursing
+sharps bin,صندوق آمن للتخلص من الإبر,noun,medical,nursing
+code blue,نداء طوارئ لتوقف القلب/التنفس,noun,medical,nursing
+cpr,الإنعاش القلبي الرئوي (CPR),noun,medical,nursing
+crash cart,عربة الطوارئ والإنعاش,noun,medical,nursing
+recovery room,غرفة الإفاقة بعد الجراحة,noun,medical,nursing
+icu,وحدة العناية المركزة (ICU),noun,medical,nursing
+er,قسم الطوارئ والاستقبال (ER),noun,medical,nursing
+consent form,استمارة موافقة المريض المستنيرة,noun,medical,nursing
+medication chart,جدول مواعيد إعطاء الأدوية,noun,medical,nursing
+shift report,تقرير تسليم الشيفت التمريضي,noun,medical,nursing

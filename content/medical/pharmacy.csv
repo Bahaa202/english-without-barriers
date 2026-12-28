@@ -54,3 +54,46 @@ titration,تدرّج ضبط الجرعة بدقة,noun,medical,pharmacy
 clearance,تصفية الجسم للدواء,noun,medical,pharmacy
 toxicology,علم السموم,noun,medical,pharmacy
 placebo,علاج وهمي في التجارب,noun,medical,pharmacy
+agonist,مادة تنشّط المستقبل الدوائي,noun,medical,pharmacy
+antagonist,مادة تثبّط المستقبل الدوائي,noun,medical,pharmacy
+antacid,مضاد لحموضة المعدة,noun,medical,pharmacy
+antidepressant,مضاد للاكتئاب,noun,medical,pharmacy
+antidiabetic,خافض لسكر الدم,noun,medical,pharmacy
+antihypertensive,خافض لضغط الدم,noun,medical,pharmacy
+antiseptic,مطهّر موضعي للجروح,noun,medical,pharmacy
+anxiolytic,مهدّئ / مضاد للقلق,noun,medical,pharmacy
+ampoule,أمبول زجاجي للحقن,noun,medical,pharmacy
+vial,عبوة دوائية للحقن (فيال),noun,medical,pharmacy
+blister pack,شريط كبسولات أو أقراص,noun,medical,pharmacy
+sublingual,تحت اللسان (سريع الامتصاص),adjective,medical,pharmacy
+buccal,بين الخد واللثة,adjective,medical,pharmacy
+intramuscular,حقن عضلي (IM),adjective,medical,pharmacy
+intravenous,حقن وريدي (IV),adjective,medical,pharmacy
+subcutaneous,حقن تحت الجلد (SC),adjective,medical,pharmacy
+transdermal,لاصقة علاجية عبر الجلد,adjective,medical,pharmacy
+ophthalmic,قطرة أو مرهم للعين,adjective,medical,pharmacy
+otic,قطرة للأذن,adjective,medical,pharmacy
+nasal spray,بخّاخ للأنف,noun,medical,pharmacy
+controlled,دواء خاضع للرقابة والجدول,adjective,medical,pharmacy
+otc,دواء يُصرف بدون روشتة,noun,medical,pharmacy
+bioequivalence,التكافؤ الحيوي بين الدواء الأصلي والبديل,noun,medical,pharmacy
+distribution,توزيع الدواء في أنسجة الجسم,noun,medical,pharmacy
+excretion,إخراج الدواء من الجسم,noun,medical,pharmacy
+efficacy,فاعلية الدواء الإكلينيكية,noun,medical,pharmacy
+potency,قوة تركيز الدواء وتأثيره,noun,medical,pharmacy
+toxicity,سميّة الدواء عند زيادة الجرعة,noun,medical,pharmacy
+tolerance,تكيّف الجسم وضعف الاستجابة للجرعة,noun,medical,pharmacy
+withdrawal,أعراض انسحاب الدواء,noun,medical,pharmacy
+shelf life,مدة صلاحية الدواء للتخزين,noun,medical,pharmacy
+cold chain,سلسلة التبريد لحفظ اللقاحات والأدوية,noun,medical,pharmacy
+active ingredient,المادة الفعّالة بالدواء,noun,medical,pharmacy
+drug class,المجموعة أو الفئة الدوائية,noun,medical,pharmacy
+loading dose,جرعة تحميل أولية عالية,noun,medical,pharmacy
+maintenance dose,جرعة مداومة واستمرار,noun,medical,pharmacy
+half life,عمر النصف لبقاء الدواء بالدم,noun,medical,pharmacy
+prescription pad,دفتر روشتات الطبيب,noun,medical,pharmacy
+pharmacopeia,دستور الأدوية المعتمد,noun,medical,pharmacy
+stabilizer,مادة مثبّتة للتركيبة الدوائية,noun,medical,pharmacy
+preservative,مادة حافظة للدواء,noun,medical,pharmacy
+solvent,مذيب دوائي,noun,medical,pharmacy
+reconstitution,إذابة بودرة الدواء قبل الاستخدام,noun,medical,pharmacy
