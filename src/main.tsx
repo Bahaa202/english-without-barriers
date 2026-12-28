@@ -1,12 +1,48 @@
 import Grammar from "./Grammar";
 import Pronunciation from "./Pronunciation";
 import VoiceRecorder from "./VoiceRecorder";
-import { StrictMode, useState } from "react";
+import { Component, StrictMode, useState, type ReactNode } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
 import App from "./App";
 import Quiz, { type Q } from "./Quiz";
 import { sentences } from "./content";
+
+class ErrorBoundary extends Component<{ children: ReactNode }, { hasError: boolean; message: string }> {
+  state = { hasError: false, message: "" };
+  static getDerivedStateFromError(err: Error) {
+    return { hasError: true, message: err?.message || "خطأ غير متوقع" };
+  }
+  async resetCache() {
+    try {
+      if ("serviceWorker" in navigator) {
+        const regs = await navigator.serviceWorker.getRegistrations();
+        await Promise.all(regs.map(r => r.unregister()));
+      }
+      if ("caches" in window) {
+        const keys = await caches.keys();
+        await Promise.all(keys.map(k => caches.delete(k)));
+      }
+    } catch {}
+    window.location.reload();
+  }
+  render() {
+    if (this.state.hasError) {
+      return (
+        <main dir="rtl" style={{ maxWidth: "34rem", margin: "4rem auto", textAlign: "center" }}>
+          <div className="box">
+            <h2>حصلت مشكلة مؤقتة في التحميل</h2>
+            <p>غالبًا ده بسبب نسخة قديمة محفوظة في كاش المتصفح. اضغط الزرار ده لتحديث الكاش (تقدمك المحفوظ مش هيتمسح).</p>
+            <button className="primary" onClick={() => void this.resetCache()}>
+              تحديث الصفحة ومسح الكاش القديم
+            </button>
+          </div>
+        </main>
+      );
+    }
+    return this.props.children;
+  }
+}
 
 type W = { word: string; meaning: string };
 const mix = <T,>(a: T[]) => [...a].sort(() => Math.random() - 0.5);
@@ -148,4 +184,10 @@ function Root() {
   );
 }
 
-createRoot(document.getElementById("root")!).render(<StrictMode><Root /></StrictMode>);
+createRoot(document.getElementById("root")!).render(
+  <StrictMode>
+    <ErrorBoundary>
+      <Root />
+    </ErrorBoundary>
+  </StrictMode>
+);

@@ -51,6 +51,7 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
   ];
 
   const earned = cups.filter(c => c.met);
+  const earnedKey = earned.map(c => c.id).join(",");
   const nextMilestone = (Math.floor(n / 10) + 1) * 10;
 
   // Milestone pop-ups when user saves words or unlocks a new cup
@@ -78,7 +79,7 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
           : `🔥 عاش يا ${name}! وصلت لـ ${n} كلمة محفوظة — فاضلك ${nextMilestone - n} للهدف الجاي.`
       );
     }
-  }, [n, name, earned, nextMilestone]);
+  }, [n, name, earnedKey, nextMilestone]);
 
   // Comeback popup once per session if user returned after 2+ days
   useEffect(() => {
