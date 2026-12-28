@@ -1,32 +1,152 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import Toast from "./Toast";
+
+type Cup = {
+  id: string;
+  emoji: string;
+  tier: string;
+  title: string;
+  met: boolean;
+};
+
+function updateStreak(): { streak: number; gapDays: number } {
+  const today = new Date().toISOString().slice(0, 10);
+  const last = localStorage.getItem("ewb_last_day");
+  let streak = Number(localStorage.getItem("ewb_streak") ?? 0);
+  let gapDays = 0;
+
+  if (!last) {
+    streak = 1;
+  } else if (last !== today) {
+    gapDays = Math.max(0, Math.round((new Date(today).getTime() - new Date(last).getTime()) / 86400000));
+    streak = gapDays === 1 ? streak + 1 : 1;
+  } else if (streak === 0) {
+    streak = 1;
+  }
+
+  localStorage.setItem("ewb_last_day", today);
+  localStorage.setItem("ewb_streak", String(streak));
+  return { streak, gapDays };
+}
 
 export default function Coach({ saved, total }: { saved: string[]; total: number }) {
   const [name, setName] = useState(() => localStorage.getItem("name") ?? "");
   const [draft, setDraft] = useState("");
-  const n = saved.length;
+  const [popup, setPopup] = useState<string | null>(null);
+  const [streakInfo] = useState(updateStreak);
+  const prevSavedCount = useRef(saved.length);
 
-  if (!name)
+  const n = saved.length;
+  const grammarPassed = Number(localStorage.getItem("grammar") ?? 0);
+
+  const cups: Cup[] = [
+    { id: "b1", emoji: "🥉", tier: "برونزية", title: "أول 5 كلمات", met: n >= 5 },
+    { id: "b2", emoji: "🥉", tier: "برونزية", title: "أول درس قواعد", met: grammarPassed >= 1 },
+    { id: "s1", emoji: "🥈", tier: "فضية", title: "25 كلمة محفوظة", met: n >= 25 },
+    { id: "s2", emoji: "🥈", tier: "فضية", title: "3 دروس قواعد", met: grammarPassed >= 3 },
+    { id: "s3", emoji: "🥈", tier: "فضية", title: "سلسلة 7 أيام", met: streakInfo.streak >= 7 },
+    { id: "g1", emoji: "🥇", tier: "ذهبية", title: "100 كلمة محفوظة", met: n >= 100 },
+    { id: "g2", emoji: "🥇", tier: "ذهبية", title: "6 دروس قواعد", met: grammarPassed >= 6 },
+    { id: "d1", emoji: "💎", tier: "ماسية", title: "كل القواعد (9 دروس)", met: grammarPassed >= 9 },
+  ];
+
+  const earned = cups.filter(c => c.met);
+  const nextMilestone = (Math.floor(n / 10) + 1) * 10;
+
+  // Milestone pop-ups when user saves words or unlocks a new cup
+  useEffect(() => {
+    if (!name) return;
+    const prev = prevSavedCount.current;
+    prevSavedCount.current = n;
+
+    const seenKey = "ewb_seen_cups";
+    let seenCups: string[] = [];
+    try { seenCups = JSON.parse(localStorage.getItem(seenKey) ?? "[]"); } catch {}
+
+    const newlyEarned = earned.filter(c => !seenCups.includes(c.id));
+    if (newlyEarned.length > 0) {
+      const c = newlyEarned[0];
+      localStorage.setItem(seenKey, JSON.stringify([...seenCups, ...newlyEarned.map(x => x.id)]));
+      setPopup(`${c.emoji} مبروك يا ${name}! كسبت كأس ${c.tier}: «${c.title}». كمّل طريقك نحو الوظيفة اللي بتستاهلها!`);
+      return;
+    }
+
+    if (n > prev && (n === 1 || n % 10 === 0)) {
+      setPopup(
+        n === 1
+          ? `🎉 أول كلمة اتحفظت يا ${name}! كل رحلة كبيرة بتبدأ بخطوة.`
+          : `🔥 عاش يا ${name}! وصلت لـ ${n} كلمة محفوظة — فاضلك ${nextMilestone - n} للهدف الجاي.`
+      );
+    }
+  }, [n, name, earned, nextMilestone]);
+
+  // Comeback popup once per session if user returned after 2+ days
+  useEffect(() => {
+    if (!name || streakInfo.gapDays < 2) return;
+    const shown = sessionStorage.getItem("ewb_comeback_shown");
+    if (!shown) {
+      sessionStorage.setItem("ewb_comeback_shown", "1");
+      setPopup(`👋 نورت تاني يا ${name}! غبت ${streakInfo.gapDays} أيام والأهم إنك رجعت. خلينا نراجع 5 كلمات بسرعة النهارده!`);
+    }
+  }, [name, streakInfo.gapDays]);
+
+  if (!name) {
     return (
-      <form className="coach" onSubmit={e => {
-        e.preventDefault();
-        const v = draft.trim();
-        if (v) { localStorage.setItem("name", v); setName(v); }
-      }}>
-        <p>أهلاً بيك 👋 أنا هتابع معاك. اسمك إيه؟</p>
-        <input value={draft} onChange={e => setDraft(e.target.value)} aria-label="اسمك" />{" "}
-        <input type="submit" value="ابدأ" />
+      <form
+        className="coach"
+        onSubmit={e => {
+          e.preventDefault();
+          const v = draft.trim();
+          if (v) {
+            localStorage.setItem("name", v);
+            setName(v);
+            setPopup(`أهلاً بيك يا ${v} في إتقان أكاديمي! أنا رفيقك الذكي المجاني، هتابع تقدمك وكؤوسك خطوة بخطوة 💪`);
+          }
+        }}
+      >
+        <p><strong>أهلاً بيك في إتقان أكاديمي 👋</strong></p>
+        <p>أنا رفيقك في الرحلة (نظام ذكي مجاني بيتابع تقدمك محليًا). اسمك إيه؟</p>
+        <div className="coach-form">
+          <input value={draft} onChange={e => setDraft(e.target.value)} placeholder="اكتب اسمك هنا..." aria-label="اسمك" />
+          <button type="submit" className="primary">ابدأ</button>
+        </div>
       </form>
     );
+  }
 
-  const next = (Math.floor(n / 10) + 1) * 10;
+  let tip = "";
+  if (n === 0) tip = "ابدأ بحفظ أول 5 كلمات في مجال شغلك عشان تفتح أول كأس برونزية 🥉.";
+  else if (grammarPassed === 0) tip = "ممتاز في الكلمات! جرّب تبويب «القواعد» وابدأ بدرس Present Simple.";
+  else if (grammarPassed < 3) tip = `قطعت شوط حلو في القواعد (${grammarPassed}/9). كمّل درس جديد النهارده!`;
+  else tip = `أداءك قوي جدًا! فاضلك ${nextMilestone - n} كلمة للوصول لـ ${nextMilestone} كلمة محفوظة.`;
+
   return (
     <div className="coach">
-      {n === 0
-        ? <p>يلا يا {name}، احفظ أول كلمة النهارده 💪</p>
-        : <>
-            <p>نورت يا {name} 👋 آخر كلمة حفظتها: <bdi>{saved[n - 1]}</bdi></p>
-            <p>معاك {n} من {total}، فاضلك {next - n} وتوصل لـ {next}. كمّل!</p>
-          </>}
+      <div className="coach-top">
+        <div>
+          <strong>نورت يا {name} 👋</strong>
+          <span className="pill subtle">🔥 سلسلة: {streakInfo.streak} يوم</span>
+          <span className="pill subtle">🏆 {earned.length}/{cups.length} كؤوس</span>
+        </div>
+        <span className="coach-note">رفيق محلي ذكي ($0 — بدون API مدفوع)</span>
+      </div>
+
+      <p>{n === 0 ? `يلا يا ${name}، حفظت 0 من ${total} كلمة.` : `آخر كلمة حفظتها: ${saved[n - 1]} • معاك ${n} من ${total}.`}</p>
+      <p className="coach-tip">💡 {tip}</p>
+
+      <div className="cups-strip" aria-label="الكؤوس والإنجازات">
+        {cups.map(c => (
+          <span key={c.id} className={`cup-pill ${c.met ? "met" : ""}`} title={`${c.tier}: ${c.title}`}>
+            {c.emoji} {c.title}
+          </span>
+        ))}
+      </div>
+
+      {popup && (
+        <Toast onClose={() => setPopup(null)}>
+          <p>{popup}</p>
+        </Toast>
+      )}
     </div>
   );
 }
