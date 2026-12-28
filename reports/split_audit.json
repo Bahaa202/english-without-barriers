@@ -1,24 +1,17 @@
 {
-  "total_words_after": 9090,
-  "added_new_curated": 97,
-  "added_missing_ipa_count": 16,
+  "total_words_after": 10435,
+  "added_new_curated": 28,
+  "added_missing_ipa_count": 9,
   "added_missing_ipa": [
-    "job posting (hr)",
-    "resume screen (hr)",
-    "welcome email (hr)",
-    "probation review (hr)",
-    "employee file (hr)",
-    "policy update (hr)",
-    "training certificate (hr)",
-    "workshop invite (hr)",
-    "proud project (interviews)",
-    "multi tasking (interviews)",
-    "process shortcut (interviews)",
-    "side project (interviews)",
-    "work authorization (interviews)",
-    "review cycle (interviews)",
-    "second interview (interviews)",
-    "job fit confidence (interviews)"
+    "benchmark suite (it)",
+    "cpu profiler (it)",
+    "garbage collect (it)",
+    "atomic op (it)",
+    "mutex lock (it)",
+    "semaphore (it)",
+    "trie tree (it)",
+    "merkle tree (it)",
+    "backpressure (it)"
   ],
   "removed_general_duplicates_count": 0,
   "removed_general_duplicates": [],
@@ -28,20 +21,20 @@
       "bytes": 1168017
     },
     "customer-service": {
-      "count": 513,
-      "bytes": 151302
+      "count": 800,
+      "bytes": 246268
     },
     "sales": {
-      "count": 506,
-      "bytes": 147398
+      "count": 708,
+      "bytes": 212071
     },
     "marketing": {
-      "count": 504,
-      "bytes": 146364
+      "count": 703,
+      "bytes": 209800
     },
     "it": {
-      "count": 525,
-      "bytes": 138045
+      "count": 1007,
+      "bytes": 280656
     },
     "business": {
       "count": 505,
@@ -56,8 +49,8 @@
       "bytes": 126518
     },
     "medical": {
-      "count": 630,
-      "bytes": 204968
+      "count": 805,
+      "bytes": 263597
     }
   }
 }

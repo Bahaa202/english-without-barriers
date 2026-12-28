@@ -78,3 +78,28 @@ kitten,قطة صغيرة,noun,medical,veterinary
 puppy,جرو كلب صغير,noun,medical,veterinary
 pet carrier,صندوق نقل آمن للحيوانات الأليفة,noun,medical,veterinary
 euthanize,يُجري إنهاءً رحيمًا لمعاناة الحيوان,verb,medical,veterinary
+abomasum,المعدة الرابعة الحقيقية بالمجترات,noun,medical,veterinary
+anthrax vaccine,لقاح ضد الجمرة الخبيثة الحيوانية,noun,medical,veterinary
+beak trim,تقليم منقار الدواجن لمنع النقر,noun,medical,veterinary
+bluetongue,مرض اللسان الأزرق بالأغنام والأبقار,noun,medical,veterinary
+canine teeth,الأنياب الحادة في الحيوانات,noun,medical,veterinary
+claw trim,قص أظافر الحيوانات الأليفة,noun,medical,veterinary
+crop bound,انسداد حوصلة الطائر بالطعام,noun,medical,veterinary
+dehorning,إزالة قرون الماشية لتجنب الإصابات,noun,medical,veterinary
+ear mites,عث الأذن الطفيلي بالقطط والكلاب,noun,medical,veterinary
+farrowing,عملية ولادة الخنازير,noun,medical,veterinary
+feather pluck,نتف الطائر لريشه بسبب التوتر,noun,medical,veterinary
+feline asthma,الربو التنفسي عند القطط,noun,medical,veterinary
+foot rot,تعفّن حافر الأغنام والأبقار,noun,medical,veterinary
+gizzard,القانصة التي تطحن الطعام بالطيور,noun,medical,veterinary
+heat cycle,دورة الشبق والتزاوج بالحيوانات,noun,medical,veterinary
+herd immunity,مناعة القطيع ضد انتشار الوباء,noun,medical,veterinary
+hoof abscess,خُراج مؤلم داخل حافر الحصان,noun,medical,veterinary
+kennel cough,سعال معدي في الكلاب,noun,medical,veterinary
+ketosis,اضطراب أيضي في الأبقار الحلوب,noun,medical,veterinary
+lambing,موسم ولادة الأغنام,noun,medical,veterinary
+microchipping,زراعة شريحة تعريف للحيوان الأليف,noun,medical,veterinary
+milk fever,نقص كالسيوم حاد بعد الولادة بالبقرة,noun,medical,veterinary
+omasum,المعدة الثالثة بالمجترات,noun,medical,veterinary
+reticulum,المعدة الثانية الشبكية بالمجترات,noun,medical,veterinary
+shearing,جزّ صوف الأغنام في الموسم,noun,medical,veterinary

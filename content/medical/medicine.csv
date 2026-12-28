@@ -126,3 +126,28 @@ chest pain,ألم في الصدر,noun,medical,medicine
 shortness of breath,ضيق في التنفس,noun,medical,medicine
 physical exam,فحص إكلينيكي / بدني,noun,medical,medicine
 differential,تشخيص تفريقي بين عدة احتمالات,noun,medical,medicine
+alopecia,تساقط الشعر الموضعي أو الكلي,noun,medical,medicine
+ascites,استسقاء وتجمع سوائل بالبطن,noun,medical,medicine
+atelectasis,انكماش جزء من الرئة,noun,medical,medicine
+cardiomegaly,تضخم عضلة القلب,noun,medical,medicine
+cholecystitis,التهاب المرارة الحاد,noun,medical,medicine
+clubbing,تضخم أطراف الأصابع لقلة الأكسجين,noun,medical,medicine
+delirium,هذيان وتشوش ذهني مؤقت,noun,medical,medicine
+dementia,الخرف وتراجع الذاكرة,noun,medical,medicine
+diplopia,ازدواجية الرؤية,noun,medical,medicine
+dysphagia,صعوبة في البلع,noun,medical,medicine
+dysuria,ألم أو حرقة أثناء التبول,noun,medical,medicine
+ecchymosis,كدمة واسعة تحت الجلد,noun,medical,medicine
+epistaxis,نزيف الأنف (الرعاف),noun,medical,medicine
+erythema,احمرار الجلد بسبب التهاب,noun,medical,medicine
+hematemesis,قيء مصحوب بدم,noun,medical,medicine
+hematuria,وجود دم في البول,noun,medical,medicine
+hemoptysis,سعال مصحوب بدم,noun,medical,medicine
+hyperglycemia,ارتفاع سكر الدم,noun,medical,medicine
+hyperlipidemia,ارتفاع دهون الدم,noun,medical,medicine
+melena,براز داكن لوجود دم مهضوم,noun,medical,medicine
+orthopnea,ضيق تنفس عند الاستلقاء,noun,medical,medicine
+paresthesia,تنميل أو وخز في الأطراف,noun,medical,medicine
+petechiae,نقاط نزفية دقيقة تحت الجلد,noun,medical,medicine
+photophobia,حساسية زائدة للضوء,noun,medical,medicine
+tinnitus,طنين مستمر في الأذن,noun,medical,medicine

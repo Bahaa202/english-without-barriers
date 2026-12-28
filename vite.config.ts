@@ -43,12 +43,22 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,json,webmanifest}'],
-        globIgnores: ['data/words.json', 'assets/pdf-*.js', 'assets/pdf.worker*', 'assets/lib-*.js'],
+        globIgnores: ['data/words.json', 'data/tracks/general.json', 'assets/pdf-*.js', 'assets/pdf.worker*', 'assets/lib-*.js'],
         maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
         navigateFallback: '/english-without-barriers/index.html',
         cleanupOutdatedCaches: true,
         skipWaiting: true,
         clientsClaim: true,
+        runtimeCaching: [
+          {
+            urlPattern: /\/data\/tracks\/general\.json$/,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'ewb-general-words',
+              expiration: { maxEntries: 2, maxAgeSeconds: 60 * 60 * 24 * 30 },
+            },
+          },
+        ],
       },
     }),
   ],

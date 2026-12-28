@@ -78,3 +78,28 @@ imaging plane,مستوى مقطع التصوير الطبي,noun,medical,labs
 axial,مقطع عرضي أفقي في الأشعة,adjective,medical,labs
 coronal,مقطع أمامي طولي في الأشعة,adjective,medical,labs
 sagittal,مقطع جانبي في الأشعة,adjective,medical,labs
+agar plate,طبق زراعة بكتيريا بالمعمل,noun,medical,labs
+angiography,تصوير الأوعية الدموية بالصبغة,noun,medical,labs
+barium swallow,أشعة بصبغة الباريوم للمريء والمعدة,noun,medical,labs
+blood bank,بنك الدم وفصائل النقل الآمن,noun,medical,labs
+bone scan,مسح ذري لفحص نشاط العظام,noun,medical,labs
+calibration curve,منحنى معايرة أجهزة التحليل المخبري,noun,medical,labs
+crossmatch,اختبار توافق الدم قبل النقل,noun,medical,labs
+cytology,علم فحص الخلايا تحت الميكروسكوب,noun,medical,labs
+d dimer,تحليل مؤشر الجلطات الدموية,noun,medical,labs
+electrophoresis,فصل البروتينات بالتيار الكهربائي,noun,medical,labs
+esr test,تحليل سرعة ترسيب الدم للالتهاب,noun,medical,labs
+flow cytometry,تحليل خصائص الخلايا بالليزر,noun,medical,labs
+gram stain,صبغة جرام لتصنيف البكتيريا,noun,medical,labs
+histology,علم دراسة الأنسجة المرضية,noun,medical,labs
+inr test,تحليل قياس سيولة وتجلط الدم,noun,medical,labs
+karyotype,تحليل الخريطة الكروموسومية للجينات,noun,medical,labs
+microbiology,علم الأحياء الدقيقة والميكروبات,noun,medical,labs
+pet ct,دمج المسح الذري بالأشعة المقطعية,noun,medical,labs
+ph meter,جهاز قياس درجة الحموضة,noun,medical,labs
+quality control,ضبط جودة نتائج المعمل يوميًا,noun,medical,labs
+reticulocyte,خلايا دم حمراء حديثة التكوين,noun,medical,labs
+serology,تحاليل الأجسام المضادة في المصل,noun,medical,labs
+spect scan,تصوير مقطعي بانبعاث الفوتون الواحد,noun,medical,labs
+troponin,تحليل إنزيم تشخيص جلطة القلب,noun,medical,labs
+tumor marker,دلالات الأورام لمتابعة العلاج,noun,medical,labs

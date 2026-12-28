@@ -97,3 +97,28 @@ stabilizer,مادة مثبّتة للتركيبة الدوائية,noun,medical,
 preservative,مادة حافظة للدواء,noun,medical,pharmacy
 solvent,مذيب دوائي,noun,medical,pharmacy
 reconstitution,إذابة بودرة الدواء قبل الاستخدام,noun,medical,pharmacy
+ace inhibitor,دواء يخفض ضغط الدم بحماية القلب,noun,medical,pharmacy
+anticholinergic,مثبط لمستقبلات الأسيتيل كولين,noun,medical,pharmacy
+antiplatelet,مانع لتجمع الصفائح الدموية,noun,medical,pharmacy
+antispasmodic,مضاد لتقلصات المعدة والأمعاء,noun,medical,pharmacy
+beta blocker,دواء ينظم نبض وضغط القلب,noun,medical,pharmacy
+chelation,علاج لإزالة المعادن الثقيلة السامة,noun,medical,pharmacy
+drug delivery,تقنية إيصال الدواء لموضعه,noun,medical,pharmacy
+elixir,شراب دوائي محلى يحتوي مذيبًا,noun,medical,pharmacy
+enteric coated,قرص مغلّف لا يذوب بالمعدة,adjective,medical,pharmacy
+expectorant,طارد للبلغم ومسهّل للسعال,noun,medical,pharmacy
+first pass,تكسير جزء من الدواء بالكبد أولًا,noun,medical,pharmacy
+incompatibility,عدم توافق كيميائي بين دوائين,noun,medical,pharmacy
+laxative,مليّن لعلاج الإمساك,noun,medical,pharmacy
+lipid soluble,دواء قابل للذوبان في الدهون,adjective,medical,pharmacy
+mucolytic,مذيب للمخاط والبلغم الكثيف,noun,medical,pharmacy
+narrow index,دواء بهامش أمان ضيق جدًا,noun,medical,pharmacy
+opioid,مسكن ألم قوي يحتاج رقابة,noun,medical,pharmacy
+parenteral,إعطاء الدواء خارج الجهاز الهضمي,adjective,medical,pharmacy
+proton pump,مثبّط قوي لحموضة المعدة,noun,medical,pharmacy
+receptor site,موقع ارتباط الدواء بالخلية,noun,medical,pharmacy
+statin,دواء خافض للكوليسترول بالدم,noun,medical,pharmacy
+sustained release,قرص ممتد المفعول لساعات طويلة,noun,medical,pharmacy
+synergism,تآزر دوائي يضاعف المفعول,noun,medical,pharmacy
+therapeutic index,نسبة أمان الجرعة العلاجية للسامة,noun,medical,pharmacy
+tincture,مستخلص دوائي سائل مركز,noun,medical,pharmacy

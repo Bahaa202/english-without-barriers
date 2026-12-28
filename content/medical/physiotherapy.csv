@@ -86,3 +86,28 @@ posture correction,تصحيح قوام ووضعية الجسم,noun,medical,phys
 heat pack,كمادة حرارة علاجية,noun,medical,physiotherapy
 ice pack,كمادة ثلج لتقليل التورم,noun,medical,physiotherapy
 goniometer,جهاز قياس زوايا حركة المفاصل,noun,medical,physiotherapy
+abduction,إبعاد الطرف عن خط وسط الجسم,noun,medical,physiotherapy
+adduction,تقريب الطرف نحو وسط الجسم,noun,medical,physiotherapy
+ankle sprain,التواء أربطة مفصل الكاحل,noun,medical,physiotherapy
+aquatic therapy,تمارين إعادة تأهيل داخل الماء,noun,medical,physiotherapy
+back brace,حزام داعم لتثبيت أسفل الظهر,noun,medical,physiotherapy
+calf stretch,تمرين إطالة لعضلة السمانة,noun,medical,physiotherapy
+cervical pain,ألم في فقرات الرقبة العنقية,noun,medical,physiotherapy
+dorsiflexion,رفع مشط القدم لأعلى,noun,medical,physiotherapy
+extension,فرد المفصل وزيادة زاويته,noun,medical,physiotherapy
+flexion,ثني المفصل وتقليل زاويته,noun,medical,physiotherapy
+glute bridge,تمرين تقوية عضلات الأرداف والظهر,noun,medical,physiotherapy
+hamstring,العضلات الخلفية للفخذ,noun,medical,physiotherapy
+heel drop,تمرين تقوية لوتر أكيلس,noun,medical,physiotherapy
+joint glide,انزلاق مفصلي علاجي لتحسين الحركة,noun,medical,physiotherapy
+lumbar curve,الانحناء الطبيعي لأسفل الظهر,noun,medical,physiotherapy
+manual therapy,تقنيات علاج يدوي للعضلات والمفاصل,noun,medical,physiotherapy
+neck tilt,إمالة الرقبة لتخفيف الشد العضلي,noun,medical,physiotherapy
+pelvic tilt,تمرين إمالة الحوض لثبات الجذع,noun,medical,physiotherapy
+plantar flexion,توجيه مشط القدم لأسفل,noun,medical,physiotherapy
+pronation,تدوير الساعد أو القدم للداخل,noun,medical,physiotherapy
+quadriceps,العضلة الأمامية الكبيرة للفخذ,noun,medical,physiotherapy
+rotation,حركة دوران المفصل حول محوره,noun,medical,physiotherapy
+shoulder blade,عظمة لوح الكتف,noun,medical,physiotherapy
+supination,تدوير الساعد أو القدم للخارج,noun,medical,physiotherapy
+thoracic spine,الفقرات الصدرية وسط الظهر,noun,medical,physiotherapy

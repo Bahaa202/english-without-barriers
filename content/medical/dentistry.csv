@@ -80,3 +80,28 @@ sealant,مادة سادة لشقوق الأضراس,noun,medical,dentistry
 socket,تجويف العظم بعد خلع السن,noun,medical,dentistry
 temporomandibular,المفصل الفكي الصدغي (TMJ),adjective,medical,dentistry
 underbite,تقدّم الفك السفلي على العلوي,noun,medical,dentistry
+alveolitis,التهاب تجويف السن بعد الخلع,noun,medical,dentistry
+apexification,تحفيز إغلاق قمة جذر السن,noun,medical,dentistry
+attrition,تآكل الأسنان بسبب الاحتكاك,noun,medical,dentistry
+avulsion,انخلاع كامل للسن بسبب صدمة,noun,medical,dentistry
+calculus,جير الأسنان الصلب المتكلس,noun,medical,dentistry
+cementum,مادة تغطي جذر السن,noun,medical,dentistry
+diastema,فراغ ملحوظ بين الأسنان الأمامية,noun,medical,dentistry
+dry socket,التهاب مؤلم بعد خلع الضرس,noun,medical,dentistry
+furcation,موضع تفرّع جذور الضرس,noun,medical,dentistry
+glossitis,التهاب وتورم اللسان,noun,medical,dentistry
+hemisection,فصل وإزالة نصف ضرس متضرر,noun,medical,dentistry
+hypertrophy gum,تضخم أنسجة اللثة,noun,medical,dentistry
+impression tray,قالب أخذ طبعة الفكين والأسنان,noun,medical,dentistry
+interproximal,المسافة بين سنّين متجاورين,adjective,medical,dentistry
+lingual,السطح الداخلي جهة اللسان,adjective,medical,dentistry
+matrix band,شريط عزل لتشكيل الحشوة,noun,medical,dentistry
+mucocele,كيس مخاطي حميد داخل الفم,noun,medical,dentistry
+night guard,واقي أسنان ليلي ضد الصرير,noun,medical,dentistry
+obturation,حشو وإغلاق قناة جذر السن,noun,medical,dentistry
+operculum,نسيج لثة يغطي ضرس عقل بازغ,noun,medical,dentistry
+palatal,السطح المجاور لسقف الحلق,adjective,medical,dentistry
+periapical,منطقة حول قمة جذر السن,adjective,medical,dentistry
+pontic,الجزء التعويضي المعلق في الجسر,noun,medical,dentistry
+pulpotomy,إزالة جزئية لعصب سن لبني,noun,medical,dentistry
+replantation,إعادة زراعة سن مخلوع بحادث,noun,medical,dentistry

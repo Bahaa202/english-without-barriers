@@ -1,0 +1,402 @@
+word,meaning,pos,field
+lead list,قائمة بيانات عملاء محتملين مستهدفين,noun,sales
+target list,قائمة شركات محددة للتواصل البيعي,noun,sales
+account tier,تصنيف حساب العميل حسب الأهمية,noun,sales
+strategic account,حساب استراتيجي كبير عالي القيمة,noun,sales
+named account,شركة كبرى مخصصة لبائع محدد,noun,sales
+virgin territory,منطقة سوق جديدة لم تُستهدف بعد,noun,sales
+saturated market,سوق مزدحم بالمنافسين والعروض,noun,sales
+expansion market,سوق خارجي مستهدف للتوسع,noun,sales
+local distributor,موزّع محلي معتمد في البلد,noun,sales
+regional manager,مدير مبيعات مسؤول عن إقليم كامل,noun,sales
+area supervisor,مشرف مبيعات لفرع أو منطقة,noun,sales
+sales trainer,مدرّب يطوّر مهارات فريق البيع,noun,sales
+sales analyst,محلل بيانات وأداء المبيعات,noun,sales
+sales ops,تنظيم عمليات وأدوات فريق المبيعات,noun,sales
+crm admin,مسؤول إدارة نظام علاقات العملاء,noun,sales
+lead assignment,توزيع العملاء المحتملين على البائعين,noun,sales
+round robin,توزيع متعاقب عادل للفرص البيعية,noun,sales
+response sla,الحد الزمني الأقصى للرد على العميل,noun,sales
+speed to lead,سرعة التواصل مع العميل الجديد فورًا,noun,sales
+first meeting,أول اجتماع تعارفي مع العميل,noun,sales
+agenda slide,شريحة تحدد نقاط الاجتماع بوضوح,noun,sales
+discovery notes,ملاحظات مفصّلة من مكالمة الاستكشاف,noun,sales
+pain severity,درجة إلحاح وخطورة مشكلة العميل,noun,sales
+buying committee,مجموعة الأشخاص المشاركين بقرار الشراء,noun,sales
+blocker role,شخص متردد أو يعترض على الصفقة,noun,sales
+coach inside,شخص ينصحك بكواليس شركة العميل,noun,sales
+executive align,اتفاق القيادات العليا على الصفقة,noun,sales
+business impact,الأثر المالي أو التشغيلي للمنتج,noun,sales
+current state,الوضع الحالي ومشاكل العميل اليوم,noun,sales
+future state,الوضع المحسّن بعد استخدام المنتج,noun,sales
+gap analysis,تحديد الفجوة بين الحالي والمستهدف,noun,sales
+feature match,ربط كل ميزة باحتياج محدد للعميل,noun,sales
+product fit,مدى ملاءمة المنتج لطريقة عمل العميل,noun,sales
+demo flow,تسلسل خطوات العرض العملي للمنتج,noun,sales
+wow moment,اللحظة التي ينبهر فيها العميل بالقيمة,noun,sales
+aha moment,لحظة إدراك العميل لفائدة المنتج,noun,sales
+sandbox login,بيانات دخول مؤقتة لتجربة المنتج,noun,sales
+guided trial,فترة تجربة مدعومة بمتابعة وتوجيه,noun,sales
+trial kickoff,مكالمة بدء التجربة وتحديد أهدافها,noun,sales
+trial recap,ملخص نتائج التجربة قبل الشراء,noun,sales
+pilot success,إثبات نجاح التجربة بالمعايير المتفق عليها,noun,sales
+buyer guide,دليل مبسط يساعد المشتري في القرار,noun,sales
+security pack,ملف يوضح معايير الأمان والخصوصية,noun,sales
+compliance cert,شهادة التزام بمعايير الجودة أو الأمان,noun,sales
+vendor checklist,قائمة متطلبات اعتماد المورد الجديد,noun,sales
+tax certificate,الشهادة الضريبية الرسمية للشركة,noun,sales
+bank letter,خطاب بيانات الحساب البنكي الرسمي,noun,sales
+w nine form,نموذج ضريبي يُطلب في عقود أمريكا,noun,sales
+rfp response,إجابة رسمية على طلب تقديم العروض,noun,sales
+rfq quote,عرض سعر سريع لطلب تسعير محدد,noun,sales
+rfi document,استبيان معلومات أولي قبل المناقصة,noun,sales
+price breakdown,تفصيل دقيق لبنود السعر والتكلفة,noun,sales
+line item,بند منفرد داخل عرض السعر أو الفاتورة,noun,sales
+optional add on,ميزة إضافية اختيارية بسعر مستقل,noun,sales
+discount cap,الحد الأقصى للخصم المسموح للبائع,noun,sales
+promo period,مدة سريان العرض الترويجي,noun,sales
+early bird deal,خصم خاص لمن يتعاقد مبكرًا,noun,sales
+launch discount,خصم بمناسبة إطلاق منتج جديد,noun,sales
+intro offer,سعر ترحيبي للأشهر الأولى,noun,sales
+contract term,مدة التعاقد بالسنة أو الشهر,noun,sales
+lock in period,فترة التزام لا يمكن الإلغاء خلالها,noun,sales
+opt out window,فترة مسموحة لإيقاف التجديد التلقائي,noun,sales
+redline cycle,جولة تعديل ومراجعة بنود العقد,noun,sales
+legal sign off,موافقة الإدارة القانونية على الصيغة,noun,sales
+countersign,توقيع الطرف الثاني لإتمام العقد,noun,sales
+welcome packet,حقيبة ترحيب ومعلومات للعميل الجديد,noun,sales
+invoice issue,إصدار الفاتورة وإرسالها للمحاسبة,noun,sales
+po number,رقم أمر الشراء الصادر من العميل,noun,sales
+receipt copy,نسخة إيصال السداد المعتمدة,noun,sales
+partial payment,سداد جزء من قيمة الفاتورة,noun,sales
+milestone bill,إصدار فاتورة عند إنجاز كل مرحلة,noun,sales
+escrow account,حساب وسيط لحفظ مبلغ الصفقة بأمان,noun,sales
+refund clause,بند يوضح شروط استرداد المبلغ,noun,sales
+sla credit,خصم تعويضي إذا قل مستوى الخدمة,noun,sales
+late fee clause,بند غرامة التأخير في السداد,noun,sales
+renewal prep,بدء تجهيز التجديد قبل انتهاء العقد,noun,sales
+health score,مؤشر يقيس رضا ونشاط العميل,noun,sales
+adoption rate,نسبة استخدام الفريق للمنتج فعلًا,noun,sales
+usage drop,انخفاض استخدام العميل ينذر بالإلغاء,noun,sales
+exec review,مراجعة ربع سنوية مع قيادة العميل,noun,sales
+expansion pitch,عرض زيادة الباقة أو عدد المستخدمين,noun,sales
+cross sell pitch,عرض منتج آخر يناسب نفس العميل,noun,sales
+referral ask,طلب ترشيح عميل آخر بلباقة,noun,sales
+testimonial ask,طلب شهادة نجاح أو رأي مكتوب,noun,sales
+case study pitch,الاتفاق على نشر قصة نجاح العميل,noun,sales
+partner margin,هامش ربح الشريك من إعادة البيع,noun,sales
+co selling,بيع مشترك بالتعاون مع شريك,noun,sales
+lead registration,تسجيل فرصة لشريك لمنع التعارض,noun,sales
+deal protection,حماية فرصة الشريك من المنافسة الداخلية,noun,sales
+quota credit,احتساب قيمة الصفقة ضمن هدف البائع,noun,sales
+split quota,تقسيم هدف الصفقة بين بائعين,noun,sales
+spiff bonus,مكافأة فورية قصيرة المدى لهدف محدد,noun,sales
+accelerator tier,شريحة عمولة مضاعفة بعد 100%,noun,sales
+clawback rule,استرجاع عمولة إذا ألغى العميل مبكرًا,noun,sales
+ramp period,فترة تدرّج هدف البائع الجديد,noun,sales
+quota relief,تعديل الهدف لظرف استثنائي خارج الإرادة,noun,sales
+forecast call,اجتماع أسبوعي لمراجعة توقعات المبيعات,noun,sales
+pipeline scrub,تنظيف الصفقات القديمة غير الواقعية,noun,sales
+stage exit rule,شرط واضح للانتقال للمرحلة التالية,noun,sales
+win analysis,دراسة عوامل الفوز في الصفقات الناجحة,noun,sales
+loss interview,سؤال عميل لماذا اختار منافسًا آخر,noun,sales
+cold call opener,جملة افتتاحية محترمة لمكالمة باردة,noun,sales
+permission ask,استئذان العميل لدقيقة واحدة في بداية المكالمة,noun,sales
+pattern interrupt,بداية غير تقليدية تكسر الملل,noun,sales
+mirror phrase,تكرار آخر كلمة لمساعدة العميل يتحدث,noun,sales
+labeling feeling,تسمية شعور العميل لإظهار التفهم,noun,sales
+tactical pause,صمت مقصود يتيح للعميل التفكير,noun,sales
+active nod,إيماءة تواصل تشجع العميل على المتابعة,noun,sales
+value summary,ملخص مركز للفائدة قبل السعر,noun,sales
+anchor price,ذكر السعر الأعلى أولًا للمقارنة,noun,sales
+give and get,مقايضة أي خصم بمقابل مثل عقد أطول,noun,sales
+walk away point,الحد الذي تتوقف عنده عن التنازل,noun,sales
+win win deal,اتفاق عادل ومربح للطرفين,noun,sales
+mutual trust,ثقة متبادلة بين البائع والمشتري,noun,sales
+clean close,إتمام الصفقة دون لبس أو مفاجآت,noun,sales
+post sale note,ملاحظة داخلية توثق وعود البيع,noun,sales
+sales target gap,الفرق المتبقي لتحقيق هدف الشهر,noun,sales
+activity target,عدد المكالمات والإيميلات المطلوبة يوميًا,noun,sales
+call volume,إجمالي عدد المكالمات المنجزة,noun,sales
+connect rate,نسبة المكالمات التي يرد عليها العميل,noun,sales
+meeting booked,عدد الاجتماعات المحجوزة بنجاح,noun,sales
+show rate,نسبة حضور العملاء للاجتماعات المحجوزة,noun,sales
+sql rate,نسبة الفرص المؤهلة من الاجتماعات,noun,sales
+average ticket,متوسط قيمة البيعة الواحدة,noun,sales
+margin percent,نسبة هامش الربح من السعر,noun,sales
+cogs ratio,نسبة تكلفة البضاعة من الإيراد,noun,sales
+return rate,نسبة البضاعة المرتجعة من المبيعات,noun,sales
+sell through,نسبة ما بيع من الكمية المعروضة,noun,sales
+stock turn,عدد مرات تجديد المخزون سنويًا,noun,sales
+dead stock,بضاعة راكدة لا تتحرك في المخزن,noun,sales
+clearance rack,قسم تصفية المنتجات المخفّضة,noun,sales
+end cap display,عرض مميز عند نهاية الممر بالمتجر,noun,sales
+window display,واجهة عرض المنتجات خارج المحل,noun,sales
+price tag,بطاقة السعر الواضحة على المنتج,noun,sales
+markdown price,سعر جديد بعد التخفيض الرسمي,noun,sales
+upsell item,منتج أعلى مواصفات يُقترح كبديل,noun,sales
+cross sell bin,سلة منتجات صغيرة مكملة عند الدفع,noun,sales
+gift receipt,إيصال هدية لا يظهر فيه السعر,noun,sales
+loyalty card,بطاقة تجمع نقاطًا مع كل شراء,noun,sales
+vip tier,مستوى خاص بمزايا لكبار العملاء,noun,sales
+member price,سعر مخفّض حصري للأعضاء,noun,sales
+tax line,بند ضريبة القيمة المضافة بالفاتورة,noun,sales
+cash drawer,درج حفظ النقدية عند الكاشير,noun,sales
+pos terminal,جهاز الدفع بالبطاقة البنكية,noun,sales
+contactless pay,الدفع السريع بتمرير البطاقة أو الهاتف,noun,sales
+installment plan,خطة تقسيط مريحة لعدة أشهر,noun,sales
+zero down,شراء بدون مقدم مالي,noun,sales
+buy now pay later,خدمة اشتر الآن وادفع لاحقًا,noun,sales
+wholesale list,قائمة أسعار البيع للتجار والجملة,noun,sales
+moq limit,أقل كمية مسموحة للطلب بالجملة,noun,sales
+container load,شحنة حاوية كاملة للاستيراد والتصدير,noun,sales
+fob price,سعر التسليم على ظهر السفينة,noun,sales
+cif price,سعر يشمل البضاعة والشحن والتأمين,noun,sales
+trade fair,معرض تجاري للتعاقد مع موزعين,noun,sales
+booth pitch,عرض مختصر لجذب زوار جناح المعرض,noun,sales
+badge scan,مسح بطاقة الزائر لجمع بياناته,noun,sales
+post show email,رسالة متابعة بعد انتهاء المعرض,noun,sales
+distributor kit,ملف عينات وأسعار للموزعين الجدد,noun,sales
+exclusive region,حق بيع حصري لمنطقة جغرافية,noun,sales
+sales quota year,الهدف البيعي السنوي الكامل,noun,sales
+carryover deal,صفقة رُحّلت من ربع سابق,noun,sales
+buffer pipeline,فرص إضافية تحمي تحقيق الهدف,noun,sales
+pipeline ratio,نسبة الفرص المفتوحة إلى الهدف البيعي,noun,sales
+daily standup,متابعة يومية سريعة لصفقات الفريق,noun,sales
+deal review,جلسة تشخيص لصفقة مهمة مع المدير,noun,sales
+coaching tip,نصيحة عملية لتحسين المكالمة القادمة,noun,sales
+closing habit,التزام ثابت بطلب الخطوة القادمة,noun,sales
+honest qualifier,تأهيل صادق يستبعد الفرص غير المناسبة,noun,sales
+buyer alignment,تطابق توقعات العميل مع الواقع,noun,sales
+ethical close,إغلاق محترم بدون خداع أو ضغط,noun,sales
+fast follow up,إرسال الملخص والعرض في نفس اليوم,noun,sales
+recap email,رسالة تلخّص كل ما اتفق عليه,noun,sales
+thank you card,بطاقة شكر شخصية لعميل كبير,noun,sales
+long term client,عميل مستمر يكرر التعاقد لسنوات,noun,sales
+trusted advisor,مستشار يثق العميل برأيه قبل الشراء,noun,sales
+referral engine,نظام يجلب توصيات العملاء باستمرار,noun,sales
+sales discipline,التزام يومي بالمتابعة وتحديث البيانات,noun,sales
+target exceeded,تجاوز الهدف البيعي بنجاح,noun,sales
+top performer,أعلى بائع أداءً خلال الفترة,noun,sales
+team quota,هدف مبيعات جماعي للفريق كله,noun,sales
+stretch goal,هدف طموح إضافي فوق الهدف الأساسي,noun,sales
+revenue run rate,تقدير الإيراد السنوي من الشهر الحالي,noun,sales
+book of business,إجمالي الحسابات والعقود التي تديرها,noun,sales
+account health,مدى استقرار ورضا العميل عن التعاقد,noun,sales
+executive brief,ملخص مركز لصاحب القرار التنفيذي,noun,sales
+contract renew,تجديد العقد لفترة جديدة,noun,sales
+order confirmed,تأكيد استلام واعتماد أمر الشراء,noun,sales
+deal won,إغلاق الصفقة بنجاح وتسجيل الفوز,noun,sales
+deal lost,إغلاق الصفقة بالخسارة وتوثيق السبب,noun,sales
+clean handoff,تسليم سلس ومتكامل بعد التوقيع,noun,sales
+sales culture,ثقافة احترافية تركز على خدمة المشتري,noun,sales
+growth quota,هدف زيادة المبيعات عن العام السابق,noun,sales
+net retention,نسبة احتفاظ وتوسيع إيراد العملاء,noun,sales
+gross retention,نسبة الإيراد المحتفظ به بدون توسع,noun,sales
+value proof,دليل ملموس يثبت جدوى الاستثمار,noun,sales
+clear offer,عرض سهل الفهم ومحدد الشروط,noun,sales
+sales mastery,إتقان مهارات الاستماع والتفاوض والإغلاق,noun,sales
+buyer readiness,مدى جاهزية العميل لخطوة الشراء,noun,sales
+decision speed,سرعة اتخاذ العميل لقرار التعاقد,noun,sales
+pricing model,طريقة تسعير المنتج أو الاشتراك,noun,sales
+margin health,سلامة هامش الربح في الصفقات,noun,sales
+deal structure,تنظيم شروط السداد والمدة والخصومات,noun,sales
+brand affinity,قرب وحب الجمهور للعلامة التجارية,noun,marketing
+brand loyalty map,فهم أسباب تمسّك العميل بالعلامة,noun,marketing
+brand archetype,شخصية العلامة النمطية كالحكيم أو المبتكر,noun,marketing
+brand manifesto,بيان ملهم يعكس فلسفة العلامة,noun,marketing
+brand audit,مراجعة شاملة لصورة ورسالة العلامة,noun,marketing
+positioning map,خريطة تموضع العلامة أمام المنافسين,noun,marketing
+messaging house,هيكل موحّد للرسالة الرئيسية والفرعية,noun,marketing
+value pillar,ركيزة قيمة أساسية نكررها برسائلنا,noun,marketing
+proof banner,شريط يوضح أرقام الثقة والعملاء,noun,marketing
+tagline test,اختبار أكثر من شعار لفظي للجمهور,noun,marketing
+color psychology,أثر الألوان على شعور وقرار العميل,noun,marketing
+font pairing,تنسيق خط العناوين مع خط المتن,noun,marketing
+visual grid,شبكة تصميم ترتب العناصر بتوازن,noun,marketing
+focal point,النقطة البصرية الأولى التي تجذب العين,noun,marketing
+design system,نظام موحّد للألوان والأزرار والمكونات,noun,marketing
+brand template,قالب تصميم جاهز يحفظ تناسق الهوية,noun,marketing
+social template,قالب منشورات متكرر يسهل التعرّف عليه,noun,marketing
+reel cover,صورة غلاف منظمة لفيديوهات Reels,noun,marketing
+youtube thumb,صورة مصغّرة جذابة ترفع نقرات الفيديو,noun,marketing
+video script,سيناريو منظم لمقطع فيديو تعليمي أو إعلاني,noun,marketing
+b roll clip,لقطات مساعدة تزيد حيوية الفيديو,noun,marketing
+voice over,تعليق صوتي واضح فوق مشاهد الفيديو,noun,marketing
+sound effect,مؤثر صوتي خفيف يعزز التفاعل,noun,marketing
+caption style,تنسيق واضح ومقروء للترجمة على الشاشة,noun,marketing
+jump cut,قص سريع يزيل الصمت ويزيد الإيقاع,noun,marketing
+retention graph,رسم يوضح متى يغادر المشاهدون الفيديو,noun,marketing
+watch time,إجمالي دقائق مشاهدة الجمهور للمحتوى,noun,marketing
+average view,متوسط مدة مشاهدة الفيديو الواحد,noun,marketing
+finish rate,نسبة من شاهدوا الفيديو حتى النهاية,noun,marketing
+save rate,نسبة من حفظوا المنشور للرجوع إليه,noun,marketing
+share rate,نسبة من شاركوا المنشور مع أصدقائهم,noun,marketing
+comment rate,نسبة التفاعل بالتعليقات والنقاش,noun,marketing
+profile visit,زيارة صفحة الحساب بعد رؤية المحتوى,noun,marketing
+link in bio,الرابط الموحد في وصف الحساب,noun,marketing
+story poll,استطلاع رأي سريع لرفع تفاعل الستوري,noun,marketing
+question box,صندوق أسئلة لفهم احتياجات المتابعين,noun,marketing
+highlight reel,ألبوم ثابت لأهم قصص الحساب,noun,marketing
+pinned post,منشور مثبّت أعلى الصفحة للتعريف بك,noun,marketing
+collab post,منشور مشترك يظهر لدى حسابين,noun,marketing
+duet video,فيديو رد أو مشاركة مع محتوى آخر,noun,marketing
+series format,سلسلة حلقات منتظمة تبني عادة مشاهدة,noun,marketing
+weekly drop,نشر محتوى ثابت في يوم محدد أسبوعيًا,noun,marketing
+content batching,تجهيز عدة منشورات في جلسة واحدة,noun,marketing
+repurpose plan,إعادة صياغة نفس الفكرة لأكثر من منصة,noun,marketing
+content audit,مراجعة المحتوى القديم لتحسينه أو تحديثه,noun,marketing
+content brief,ورقة توجيه تحدد هدف وكلمات المقال,noun,marketing
+outline draft,هيكل عناوين المقال قبل كتابته,noun,marketing
+meta title,عنوان الصفحة الظاهر في محرك البحث,noun,marketing
+slug url,جزء رابط الصفحة القصير الواضح,noun,marketing
+heading order,تسلسل صحيح لعناوين H1 وH2 وH3,noun,marketing
+schema markup,بيانات منظّمة تفهمها محركات البحث,noun,marketing
+faq schema,ترميز الأسئلة الشائعة للظهور المميز,noun,marketing
+breadcrumb nav,مسار تنقل يوضح مكان الصفحة بالموقع,noun,marketing
+redirect rule,تحويل رابط قديم لجديد بدون خطأ 404,noun,marketing
+crawl error,خطأ يمنع جوجل من قراءة الصفحة,noun,marketing
+index status,حالة ظهور الصفحة في فهرس البحث,noun,marketing
+duplicate page,محتوى مكرر يضعف ترتيب الموقع,noun,marketing
+thin content,صفحة ضعيفة قليلة الفائدة للزائر,noun,marketing
+eeat signal,مؤشرات الخبرة والموثوقية والصدق بالمحتوى,noun,marketing
+author bio,نبذة عن كاتب المقال لتعزيز الثقة,noun,marketing
+fact check,التأكد من صحة الأرقام والمصادر,noun,marketing
+source link,رابط موثوق يدعم المعلومة المنشورة,noun,marketing
+outreach email,رسالة لطلب تعاون أو رابط خلفي,noun,marketing
+brand mention,ذكر اسم علامتك بدون رابط,noun,marketing
+unlinked mention,ذكر للعلامة يمكن طلب ربطه بالموقع,noun,marketing
+google profile,ملف النشاط التجاري على خرائط جوجل,noun,marketing
+map pack,النتائج المحلية الظاهرة على الخريطة,noun,marketing
+review request,طلب لطيف من عميل لكتابة تقييم,noun,marketing
+citation list,توحيد اسم وعنوان النشاط بكل الأدلة,noun,marketing
+keyword gap,كلمات يظهر بها المنافس ولا تظهر بها,noun,marketing
+content gap,موضوعات يحتاجها جمهورك ولم تكتبها,noun,marketing
+serp feature,عناصر مميزة بصفحة نتائج جوجل,noun,marketing
+rank tracker,أداة متابعة ترتيب كلماتك أسبوعيًا,noun,marketing
+organic click,نقرة مجانية من نتائج البحث,noun,marketing
+paid click,نقرة مدفوعة من إعلان ممول,noun,marketing
+ad headline,العنوان الرئيسي داخل الإعلان المدفوع,noun,marketing
+ad description,النص التوضيحي أسفل عنوان الإعلان,noun,marketing
+ad extension,معلومات إضافية كالعنوان أو الهاتف بالإعلان,noun,marketing
+negative keyword,كلمة مستبعدة حتى لا يظهر إعلانك لها,noun,marketing
+exact match,استهداف كلمة البحث مطابقة تمامًا,noun,marketing
+phrase match,استهداف عبارة بحث متقاربة المعنى,noun,marketing
+broad match,استهداف واسع لعبارات بحث مرتبطة,noun,marketing
+landing match,تطابق كلام الإعلان مع صفحة الهبوط,noun,marketing
+above the fold,الجزء الظاهر فور فتح الصفحة قبل التمرير,noun,marketing
+cta button,زر الإجراء الواضح مثل ابدأ مجانًا,noun,marketing
+button copy,النص المقنع المكتوب على الزر,noun,marketing
+form friction,تعقيد النموذج الذي يبعد الزوار,noun,marketing
+short form,نموذج قصير يرفع نسبة إكمال التسجيل,noun,marketing
+social login,تسجيل سريع بحساب جوجل أو غيره,noun,marketing
+progress step,شريط يوضح خطوات التسجيل المتبقية,noun,marketing
+guarantee seal,عبارة ضمان تقلل تردد المشتري,noun,marketing
+free sample,عيّنة مجانية لبناء ثقة قبل الشراء,noun,marketing
+quiz funnel,اختبار تفاعلي يرشح للزائر أنسب حل,noun,marketing
+webinar funnel,مسار تسجيل لندوة ثم عرض مفيد,noun,marketing
+challenge launch,تحدي لعدة أيام يجذب اهتمام الجمهور,noun,marketing
+evergreen funnel,مسار بيع وتسويق يعمل تلقائيًا طوال العام,noun,marketing
+email sequence,مجموعة رسائل مرتبة بهدف واحد,noun,marketing
+re engage flow,مسار لإعادة تنشيط مشتركين خاملين,noun,marketing
+birthday email,رسالة تهنئة وعرض في عيد ميلاد العميل,noun,marketing
+milestone email,رسالة تحتفي بإنجاز المستخدم معك,noun,marketing
+digest email,نشرة دورية تلخص أفضل المحتوى,noun,marketing
+plain text mail,إيميل بسيط يشعر القارئ أنه شخصي,noun,marketing
+html newsletter,نشرة بريدية مصممة بصور وأقسام,noun,marketing
+sender score,سمعة دومين الإرسال لدى مزودي البريد,noun,marketing
+spf record,سجل DNS يؤكد صلاحية مرسل البريد,noun,marketing
+dkim record,توقيع رقمي يحمي رسائلك من التزوير,noun,marketing
+dmarc policy,سياسة تحمي نطاقك من انتحال البريد,noun,marketing
+click map,خريطة توضح أكثر الروابط نقرًا بالإيميل,noun,marketing
+send time test,اختبار أنسب وقت لإرسال النشرة,noun,marketing
+segment filter,تقسيم القائمة حسب الاهتمام أو السلوك,noun,marketing
+rfm segment,تصنيف العملاء بالحداثة والتكرار والقيمة,noun,marketing
+vip segment,شريحة أفضل وأنشط عملائك,noun,marketing
+at risk group,مجموعة عملاء تراجع نشاطهم مؤخرًا,noun,marketing
+win back code,كود خصم لاستعادة عميل غائب,noun,marketing
+referral reward,مكافأة تجعل العميل يدعو أصدقاءه,noun,marketing
+share link,رابط شخصي سهل النسخ والمشاركة,noun,marketing
+affiliate portal,لوحة تحكم لمتابعة عمولات المسوّقين,noun,marketing
+payout cycle,موعد تحويل أرباح الشركاء والمسوقين,noun,marketing
+influencer tier,تصنيف المؤثر حسب حجم وتفاعل جمهوره,noun,marketing
+media brief,ملف مختصر يوضح فكرة وشروط الإعلان,noun,marketing
+usage rights,حق إعادة استخدام فيديو المؤثر بإعلاناتك,noun,marketing
+whitelisting,تشغيل إعلان ممول من حساب المؤثر نفسه,noun,marketing
+product seeding,إرسال المنتج كتجربة لصنّاع المحتوى,noun,marketing
+press pitch,رسالة قصيرة تقنع صحفيًا بتغطية قصتك,noun,marketing
+news angle,زاوية مبتكرة تجعل الخبر جديرًا بالنشر,noun,marketing
+guest podcast,الظهور كضيف في بودكاست لجمهور جديد,noun,marketing
+audio clip,مقطع صوتي قصير للترويج لحلقة بودكاست,noun,marketing
+show notes,ملخص مكتوب بروابط حلقة البودكاست,noun,marketing
+event booth,جناح عرض العلامة داخل معرض أو مؤتمر,noun,marketing
+qr flyer,منشور ورقي به كود QR للموقع,noun,marketing
+swag item,هدايا دعائية تحمل شعار العلامة,noun,marketing
+sponsorship deck,عرض يوضح مزايا رعاية فعالية معينة,noun,marketing
+co brand event,فعالية مشتركة بين علامتين متكاملتين,noun,marketing
+community poll,تصويت يشارك فيه الجمهور في القرار,noun,marketing
+beta community,مجموعة أوائل المستخدمين الداعمين,noun,marketing
+ambassador hub,مساحة تجمع سفراء العلامة ومتطوعيها,noun,marketing
+user spotlight,إبراز قصة نجاح أحد المستخدمين,noun,marketing
+review widget,صندوق يعرض تقييمات العملاء بالموقع,noun,marketing
+star average,متوسط تقييم النجوم من المشترين,noun,marketing
+response rate,نسبة من أجابوا على الاستبيان,noun,marketing
+insight deck,عرض يلخّص ما تعلمناه من أبحاث الجمهور,noun,marketing
+buyer interview,حوار مباشر لفهم دوافع شراء العميل,noun,marketing
+loss survey,استبيان قصير لمعرفة سبب عدم الشراء,noun,marketing
+messaging test,اختبار وضوح الرسالة قبل الإنفاق الكبير,noun,marketing
+clarity check,التأكد أن غريبًا يفهم منتجك في 5 ثوانٍ,noun,marketing
+brand consistency,اتساق الشكل والنبرة بكل نقطة تواصل,noun,marketing
+tone shift,تعديل النبرة حسب الموقف الرسمي أو الودي,noun,marketing
+cultural fit,ملاءمة الرسالة لثقافة السوق المحلي,noun,marketing
+localization note,تكييف المحتوى باللهجة لا الترجمة الحرفية,noun,marketing
+arabic copy,صياغة عربية سليمة ومقنعة ومبسطة,noun,marketing
+bilingual asset,مادة تسويقية متناسقة عربي وإنجليزي,noun,marketing
+accessibility alt,كتابة وصف واضح يساعد ذوي الإعاقة البصرية,noun,marketing
+color contrast,تباين ألوان مريح وواضح للقراءة,noun,marketing
+mobile layout,تنسيق مريح وسهل على شاشة الموبايل,noun,marketing
+fast load media,صور وفيديوهات خفيفة لا تبطّئ الصفحة,noun,marketing
+tracking audit,مراجعة دقة أكواد القياس والأحداث,noun,marketing
+utm convention,نظام موحّد لتسمية روابط التتبع,noun,marketing
+dashboard view,لوحة أسبوعية تلخص أهم أرقام التسويق,noun,marketing
+north star metric,المؤشر الواحد الأهم لنمو المشروع,noun,marketing
+leading metric,مؤشر مبكر ينبئ بنتيجة قادمة,noun,marketing
+lagging metric,مؤشر نهائي يقيس نتيجة تحققت فعلًا,noun,marketing
+incremental lift,الأثر الحقيقي الإضافي للحملة فقط,noun,marketing
+holdout test,عزل مجموعة للمقارنة الدقيقة لأثر الإعلان,noun,marketing
+channel fatigue,تراجع أداء قناة بسبب التشبّع,noun,marketing
+creative refresh,تجديد صور وفيديوهات الإعلان دوريًا,noun,marketing
+testing backlog,قائمة أفكار اختبارات جاهزة للتجربة,noun,marketing
+learning log,سجل يوثّق ما نجح وما فشل بالتسويق,noun,marketing
+monthly retro,مراجعة شهرية هادئة لتطوير الاستراتيجية,noun,marketing
+budget split,تقسيم الميزانية بين الاختبار والتوسّع,noun,marketing
+growth sprint,أسبوعا عمل مركزان على تجربة نمو,noun,marketing
+funnel leak,نقطة يفقد فيها الموقع أكبر عدد زوار,noun,marketing
+conversion lift,ارتفاع ملموس في نسبة التحويل,noun,marketing
+retention lift,ارتفاع نسبة عودة المستخدمين للمنصة,noun,marketing
+cac payback,عدد الشهور لاسترداد تكلفة جلب العميل,noun,marketing
+ltv ratio,نسبة قيمة العميل إلى تكلفة جذبه,noun,marketing
+brand equity lift,نمو قوة وثقة اسم العلامة مع الوقت,noun,marketing
+marketing ethics,تسويق صادق بدون خداع أو وعود زائفة,noun,marketing
+transparent ad,إفصاح واضح عن المحتوى المموّل,noun,marketing
+privacy first,احترام خصوصية بيانات الزوار دومًا,noun,marketing
+first party data,بيانات يجمعها موقعك بموافقة المستخدم,noun,marketing
+zero party data,بيانات يشاركها المستخدم بنفسه طواعية,noun,marketing
+cookie consent,إذن واضح قبل تفعيل كوكيز التتبع,noun,marketing
+brand safety,ضمان عدم ظهور إعلانك بمحتوى مسيء,noun,marketing
+ad verification,التأكد من عرض الإعلان لجمهور حقيقي,noun,marketing
+bot traffic,زيارات وهمية غير حقيقية تهدر الميزانية,noun,marketing
+click fraud,نقرات مزيفة ترفع تكلفة الإعلانات,noun,marketing
+viewability rate,نسبة ظهور الإعلان فعليًا على الشاشة,noun,marketing
+reach overlap,تداخل نفس الجمهور بين حملتين مختلفتين,noun,marketing
+media mix model,تقدير أثر كل قناة إعلانية على المبيعات,noun,marketing
+geo lift test,قياس أثر الحملة بمقارنة مدينتين,noun,marketing
+brand search lift,زيادة البحث المباشر باسم علامتك,noun,marketing
+direct traffic,زيارات تأتي بكتابة رابط موقعك مباشرة,noun,marketing
+referral traffic,زيارات قادمة من روابط مواقع أخرى,noun,marketing
+social traffic,زيارات قادمة من منصات التواصل,noun,marketing
+email traffic,زيارات قادمة من نشرتك البريدية,noun,marketing
+dark social,مشاركات خاصة عبر واتساب لا تُتتبع بسهولة,noun,marketing
+story highlight,ملخص جذاب يبقى أعلى الملف الشخصي,noun,marketing
+launch countdown,عداد تشويقي يسبق إطلاق منتج جديد,noun,marketing
+marketing calendar,خطة شاملة لمواسم وحملات العام كله,noun,marketing

@@ -1,0 +1,176 @@
+word,meaning,pos,field
+alopecia,تساقط الشعر الموضعي أو الكلي (طب بشري),noun,medical
+ascites,استسقاء وتجمع سوائل بالبطن (طب بشري),noun,medical
+atelectasis,انكماش جزء من الرئة (طب بشري),noun,medical
+cardiomegaly,تضخم عضلة القلب (طب بشري),noun,medical
+cholecystitis,التهاب المرارة الحاد (طب بشري),noun,medical
+clubbing,تضخم أطراف الأصابع لقلة الأكسجين (طب بشري),noun,medical
+delirium,هذيان وتشوش ذهني مؤقت (طب بشري),noun,medical
+dementia,الخرف وتراجع الذاكرة (طب بشري),noun,medical
+diplopia,ازدواجية الرؤية (طب بشري),noun,medical
+dysphagia,صعوبة في البلع (طب بشري),noun,medical
+dysuria,ألم أو حرقة أثناء التبول (طب بشري),noun,medical
+ecchymosis,كدمة واسعة تحت الجلد (طب بشري),noun,medical
+epistaxis,نزيف الأنف (الرعاف) (طب بشري),noun,medical
+erythema,احمرار الجلد بسبب التهاب (طب بشري),noun,medical
+hematemesis,قيء مصحوب بدم (طب بشري),noun,medical
+hematuria,وجود دم في البول (طب بشري),noun,medical
+hemoptysis,سعال مصحوب بدم (طب بشري),noun,medical
+hyperglycemia,ارتفاع سكر الدم (طب بشري),noun,medical
+hyperlipidemia,ارتفاع دهون الدم (طب بشري),noun,medical
+melena,براز داكن لوجود دم مهضوم (طب بشري),noun,medical
+orthopnea,ضيق تنفس عند الاستلقاء (طب بشري),noun,medical
+paresthesia,تنميل أو وخز في الأطراف (طب بشري),noun,medical
+petechiae,نقاط نزفية دقيقة تحت الجلد (طب بشري),noun,medical
+photophobia,حساسية زائدة للضوء (طب بشري),noun,medical
+tinnitus,طنين مستمر في الأذن (طب بشري),noun,medical
+alveolitis,التهاب تجويف السن بعد الخلع (أسنان),noun,medical
+apexification,تحفيز إغلاق قمة جذر السن (أسنان),noun,medical
+attrition,تآكل الأسنان بسبب الاحتكاك (أسنان),noun,medical
+avulsion,انخلاع كامل للسن بسبب صدمة (أسنان),noun,medical
+calculus,جير الأسنان الصلب المتكلس (أسنان),noun,medical
+cementum,مادة تغطي جذر السن (أسنان),noun,medical
+diastema,فراغ ملحوظ بين الأسنان الأمامية (أسنان),noun,medical
+dry socket,التهاب مؤلم بعد خلع الضرس (أسنان),noun,medical
+furcation,موضع تفرّع جذور الضرس (أسنان),noun,medical
+glossitis,التهاب وتورم اللسان (أسنان),noun,medical
+hemisection,فصل وإزالة نصف ضرس متضرر (أسنان),noun,medical
+hypertrophy gum,تضخم أنسجة اللثة (أسنان),noun,medical
+impression tray,قالب أخذ طبعة الفكين والأسنان (أسنان),noun,medical
+interproximal,المسافة بين سنّين متجاورين (أسنان),adjective,medical
+lingual,السطح الداخلي جهة اللسان (أسنان),adjective,medical
+matrix band,شريط عزل لتشكيل الحشوة (أسنان),noun,medical
+mucocele,كيس مخاطي حميد داخل الفم (أسنان),noun,medical
+night guard,واقي أسنان ليلي ضد الصرير (أسنان),noun,medical
+obturation,حشو وإغلاق قناة جذر السن (أسنان),noun,medical
+operculum,نسيج لثة يغطي ضرس عقل بازغ (أسنان),noun,medical
+palatal,السطح المجاور لسقف الحلق (أسنان),adjective,medical
+periapical,منطقة حول قمة جذر السن (أسنان),adjective,medical
+pontic,الجزء التعويضي المعلق في الجسر (أسنان),noun,medical
+pulpotomy,إزالة جزئية لعصب سن لبني (أسنان),noun,medical
+replantation,إعادة زراعة سن مخلوع بحادث (أسنان),noun,medical
+ace inhibitor,دواء يخفض ضغط الدم بحماية القلب (صيدلة),noun,medical
+anticholinergic,مثبط لمستقبلات الأسيتيل كولين (صيدلة),noun,medical
+antiplatelet,مانع لتجمع الصفائح الدموية (صيدلة),noun,medical
+antispasmodic,مضاد لتقلصات المعدة والأمعاء (صيدلة),noun,medical
+beta blocker,دواء ينظم نبض وضغط القلب (صيدلة),noun,medical
+chelation,علاج لإزالة المعادن الثقيلة السامة (صيدلة),noun,medical
+drug delivery,تقنية إيصال الدواء لموضعه (صيدلة),noun,medical
+elixir,شراب دوائي محلى يحتوي مذيبًا (صيدلة),noun,medical
+enteric coated,قرص مغلّف لا يذوب بالمعدة (صيدلة),adjective,medical
+expectorant,طارد للبلغم ومسهّل للسعال (صيدلة),noun,medical
+first pass,تكسير جزء من الدواء بالكبد أولًا (صيدلة),noun,medical
+incompatibility,عدم توافق كيميائي بين دوائين (صيدلة),noun,medical
+laxative,مليّن لعلاج الإمساك (صيدلة),noun,medical
+lipid soluble,دواء قابل للذوبان في الدهون (صيدلة),adjective,medical
+mucolytic,مذيب للمخاط والبلغم الكثيف (صيدلة),noun,medical
+narrow index,دواء بهامش أمان ضيق جدًا (صيدلة),noun,medical
+opioid,مسكن ألم قوي يحتاج رقابة (صيدلة),noun,medical
+parenteral,إعطاء الدواء خارج الجهاز الهضمي (صيدلة),adjective,medical
+proton pump,مثبّط قوي لحموضة المعدة (صيدلة),noun,medical
+receptor site,موقع ارتباط الدواء بالخلية (صيدلة),noun,medical
+statin,دواء خافض للكوليسترول بالدم (صيدلة),noun,medical
+sustained release,قرص ممتد المفعول لساعات طويلة (صيدلة),noun,medical
+synergism,تآزر دوائي يضاعف المفعول (صيدلة),noun,medical
+therapeutic index,نسبة أمان الجرعة العلاجية للسامة (صيدلة),noun,medical
+tincture,مستخلص دوائي سائل مركز (صيدلة),noun,medical
+abomasum,المعدة الرابعة الحقيقية بالمجترات (بيطري),noun,medical
+anthrax vaccine,لقاح ضد الجمرة الخبيثة الحيوانية (بيطري),noun,medical
+beak trim,تقليم منقار الدواجن لمنع النقر (بيطري),noun,medical
+bluetongue,مرض اللسان الأزرق بالأغنام والأبقار (بيطري),noun,medical
+canine teeth,الأنياب الحادة في الحيوانات (بيطري),noun,medical
+claw trim,قص أظافر الحيوانات الأليفة (بيطري),noun,medical
+crop bound,انسداد حوصلة الطائر بالطعام (بيطري),noun,medical
+dehorning,إزالة قرون الماشية لتجنب الإصابات (بيطري),noun,medical
+ear mites,عث الأذن الطفيلي بالقطط والكلاب (بيطري),noun,medical
+farrowing,عملية ولادة الخنازير (بيطري),noun,medical
+feather pluck,نتف الطائر لريشه بسبب التوتر (بيطري),noun,medical
+feline asthma,الربو التنفسي عند القطط (بيطري),noun,medical
+foot rot,تعفّن حافر الأغنام والأبقار (بيطري),noun,medical
+gizzard,القانصة التي تطحن الطعام بالطيور (بيطري),noun,medical
+heat cycle,دورة الشبق والتزاوج بالحيوانات (بيطري),noun,medical
+herd immunity,مناعة القطيع ضد انتشار الوباء (بيطري),noun,medical
+hoof abscess,خُراج مؤلم داخل حافر الحصان (بيطري),noun,medical
+kennel cough,سعال معدي في الكلاب (بيطري),noun,medical
+ketosis,اضطراب أيضي في الأبقار الحلوب (بيطري),noun,medical
+lambing,موسم ولادة الأغنام (بيطري),noun,medical
+microchipping,زراعة شريحة تعريف للحيوان الأليف (بيطري),noun,medical
+milk fever,نقص كالسيوم حاد بعد الولادة بالبقرة (بيطري),noun,medical
+omasum,المعدة الثالثة بالمجترات (بيطري),noun,medical
+reticulum,المعدة الثانية الشبكية بالمجترات (بيطري),noun,medical
+shearing,جزّ صوف الأغنام في الموسم (بيطري),noun,medical
+abduction,إبعاد الطرف عن خط وسط الجسم (علاج طبيعي),noun,medical
+adduction,تقريب الطرف نحو وسط الجسم (علاج طبيعي),noun,medical
+ankle sprain,التواء أربطة مفصل الكاحل (علاج طبيعي),noun,medical
+aquatic therapy,تمارين إعادة تأهيل داخل الماء (علاج طبيعي),noun,medical
+back brace,حزام داعم لتثبيت أسفل الظهر (علاج طبيعي),noun,medical
+calf stretch,تمرين إطالة لعضلة السمانة (علاج طبيعي),noun,medical
+cervical pain,ألم في فقرات الرقبة العنقية (علاج طبيعي),noun,medical
+dorsiflexion,رفع مشط القدم لأعلى (علاج طبيعي),noun,medical
+extension,فرد المفصل وزيادة زاويته (علاج طبيعي),noun,medical
+flexion,ثني المفصل وتقليل زاويته (علاج طبيعي),noun,medical
+glute bridge,تمرين تقوية عضلات الأرداف والظهر (علاج طبيعي),noun,medical
+hamstring,العضلات الخلفية للفخذ (علاج طبيعي),noun,medical
+heel drop,تمرين تقوية لوتر أكيلس (علاج طبيعي),noun,medical
+joint glide,انزلاق مفصلي علاجي لتحسين الحركة (علاج طبيعي),noun,medical
+lumbar curve,الانحناء الطبيعي لأسفل الظهر (علاج طبيعي),noun,medical
+manual therapy,تقنيات علاج يدوي للعضلات والمفاصل (علاج طبيعي),noun,medical
+neck tilt,إمالة الرقبة لتخفيف الشد العضلي (علاج طبيعي),noun,medical
+pelvic tilt,تمرين إمالة الحوض لثبات الجذع (علاج طبيعي),noun,medical
+plantar flexion,توجيه مشط القدم لأسفل (علاج طبيعي),noun,medical
+pronation,تدوير الساعد أو القدم للداخل (علاج طبيعي),noun,medical
+quadriceps,العضلة الأمامية الكبيرة للفخذ (علاج طبيعي),noun,medical
+rotation,حركة دوران المفصل حول محوره (علاج طبيعي),noun,medical
+shoulder blade,عظمة لوح الكتف (علاج طبيعي),noun,medical
+supination,تدوير الساعد أو القدم للخارج (علاج طبيعي),noun,medical
+thoracic spine,الفقرات الصدرية وسط الظهر (علاج طبيعي),noun,medical
+apnea monitor,جهاز رصد توقف التنفس أثناء النوم (تمريض),noun,medical
+bed rails,حواجز السرير لحماية المريض من السقوط (تمريض),noun,medical
+blood glucose,قياس سكر الدم السريع بالجهاز (تمريض),noun,medical
+body mechanics,استخدام وضعية جسم صحيحة لحماية الظهر (تمريض),noun,medical
+charting,تدوين حالة المريض وأدويته في الملف (تمريض),noun,medical
+chest tube,أنبوب صدر لتصريف الهواء أو السوائل (تمريض),noun,medical
+clean catch,عينة بول نظيفة منتصف التبول (تمريض),noun,medical
+cold compress,كمادة باردة لتقليل التورم والحرارة (تمريض),noun,medical
+compression sock,جوارب ضاغطة لمنع التجلط الوريدي (تمريض),noun,medical
+dressing change,تغيير الضمادة والغيار على الجرح (تمريض),noun,medical
+enema,حقنة شرجية طبية لتنظيف الأمعاء (تمريض),noun,medical
+fluid balance,توازن السوائل الداخلة والخارجة للمريض (تمريض),noun,medical
+gloving,ارتداء القفازات الطبية المعقمة (تمريض),noun,medical
+gowning,ارتداء الروب الطبي الواقي (تمريض),noun,medical
+heat therapy,استخدام الدفء لتسكين الألم والتشنج (تمريض),noun,medical
+heel pad,وسادة لحماية الكعب من قرحة الفراش (تمريض),noun,medical
+ic unit,وحدة العناية المركزة للبالغين (تمريض),noun,medical
+id bracelet,سوار تعريف المريض بالمستشفى (تمريض),noun,medical
+linen change,تغيير ملاءات السرير للمريض بأمان (تمريض),noun,medical
+oral hygiene,تنظيف فم وأسنان المريض المقعد (تمريض),noun,medical
+pain reassessment,إعادة تقييم الألم بعد المسكّن (تمريض),noun,medical
+patient transfer,نقل المريض بين السرير والكرسي بأمان (تمريض),noun,medical
+sharps safety,التعامل الآمن مع الإبر والأدوات الحادة (تمريض),noun,medical
+skin integrity,سلامة الجلد وعدم وجود تقرحات (تمريض),noun,medical
+wound irrigation,غسل وتنظيف الجرح بمحلول معقم (تمريض),noun,medical
+agar plate,طبق زراعة بكتيريا بالمعمل (تحاليل وأشعة),noun,medical
+angiography,تصوير الأوعية الدموية بالصبغة (تحاليل وأشعة),noun,medical
+barium swallow,أشعة بصبغة الباريوم للمريء والمعدة (تحاليل وأشعة),noun,medical
+blood bank,بنك الدم وفصائل النقل الآمن (تحاليل وأشعة),noun,medical
+bone scan,مسح ذري لفحص نشاط العظام (تحاليل وأشعة),noun,medical
+calibration curve,منحنى معايرة أجهزة التحليل المخبري (تحاليل وأشعة),noun,medical
+crossmatch,اختبار توافق الدم قبل النقل (تحاليل وأشعة),noun,medical
+cytology,علم فحص الخلايا تحت الميكروسكوب (تحاليل وأشعة),noun,medical
+d dimer,تحليل مؤشر الجلطات الدموية (تحاليل وأشعة),noun,medical
+electrophoresis,فصل البروتينات بالتيار الكهربائي (تحاليل وأشعة),noun,medical
+esr test,تحليل سرعة ترسيب الدم للالتهاب (تحاليل وأشعة),noun,medical
+flow cytometry,تحليل خصائص الخلايا بالليزر (تحاليل وأشعة),noun,medical
+gram stain,صبغة جرام لتصنيف البكتيريا (تحاليل وأشعة),noun,medical
+histology,علم دراسة الأنسجة المرضية (تحاليل وأشعة),noun,medical
+inr test,تحليل قياس سيولة وتجلط الدم (تحاليل وأشعة),noun,medical
+karyotype,تحليل الخريطة الكروموسومية للجينات (تحاليل وأشعة),noun,medical
+microbiology,علم الأحياء الدقيقة والميكروبات (تحاليل وأشعة),noun,medical
+pet ct,دمج المسح الذري بالأشعة المقطعية (تحاليل وأشعة),noun,medical
+ph meter,جهاز قياس درجة الحموضة (تحاليل وأشعة),noun,medical
+quality control,ضبط جودة نتائج المعمل يوميًا (تحاليل وأشعة),noun,medical
+reticulocyte,خلايا دم حمراء حديثة التكوين (تحاليل وأشعة),noun,medical
+serology,تحاليل الأجسام المضادة في المصل (تحاليل وأشعة),noun,medical
+spect scan,تصوير مقطعي بانبعاث الفوتون الواحد (تحاليل وأشعة),noun,medical
+troponin,تحليل إنزيم تشخيص جلطة القلب (تحاليل وأشعة),noun,medical
+tumor marker,دلالات الأورام لمتابعة العلاج (تحاليل وأشعة),noun,medical

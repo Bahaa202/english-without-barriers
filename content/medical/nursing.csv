@@ -78,3 +78,28 @@ er,قسم الطوارئ والاستقبال (ER),noun,medical,nursing
 consent form,استمارة موافقة المريض المستنيرة,noun,medical,nursing
 medication chart,جدول مواعيد إعطاء الأدوية,noun,medical,nursing
 shift report,تقرير تسليم الشيفت التمريضي,noun,medical,nursing
+apnea monitor,جهاز رصد توقف التنفس أثناء النوم,noun,medical,nursing
+bed rails,حواجز السرير لحماية المريض من السقوط,noun,medical,nursing
+blood glucose,قياس سكر الدم السريع بالجهاز,noun,medical,nursing
+body mechanics,استخدام وضعية جسم صحيحة لحماية الظهر,noun,medical,nursing
+charting,تدوين حالة المريض وأدويته في الملف,noun,medical,nursing
+chest tube,أنبوب صدر لتصريف الهواء أو السوائل,noun,medical,nursing
+clean catch,عينة بول نظيفة منتصف التبول,noun,medical,nursing
+cold compress,كمادة باردة لتقليل التورم والحرارة,noun,medical,nursing
+compression sock,جوارب ضاغطة لمنع التجلط الوريدي,noun,medical,nursing
+dressing change,تغيير الضمادة والغيار على الجرح,noun,medical,nursing
+enema,حقنة شرجية طبية لتنظيف الأمعاء,noun,medical,nursing
+fluid balance,توازن السوائل الداخلة والخارجة للمريض,noun,medical,nursing
+gloving,ارتداء القفازات الطبية المعقمة,noun,medical,nursing
+gowning,ارتداء الروب الطبي الواقي,noun,medical,nursing
+heat therapy,استخدام الدفء لتسكين الألم والتشنج,noun,medical,nursing
+heel pad,وسادة لحماية الكعب من قرحة الفراش,noun,medical,nursing
+ic unit,وحدة العناية المركزة للبالغين,noun,medical,nursing
+id bracelet,سوار تعريف المريض بالمستشفى,noun,medical,nursing
+linen change,تغيير ملاءات السرير للمريض بأمان,noun,medical,nursing
+oral hygiene,تنظيف فم وأسنان المريض المقعد,noun,medical,nursing
+pain reassessment,إعادة تقييم الألم بعد المسكّن,noun,medical,nursing
+patient transfer,نقل المريض بين السرير والكرسي بأمان,noun,medical,nursing
+sharps safety,التعامل الآمن مع الإبر والأدوات الحادة,noun,medical,nursing
+skin integrity,سلامة الجلد وعدم وجود تقرحات,noun,medical,nursing
+wound irrigation,غسل وتنظيف الجرح بمحلول معقم,noun,medical,nursing
