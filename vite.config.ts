@@ -43,7 +43,7 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,json,webmanifest}'],
-        globIgnores: ['data/words.json'],
+        globIgnores: ['data/words.json', 'assets/pdf-*.js', 'assets/pdf.worker*', 'assets/lib-*.js'],
         maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
         navigateFallback: '/english-without-barriers/index.html',
         cleanupOutdatedCaches: true,

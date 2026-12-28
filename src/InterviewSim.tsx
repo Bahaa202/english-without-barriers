@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { analyzeCvLocally, type CvAnalysis } from "./cvAnalyzer";
+import { extractCvText } from "./extractCvText";
 import Toast from "./Toast";
 import VoiceRecorder from "./VoiceRecorder";
 
@@ -496,6 +497,7 @@ export default function InterviewSim() {
   const [cvText, setCvText] = useState("");
   const [cvAnalysis, setCvAnalysis] = useState<CvAnalysis | null>(null);
   const [cvError, setCvError] = useState<string | null>(null);
+  const [cvLoading, setCvLoading] = useState(false);
 
   const cvQuestions: InterviewQ[] = cvAnalysis
     ? [
@@ -573,12 +575,20 @@ export default function InterviewSim() {
 
   async function handleCvFile(file: File | undefined) {
     if (!file) return;
+    setCvError(null);
+    setCvLoading(true);
     try {
-      const txt = await file.text();
+      const txt = await extractCvText(file);
       setCvText(txt);
       runCvAnalysis(txt);
-    } catch {
-      setCvError("معرفتش أقرأ الملف. لو PDF أو Word، انسخ النص والصقه في المربع.");
+    } catch (err) {
+      setCvError(
+        err instanceof Error
+          ? err.message
+          : "معرفتش أقرأ الملف. جرّب ملف PDF نصي أو Word (.docx) أو الصق النص يدويًا."
+      );
+    } finally {
+      setCvLoading(false);
     }
   }
 
@@ -635,11 +645,11 @@ export default function InterviewSim() {
           <div>
             <h3>🎯 خصّص الإنترفيو من الـ CV بتاعك (اختياري)</h3>
             <p className="cv-sub">
-              تحليل محلي بقواعد الكلمات المفتاحية داخل متصفحك فقط (<strong><span dir="ltr">$0</span> — لا يُرفع لأي سيرفر ولا يُحفظ بعد إغلاق الصفحة</strong>).
+              يدعم <strong>PDF</strong> و<strong>Word (.docx)</strong> — تحليل محلي داخل متصفحك فقط (<strong><span dir="ltr">$0</span> — لا يُرفع لأي سيرفر ولا يُحفظ بعد إغلاق الصفحة</strong>).
             </p>
           </div>
           <button type="button" className="btn-ghost" onClick={() => setCvOpen(v => !v)}>
-            {cvOpen ? "إخفاء" : cvAnalysis ? "عرض / تعديل الـ CV" : "الصق الـ CV بتاعك ←"}
+            {cvOpen ? "إخفاء" : cvAnalysis ? "عرض / تعديل الـ CV" : "ارفع الـ CV بتاعك ←"}
           </button>
         </div>
 
@@ -651,28 +661,29 @@ export default function InterviewSim() {
               dir="auto"
               value={cvText}
               onChange={e => setCvText(e.target.value)}
-              placeholder="الصق نص السيرة الذاتية هنا (يفضّل أن تكون بالإنجليزية حتى يتم التقاط المهارات والأدوات بدقة)..."
+              placeholder="أو الصق نص السيرة الذاتية هنا مباشرة (يفضّل أن تكون بالإنجليزية حتى يتم التقاط المهارات والأدوات بدقة)..."
               aria-label="نص السيرة الذاتية"
             />
             <small className="int-honest" style={{ marginTop: "0.25rem" }}>
-              لو ملفك PDF أو Word: افتحه واعمل Select All ← Copy ← Paste هنا، أو ارفع ملف نصي (.txt / .md) مباشرة.
+              ارفع ملف <strong>PDF</strong> أو <strong>Word (.docx)</strong> أو <strong>TXT / MD</strong> (الحد الأقصى 15 ميجابايت) — قراءة الملف بتتم بالكامل على جهازك. لو ملفك صورة ممسوحة ضوئيًا، استخدم نسخة نصية ATS.
             </small>
             {cvError && <p className="err" style={{ marginTop: "0.5rem" }}>{cvError}</p>}
             <div className="cv-actions">
-              <button type="button" className="primary" onClick={() => runCvAnalysis()}>
-                حلّل الـ CV محليًا وخصّص أسئلتي
+              <button type="button" className="primary" disabled={cvLoading} onClick={() => runCvAnalysis()}>
+                {cvLoading ? "⏳ جارٍ قراءة الملف..." : "حلّل الـ CV محليًا وخصّص أسئلتي"}
               </button>
-              <label className="import-label">
-                📄 ارفع ملف نصي (.txt / .md)
+              <label className="import-label" aria-disabled={cvLoading}>
+                {cvLoading ? "⏳ جارٍ القراءة محليًا..." : "📄 ارفع CV (PDF / Word / TXT)"}
                 <input
                   type="file"
-                  accept=".txt,.md,text/plain,text/markdown"
+                  accept=".pdf,.docx,.txt,.md,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain,text/markdown"
+                  disabled={cvLoading}
                   style={{ display: "none" }}
                   onChange={e => { void handleCvFile(e.target.files?.[0]); e.target.value = ""; }}
                 />
               </label>
               {(cvText || cvAnalysis) && (
-                <button type="button" className="btn-ghost" onClick={clearCv}>
+                <button type="button" className="btn-ghost" disabled={cvLoading} onClick={clearCv}>
                   امسح الـ CV
                 </button>
               )}
