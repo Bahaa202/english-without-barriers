@@ -128,6 +128,13 @@ export default function App() {
   return (
     <main dir="rtl">
       <header className="hero">
+        <img
+          src={`${import.meta.env.BASE_URL}icon-192.png`}
+          alt="شعار إتقان أكاديمي"
+          className="hero-logo"
+          width={76}
+          height={76}
+        />
         <div className="hero-badge">مشروع خيري مجاني 100% للشباب</div>
         <h1>إتقان أكاديمي</h1>
         <p className="hero-en" dir="ltr">English Without Barriers — Learn. Speak. Work. Succeed.</p>

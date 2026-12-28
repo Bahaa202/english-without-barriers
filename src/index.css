@@ -88,7 +88,15 @@ main { max-width: 78rem; margin: auto; padding: clamp(1rem, 3vw, 2.25rem) clamp(
 }
 
 /* Hero */
-.hero { text-align: center; margin-bottom: 1.5rem; }
+.hero { text-align: center; margin-bottom: 1.5rem; display: flex; flex-direction: column; align-items: center; }
+.hero-logo {
+  width: 76px;
+  height: 76px;
+  border-radius: 20px;
+  margin-bottom: 0.75rem;
+  box-shadow: 0 8px 22px rgba(47, 107, 95, 0.24);
+  display: block;
+}
 .hero-badge {
   display: inline-block;
   font-size: 0.78rem;

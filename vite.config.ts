@@ -23,8 +23,8 @@ export default defineConfig({
         start_url: '/english-without-barriers/',
         scope: '/english-without-barriers/',
         display: 'standalone',
-        background_color: '#f4f5f1',
-        theme_color: '#3f6f64',
+        background_color: '#f6f4ee',
+        theme_color: '#2f6b5f',
         icons: [
           {
             src: 'icon-192.png',
