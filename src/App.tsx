@@ -200,15 +200,21 @@ export default function App() {
           src={`${import.meta.env.BASE_URL}icon-192.png`}
           alt="شعار إتقان أكاديمي"
           className="hero-logo"
-          width={76}
-          height={76}
+          width={70}
+          height={70}
         />
-        <div className="hero-badge">مشروع خيري مجاني 100% للشباب</div>
         <h1>إتقان أكاديمي</h1>
         <p className="hero-en" dir="ltr">English Without Barriers — Learn. Speak. Work. Succeed.</p>
         <p className="hero-sub">
-          اتكلم بوضوح بلهجة بريطانية أو أمريكية، واشتغل بثقة. حفظت <strong>{saved.length}</strong> من <strong>{totalWords}</strong> كلمة
+          منصة خيرية مجانية لتعلّم إنجليزي الشغل والمجال الطبي بنطق بريطاني وأمريكي واضح، مريحة للعين وسريعة على أي جهاز.
         </p>
+        <div className="hero-stats" aria-label="ملخص التقدم والمنصة">
+          <span>حفظت <strong>{saved.length}</strong> / <strong>{totalWords}</strong> كلمة</span>
+          <span className="hero-dot" aria-hidden="true" />
+          <span><strong>9</strong> مسارات (<strong>7</strong> تخصصات طبية)</span>
+          <span className="hero-dot" aria-hidden="true" />
+          <span>مجاني ويعمل أوفلاين</span>
+        </div>
       </header>
       <Coach saved={saved} total={totalWords} />
 
@@ -250,8 +256,8 @@ export default function App() {
       </nav>
 
       {field === "medical" && (
-        <div className="box" style={{ marginTop: "0.9rem", padding: "0.85rem 1.1rem", borderInlineStart: "4px solid var(--brand)" }}>
-          <p style={{ margin: 0, color: "var(--ink)", fontSize: "0.9rem" }}>
+        <div className="med-panel">
+          <p>
             <strong>المجال الطبي:</strong> اختار تخصصك مباشرة من تحت لتصفية الكلمات (كل تخصص في ملف JSON وCSV مستقل).
             {" "}<em>(لأغراض تعليم اللغة الإنجليزية فقط وليس للاستشارة أو التشخيص الطبي.)</em>
           </p>
@@ -297,7 +303,7 @@ export default function App() {
       </div>
 
       {error && <p className="err">الكلمات ما اتحملتش. اتأكد من public/data/tracks/index.json</p>}
-      {loadingTrack && <p style={{ textAlign: "center", fontSize: "0.9rem" }}>جارٍ تحميل القسم...</p>}
+      {loadingTrack && <p className="loading-line">جارٍ تحميل القسم...</p>}
 
       <section className="grid">
         {shown.slice(0, limit).map(w => (

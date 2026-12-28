@@ -133,9 +133,25 @@ function SentencesTab() {
   );
 }
 
+function getInitialTheme(): "light" | "dark" {
+  try {
+    const saved = localStorage.getItem("ewb_theme");
+    if (saved === "light" || saved === "dark") return saved;
+  } catch {}
+  return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+}
+
 function Root() {
   const [tab, setTab] = useState("words");
   const [quiz, setQuiz] = useState<Q[]>([]);
+  const [theme, setTheme] = useState<"light" | "dark">(getInitialTheme);
+
+  function toggleTheme() {
+    const next = theme === "dark" ? "light" : "dark";
+    setTheme(next);
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem("ewb_theme", next); } catch {}
+  }
 
   async function open(id: string) {
     setTab(id);
@@ -152,19 +168,46 @@ function Root() {
 
   return (
     <div dir="rtl">
-      <nav className="tabs">
-        {[
-          ["words", "الكلمات"],
-          ["sentences", "الجمل"],
-          ["pronunciation", "النطق"],
-          ["grammar", "القواعد"],
-          ["quiz", "كويز"],
-        ].map(([id, label]) => (
-          <button key={id} className={tab === id ? "active" : ""} onClick={() => open(id)}>
-            {label}
+      <header className="topbar">
+        <div className="topbar-inner">
+          <button className="brand-mini" onClick={() => open("words")} aria-label="الرئيسية — إتقان أكاديمي">
+            <img src={`${import.meta.env.BASE_URL}icon-192.png`} alt="" width={30} height={30} />
+            <span>إتقان أكاديمي</span>
           </button>
-        ))}
-      </nav>
+
+          <nav className="tabs" aria-label="الأقسام الرئيسية">
+            {[
+              ["words", "الكلمات"],
+              ["sentences", "الجمل"],
+              ["pronunciation", "النطق"],
+              ["grammar", "القواعد"],
+              ["quiz", "كويز"],
+            ].map(([id, label]) => (
+              <button key={id} className={tab === id ? "active" : ""} onClick={() => open(id)}>
+                {label}
+              </button>
+            ))}
+          </nav>
+
+          <button
+            className="theme-toggle"
+            onClick={toggleTheme}
+            title={theme === "dark" ? "التبديل للوضع النهاري" : "التبديل للوضع الليلي"}
+            aria-label={theme === "dark" ? "التبديل للوضع النهاري" : "التبديل للوضع الليلي"}
+          >
+            {theme === "dark" ? (
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+              </svg>
+            ) : (
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+              </svg>
+            )}
+          </button>
+        </div>
+      </header>
 
       {tab === "words" && <App />}
       {tab === "words" && (

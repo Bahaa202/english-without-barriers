@@ -494,7 +494,7 @@ export default function Grammar() {
     return (
       <main>
         <div className="page-intro">
-          <h2>أكاديمية القواعد المتدرّجة (A1 → C1)</h2>
+          <h2>أكاديمية القواعد المتدرّجة (<span dir="ltr">A1 → C1</span>)</h2>
           <p>اقرأ الشرح العربي المبسّط ← علّم «خلصت القراءة» ← اجتز الكويز بـ 7 من 10 عشان يفتحلك الدرس اللي بعده. لو وقعت، الرفيق هيرشحلك فيديو عربي موثوق يشرحها لك.</p>
           <p className="progress-line">التقدم: {Math.min(passed, lessons.length)} / {lessons.length} دروس مجتازة</p>
           <progress value={Math.min(passed, lessons.length)} max={lessons.length} />

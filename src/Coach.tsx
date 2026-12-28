@@ -176,11 +176,15 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
           <span className="pill subtle">🔥 سلسلة: {streakInfo.streak} يوم</span>
           <span className="pill subtle">🏆 {earned.length}/{cups.length} كؤوس</span>
         </div>
-        <span className="coach-note">رفيق محلي ذكي ($0 — بدون API مدفوع)</span>
+        <span className="coach-note">رفيق محلي ذكي (<span dir="ltr">$0</span> — بدون API مدفوع)</span>
       </div>
 
       <p>{n === 0 ? `يلا يا ${name}، حفظت 0 من ${total} كلمة.` : `آخر كلمة حفظتها: ${saved[n - 1]} • معاك ${n} من ${total}.`}</p>
-      <p className="coach-tip">💡 {tip}</p>
+      <div className="coach-progress-wrap">
+        <progress value={n} max={nextMilestone} aria-label="التقدم نحو الهدف التالي" />
+        <small dir="ltr">{n} / {nextMilestone}</small>
+      </div>
+      <div className="coach-tip-box">💡 {tip}</div>
 
       <div className="cups-strip" aria-label="الكؤوس والإنجازات">
         {cups.map(c => (
