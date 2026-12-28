@@ -1,0 +1,11 @@
+word,meaning,pos,field
+escalate,يصعّد المشكلة,verb,customer-service
+refund,استرداد الفلوس,noun,customer-service
+complaint,شكوى,noun,customer-service
+apologize,يعتذر,verb,customer-service
+available,متاح,adjective,customer-service
+server,خادم,noun,it
+database,قاعدة بيانات,noun,it
+deployment,نشر النظام,noun,it
+schedule,جدول مواعيد,noun,it
+troubleshoot,يشخّص ويحل العطل,verb,it

@@ -1,0 +1,121 @@
+word,meaning,pos,field
+achieve,يحقق,verb,general
+advice,نصيحة,noun,general
+confident,واثق,adjective,general
+explain,يشرح,verb,general
+suggest,يقترح,verb,general
+require,يتطلب,verb,general
+prefer,يفضّل,verb,general
+opinion,رأي,noun,general
+purpose,غرض,noun,general
+increase,يزوّد,verb,general
+reduce,يقلل,verb,general
+recent,حديث,adjective,general
+common,شائع,adjective,general
+recommend,يرشّح,verb,general
+prepare,يجهّز,verb,general
+inquiry,استفسار,noun,customer-service
+assist,يساعد,verb,customer-service
+resolve,يحل,verb,customer-service
+ticket,تذكرة دعم,noun,customer-service
+replacement,استبدال,noun,customer-service
+warranty,ضمان,noun,customer-service
+delivery,توصيل,noun,customer-service
+delay,تأخير,noun,customer-service
+feedback,رأي العميل,noun,customer-service
+satisfaction,رضا,noun,customer-service
+polite,مهذب,adjective,customer-service
+patient,صبور,adjective,customer-service
+cancel,يلغي,verb,customer-service
+confirm,يؤكد,verb,customer-service
+receipt,إيصال,noun,customer-service
+prospect,عميل محتمل,noun,sales
+deal,صفقة,noun,sales
+quote,عرض سعر,noun,sales
+invoice,فاتورة,noun,sales
+revenue,إيرادات,noun,sales
+profit,ربح,noun,sales
+target,هدف مستهدف,noun,sales
+pipeline,خط الفرص البيعية,noun,sales
+objection,اعتراض,noun,sales
+persuade,يقنع,verb,sales
+purchase,يشتري,verb,sales
+offer,عرض,noun,sales
+contract,عقد,noun,sales
+commission,عمولة,noun,sales
+retail,تجزئة,noun,sales
+brand,علامة تجارية,noun,marketing
+content,محتوى,noun,marketing
+engagement,تفاعل,noun,marketing
+conversion,تحويل,noun,marketing
+advertisement,إعلان,noun,marketing
+strategy,استراتيجية,noun,marketing
+launch,يطلق,verb,marketing
+promote,يروّج,verb,marketing
+segment,شريحة,noun,marketing
+survey,استبيان,noun,marketing
+traffic,زيارات الموقع,noun,marketing
+keyword,كلمة مفتاحية,noun,marketing
+analytics,تحليلات,noun,marketing
+awareness,وعي,noun,marketing
+competitor,منافس,noun,marketing
+network,شبكة,noun,it
+firewall,جدار حماية,noun,it
+backup,نسخة احتياطية,noun,it
+storage,تخزين,noun,it
+container,حاوية,noun,it
+cluster,مجموعة خوادم,noun,it
+pipeline,خط أتمتة,noun,it
+incident,حادثة تشغيلية,noun,it
+latency,زمن التأخير,noun,it
+bandwidth,سعة النقل,noun,it
+encryption,تشفير,noun,it
+authentication,التحقق من الهوية,noun,it
+configure,يضبط الإعدادات,verb,it
+monitor,يراقب,verb,it
+repository,مستودع,noun,it
+revenue,إيرادات,noun,business
+forecast,توقع,noun,business
+stakeholder,صاحب مصلحة,noun,business
+deadline,آخر ميعاد,noun,business
+agenda,جدول أعمال,noun,business
+proposal,مقترح,noun,business
+priority,أولوية,noun,business
+efficiency,كفاءة,noun,business
+partnership,شراكة,noun,business
+investment,استثمار,noun,business
+expense,مصروف,noun,business
+growth,نمو,noun,business
+report,تقرير,noun,business
+approve,يوافق على,verb,business
+delegate,يفوّض,verb,business
+applicant,متقدم للوظيفة,noun,hr
+vacancy,وظيفة شاغرة,noun,hr
+resume,سيرة ذاتية,noun,hr
+qualification,مؤهل,noun,hr
+recruitment,توظيف,noun,hr
+onboarding,تهيئة الموظف الجديد,noun,hr
+promotion,ترقية,noun,hr
+resignation,استقالة,noun,hr
+benefits,مزايا,noun,hr
+overtime,وقت إضافي,noun,hr
+performance,أداء,noun,hr
+training,تدريب,noun,hr
+employee,موظف,noun,hr
+employer,صاحب العمل,noun,hr
+leave,إجازة,noun,hr
+background,خلفية مهنية,noun,interviews
+achievement,إنجاز,noun,interviews
+weakness,نقطة ضعف,noun,interviews
+goal,هدف,noun,interviews
+motivate,يحفّز,verb,interviews
+teamwork,العمل الجماعي,noun,interviews
+responsibility,مسؤولية,noun,interviews
+adapt,يتأقلم,verb,interviews
+reliable,يُعتمد عليه,adjective,interviews
+flexible,مرن,adjective,interviews
+passionate,شغوف,adjective,interviews
+opportunity,فرصة,noun,interviews
+expectation,توقع,noun,interviews
+graduate,خريج,noun,interviews
+skill,مهارة,noun,interviews
