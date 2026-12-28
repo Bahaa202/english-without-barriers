@@ -1,8 +1,9 @@
 import { useEffect, useState } from "react";
+import { analyzeCvLocally, type CvAnalysis } from "./cvAnalyzer";
 import Toast from "./Toast";
 import VoiceRecorder from "./VoiceRecorder";
 
-type InterviewTrackId = "all" | "hr" | "it" | "customer-service" | "sales-marketing" | "medical" | "business";
+type InterviewTrackId = "all" | "cv" | "hr" | "it" | "customer-service" | "sales-marketing" | "medical" | "business";
 
 type InterviewQ = {
   id: string;
@@ -491,8 +492,49 @@ export default function InterviewSim() {
     catch { return []; }
   });
   const [toastMsg, setToastMsg] = useState<string | null>(null);
+  const [cvOpen, setCvOpen] = useState(false);
+  const [cvText, setCvText] = useState("");
+  const [cvAnalysis, setCvAnalysis] = useState<CvAnalysis | null>(null);
+  const [cvError, setCvError] = useState<string | null>(null);
 
-  const pool = track === "all" ? QUESTIONS : QUESTIONS.filter(q => q.track === track);
+  const cvQuestions: InterviewQ[] = cvAnalysis
+    ? [
+        {
+          id: `cv-intro-${cvAnalysis.roleId}`,
+          track: cvAnalysis.mappedTrack,
+          level: "B2",
+          questionEn: "Tell me about yourself, your core skills, and what role you are targeting.",
+          questionAr: "عرّفني بنفسك، مهاراتك الأساسية، والوظيفة اللي بتستهدفها.",
+          tipAr: `مبني على المهارات المكتشفة من الـ CV بتاعك (${cvAnalysis.roleLabelAr}). عدّل الأمثلة بأرقامك الحقيقية!`,
+          sampleEn: cvAnalysis.introEn,
+          sampleAr: cvAnalysis.introAr,
+          keyPhrases: cvAnalysis.skills.slice(0, 3).length > 0 ? cvAnalysis.skills.slice(0, 3) : ["clear communication", "problem solving"],
+        },
+        {
+          id: `cv-proj-${cvAnalysis.roleId}`,
+          track: cvAnalysis.mappedTrack,
+          level: "B2",
+          questionEn: "Walk me through a key project from your CV and the biggest challenge you solved.",
+          questionAr: "احكيلي عن مشروع مهم من الـ CV بتاعك وأكبر تحدي حليته فيه.",
+          tipAr: "استخدم طريقة STAR: الموقف ← دورك ← الخطوة العملية ← النتيجة.",
+          sampleEn: cvAnalysis.projectEn,
+          sampleAr: cvAnalysis.projectAr,
+          keyPhrases: ["from planning to delivery", "clear milestones", "under deadlines"],
+        },
+        ...cvAnalysis.roleQuestions.map(q => ({
+          ...q,
+          track: cvAnalysis.mappedTrack,
+          level: "B2" as const,
+        })),
+      ]
+    : [];
+
+  const pool =
+    track === "cv" && cvQuestions.length > 0
+      ? cvQuestions
+      : track === "all"
+      ? QUESTIONS
+      : QUESTIONS.filter(q => q.track === track);
   const current = pool[idx] ?? pool[0];
 
   useEffect(() => {
@@ -512,6 +554,39 @@ export default function InterviewSim() {
     setTrack(next);
     setIdx(0);
     resetQuestionState();
+  }
+
+  function runCvAnalysis(textOverride?: string) {
+    const raw = (textOverride ?? cvText).trim();
+    const res = analyzeCvLocally(raw);
+    if (!res) {
+      setCvError("اكتب أو الصق نص الـ CV (على الأقل سطرين فيهم المسمى أو المهارات).");
+      return;
+    }
+    setCvError(null);
+    setCvAnalysis(res);
+    setTrack("cv");
+    setIdx(0);
+    resetQuestionState();
+    setToastMsg(`🎯 تم تحليل الـ CV محليًا! اتجهّزلك ${res.roleQuestions.length + 2} أسئلة مخصصة لمجال «${res.roleLabelAr}».`);
+  }
+
+  async function handleCvFile(file: File | undefined) {
+    if (!file) return;
+    try {
+      const txt = await file.text();
+      setCvText(txt);
+      runCvAnalysis(txt);
+    } catch {
+      setCvError("معرفتش أقرأ الملف. لو PDF أو Word، انسخ النص والصقه في المربع.");
+    }
+  }
+
+  function clearCv() {
+    setCvText("");
+    setCvAnalysis(null);
+    setCvError(null);
+    if (track === "cv") changeTrack("all");
   }
 
   function askQuestion() {
@@ -554,8 +629,100 @@ export default function InterviewSim() {
         </small>
       </div>
 
+      {/* Local Privacy-First CV Matcher */}
+      <section className="box cv-panel">
+        <div className="cv-head">
+          <div>
+            <h3>🎯 خصّص الإنترفيو من الـ CV بتاعك (اختياري)</h3>
+            <p className="cv-sub">
+              تحليل محلي بقواعد الكلمات المفتاحية داخل متصفحك فقط (<strong><span dir="ltr">$0</span> — لا يُرفع لأي سيرفر ولا يُحفظ بعد إغلاق الصفحة</strong>).
+            </p>
+          </div>
+          <button type="button" className="btn-ghost" onClick={() => setCvOpen(v => !v)}>
+            {cvOpen ? "إخفاء" : cvAnalysis ? "عرض / تعديل الـ CV" : "الصق الـ CV بتاعك ←"}
+          </button>
+        </div>
+
+        {cvOpen && (
+          <div className="cv-body">
+            <textarea
+              className="cv-textarea"
+              rows={6}
+              dir="auto"
+              value={cvText}
+              onChange={e => setCvText(e.target.value)}
+              placeholder="الصق نص السيرة الذاتية هنا (يفضّل أن تكون بالإنجليزية حتى يتم التقاط المهارات والأدوات بدقة)..."
+              aria-label="نص السيرة الذاتية"
+            />
+            <small className="int-honest" style={{ marginTop: "0.25rem" }}>
+              لو ملفك PDF أو Word: افتحه واعمل Select All ← Copy ← Paste هنا، أو ارفع ملف نصي (.txt / .md) مباشرة.
+            </small>
+            {cvError && <p className="err" style={{ marginTop: "0.5rem" }}>{cvError}</p>}
+            <div className="cv-actions">
+              <button type="button" className="primary" onClick={() => runCvAnalysis()}>
+                حلّل الـ CV محليًا وخصّص أسئلتي
+              </button>
+              <label className="import-label">
+                📄 ارفع ملف نصي (.txt / .md)
+                <input
+                  type="file"
+                  accept=".txt,.md,text/plain,text/markdown"
+                  style={{ display: "none" }}
+                  onChange={e => { void handleCvFile(e.target.files?.[0]); e.target.value = ""; }}
+                />
+              </label>
+              {(cvText || cvAnalysis) && (
+                <button type="button" className="btn-ghost" onClick={clearCv}>
+                  امسح الـ CV
+                </button>
+              )}
+            </div>
+          </div>
+        )}
+
+        {cvAnalysis && (
+          <div className="cv-result">
+            <div className="cv-result-top">
+              <span className="pill">الدور الأقرب: {cvAnalysis.roleLabelAr}</span>
+              <span className="pill subtle">{cvAnalysis.yearsLabelAr}</span>
+            </div>
+
+            {cvAnalysis.skills.length > 0 && (
+              <div className="cv-skills">
+                <small>المهارات المكتشفة:</small>
+                <div className="subtrack-chips" style={{ marginTop: "0.35rem" }}>
+                  {cvAnalysis.skills.map(sk => (
+                    <span key={sk} className="pill subtle" dir="ltr">{sk}</span>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            <div className="cv-ats">
+              <small>فحص سريع لجاهزية الـ ATS:</small>
+              <div className="cv-ats-grid">
+                {cvAnalysis.atsChecks.map(ch => (
+                  <div key={ch.label} className={`cv-ats-item ${ch.ok ? "ok" : "warn"}`}>
+                    {ch.ok ? "✅" : "⚠️"} {ch.label}
+                  </div>
+                ))}
+              </div>
+            </div>
+            <small className="int-honest">
+              * الإجابات النموذجية المخصصة تحت تبويب «🎯 مخصّص لـ CV بتاعك» هي قوالب محلية مبنية على مهاراتك المكتشفة — عدّلها بأمثلتك وأرقامك الحقيقية!
+            </small>
+          </div>
+        )}
+      </section>
+
       {/* Track Chips */}
       <nav className="subtrack-chips int-tracks" aria-label="اختر مجال المقابلة">
+        {cvAnalysis && (
+          <button className={track === "cv" ? "active" : ""} onClick={() => changeTrack("cv")}>
+            <span>🎯 مخصّص لـ CV ({cvAnalysis.roleLabelAr})</span>
+            <small dir="ltr">{cvQuestions.length}</small>
+          </button>
+        )}
         {TRACKS.map(([id, label]) => {
           const cnt = id === "all" ? QUESTIONS.length : QUESTIONS.filter(q => q.track === id).length;
           return (
