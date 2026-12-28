@@ -120,6 +120,53 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
   else if (grammarPassed < 3) tip = `قطعت شوط حلو في القواعد (${grammarPassed}/9). كمّل درس جديد النهارده!`;
   else tip = `أداءك قوي جدًا! فاضلك ${nextMilestone - n} كلمة للوصول لـ ${nextMilestone} كلمة محفوظة.`;
 
+  function exportProgress() {
+    const data = {
+      app: "english-without-barriers",
+      exported_at: new Date().toISOString(),
+      name: localStorage.getItem("name") ?? "",
+      saved: JSON.parse(localStorage.getItem("saved") ?? "[]"),
+      grammar: Number(localStorage.getItem("grammar") ?? 0),
+      grammar_read: JSON.parse(localStorage.getItem("grammar_read") ?? "[]"),
+      pron_done: JSON.parse(localStorage.getItem("pron_done") ?? "[]"),
+      ewb_streak: Number(localStorage.getItem("ewb_streak") ?? 0),
+      ewb_last_day: localStorage.getItem("ewb_last_day") ?? "",
+      ewb_seen_cups: JSON.parse(localStorage.getItem("ewb_seen_cups") ?? "[]"),
+    };
+    const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `itqan-progress-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+    setPopup("تم تنزيل ملف النسخة الاحتياطية لتقدمك على جهازك ✅");
+  }
+
+  async function importProgress(file: File | undefined) {
+    if (!file) return;
+    try {
+      const parsed = JSON.parse(await file.text()) as Record<string, unknown>;
+      if (parsed.app !== "english-without-barriers" || !Array.isArray(parsed.saved)) {
+        setPopup("ملف النسخة الاحتياطية ده مش صالح. اختار ملف مصدَّر من إتقان أكاديمي.");
+        return;
+      }
+      if (typeof parsed.name === "string" && parsed.name.trim()) {
+        localStorage.setItem("name", parsed.name.trim());
+      }
+      localStorage.setItem("saved", JSON.stringify(parsed.saved));
+      localStorage.setItem("grammar", String(Number(parsed.grammar ?? 0)));
+      if (Array.isArray(parsed.grammar_read)) localStorage.setItem("grammar_read", JSON.stringify(parsed.grammar_read));
+      if (Array.isArray(parsed.pron_done)) localStorage.setItem("pron_done", JSON.stringify(parsed.pron_done));
+      if (typeof parsed.ewb_streak === "number") localStorage.setItem("ewb_streak", String(parsed.ewb_streak));
+      if (typeof parsed.ewb_last_day === "string" && parsed.ewb_last_day) localStorage.setItem("ewb_last_day", parsed.ewb_last_day);
+      if (Array.isArray(parsed.ewb_seen_cups)) localStorage.setItem("ewb_seen_cups", JSON.stringify(parsed.ewb_seen_cups));
+      window.location.reload();
+    } catch {
+      setPopup("حصل خطأ أثناء قراءة الملف. اتأكد إنه ملف JSON سليم.");
+    }
+  }
+
   return (
     <div className="coach">
       <div className="coach-top">
@@ -140,6 +187,21 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
             {c.emoji} {c.title}
           </span>
         ))}
+      </div>
+
+      <div className="backup-row">
+        <button type="button" className="btn-ghost" onClick={exportProgress}>
+          ⬇ تصدير تقدمك (نسخة احتياطية)
+        </button>
+        <label className="btn-ghost import-label">
+          ⬆ استيراد تقدم
+          <input
+            type="file"
+            accept="application/json"
+            style={{ display: "none" }}
+            onChange={e => { void importProgress(e.target.files?.[0]); e.target.value = ""; }}
+          />
+        </label>
       </div>
 
       {popup && (

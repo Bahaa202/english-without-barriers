@@ -1,5 +1,6 @@
 import Grammar from "./Grammar";
 import Pronunciation from "./Pronunciation";
+import VoiceRecorder from "./VoiceRecorder";
 import { StrictMode, useState } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
@@ -55,7 +56,7 @@ function SentencesTab() {
     <main>
       <div className="page-intro">
         <h2>جمل الشغل والإنترفيو ({sentences.length} جملة جاهزة)</h2>
-        <p>اختار مجالك، اسمع الجملة بلهجة بريطانية أو أمريكية، وكرّرها بصوت عالي لحد ما لسانك يتعود عليها.</p>
+        <p>اختار مجالك، اسمع الجملة بلهجة UK أو US، وبعدين <strong>سجّل صوتك محليًا</strong> وقارن نطقك بالأصل (التسجيل بيفضل على جهازك فقط).</p>
       </div>
 
       <nav className="tracks" style={{ maxWidth: "60rem", marginInline: "auto" }}>
@@ -88,6 +89,7 @@ function SentencesTab() {
             <p className="meaning">{s.ar}</p>
             <button className="uk" onClick={() => say(s.en, "en-GB", slow ? 0.6 : 0.9)}><b>UK ▶</b><span>استماع بريطاني</span></button>
             <button className="us" onClick={() => say(s.en, "en-US", slow ? 0.6 : 0.9)}><b>US ▶</b><span>استماع أمريكي</span></button>
+            <VoiceRecorder />
           </article>
         ))}
       </section>
