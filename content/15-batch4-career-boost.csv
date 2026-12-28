@@ -1,0 +1,306 @@
+word,meaning,pos,field
+salesperson,مندوب مبيعات,noun,sales
+accountant,محاسب مبيعات أو مالية,noun,sales
+merchandising,تنسيق وعرض المنتجات,noun,sales
+markup,هامش زيادة السعر,noun,sales
+markdown,تخفيض سعر منتج راكد,noun,sales
+invoiceable,قابل للفوترة والتحصيل,adjective,sales
+prepayment,دفع مقدم قبل التنفيذ,noun,sales
+retainer,رسوم شهرية ثابتة مقدمة,noun,sales
+rebate,استرداد جزئي بعد الشراء,noun,sales
+clearance,تصفية موسمية للمخزون,noun,sales
+backorder,طلب بانتظار توفر المخزون,noun,sales
+consignment,بيع بالأمانة مقابل عمولة,noun,sales
+brokering,وساطة تجارية بين طرفين,noun,sales
+underwrite,تغطية أو ضمان صفقة,verb,sales
+bidding,تقديم عروض أسعار تنافسية,noun,sales
+outbid,تقديم عرض أعلى من المنافس,verb,sales
+winback,استعادة عميل توقف سابقًا,noun,sales
+crossselling,بيع منتجات مكملة لنفس العميل,noun,sales
+closing,إتمام الصفقة والتوقيع,noun,sales
+nurture,رعاية العميل المحتمل حتى يشتري,verb,sales
+reengagement,إعادة تنشيط عميل قديم,noun,sales
+exclusivity,عقد بيع حصري,noun,sales
+licensing,ترخيص استخدام منتج أو برنامج,noun,sales
+onboarding,تجهيز العميل الجديد بعد البيع,noun,sales
+handoff,تسليم العميل لفريق الدعم,noun,sales
+commission,عمولة على المبيعات المحققة,noun,sales
+accelerator,مضاعف عمولة بعد تجاوز الهدف,noun,sales
+spiff,مكافأة فورية لبيع منتج محدد,noun,sales
+quota,هدف بيعي شهري أو ربع سنوي,noun,sales
+territory,منطقة جغرافية للبيع,noun,sales
+channel,قناة بيع (أونلاين أو مباشر),noun,sales
+partner,شريك توزيع أو بيع,noun,sales
+affiliate,شريك يسوّق بالعمولة,noun,sales
+reselling,إعادة البيع للمستخدم النهائي,noun,sales
+freemium,نموذج مجاني مع ميزات مدفوعة,noun,sales
+subscription,اشتراك متكرر دوري,noun,sales
+addendum,ملحق إضافي للعقد,noun,sales
+waiver,تنازل رسمي عن شرط,noun,sales
+penalty,شرط جزائي للتأخير,noun,sales
+renewal,تجديد التعاقد لدورة جديدة,noun,sales
+advertiser,الجهة المعلنة,noun,marketing
+broadcaster,قناة إذاعية أو تلفزيونية,noun,marketing
+editorial,افتتاحية أو خطة تحريرية,noun,marketing
+storyteller,راوي قصص إبداعي للبراند,noun,marketing
+brandbook,دليل قواعد الهوية البصرية,noun,marketing
+wordmark,شعار مكتوب باسم البراند,noun,marketing
+monogram,شعار من الحروف الأولى للاسم,noun,marketing
+aesthetic,الطابع الجمالي العام للبراند,noun,marketing
+moodboard,لوحة أفكار وألوان بصرية,noun,marketing
+campaigning,إدارة حملات إعلانية متكاملة,noun,marketing
+amplification,توسيع نطاق انتشار المحتوى,noun,marketing
+virality,القدرة على الانتشار السريع,noun,marketing
+backlinks,روابط خارجية تعزز ثقة جوجل,noun,marketing
+metadata,بيانات وصفية لتحسين البحث,noun,marketing
+sitemap,خريطة صفحات الموقع لجوجل,noun,marketing
+snippet,مقتطف يظهر بنتائج البحث,noun,marketing
+conversion,تحوّل الزائر لمشترٍ أو مسجّل,noun,marketing
+funneling,توجيه الزائر بمراحل الشراء,noun,marketing
+remarketing,إعادة التسويق لزوار سابقين,noun,marketing
+prospects,جمهور محتمل لم يشترِ بعد,noun,marketing
+lookalike,جمهور مشابه لعملائك الحاليين,noun,marketing
+demographics,السن والجنس والمكان للجمهور,noun,marketing
+psychographics,اهتمامات وسلوكيات الجمهور,noun,marketing
+affinity,ميل وارتباط الجمهور بموضوع,noun,marketing
+reachout,تواصل مباشر مع الجمهور,noun,marketing
+sponsorships,رعاية إعلامية لفعاليات,noun,marketing
+endorsements,تأييد شخصيات مشهورة للمنتج,noun,marketing
+unboxing,تصوير لحظة فتح علبة المنتج,noun,marketing
+giveaways,مسابقات لزيادة التفاعل,noun,marketing
+referrals,ترشيحات العملاء لأصدقائهم,noun,marketing
+retention,الحفاظ على متابعي وعملاء البراند,noun,marketing
+advocate,عميل يروّج لك بحماس طوعيًا,noun,marketing
+loyalty,وفاء العميل المستمر للعلامة,noun,marketing
+sentiment,قياس مشاعر الجمهور تجاهك,noun,marketing
+positioning,المكانة الذهنية في عقل العميل,noun,marketing
+differentiator,الميزة التي تميّزك عن غيرك,noun,marketing
+tagline,عبارة تسويقية لا تُنسى,noun,marketing
+slogan,شعار لفظي للحملة,noun,marketing
+jargon,مصطلحات فنية تخصصية,noun,marketing
+tone,نبرة وأسلوب الكتابة والخطاب,noun,marketing
+recruiting,توظيف واستقطاب كفاءات,noun,hr
+interviewer,الشخص الذي يجري المقابلة,noun,hr
+interviewee,المرشح الذي يُجرى معه اللقاء,noun,hr
+applicant,متقدم للوظيفة,noun,hr
+requisition,طلب فتح درجة وظيفية,noun,hr
+shortlisted,مدرج بالقائمة النهائية,adjective,hr
+vetting,فحص والتحقق من جدية المرشح,noun,hr
+credential,شهادة أو مؤهل رسمي,noun,hr
+diploma,شهادة دبلوم أو تخرج,noun,hr
+accreditation,اعتماد أكاديمي أو مهني,noun,hr
+transcript,بيان درجات رسمي,noun,hr
+apprentice,متدرب عملي تحت إشراف,noun,hr
+trainee,متدرب جديد في برنامج تأهيل,noun,hr
+fellowship,زمالة تدريبية متقدمة,noun,hr
+internship,فترة تدريب عملي للطلاب,noun,hr
+onboarding,تهيئة الموظف لأول أيامه,noun,hr
+handbooks,أدلة سياسات الموظفين,noun,hr
+attendance,تسجيل الحضور والانصراف,noun,hr
+tardiness,التأخر المتكرر عن الموعد,noun,hr
+absentee,موظف متغيب عن العمل,noun,hr
+roster,جدول توزيع الورديات والموظفين,noun,hr
+scheduling,تنظيم مواعيد العمل والإجازات,noun,hr
+overwork,تحميل الموظف فوق طاقته,noun,hr
+worklife,توازن الحياة والشغل,noun,hr
+wellness,برامج صحة ورفاهية الموظفين,noun,hr
+assistance,برامج مساعدة ودعم الموظفين,noun,hr
+grievances,الشكاوى والتظلمات الوظيفية,noun,hr
+whistleblowing,الإبلاغ عن مخالفات إدارية,noun,hr
+disciplinary,إجراء تأديبي رسمي,adjective,hr
+reprimand,توبيخ أو لفت نظر رسمي,noun,hr
+severance,مستحقات ما بعد إنهاء الخدمة,noun,hr
+resignation,خطاب استقالة رسمي,noun,hr
+retirement,التقاعد بعد سنوات العمل,noun,hr
+exit,إجراءات ترك الشركة,noun,hr
+relocation,نقل الموظف لفرع آخر,noun,hr
+expat,موظف مغترب يعمل بالخارج,noun,hr
+payroll,إدارة كشوف الرواتب والضرائب,noun,hr
+remuneration,إجمالي الأجر والمزايا,noun,hr
+commission,نسبة عمولة ضمن الأجر,noun,hr
+stipend,منحة أو بدل شهري,noun,hr
+reimbursements,مبالغ مستردة لمصاريف شغل,noun,hr
+introductory,افتتاحي أو تعريفي بالمقابلة,adjective,interviews
+overview,نظرة عامة مختصرة عن خبرتك,noun,interviews
+summary,ملخص مهني قوي في البداية,noun,interviews
+elevator,عرض نفسك في دقيقة (Elevator Pitch),noun,interviews
+qualifications,المؤهلات والخبرات المطلوبة,noun,interviews
+competencies,المهارات والجدارات العملية,noun,interviews
+proficiency,مستوى إتقان لغة أو أداة,noun,interviews
+fluency,الطلاقة في التحدث بالإنجليزية,noun,interviews
+bilingual,إجادة لغتين عمل,adjective,interviews
+analytical,تحليلي ومنطقي في حل المشكلات,adjective,interviews
+strategic,يفكر بعقلية بعيدة المدى,adjective,interviews
+innovative,مبدع ويقترح حلولًا جديدة,adjective,interviews
+pragmatic,عملي وواقعي في التنفيذ,adjective,interviews
+diplomatic,دبلوماسي في حل الخلافات,adjective,interviews
+collaborator,عضو متعاون داخل الفريق,noun,interviews
+organizer,شخص منظم للمهام والمواعيد,noun,interviews
+communicator,متواصل فعّال وواضح,noun,interviews
+negotiator,مفاوض بارع وهادئ,noun,interviews
+presenter,متحدث واثق أمام الجمهور,noun,interviews
+motivator,ملهم ويشجع من حوله,noun,interviews
+mentor,مرشد يساعد الأقل خبرة,noun,interviews
+mentee,متدرب يتعلم من مرشد,noun,interviews
+ambition,طموح واضح للمستقبل المهني,noun,interviews
+aspiration,هدف وظيفي تسعى إليه,noun,interviews
+curious,شغوف بالتعلم المستمر,adjective,interviews
+coachability,مرونة في تقبّل التوجيه,noun,interviews
+humility,التواضع والاستعداد للتعلم,noun,interviews
+empathy,تفهم ظروف الزملاء والعملاء,noun,interviews
+grit,إصرار وعزيمة رغم الصعاب,noun,interviews
+perseverance,المثابرة حتى تحقيق الهدف,noun,interviews
+adaptable,يتأقلم بسرعة مع التغييرات,adjective,interviews
+agile,رشيق وسريع الاستجابة,adjective,interviews
+proactivity,المبادرة دون انتظار توجيه,noun,interviews
+dependability,الالتزام والوفاء بالوعود,noun,interviews
+trustworthiness,الأمانة وحفظ أسرار العمل,noun,interviews
+punctual,منضبط ودقيق في مواعيده,adjective,interviews
+responsive,سريع الرد والمتابعة,adjective,interviews
+composed,هادئ ومتوازن وقت الأزمات,adjective,interviews
+articulation,التعبير الواضح دون تعقيد,noun,interviews
+preparation,التحضير الجيد قبل المقابلة,noun,interviews
+research,دراسة الشركة قبل اللقاء,noun,interviews
+rehearsal,التدرب المسبق على الإجابات,noun,interviews
+confidence,ثقة هادئة بدون غرور,noun,interviews
+enthusiasm,حماس صادق للدور الوظيفي,noun,interviews
+clarification,طلب توضيح للسؤال بلباقة,noun,interviews
+takeaway,الخلاصة أو الدرس المستفاد,noun,interviews
+reflection,تقييم وتأمل في تجربة سابقة,noun,interviews
+growthmindset,عقلية تؤمن بالتطور بالتدريب,noun,interviews
+expectation,توقعاتك من الوظيفة والراتب,noun,interviews
+nextsteps,الخطوات التالية بعد المقابلة,noun,interviews
+thankyou,رسالة شكر رسمية بعد المقابلة,noun,interviews
+availability,موعد جاهزيتك لبدء العمل,noun,interviews
+notice,فترة الإشعار لعملك الحالي,noun,interviews
+onboarding,بداية رحلتك داخل الشركة,noun,interviews
+milestone,إنجاز مرحلي بارز بسيرتك,noun,interviews
+portfolio,نماذج أعمالك العملية,noun,interviews
+showcase,استعراض أفضل مشاريعك,verb,interviews
+demonstrate,إثبات مهارتك بمثال حقيقي,verb,interviews
+validate,التأكد من دقة المعلومة,verb,interviews
+quantify,التعبير عن إنجازك بالأرقام,verb,interviews
+businesscase,حالة عملية لشرح قرارك,noun,business
+benchmarking,مقارنة أدائك بمتوسط السوق,noun,business
+turnaround,خطة إنقاذ وتحسين الأرباح,noun,business
+restructure,إعادة هيكلة الشركة أو القسم,verb,business
+diversification,تنويع الاستثمارات ومصادر الدخل,noun,business
+expansion,التوسّع في أسواق جديدة,noun,business
+localization,ملاءمة المنتج للثقافة المحلية,noun,business
+monetize,تحويل الخدمة لمصدر دخل,verb,business
+pricing,استراتيجية تحديد الأسعار,noun,business
+subscription,نموذج إيرادات بالاشتراك,noun,business
+licensing,عقد منح حقوق استخدام,noun,business
+franchisee,الحاصل على حق الامتياز,noun,business
+franchisor,مانح حق الامتياز التجاري,noun,business
+distributor,موزّع معتمد للمنتجات,noun,business
+wholesaler,تاجر بيع بالجملة,noun,business
+retailer,متجر بيع بالتجزئة,noun,business
+inventory,جرد ورصيد المخزون,noun,business
+procurement,إدارة المشتريات والتعاقدات,noun,business
+sourcing,توفير الموردين والخامات,noun,business
+compliance,التوافق مع القوانين المنظمة,noun,business
+disclosure,الإفصاح الرسمي عن البيانات,noun,business
+stakeholders,الأطراف المتأثرة بقرارات الشركة,noun,business
+shareholders,المساهمون المالكون للأسهم,noun,business
+subsidiaries,الشركات التابعة للمجموعة,noun,business
+conglomerate,مجموعة شركات كبرى متعددة الأنشطة,noun,business
+holding,شركة قابضة تملك أخرى,noun,business
+partnership,شراكة قانونية بين طرفين,noun,business
+jointventure,مشروع مشترك بين شركتين,noun,business
+licensing,ترخيص رسمي للتشغيل,noun,business
+copyrights,حقوق الملكية الفكرية,noun,business
+trademarks,العلامات التجارية المسجّلة,noun,business
+patents,براءات الاختراع المسجّلة,noun,business
+disputes,النزاعات التجارية والقانونية,noun,business
+settlement,تسوية ودّية أو مالية للنزاع,noun,business
+litigation,التقاضي أمام المحاكم,noun,business
+indemnification,ضمان التعويض القانوني,noun,business
+insurance,وثائق التأمين ضد المخاطر,noun,business
+underwriting,تقييم المخاطر قبل التأمين,noun,business
+actuary,خبير حسابات المخاطر والتأمين,noun,business
+brokerage,شركة أو خدمة وساطة مالية,noun,business
+dividend,ربح موزع لكل سهم,noun,business
+amortize,إطفاء أصل أو دين على سنوات,verb,business
+depreciate,تناقص قيمة الأصل تدريجيًا,verb,business
+reconcile,مطابقة القيود البنكية والدفاتر,verb,business
+forecasting,التنبؤ بالمبيعات والمصروفات,noun,business
+liquidity,توفر النقد السائل للتشغيل,noun,business
+cashflow,حركة دخول وخروج النقد,noun,business
+payroll,صرف رواتب الموظفين شهريًا,noun,business
+receivable,مبلغ مستحق التحصيل,noun,business
+payable,مبلغ مستحق السداد,noun,business
+solvency,القدرة المالية على السداد طويلًا,noun,business
+equity,صافي حقوق الملكية,noun,business
+valuation,حساب قيمة المؤسسة السوقية,noun,business
+funding,تمويل لتوسيع النشاط,noun,business
+investors,المستثمرون في الشركة,noun,business
+dividend,توزيع نقدي للملاك,noun,business
+endowment,وقف خيري مستدام للتمويل,noun,business
+nonprofit,مؤسسة غير ربحية خيرية,noun,business
+impact,الأثر المجتمعي أو المالي,noun,business
+sustainability,استمرارية العمل والموارد,noun,business
+accountability,تحمل مسؤولية النتائج,noun,business
+delegation,تفويض صلاحيات واضحة,noun,business
+governance,حوكمة شفافة وعادلة,noun,business
+leadership,قيادة وتحفيز الفرق,noun,business
+management,إدارة الموارد والمهام,noun,business
+productivity,إنجاز قيمة أكبر بوقت أقل,noun,business
+efficiency,تقليل الهدر بالوقت والتكلفة,noun,business
+quality,الالتزام بمعايير الإتقان,noun,business
+innovation,الابتكار وتطوير الحلول,noun,business
+excellence,السعي للتميّز المستمر,noun,business
+mastery,الإتقان التام للمهارة,noun,business
+integrity,النزاهة والأمانة المهنية,noun,business
+ethics,أخلاقيات العمل والمجتمع,noun,business
+trust,الثقة المتبادلة بين الأطراف,noun,business
+reputation,سمعة الشركة لدى العملاء,noun,business
+credibility,مصداقية الكلام والوعود,noun,business
+collaboration,التعاون بين الإدارات,noun,business
+alignment,توحيد اتجاه جميع الفرق,noun,business
+execution,التنفيذ الدقيق للخطة,noun,business
+scalability,قدرة النشاط على النمو السريع,noun,business
+flexibility,المرونة أمام تقلبات السوق,noun,business
+resilience,الصمود والتعافي من الأزمات,noun,business
+priorities,أولويات العمل الأهم أولًا,noun,business
+strategy,خطة طويلة المدى للفوز,noun,business
+tactics,خطوات تنفيذية قصيرة المدى,noun,business
+deliverables,المخرجات المحددة المطلوب تسليمها,noun,business
+milestones,المراحل الزمنية الأساسية,noun,business
+timelines,الجداول الزمنية للتنفيذ,noun,business
+resources,الموارد البشرية والمالية,noun,business
+budget,الميزانية المعتمدة للخطة,noun,business
+metrics,أرقام قياس نجاح الخطة,noun,business
+outcomes,النتائج النهائية المحققة,noun,business
+feedback,ملاحظات للتطوير والتحسين,noun,business
+review,مراجعة دورية للأداء,noun,business
+approval,اعتماد وموافقة رسمية,noun,business
+reporting,إعداد تقارير دورية واضحة,noun,business
+transparency,الشفافية التامة في الأرقام,noun,business
+clarity,الوضوح في تحديد المسؤوليات,noun,business
+consistency,الاستمرارية والثبات بالأداء,noun,business
+ownership,الاعتزاز بالمسؤولية عن النتيجة,noun,business
+stewardship,الأمانة في إدارة الموارد,noun,business
+initiative,أخذ الخطوة الأولى دون انتظار,noun,business
+dedication,التفاني والإخلاص في العمل,noun,business
+commitment,الالتزام الحقيقي بالوعد,noun,business
+mentality,العقلية المهنية الناضجة,noun,business
+growth,النمو الشخصي والمؤسسي,noun,business
+opportunity,فرصة حقيقية للتطور والنجاح,noun,business
+prosperity,الازدهار وتحسن جودة الحياة,noun,business
+security,الأمان المهني والمالي,noun,business
+stability,الاستقرار الوظيفي,noun,business
+mobility,الحراك والترقي المهني,noun,business
+recognition,تقدير الجهد والإنجاز,noun,business
+appreciation,الشكر والامتنان للزملاء,noun,business
+fulfillment,الرضا المهني والشعور بالأثر,noun,business
+purpose,الرسالة والهدف الأسمى من العمل,noun,business
+contribution,المساهمة الإيجابية للمجتمع,noun,business
+empowerment,تمكين الشباب بالمهارة والمعرفة,noun,business
+equity,العدالة وتكافؤ الفرص,noun,business
+inclusion,احتواء الجميع بلا تمييز,noun,business
+diversity,تنوع الخلفيات والخبرات,noun,business
+respect,الاحترام المتبادل بالعمل,noun,business
+harmony,الانسجام داخل بيئة العمل,noun,business
+progress,التقدم خطوة بعد خطوة,noun,business
+success,النجاح القائم على الإتقان,noun,business

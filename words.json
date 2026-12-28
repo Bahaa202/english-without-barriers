@@ -510,23 +510,6 @@
     "auto_classified": false
   },
   {
-    "word": "purpose",
-    "meaning": "غرض",
-    "pos": "noun",
-    "field": "general",
-    "us": {
-      "ipa": "ˈpɝpəs",
-      "ar": "پِرپَس"
-    },
-    "uk": {
-      "ipa": "ˈpɜːpəs",
-      "ar": "پِيپَس"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "increase",
     "meaning": "يزوّد",
     "pos": "verb",
@@ -6614,23 +6597,6 @@
     "auto_classified": false
   },
   {
-    "word": "haven",
-    "meaning": "الملجأ",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈheɪvən",
-      "ar": "هِيْڤَن"
-    },
-    "uk": {
-      "ipa": "ˈheɪvən",
-      "ar": "هِيْڤَن"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "yet",
     "meaning": "حتّى الآن",
     "pos": "",
@@ -8166,20 +8132,6 @@
     "auto_classified": false
   },
   {
-    "word": "aren",
-    "meaning": "أرين",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈɑrən",
-      "ar": "آرَن"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "hit",
     "meaning": "الضربة",
     "pos": "",
@@ -9499,23 +9451,6 @@
     "uk": {
       "ipa": "ˈtaʊn",
       "ar": "تَاون"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "trust",
-    "meaning": "الثقة",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈtrəst",
-      "ar": "ترَست"
-    },
-    "uk": {
-      "ipa": "ˈtrʌst",
-      "ar": "ترَست"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -10941,23 +10876,6 @@
     "auto_classified": false
   },
   {
-    "word": "john",
-    "meaning": "جون",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdʒɑn",
-      "ar": "دجَان"
-    },
-    "uk": {
-      "ipa": "ˈdʒɒn",
-      "ar": "دجُن"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "himself",
     "meaning": "نفسه",
     "pos": "",
@@ -11408,23 +11326,6 @@
     "uk": {
       "ipa": "ˈheə",
       "ar": "هِيَه"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "jack",
-    "meaning": "جاك",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdʒæk",
-      "ar": "دجَاك"
-    },
-    "uk": {
-      "ipa": "ˈdʒæk",
-      "ar": "دجَاك"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -12966,20 +12867,6 @@
     "auto_classified": false
   },
   {
-    "word": "sam",
-    "meaning": "سام",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈsæm",
-      "ar": "سَام"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "none",
     "meaning": "لا شيئ",
     "pos": "",
@@ -14107,20 +13994,6 @@
     "auto_classified": false
   },
   {
-    "word": "michael",
-    "meaning": "مايكل",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈmaɪkəl",
-      "ar": "مَايكَل"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "hotel",
     "meaning": "الفندق",
     "pos": "",
@@ -14233,20 +14106,6 @@
       "ar": "تِرَبَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "george",
-    "meaning": "جورج",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdʒɔrdʒ",
-      "ar": "دجُوردج"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -14387,20 +14246,6 @@
     "auto_classified": false
   },
   {
-    "word": "david",
-    "meaning": "ديفيد",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdeɪvɪd",
-      "ar": "دِيْڤِد"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "frank",
     "meaning": "فرانك",
     "pos": "",
@@ -14482,20 +14327,6 @@
       "ar": "إِنتَايَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "joe",
-    "meaning": "جو",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdʒoʊ",
-      "ar": "دجُو"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -15262,23 +15093,6 @@
     "auto_classified": false
   },
   {
-    "word": "charlie",
-    "meaning": "تشارلي",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈtʃɑrli",
-      "ar": "تشَارلِي"
-    },
-    "uk": {
-      "ipa": "ˈtʃɑːli",
-      "ar": "تشَالِي"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "present",
     "meaning": "الهدية",
     "pos": "",
@@ -15304,23 +15118,6 @@
     "uk": {
       "ipa": "ɛnˈdʒɔɪ",
       "ar": "إِندجُوي"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "mike",
-    "meaning": "مايك",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈmaɪk",
-      "ar": "مَايك"
-    },
-    "uk": {
-      "ipa": "ˈmaɪk",
-      "ar": "مَايك"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -15689,23 +15486,6 @@
     "uk": {
       "ipa": "ˈmɑːk",
       "ar": "مَاك"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "tom",
-    "meaning": "توم",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈtɑm",
-      "ar": "تَام"
-    },
-    "uk": {
-      "ipa": "ˈtɒm",
-      "ar": "تُم"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -16434,23 +16214,6 @@
     "auto_classified": false
   },
   {
-    "word": "peter",
-    "meaning": "بيتر",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈpitɝ",
-      "ar": "پِيدِر"
-    },
-    "uk": {
-      "ipa": "ˈpiːtə",
-      "ar": "پِيتَه"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "rich",
     "meaning": "غني",
     "pos": "",
@@ -16502,20 +16265,6 @@
     "auto_classified": false
   },
   {
-    "word": "paul",
-    "meaning": "بول",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈpɔl",
-      "ar": "پُول"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "dress",
     "meaning": "اللباس",
     "pos": "",
@@ -16529,20 +16278,6 @@
       "ar": "درِس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "mary",
-    "meaning": "ماري",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈmɛri",
-      "ar": "مِرِي"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -16630,23 +16365,6 @@
     "needs_review": false,
     "meaning_reviewed": false,
     "auto_classified": true
-  },
-  {
-    "word": "respect",
-    "meaning": "الإحترام",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "riˈspɛkt",
-      "ar": "رِيسپِكت"
-    },
-    "uk": {
-      "ipa": "rɪˈspɛkt",
-      "ar": "رِسپِكت"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
   },
   {
     "word": "killer",
@@ -16881,23 +16599,6 @@
     "uk": {
       "ipa": "ˈflaɪ",
       "ar": "فلَاي"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "ben",
-    "meaning": "المرتفع",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈbɛn",
-      "ar": "بِن"
-    },
-    "uk": {
-      "ipa": "ˈbɛn",
-      "ar": "بِن"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -18218,20 +17919,6 @@
     "auto_classified": false
   },
   {
-    "word": "james",
-    "meaning": "جيمس",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdʒeɪmz",
-      "ar": "دجِيْمز"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "wine",
     "meaning": "النبيذ",
     "pos": "",
@@ -18852,20 +18539,6 @@
     "auto_classified": false
   },
   {
-    "word": "max",
-    "meaning": "ماكس",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈmæks",
-      "ar": "مَاكس"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "immediately",
     "meaning": "فورا",
     "pos": "",
@@ -19064,23 +18737,6 @@
     "auto_classified": false
   },
   {
-    "word": "henry",
-    "meaning": "هنري",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈhɛnri",
-      "ar": "هِنرِي"
-    },
-    "uk": {
-      "ipa": "ˈhɛnri",
-      "ar": "هِنرِي"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "dirty",
     "meaning": "قذر",
     "pos": "",
@@ -19160,23 +18816,6 @@
     "uk": {
       "ipa": "əˈrɛst",
       "ar": "أَرِست"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "holding",
-    "meaning": "الحصّة",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈhoʊldɪŋ",
-      "ar": "هُولدِن"
-    },
-    "uk": {
-      "ipa": "ˈhəʊldɪŋ",
-      "ar": "هُولدِن"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -19313,23 +18952,6 @@
     "uk": {
       "ipa": "ˈəʊ",
       "ar": "أُو"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "harry",
-    "meaning": "هيري",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈhɛri",
-      "ar": "هِرِي"
-    },
-    "uk": {
-      "ipa": "ˈhæri",
-      "ar": "هَارِي"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -20024,20 +19646,6 @@
     "auto_classified": false
   },
   {
-    "word": "danny",
-    "meaning": "داني",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdæni",
-      "ar": "دَانِي"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "action",
     "meaning": "العمل",
     "pos": "",
@@ -20233,23 +19841,6 @@
     "uk": {
       "ipa": "ˈpleɪd",
       "ar": "پلِيْد"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "notice",
-    "meaning": "الملاحظة",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈnoʊtəs",
-      "ar": "نُودَس"
-    },
-    "uk": {
-      "ipa": "ˈnəʊtɪs",
-      "ar": "نُوتِس"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -20504,20 +20095,6 @@
       "ar": "آوَسِلڤز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "alex",
-    "meaning": "أليكس",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈæləks",
-      "ar": "أَلَكس"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -21026,23 +20603,6 @@
     "auto_classified": false
   },
   {
-    "word": "jimmy",
-    "meaning": "جيمي",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdʒɪmi",
-      "ar": "دجِمِي"
-    },
-    "uk": {
-      "ipa": "ˈdʒɪmi",
-      "ar": "دجِمِي"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "kick",
     "meaning": "الركلة",
     "pos": "",
@@ -21264,23 +20824,6 @@
     "auto_classified": false
   },
   {
-    "word": "tony",
-    "meaning": "توني",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈtoʊni",
-      "ar": "تُونِي"
-    },
-    "uk": {
-      "ipa": "ˈtəʊni",
-      "ar": "تُونِي"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "taste",
     "meaning": "الطعم",
     "pos": "",
@@ -21345,20 +20888,6 @@
       "ar": "رَايتِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "adam",
-    "meaning": "آدم",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈædəm",
-      "ar": "أَدَم"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -21648,20 +21177,6 @@
       "ar": "هَايدِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "steve",
-    "meaning": "ستيف",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈstiv",
-      "ar": "ستِيڤ"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -22255,20 +21770,6 @@
     "auto_classified": false
   },
   {
-    "word": "sarah",
-    "meaning": "سيره",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈsɛrə",
-      "ar": "سِرَه"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "band",
     "meaning": "الفرقة",
     "pos": "",
@@ -22333,20 +21834,6 @@
       "ar": "إِكسَايتِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "richard",
-    "meaning": "ريتشارد",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈrɪtʃɝd",
-      "ar": "رِتشِرد"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -22739,23 +22226,6 @@
     "auto_classified": false
   },
   {
-    "word": "billy",
-    "meaning": "الإناء",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈbɪli",
-      "ar": "بِلِي"
-    },
-    "uk": {
-      "ipa": "ˈbɪli",
-      "ar": "بِلِي"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "shooting",
     "meaning": "إطلاق النار",
     "pos": "",
@@ -23104,23 +22574,6 @@
     "uk": {
       "ipa": "ˈstəʊn",
       "ar": "ستُون"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "jane",
-    "meaning": "جين",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdʒeɪn",
-      "ar": "دجِيْن"
-    },
-    "uk": {
-      "ipa": "ˈdʒeɪn",
-      "ar": "دجِيْن"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -23784,23 +23237,6 @@
     "auto_classified": false
   },
   {
-    "word": "johnny",
-    "meaning": "جوني",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdʒɑni",
-      "ar": "دجَانِي"
-    },
-    "uk": {
-      "ipa": "ˈdʒɒni",
-      "ar": "دجُنِي"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "corner",
     "meaning": "الزاوية",
     "pos": "",
@@ -23833,20 +23269,6 @@
     "needs_review": false,
     "meaning_reviewed": false,
     "auto_classified": true
-  },
-  {
-    "word": "tommy",
-    "meaning": "تومي",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈtɑmi",
-      "ar": "تَامِي"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
   },
   {
     "word": "correct",
@@ -24478,20 +23900,6 @@
     "auto_classified": false
   },
   {
-    "word": "eddie",
-    "meaning": "إدي",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈɛdi",
-      "ar": "إِدِي"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "somehow",
     "meaning": "بطريقة ما",
     "pos": "",
@@ -24744,20 +24152,6 @@
     "auto_classified": false
   },
   {
-    "word": "jake",
-    "meaning": "جايك",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdʒeɪk",
-      "ar": "دجِيْك"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "national",
     "meaning": "المواطن",
     "pos": "",
@@ -24839,20 +24233,6 @@
       "ar": "تُوت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "robert",
-    "meaning": "روبرت",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈrɑbɝt",
-      "ar": "رَابِرت"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -25059,20 +24439,6 @@
     "needs_review": false,
     "meaning_reviewed": false,
     "auto_classified": true
-  },
-  {
-    "word": "chris",
-    "meaning": "كريس",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈkrɪs",
-      "ar": "كرِس"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
   },
   {
     "word": "crew",
@@ -25916,20 +25282,6 @@
     "auto_classified": false
   },
   {
-    "word": "charles",
-    "meaning": "تشارلز",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈtʃɑrəlz",
-      "ar": "تشَارَلز"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "chinese",
     "meaning": "الصينيون",
     "pos": "",
@@ -25989,23 +25341,6 @@
     "uk": {
       "ipa": "səˈvaɪv",
       "ar": "سَڤَايڤ"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "bobby",
-    "meaning": "الشّرطيّ",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈbɑbi",
-      "ar": "بَابِي"
-    },
-    "uk": {
-      "ipa": "ˈbɒbi",
-      "ar": "بُبِي"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -26141,20 +25476,6 @@
       "ar": "پِيفِكتلِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "amy",
-    "meaning": "أمي",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈeɪmi",
-      "ar": "إيْمِي"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -26325,20 +25646,6 @@
       "ar": "دِسكَس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "research",
-    "meaning": "البحث",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈrisɝtʃ",
-      "ar": "رِيسِرتش"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -26526,20 +25833,6 @@
       "ar": "شِرِف"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "kim",
-    "meaning": "كيم",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈkɪm",
-      "ar": "كِم"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -26820,20 +26113,6 @@
     "us": {
       "ipa": "ˈaɪ",
       "ar": "آي"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "jeff",
-    "meaning": "جيف",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdʒɛf",
-      "ar": "دجِف"
     },
     "uk": null,
     "needs_review": true,
@@ -27676,20 +26955,6 @@
     "auto_classified": false
   },
   {
-    "word": "kevin",
-    "meaning": "كيفين",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈkɛvɪn",
-      "ar": "كِڤِن"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "mister",
     "meaning": "السيد",
     "pos": "",
@@ -27720,20 +26985,6 @@
       "ar": "أَجلِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "ryan",
-    "meaning": "رايان",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈraɪən",
-      "ar": "رَايَن"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -27851,20 +27102,6 @@
     "auto_classified": false
   },
   {
-    "word": "daniel",
-    "meaning": "دانيال",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdænjəl",
-      "ar": "دَانيَل"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "opening",
     "meaning": "الإفتتاح",
     "pos": "",
@@ -27893,23 +27130,6 @@
     "uk": {
       "ipa": "ˈbʊlɪt",
       "ar": "بُلِت"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "anna",
-    "meaning": "الآنة",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈænə",
-      "ar": "أَنَه"
-    },
-    "uk": {
-      "ipa": "ˈænə",
-      "ar": "أَنَه"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -28178,20 +27398,6 @@
       "ar": "هَاپِنَس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "eric",
-    "meaning": "إيريك",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈɛrɪk",
-      "ar": "إِرِك"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -28529,20 +27735,6 @@
       "ar": "هَاندسَم"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "thomas",
-    "meaning": "توماس",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈtɑməs",
-      "ar": "تَامَس"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -29201,20 +28393,6 @@
     "auto_classified": false
   },
   {
-    "word": "scott",
-    "meaning": "سكوت",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈskɑt",
-      "ar": "سكَات"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "path",
     "meaning": "الطريق",
     "pos": "",
@@ -29801,20 +28979,6 @@
     "auto_classified": false
   },
   {
-    "word": "kate",
-    "meaning": "كايت",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈkeɪt",
-      "ar": "كِيْت"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "manage",
     "meaning": "أدر",
     "pos": "",
@@ -30016,20 +29180,6 @@
     "auto_classified": false
   },
   {
-    "word": "dave",
-    "meaning": "ديف",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdeɪv",
-      "ar": "دِيْڤ"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "buried",
     "meaning": "دفن",
     "pos": "",
@@ -30043,20 +29193,6 @@
       "ar": "بِرِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "brian",
-    "meaning": "برايان",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈbraɪən",
-      "ar": "برَايَن"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -30197,20 +29333,6 @@
     "auto_classified": false
   },
   {
-    "word": "maria",
-    "meaning": "ماريا",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "mɝˈiə",
-      "ar": "مِرِيَه"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "football",
     "meaning": "كرة القدم",
     "pos": "",
@@ -30313,20 +29435,6 @@
     "auto_classified": false
   },
   {
-    "word": "william",
-    "meaning": "وليام",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈwɪljəm",
-      "ar": "وِليَم"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "spread",
     "meaning": "الإنتشار",
     "pos": "",
@@ -30422,20 +29530,6 @@
       "ar": "تشِيز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "larry",
-    "meaning": "لاري",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈlɛri",
-      "ar": "لِرِي"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -30655,23 +29749,6 @@
     "auto_classified": true
   },
   {
-    "word": "jerry",
-    "meaning": "جيري",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdʒɛri",
-      "ar": "دجِرِي"
-    },
-    "uk": {
-      "ipa": "ˈdʒɛri",
-      "ar": "دجِرِي"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "expensive",
     "meaning": "غالي",
     "pos": "",
@@ -30883,20 +29960,6 @@
       "ar": "إِل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "jason",
-    "meaning": "جايسون",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdʒeɪsən",
-      "ar": "دجِيْسَن"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -31334,23 +30397,6 @@
     "uk": {
       "ipa": "ˈfɑːm",
       "ar": "فَام"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "matt",
-    "meaning": "مات",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈmæt",
-      "ar": "مَات"
-    },
-    "uk": {
-      "ipa": "ˈmæt",
-      "ar": "مَات"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -31801,20 +30847,6 @@
     "auto_classified": false
   },
   {
-    "word": "lisa",
-    "meaning": "ليسا",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈlisə",
-      "ar": "لِيسَه"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "rights",
     "meaning": "الحقوق",
     "pos": "",
@@ -31898,20 +30930,6 @@
     "needs_review": false,
     "meaning_reviewed": false,
     "auto_classified": true
-  },
-  {
-    "word": "emily",
-    "meaning": "إيميلي",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈɛmɪli",
-      "ar": "إِمِلِي"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
   },
   {
     "word": "boring",
@@ -32477,37 +31495,6 @@
     "auto_classified": false
   },
   {
-    "word": "kelly",
-    "meaning": "كيلي",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈkɛli",
-      "ar": "كِلِي"
-    },
-    "uk": {
-      "ipa": "ˈkɛli",
-      "ar": "كِلِي"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "alice",
-    "meaning": "أليس",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈæləs",
-      "ar": "أَلَس"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "airport",
     "meaning": "المطار",
     "pos": "",
@@ -32566,20 +31553,6 @@
     "us": {
       "ipa": "ˈwɔltɝ",
       "ar": "وُولتِر"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "rachel",
-    "meaning": "رايتشل",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈreɪtʃəl",
-      "ar": "رِيْتشَل"
     },
     "uk": null,
     "needs_review": true,
@@ -32753,20 +31726,6 @@
       "ar": "سِيكرَتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "laura",
-    "meaning": "لورا",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈlɔrə",
-      "ar": "لُورَه"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -34323,20 +33282,6 @@
     "auto_classified": false
   },
   {
-    "word": "lucy",
-    "meaning": "لوسي",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈlusi",
-      "ar": "لُوسِي"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "dealing",
     "meaning": "التعامل",
     "pos": "",
@@ -34679,20 +33624,6 @@
     "auto_classified": false
   },
   {
-    "word": "emma",
-    "meaning": "إيما",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈɛmə",
-      "ar": "إِمَه"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "checking",
     "meaning": "الفحص",
     "pos": "",
@@ -34939,23 +33870,6 @@
     "uk": {
       "ipa": "ˈhɛlθi",
       "ar": "هِلثِي"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "carl",
-    "meaning": "كارل",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈkɑrl",
-      "ar": "كَارل"
-    },
-    "uk": {
-      "ipa": "ˈkɑːl",
-      "ar": "كَال"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -35398,20 +34312,6 @@
     "auto_classified": false
   },
   {
-    "word": "gary",
-    "meaning": "غاري",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈɡæri",
-      "ar": "جَارِي"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "awake",
     "meaning": "استيقظ",
     "pos": "",
@@ -35476,20 +34376,6 @@
       "ar": "ڤَايَلَنس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "leo",
-    "meaning": "ليو",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈlioʊ",
-      "ar": "لِيُو"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -35929,20 +34815,6 @@
       "ar": "رُب"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "claire",
-    "meaning": "كلير",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈklɛr",
-      "ar": "كلِر"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -36802,23 +35674,6 @@
     "auto_classified": false
   },
   {
-    "word": "curious",
-    "meaning": "فضولي",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈkjʊriəs",
-      "ar": "كيُرِيَس"
-    },
-    "uk": {
-      "ipa": "ˈkjʊrɪəs",
-      "ar": "كيُرِيَس"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "sean",
     "meaning": "شون",
     "pos": "",
@@ -36897,20 +35752,6 @@
       "ar": "إِدج"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "susan",
-    "meaning": "سوزان",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈsuzən",
-      "ar": "سُوزَن"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -37866,23 +36707,6 @@
     "auto_classified": false
   },
   {
-    "word": "kyle",
-    "meaning": "كايل",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈkaɪl",
-      "ar": "كَايل"
-    },
-    "uk": {
-      "ipa": "ˈkaɪl",
-      "ar": "كَايل"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "someday",
     "meaning": "يوما ما",
     "pos": "",
@@ -38080,20 +36904,6 @@
       "ar": "وَايز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "clark",
-    "meaning": "كلارك",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈklɑrk",
-      "ar": "كلَارك"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -38797,20 +37607,6 @@
     "auto_classified": true
   },
   {
-    "word": "elizabeth",
-    "meaning": "إليزابيث",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ɪˈlɪzəbəθ",
-      "ar": "إِلِزَبَث"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "chicago",
     "meaning": "شيكاغو",
     "pos": "",
@@ -38838,20 +37634,6 @@
       "ar": "إِجزَاكت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "karen",
-    "meaning": "كارين",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈkɛrən",
-      "ar": "كِرَن"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -39190,20 +37972,6 @@
     "auto_classified": false
   },
   {
-    "word": "helen",
-    "meaning": "هيلين",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈhɛlən",
-      "ar": "هِلَن"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "grade",
     "meaning": "الدرجة",
     "pos": "",
@@ -39333,20 +38101,6 @@
       "ar": "سِجَرِت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "julie",
-    "meaning": "جولي",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdʒuli",
-      "ar": "دجُولِي"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -39743,20 +38497,6 @@
     "us": {
       "ipa": "ˈɡɔrdən",
       "ar": "جُوردَن"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "progress",
-    "meaning": "التقدّم",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈprɑˌɡrɛs",
-      "ar": "پرَاجرِس"
     },
     "uk": null,
     "needs_review": true,
@@ -40373,20 +39113,6 @@
     "auto_classified": false
   },
   {
-    "word": "greg",
-    "meaning": "جريج",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈɡrɛɡ",
-      "ar": "جرِج"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "leading",
     "meaning": "القيادة",
     "pos": "",
@@ -40616,23 +39342,6 @@
     "auto_classified": false
   },
   {
-    "word": "elevator",
-    "meaning": "المصعد",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈɛləˌveɪtɝ",
-      "ar": "إِلَڤِيْدِر"
-    },
-    "uk": {
-      "ipa": "ˈɛlɪˌveɪtə",
-      "ar": "إِلِڤِيْتَه"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "kingdom",
     "meaning": "المملكة",
     "pos": "",
@@ -40697,20 +39406,6 @@
       "ar": "وِيْڤ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "amanda",
-    "meaning": "أماندا",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "əˈmændə",
-      "ar": "أَمَاندَه"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -42286,20 +40981,6 @@
     "auto_classified": false
   },
   {
-    "word": "barry",
-    "meaning": "باري",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈbæri",
-      "ar": "بَارِي"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "agency",
     "meaning": "الوكالة",
     "pos": "",
@@ -42911,23 +41592,6 @@
     "uk": {
       "ipa": "ˈstændz",
       "ar": "ستَاندز"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "terry",
-    "meaning": "الوبرة",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈtɛri",
-      "ar": "تِرِي"
-    },
-    "uk": {
-      "ipa": "ˈtɛri",
-      "ar": "تِرِي"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -43803,20 +42467,6 @@
     "auto_classified": false
   },
   {
-    "word": "sara",
-    "meaning": "ساره",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈsɛrə",
-      "ar": "سِرَه"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "disaster",
     "meaning": "الكارثة",
     "pos": "",
@@ -44451,23 +43101,6 @@
     "auto_classified": false
   },
   {
-    "word": "molly",
-    "meaning": "مولي",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈmɑli",
-      "ar": "مَالِي"
-    },
-    "uk": {
-      "ipa": "ˈmɒli",
-      "ar": "مُلِي"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "mixed",
     "meaning": "مختلط",
     "pos": "",
@@ -44670,23 +43303,6 @@
     "needs_review": false,
     "meaning_reviewed": false,
     "auto_classified": true
-  },
-  {
-    "word": "carol",
-    "meaning": "كارول",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈkærəl",
-      "ar": "كَارَل"
-    },
-    "uk": {
-      "ipa": "ˈkærəl",
-      "ar": "كَارَل"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
   },
   {
     "word": "lets",
@@ -45012,23 +43628,6 @@
     "auto_classified": false
   },
   {
-    "word": "jean",
-    "meaning": "جين",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdʒin",
-      "ar": "دجِين"
-    },
-    "uk": {
-      "ipa": "ˈdʒiːn",
-      "ar": "دجِين"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "swimming",
     "meaning": "السباحة",
     "pos": "",
@@ -45076,20 +43675,6 @@
       "ar": "بِيْسمَنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "linda",
-    "meaning": "ليندا",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈlɪndə",
-      "ar": "لِندَه"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -45496,20 +44081,6 @@
     "auto_classified": false
   },
   {
-    "word": "bruce",
-    "meaning": "برس",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈbrus",
-      "ar": "برُوس"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "siren",
     "meaning": "صفاّرة الإنذار",
     "pos": "",
@@ -45688,23 +44259,6 @@
     "auto_classified": true
   },
   {
-    "word": "tone",
-    "meaning": "النغمة",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈtoʊn",
-      "ar": "تُون"
-    },
-    "uk": {
-      "ipa": "ˈtəʊn",
-      "ar": "تُون"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "voices",
     "meaning": "الأصوات",
     "pos": "",
@@ -45854,20 +44408,6 @@
       "ar": "أَدَلت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "todd",
-    "meaning": "تود",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈtɑd",
-      "ar": "تَاد"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -46276,20 +44816,6 @@
     "auto_classified": false
   },
   {
-    "word": "joseph",
-    "meaning": "يوسف",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdʒoʊsəf",
-      "ar": "دجُوسَف"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "refused",
     "meaning": "مرفوض",
     "pos": "",
@@ -46666,23 +45192,6 @@
     "auto_classified": false
   },
   {
-    "word": "donna",
-    "meaning": "دونا",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdɑnə",
-      "ar": "دَانَه"
-    },
-    "uk": {
-      "ipa": "ˈdɒnə",
-      "ar": "دُنَه"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "protecting",
     "meaning": "الحماية",
     "pos": "",
@@ -46942,20 +45451,6 @@
       "ar": "رَِاكشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "jessica",
-    "meaning": "جيسيكا",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdʒɛsɪkə",
-      "ar": "دجِسِكَه"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -48075,20 +46570,6 @@
     "auto_classified": false
   },
   {
-    "word": "betty",
-    "meaning": "بيتي",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈbɛti",
-      "ar": "بِتِي"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "legend",
     "meaning": "الأسطورة",
     "pos": "",
@@ -48221,20 +46702,6 @@
       "ar": "جرُوس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "edward",
-    "meaning": "إدوارد",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈɛdwɝd",
-      "ar": "إِدوِرد"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -48546,20 +47013,6 @@
       "ar": "إِكسپِرِمَنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "margaret",
-    "meaning": "مارجريت",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈmɑrɡɝɪt",
-      "ar": "مَارجِرِت"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -49310,20 +47763,6 @@
       "ar": "پلِيْن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "rebecca",
-    "meaning": "ريبيكا",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "rəˈbɛkə",
-      "ar": "رَبِكَه"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -50168,20 +48607,6 @@
     "auto_classified": false
   },
   {
-    "word": "ali",
-    "meaning": "علي",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈɑli",
-      "ar": "آلِي"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "response",
     "meaning": "الردّ",
     "pos": "",
@@ -50250,20 +48675,6 @@
     "auto_classified": false
   },
   {
-    "word": "lucas",
-    "meaning": "لوكاس",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈlukəs",
-      "ar": "لُوكَس"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "greetings",
     "meaning": "التحيات",
     "pos": "",
@@ -50325,20 +48736,6 @@
       "ar": "تُوي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "hannah",
-    "meaning": "هانا",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈhænə",
-      "ar": "هَانَه"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -50677,20 +49074,6 @@
     "auto_classified": false
   },
   {
-    "word": "carlos",
-    "meaning": "كارلوس",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈkɑrloʊs",
-      "ar": "كَارلُوس"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "vampire",
     "meaning": "مصّاص الدماء",
     "pos": "",
@@ -50815,23 +49198,6 @@
     "uk": {
       "ipa": "ˈtraɪb",
       "ar": "ترَايب"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "brad",
-    "meaning": "المشبك",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈbræd",
-      "ar": "برَاد"
-    },
-    "uk": {
-      "ipa": "ˈbræd",
-      "ar": "برَاد"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -51472,20 +49838,6 @@
     "auto_classified": false
   },
   {
-    "word": "wayne",
-    "meaning": "وين",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈweɪn",
-      "ar": "وِيْن"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "injured",
     "meaning": "جريح",
     "pos": "",
@@ -51779,20 +50131,6 @@
       "ar": "إيْم"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "nancy",
-    "meaning": "نانسي",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈnænsi",
-      "ar": "نَانسِي"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -53772,20 +52110,6 @@
     "auto_classified": false
   },
   {
-    "word": "jennifer",
-    "meaning": "جينيفر",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdʒɛnəfɝ",
-      "ar": "دجِنَفِر"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "holes",
     "meaning": "الفتحات",
     "pos": "",
@@ -54645,20 +52969,6 @@
       "ar": "أَپِيَد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "derek",
-    "meaning": "ديريك",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdɛrɪk",
-      "ar": "دِرِك"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -57196,20 +55506,6 @@
     "auto_classified": false
   },
   {
-    "word": "olivia",
-    "meaning": "أوليفيا",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "oʊˈlɪviə",
-      "ar": "أُولِڤِيَه"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "wheels",
     "meaning": "العجلات",
     "pos": "",
@@ -57896,20 +56192,6 @@
       "ar": "تشِيْمبَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "ethan",
-    "meaning": "إثان",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈiθən",
-      "ar": "إيثَن"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -59210,20 +57492,6 @@
     "auto_classified": false
   },
   {
-    "word": "ashley",
-    "meaning": "أشلي",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈæʃli",
-      "ar": "أَشلِي"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "random",
     "meaning": "عشوائي",
     "pos": "",
@@ -59872,20 +58140,6 @@
     "auto_classified": false
   },
   {
-    "word": "lois",
-    "meaning": "لويس",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈloʊəs",
-      "ar": "لُوَس"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "required",
     "meaning": "مطلوب",
     "pos": "",
@@ -59897,23 +58151,6 @@
     "uk": {
       "ipa": "rɪˈkwaɪəd",
       "ar": "رِكوَايَد"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "victoria",
-    "meaning": "فيكتوريا",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "vɪkˈtɔriə",
-      "ar": "ڤِكتُورِيَه"
-    },
-    "uk": {
-      "ipa": "vɪkˈtɔːriə",
-      "ar": "ڤِكتُورِيَه"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -59982,23 +58219,6 @@
     "uk": {
       "ipa": "ˈkʊkt",
       "ar": "كُكت"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "ruth",
-    "meaning": "روث",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈruθ",
-      "ar": "رُوث"
-    },
-    "uk": {
-      "ipa": "ˈruːθ",
-      "ar": "رُوث"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -60578,20 +58798,6 @@
       "ar": "بِند"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "review",
-    "meaning": "المراجعة",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˌrivˈju",
-      "ar": "رِيڤيُو"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -61722,20 +59928,6 @@
     "auto_classified": false
   },
   {
-    "word": "marco",
-    "meaning": "ماركو",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈmɑrkoʊ",
-      "ar": "مَاركُو"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "whistling",
     "meaning": "الصفير",
     "pos": "",
@@ -62404,23 +60596,6 @@
     "auto_classified": false
   },
   {
-    "word": "resources",
-    "meaning": "المصادر",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈrisɔrsɪz",
-      "ar": "رِيسُورسِز"
-    },
-    "uk": {
-      "ipa": "rɪˈzɔːsɪz",
-      "ar": "رِزُوسِز"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "native",
     "meaning": "المواطن",
     "pos": "",
@@ -62451,20 +60626,6 @@
       "ar": "سِنتشَرِز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "karl",
-    "meaning": "كارل",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈkɑrl",
-      "ar": "كَارل"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -64330,20 +62491,6 @@
     "us": {
       "ipa": "ˈwɛndi",
       "ar": "وِندِي"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "juan",
-    "meaning": "خوان",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈhwɑn",
-      "ar": "هوَان"
     },
     "uk": null,
     "needs_review": true,
@@ -66489,20 +64636,6 @@
       "ar": "جرِيَْم"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "ivan",
-    "meaning": "إيفان",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈaɪvən",
-      "ar": "آيڤَن"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -68688,23 +66821,6 @@
     "auto_classified": false
   },
   {
-    "word": "heather",
-    "meaning": "هذر",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈhɛðɝ",
-      "ar": "هِذِر"
-    },
-    "uk": {
-      "ipa": "ˈhɛðə",
-      "ar": "هِذَه"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "ash",
     "meaning": "الرّماد",
     "pos": "",
@@ -68834,20 +66950,6 @@
       "ar": "ثَانكسجِڤِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "pierre",
-    "meaning": "بيير",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "piˈɛr",
-      "ar": "پِيِر"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -71291,23 +69393,6 @@
     "auto_classified": false
   },
   {
-    "word": "rehearsal",
-    "meaning": "التدريب",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "riˈhɝsəl",
-      "ar": "رِيهِرسَل"
-    },
-    "uk": {
-      "ipa": "rɪˈhɜːsəl",
-      "ar": "رِهِيسَل"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "disturbing",
     "meaning": "الإزعاج",
     "pos": "",
@@ -71906,20 +69991,6 @@
       "ar": "كِلَز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "mario",
-    "meaning": "ماريو",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈmɑrioʊ",
-      "ar": "مَارِيُو"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -73226,23 +71297,6 @@
     "needs_review": false,
     "meaning_reviewed": false,
     "auto_classified": true
-  },
-  {
-    "word": "reporting",
-    "meaning": "كتابة التقارير",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "riˈpɔrtɪŋ",
-      "ar": "رِيپُورتِن"
-    },
-    "uk": {
-      "ipa": "rɪˈpɔːtɪŋ",
-      "ar": "رِپُوتِن"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
   },
   {
     "word": "egypt",
@@ -74687,23 +72741,6 @@
     "auto_classified": false
   },
   {
-    "word": "penalty",
-    "meaning": "العقوبة",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈpɛnəlti",
-      "ar": "پِنَلتِي"
-    },
-    "uk": {
-      "ipa": "ˈpɛnəlti",
-      "ar": "پِنَلتِي"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "bargain",
     "meaning": "البيعة الرّابحة",
     "pos": "",
@@ -75215,20 +73252,6 @@
       "ar": "كلَايمِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "melissa",
-    "meaning": "ميليسا",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "məˈlɪsə",
-      "ar": "مَلِسَه"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -77683,20 +75706,6 @@
     "auto_classified": true
   },
   {
-    "word": "kurt",
-    "meaning": "كورت",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈkɝt",
-      "ar": "كِرت"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "turner",
     "meaning": "عامل المخرطة",
     "pos": "",
@@ -78447,23 +76456,6 @@
     "auto_classified": false
   },
   {
-    "word": "execution",
-    "meaning": "الإعدام",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˌɛksəkˈjuʃən",
-      "ar": "إِكسَكيُوشَن"
-    },
-    "uk": {
-      "ipa": "ˌɛksɪˈkjuːʃən",
-      "ar": "إِكسِكيُوشَن"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "appetite",
     "meaning": "الشّهيّة",
     "pos": "",
@@ -78993,20 +76985,6 @@
     "auto_classified": false
   },
   {
-    "word": "assholes",
-    "meaning": "المتسكّعون",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈæshoʊlz",
-      "ar": "أَسهُولز"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "idol",
     "meaning": "المعبود",
     "pos": "",
@@ -79277,20 +77255,6 @@
       "ar": "بِيَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "hans",
-    "meaning": "هانز",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈhænz",
-      "ar": "هَانز"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -81670,20 +79634,6 @@
     "auto_classified": false
   },
   {
-    "word": "sharon",
-    "meaning": "شارون",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈʃærən",
-      "ar": "شَارَن"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "suspicion",
     "meaning": "الشكّ",
     "pos": "",
@@ -83853,20 +81803,6 @@
     "auto_classified": false
   },
   {
-    "word": "pedro",
-    "meaning": "بيدرو",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈpeɪdroʊ",
-      "ar": "پِيْدرُو"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "spill",
     "meaning": "الإنسكاب",
     "pos": "",
@@ -85241,23 +83177,6 @@
     "auto_classified": false
   },
   {
-    "word": "hooker",
-    "meaning": "هوكير",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈhʊkɝ",
-      "ar": "هُكِر"
-    },
-    "uk": {
-      "ipa": "ˈhʊkə",
-      "ar": "هُكَه"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "ruining",
     "meaning": "التخريب",
     "pos": "",
@@ -86405,20 +84324,6 @@
     "auto_classified": false
   },
   {
-    "word": "pablo",
-    "meaning": "بابلو",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈpɑbloʊ",
-      "ar": "پَابلُو"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "majority",
     "meaning": "الأغلبية",
     "pos": "",
@@ -87448,20 +85353,6 @@
     "auto_classified": false
   },
   {
-    "word": "miguel",
-    "meaning": "ميجيل",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "mɪˈɡɛl",
-      "ar": "مِجِل"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "pond",
     "meaning": "البركة",
     "pos": "",
@@ -87792,23 +85683,6 @@
     "uk": {
       "ipa": "ˈhaʊshəʊld",
       "ar": "هَاوسهُولد"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "chad",
-    "meaning": "تشاد",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈtʃæd",
-      "ar": "تشَاد"
-    },
-    "uk": {
-      "ipa": "ˈtʃæd",
-      "ar": "تشَاد"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -89247,20 +87121,6 @@
     "auto_classified": false
   },
   {
-    "word": "stephanie",
-    "meaning": "ستيفاني",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈstɛfəni",
-      "ar": "ستِفَنِي"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "educated",
     "meaning": "متعلّم",
     "pos": "",
@@ -89790,23 +87650,6 @@
     "uk": {
       "ipa": "ˈwɪli",
       "ar": "وِلِي"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "marc",
-    "meaning": "مارك",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈmɑrk",
-      "ar": "مَارك"
-    },
-    "uk": {
-      "ipa": "ˈmɑːk",
-      "ar": "مَاك"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -91967,23 +89810,6 @@
     "auto_classified": false
   },
   {
-    "word": "settlement",
-    "meaning": "المستوطنة",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈsɛtəlmənt",
-      "ar": "سِدَلمَنت"
-    },
-    "uk": {
-      "ipa": "ˈsɛtəlmənt",
-      "ar": "سِتَلمَنت"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "advertising",
     "meaning": "الإعلان",
     "pos": "",
@@ -92895,20 +90721,6 @@
     "auto_classified": false
   },
   {
-    "word": "boris",
-    "meaning": "بوريس",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈbɔrɪs",
-      "ar": "بُورِس"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "suitable",
     "meaning": "مناسب",
     "pos": "",
@@ -93744,23 +91556,6 @@
     "uk": {
       "ipa": "ˈtɛlɪˌɡræm",
       "ar": "تِلِجرَام"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "pimp",
-    "meaning": "القوّاد",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈpɪmp",
-      "ar": "پِمپ"
-    },
-    "uk": {
-      "ipa": "ˈpɪmp",
-      "ar": "پِمپ"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -94664,20 +92459,6 @@
     "auto_classified": false
   },
   {
-    "word": "sophia",
-    "meaning": "صوفيا",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈsoʊfiə",
-      "ar": "سُوفِيَه"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "queens",
     "meaning": "الملكات",
     "pos": "",
@@ -95538,20 +93319,6 @@
     "auto_classified": false
   },
   {
-    "word": "tanya",
-    "meaning": "تانيا",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈtɑnjə",
-      "ar": "تَانيَه"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "salmon",
     "meaning": "السلمون",
     "pos": "",
@@ -95593,20 +93360,6 @@
     "us": {
       "ipa": "ˈrikoʊ",
       "ar": "رِيكُو"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "isabel",
-    "meaning": "إيزابيل",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈɪzəˌbɛl",
-      "ar": "إِزَبِل"
     },
     "uk": null,
     "needs_review": true,
@@ -95852,20 +93605,6 @@
     "auto_classified": false
   },
   {
-    "word": "erik",
-    "meaning": "إريك",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈɛrɪk",
-      "ar": "إِرِك"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "springs",
     "meaning": "فصول الربيع",
     "pos": "",
@@ -96002,20 +93741,6 @@
     "auto_classified": false
   },
   {
-    "word": "roberts",
-    "meaning": "روبرتس",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈrɑbɝts",
-      "ar": "رَابِرتس"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "slim",
     "meaning": "بسيط",
     "pos": "",
@@ -96084,20 +93809,6 @@
     "auto_classified": true
   },
   {
-    "word": "joyce",
-    "meaning": "جويس",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdʒɔɪs",
-      "ar": "دجُويس"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "altogether",
     "meaning": "كلّيًّا",
     "pos": "",
@@ -96130,34 +93841,6 @@
     "needs_review": false,
     "meaning_reviewed": false,
     "auto_classified": true
-  },
-  {
-    "word": "ernie",
-    "meaning": "إرني",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈɝni",
-      "ar": "إِرنِي"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "melanie",
-    "meaning": "ميلاني",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈmɛləni",
-      "ar": "مِلَنِي"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
   },
   {
     "word": "prep",
@@ -96391,20 +94074,6 @@
       "ar": "ڤِزِتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "cheryl",
-    "meaning": "شيريل",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈʃɛrəl",
-      "ar": "شِرَل"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -96675,20 +94344,6 @@
     "auto_classified": false
   },
   {
-    "word": "alec",
-    "meaning": "أليك",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈælɪk",
-      "ar": "أَلِك"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "gained",
     "meaning": "مكسوب",
     "pos": "",
@@ -96921,20 +94576,6 @@
     "auto_classified": false
   },
   {
-    "word": "ella",
-    "meaning": "إيلا",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈɛlə",
-      "ar": "إِلَه"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "fountain",
     "meaning": "النافورة",
     "pos": "",
@@ -97068,20 +94709,6 @@
     "auto_classified": false
   },
   {
-    "word": "flynn",
-    "meaning": "فلن",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈflɪn",
-      "ar": "فلِن"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "ciao",
     "meaning": "مرحبًا أو إلى اللّقاء",
     "pos": "",
@@ -97112,20 +94739,6 @@
       "ar": "كُرَنَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "jonas",
-    "meaning": "يونس",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdʒoʊnəs",
-      "ar": "دجُونَس"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -97314,20 +94927,6 @@
     "auto_classified": false
   },
   {
-    "word": "bernie",
-    "meaning": "بيرني",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈbɝni",
-      "ar": "بِرنِي"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "attic",
     "meaning": "السّندرة",
     "pos": "",
@@ -97379,20 +94978,6 @@
     "auto_classified": false
   },
   {
-    "word": "bert",
-    "meaning": "بيرت",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈbɝt",
-      "ar": "بِرت"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "feds",
     "meaning": "المحقّقون الإتّحاديون",
     "pos": "",
@@ -97406,20 +94991,6 @@
       "ar": "فِدز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "reese",
-    "meaning": "ريس",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈris",
-      "ar": "رِيس"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -118449,6 +116020,3874 @@
     "us": {
       "ipa": "ˈɑrtəˌfækt",
       "ar": "آرتَفَاكت"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "salesperson",
+    "meaning": "مندوب مبيعات",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈseɪlzˌpɝsən",
+      "ar": "سِيْلزپِرسَن"
+    },
+    "uk": {
+      "ipa": "ˈseɪlspəsən",
+      "ar": "سِيْلسپَسَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "accountant",
+    "meaning": "محاسب مبيعات أو مالية",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "əˈkaʊntənt",
+      "ar": "أَكَاونتَنت"
+    },
+    "uk": {
+      "ipa": "əˈkaʊntənt",
+      "ar": "أَكَاونتَنت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "merchandising",
+    "meaning": "تنسيق وعرض المنتجات",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈmɝtʃənˌdaɪzɪŋ",
+      "ar": "مِرتشَندَايزِن"
+    },
+    "uk": {
+      "ipa": "ˈmɜːtʃənˌdaɪzɪŋ",
+      "ar": "مِيتشَندَايزِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "markdown",
+    "meaning": "تخفيض سعر منتج راكد",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈmɑrkˌdaʊn",
+      "ar": "مَاركدَاون"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "invoiceable",
+    "meaning": "قابل للفوترة والتحصيل",
+    "pos": "adjective",
+    "field": "sales",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "prepayment",
+    "meaning": "دفع مقدم قبل التنفيذ",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "priˈpeɪmənt",
+      "ar": "پرِيپِيْمَنت"
+    },
+    "uk": {
+      "ipa": "prɪˈpeɪmənt",
+      "ar": "پرِپِيْمَنت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "retainer",
+    "meaning": "رسوم شهرية ثابتة مقدمة",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "riˈteɪnɝ",
+      "ar": "رِيتِيْنِر"
+    },
+    "uk": {
+      "ipa": "rɪˈteɪnə",
+      "ar": "رِتِيْنَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "clearance",
+    "meaning": "تصفية موسمية للمخزون",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈklɪrəns",
+      "ar": "كلِرَنس"
+    },
+    "uk": {
+      "ipa": "ˈkliərəns",
+      "ar": "كلِيَرَنس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "backorder",
+    "meaning": "طلب بانتظار توفر المخزون",
+    "pos": "noun",
+    "field": "sales",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "consignment",
+    "meaning": "بيع بالأمانة مقابل عمولة",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "kənˈsaɪnmənt",
+      "ar": "كَنسَاينمَنت"
+    },
+    "uk": {
+      "ipa": "kənˈsaɪnmənt",
+      "ar": "كَنسَاينمَنت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "brokering",
+    "meaning": "وساطة تجارية بين طرفين",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈbroʊkɝɪŋ",
+      "ar": "برُوكِرِن"
+    },
+    "uk": {
+      "ipa": "ˈbrəʊkərɪŋ",
+      "ar": "برُوكَرِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "underwrite",
+    "meaning": "تغطية أو ضمان صفقة",
+    "pos": "verb",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈəndɝˌraɪt",
+      "ar": "أَندِررَايت"
+    },
+    "uk": {
+      "ipa": "ˌʌndəˈraɪt",
+      "ar": "أَندَرَايت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "bidding",
+    "meaning": "تقديم عروض أسعار تنافسية",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈbɪdɪŋ",
+      "ar": "بِدِن"
+    },
+    "uk": {
+      "ipa": "ˈbɪdɪŋ",
+      "ar": "بِدِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "outbid",
+    "meaning": "تقديم عرض أعلى من المنافس",
+    "pos": "verb",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈaʊtˌbɪd",
+      "ar": "آوتبِد"
+    },
+    "uk": {
+      "ipa": "aʊtˈbɪd",
+      "ar": "آوتبِد"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "winback",
+    "meaning": "استعادة عميل توقف سابقًا",
+    "pos": "noun",
+    "field": "sales",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "crossselling",
+    "meaning": "بيع منتجات مكملة لنفس العميل",
+    "pos": "noun",
+    "field": "sales",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "nurture",
+    "meaning": "رعاية العميل المحتمل حتى يشتري",
+    "pos": "verb",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈnɝtʃɝ",
+      "ar": "نِرتشِر"
+    },
+    "uk": {
+      "ipa": "ˈnɜːtʃə",
+      "ar": "نِيتشَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "reengagement",
+    "meaning": "إعادة تنشيط عميل قديم",
+    "pos": "noun",
+    "field": "sales",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "licensing",
+    "meaning": "ترخيص استخدام منتج أو برنامج",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈlaɪsənsɪŋ",
+      "ar": "لَايسَنسِن"
+    },
+    "uk": {
+      "ipa": "ˈlaɪsənsɪŋ",
+      "ar": "لَايسَنسِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "onboarding",
+    "meaning": "تجهيز العميل الجديد بعد البيع",
+    "pos": "noun",
+    "field": "sales",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "handoff",
+    "meaning": "تسليم العميل لفريق الدعم",
+    "pos": "noun",
+    "field": "sales",
+    "us": null,
+    "uk": {
+      "ipa": "ˈhændɒf",
+      "ar": "هَاندُف"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "accelerator",
+    "meaning": "مضاعف عمولة بعد تجاوز الهدف",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ækˈsɛlɝˌeɪtɝ",
+      "ar": "أَكسِلِرِيْدِر"
+    },
+    "uk": {
+      "ipa": "əkˈsɛləˌreɪtə",
+      "ar": "أَكسِلَرِيْتَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "channel",
+    "meaning": "قناة بيع (أونلاين أو مباشر)",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈtʃænəl",
+      "ar": "تشَانَل"
+    },
+    "uk": {
+      "ipa": "ˈtʃænəl",
+      "ar": "تشَانَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "partner",
+    "meaning": "شريك توزيع أو بيع",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈpɑrtnɝ",
+      "ar": "پَارتنِر"
+    },
+    "uk": {
+      "ipa": "ˈpɑːtnə",
+      "ar": "پَاتنَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "affiliate",
+    "meaning": "شريك يسوّق بالعمولة",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "əˈfɪliˌeɪt",
+      "ar": "أَفِلِيِيْت"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "reselling",
+    "meaning": "إعادة البيع للمستخدم النهائي",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "riˈsɛlɪŋ",
+      "ar": "رِيسِلِن"
+    },
+    "uk": {
+      "ipa": "riːˈsɛlɪŋ",
+      "ar": "رِيسِلِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "freemium",
+    "meaning": "نموذج مجاني مع ميزات مدفوعة",
+    "pos": "noun",
+    "field": "sales",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "subscription",
+    "meaning": "اشتراك متكرر دوري",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "səbsˈkrɪpʃən",
+      "ar": "سَبسكرِپشَن"
+    },
+    "uk": {
+      "ipa": "sʌbˈskrɪpʃən",
+      "ar": "سَبسكرِپشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "addendum",
+    "meaning": "ملحق إضافي للعقد",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "əˈdɛndəm",
+      "ar": "أَدِندَم"
+    },
+    "uk": {
+      "ipa": "əˈdɛndəm",
+      "ar": "أَدِندَم"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "waiver",
+    "meaning": "تنازل رسمي عن شرط",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈweɪvɝ",
+      "ar": "وِيْڤِر"
+    },
+    "uk": {
+      "ipa": "ˈweɪvə",
+      "ar": "وِيْڤَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "penalty",
+    "meaning": "شرط جزائي للتأخير",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈpɛnəlti",
+      "ar": "پِنَلتِي"
+    },
+    "uk": {
+      "ipa": "ˈpɛnəlti",
+      "ar": "پِنَلتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "advertiser",
+    "meaning": "الجهة المعلنة",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈædvɝˌtaɪzɝ",
+      "ar": "أَدڤِرتَايزِر"
+    },
+    "uk": {
+      "ipa": "ˈædvəˌtaɪzə",
+      "ar": "أَدڤَتَايزَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "broadcaster",
+    "meaning": "قناة إذاعية أو تلفزيونية",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈbrɔdˌkæstɝ",
+      "ar": "برُودكَاستِر"
+    },
+    "uk": {
+      "ipa": "ˈbrɔːdkɑːstə",
+      "ar": "برُودكَاستَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "storyteller",
+    "meaning": "راوي قصص إبداعي للبراند",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈstɔriˌtɛlɝ",
+      "ar": "ستُورِيتِلِر"
+    },
+    "uk": {
+      "ipa": "ˈstɔːrɪˌtɛlə",
+      "ar": "ستُورِتِلَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "brandbook",
+    "meaning": "دليل قواعد الهوية البصرية",
+    "pos": "noun",
+    "field": "marketing",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "wordmark",
+    "meaning": "شعار مكتوب باسم البراند",
+    "pos": "noun",
+    "field": "marketing",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "monogram",
+    "meaning": "شعار من الحروف الأولى للاسم",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈmɑnəˌɡræm",
+      "ar": "مَانَجرَام"
+    },
+    "uk": {
+      "ipa": "ˈmɒnəʊˌɡræm",
+      "ar": "مُنُوجرَام"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "aesthetic",
+    "meaning": "الطابع الجمالي العام للبراند",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ɛsˈθɛtɪk",
+      "ar": "إِسثِتِك"
+    },
+    "uk": {
+      "ipa": "iːsˈθɛtɪk",
+      "ar": "إيسثِتِك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "moodboard",
+    "meaning": "لوحة أفكار وألوان بصرية",
+    "pos": "noun",
+    "field": "marketing",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "campaigning",
+    "meaning": "إدارة حملات إعلانية متكاملة",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "kæmˈpeɪnɪŋ",
+      "ar": "كَامپِيْنِن"
+    },
+    "uk": {
+      "ipa": "kæmˈpeɪnɪŋ",
+      "ar": "كَامپِيْنِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "amplification",
+    "meaning": "توسيع نطاق انتشار المحتوى",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˌæmpləfəˈkeɪʃən",
+      "ar": "أَمپلَفَكِيْشَن"
+    },
+    "uk": {
+      "ipa": "ˌæmplɪfɪˈkeɪʃən",
+      "ar": "أَمپلِفِكِيْشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "virality",
+    "meaning": "القدرة على الانتشار السريع",
+    "pos": "noun",
+    "field": "marketing",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "backlinks",
+    "meaning": "روابط خارجية تعزز ثقة جوجل",
+    "pos": "noun",
+    "field": "marketing",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "metadata",
+    "meaning": "بيانات وصفية لتحسين البحث",
+    "pos": "noun",
+    "field": "marketing",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "sitemap",
+    "meaning": "خريطة صفحات الموقع لجوجل",
+    "pos": "noun",
+    "field": "marketing",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "snippet",
+    "meaning": "مقتطف يظهر بنتائج البحث",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈsnɪpət",
+      "ar": "سنِپَت"
+    },
+    "uk": {
+      "ipa": "ˈsnɪpɪt",
+      "ar": "سنِپِت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "funneling",
+    "meaning": "توجيه الزائر بمراحل الشراء",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈfənəlɪŋ",
+      "ar": "فَنَلِن"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "remarketing",
+    "meaning": "إعادة التسويق لزوار سابقين",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "riˈmɑrkətɪŋ",
+      "ar": "رِيمَاركَتِن"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "prospects",
+    "meaning": "جمهور محتمل لم يشترِ بعد",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈprɑspɛks",
+      "ar": "پرَاسپِكس"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "lookalike",
+    "meaning": "جمهور مشابه لعملائك الحاليين",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈlʊkəˌlaɪk",
+      "ar": "لُكَلَايك"
+    },
+    "uk": {
+      "ipa": "ˈlʊkəˌlaɪk",
+      "ar": "لُكَلَايك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "demographics",
+    "meaning": "السن والجنس والمكان للجمهور",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˌdɛməˈɡræfɪks",
+      "ar": "دِمَجرَافِكس"
+    },
+    "uk": {
+      "ipa": "ˌdɛməˈɡræfɪks",
+      "ar": "دِمَجرَافِكس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "psychographics",
+    "meaning": "اهتمامات وسلوكيات الجمهور",
+    "pos": "noun",
+    "field": "marketing",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "affinity",
+    "meaning": "ميل وارتباط الجمهور بموضوع",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "əˈfɪnəti",
+      "ar": "أَفِنَتِي"
+    },
+    "uk": {
+      "ipa": "əˈfɪnɪti",
+      "ar": "أَفِنِتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "reachout",
+    "meaning": "تواصل مباشر مع الجمهور",
+    "pos": "noun",
+    "field": "marketing",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "sponsorships",
+    "meaning": "رعاية إعلامية لفعاليات",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈspɑnsɝˌʃɪps",
+      "ar": "سپَانسِرشِپس"
+    },
+    "uk": {
+      "ipa": "ˈspɒnsəˌʃɪps",
+      "ar": "سپُنسَشِپس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "endorsements",
+    "meaning": "تأييد شخصيات مشهورة للمنتج",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ɛnˈdɔrsmənts",
+      "ar": "إِندُورسمَنتس"
+    },
+    "uk": {
+      "ipa": "ɛnˈdɔːsmənts",
+      "ar": "إِندُوسمَنتس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "unboxing",
+    "meaning": "تصوير لحظة فتح علبة المنتج",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ənˈbɔkˌsɪŋ",
+      "ar": "أَنبُوكسِن"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "giveaways",
+    "meaning": "مسابقات لزيادة التفاعل",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈɡɪvəˌweɪz",
+      "ar": "جِڤَوِيْز"
+    },
+    "uk": {
+      "ipa": "ˈɡɪvəˌweɪz",
+      "ar": "جِڤَوِيْز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "referrals",
+    "meaning": "ترشيحات العملاء لأصدقائهم",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "rɪˈfɝəlz",
+      "ar": "رِفِرَلز"
+    },
+    "uk": {
+      "ipa": "rɪˈfɜːrəlz",
+      "ar": "رِفِيرَلز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "advocate",
+    "meaning": "عميل يروّج لك بحماس طوعيًا",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈædvəˌkeɪt",
+      "ar": "أَدڤَكِيْت"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "differentiator",
+    "meaning": "الميزة التي تميّزك عن غيرك",
+    "pos": "noun",
+    "field": "marketing",
+    "us": null,
+    "uk": {
+      "ipa": "ˈdɪfəˌrɛnʃɪˌeɪtə",
+      "ar": "دِفَرِنشِِيْتَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "slogan",
+    "meaning": "شعار لفظي للحملة",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈsloʊɡən",
+      "ar": "سلُوجَن"
+    },
+    "uk": {
+      "ipa": "ˈsləʊɡən",
+      "ar": "سلُوجَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "jargon",
+    "meaning": "مصطلحات فنية تخصصية",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈdʒɑrɡən",
+      "ar": "دجَارجَن"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "tone",
+    "meaning": "نبرة وأسلوب الكتابة والخطاب",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈtoʊn",
+      "ar": "تُون"
+    },
+    "uk": {
+      "ipa": "ˈtəʊn",
+      "ar": "تُون"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "recruiting",
+    "meaning": "توظيف واستقطاب كفاءات",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "rəˈkrutɪŋ",
+      "ar": "رَكرُوتِن"
+    },
+    "uk": {
+      "ipa": "rɪˈkruːtɪŋ",
+      "ar": "رِكرُوتِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "interviewer",
+    "meaning": "الشخص الذي يجري المقابلة",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "ˈɪntɝvˌjuɝ",
+      "ar": "إِنتِرڤيُوِر"
+    },
+    "uk": {
+      "ipa": "ˈɪntəˌvjuːə",
+      "ar": "إِنتَڤيُوَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "interviewee",
+    "meaning": "المرشح الذي يُجرى معه اللقاء",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "ˌɪntɝvjuˈi",
+      "ar": "إِنتِرڤيُوِي"
+    },
+    "uk": {
+      "ipa": "ˈɪntəˌvjuːiː",
+      "ar": "إِنتَڤيُوِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "shortlisted",
+    "meaning": "مدرج بالقائمة النهائية",
+    "pos": "adjective",
+    "field": "hr",
+    "us": null,
+    "uk": {
+      "ipa": "ˈʃɔːtlɪstɪd",
+      "ar": "شُوتلِستِد"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "vetting",
+    "meaning": "فحص والتحقق من جدية المرشح",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "ˈvɛtɪŋ",
+      "ar": "ڤِتِن"
+    },
+    "uk": {
+      "ipa": "ˈvɛtɪŋ",
+      "ar": "ڤِتِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "credential",
+    "meaning": "شهادة أو مؤهل رسمي",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "krəˈdɛnʃəl",
+      "ar": "كرَدِنشَل"
+    },
+    "uk": {
+      "ipa": "krɪˈdɛnʃəl",
+      "ar": "كرِدِنشَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "diploma",
+    "meaning": "شهادة دبلوم أو تخرج",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "dɪˈploʊmɑ",
+      "ar": "دِپلُومَا"
+    },
+    "uk": {
+      "ipa": "dɪˈpləʊmə",
+      "ar": "دِپلُومَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "accreditation",
+    "meaning": "اعتماد أكاديمي أو مهني",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "əˌkrɛdəˈteɪʃən",
+      "ar": "أَكرِدَتِيْشَن"
+    },
+    "uk": {
+      "ipa": "əˌkrɛdɪˈteɪʃən",
+      "ar": "أَكرِدِتِيْشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "transcript",
+    "meaning": "بيان درجات رسمي",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "ˈtrænsˌkrɪpt",
+      "ar": "ترَانسكرِپت"
+    },
+    "uk": {
+      "ipa": "ˈtrænskrɪpt",
+      "ar": "ترَانسكرِپت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "apprentice",
+    "meaning": "متدرب عملي تحت إشراف",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "əˈprɛntəs",
+      "ar": "أَپرِنتَس"
+    },
+    "uk": {
+      "ipa": "əˈprɛntɪs",
+      "ar": "أَپرِنتِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "trainee",
+    "meaning": "متدرب جديد في برنامج تأهيل",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "ˈtreɪˈni",
+      "ar": "ترِيْنِي"
+    },
+    "uk": {
+      "ipa": "ˈtreɪniː",
+      "ar": "ترِيْنِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "fellowship",
+    "meaning": "زمالة تدريبية متقدمة",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "ˈfɛloʊˌʃɪp",
+      "ar": "فِلُوشِپ"
+    },
+    "uk": {
+      "ipa": "ˈfɛləʊˌʃɪp",
+      "ar": "فِلُوشِپ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "internship",
+    "meaning": "فترة تدريب عملي للطلاب",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "ˈɪntɝnˌʃɪp",
+      "ar": "إِنتِرنشِپ"
+    },
+    "uk": {
+      "ipa": "ɪnˈtɜːnʃɪp",
+      "ar": "إِنتِينشِپ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "handbooks",
+    "meaning": "أدلة سياسات الموظفين",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "ˈhændˌbʊks",
+      "ar": "هَاندبُكس"
+    },
+    "uk": {
+      "ipa": "ˈhændbʊks",
+      "ar": "هَاندبُكس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "attendance",
+    "meaning": "تسجيل الحضور والانصراف",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "əˈtɛndəns",
+      "ar": "أَتِندَنس"
+    },
+    "uk": {
+      "ipa": "əˈtɛndəns",
+      "ar": "أَتِندَنس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "tardiness",
+    "meaning": "التأخر المتكرر عن الموعد",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "ˈtɑrdinəs",
+      "ar": "تَاردِينَس"
+    },
+    "uk": {
+      "ipa": "ˈtɑːdɪnəs",
+      "ar": "تَادِنَس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "absentee",
+    "meaning": "موظف متغيب عن العمل",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "ˌæbsənˈti",
+      "ar": "أَبسَنتِي"
+    },
+    "uk": {
+      "ipa": "ˌæbsənˈtiː",
+      "ar": "أَبسَنتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "roster",
+    "meaning": "جدول توزيع الورديات والموظفين",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "ˈrɑstɝ",
+      "ar": "رَاستِر"
+    },
+    "uk": {
+      "ipa": "ˈrɒstə",
+      "ar": "رُستَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "scheduling",
+    "meaning": "تنظيم مواعيد العمل والإجازات",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "ˈskɛdʒulɪŋ",
+      "ar": "سكِدجُولِن"
+    },
+    "uk": {
+      "ipa": "ˈʃɛdjuːlɪŋ",
+      "ar": "شِديُولِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "overwork",
+    "meaning": "تحميل الموظف فوق طاقته",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "ˌoʊvɝˈwɝk",
+      "ar": "أُوڤِروِرك"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "worklife",
+    "meaning": "توازن الحياة والشغل",
+    "pos": "noun",
+    "field": "hr",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "wellness",
+    "meaning": "برامج صحة ورفاهية الموظفين",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "ˈwɛlnəs",
+      "ar": "وِلنَس"
+    },
+    "uk": {
+      "ipa": "ˈwɛlnəs",
+      "ar": "وِلنَس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "assistance",
+    "meaning": "برامج مساعدة ودعم الموظفين",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "əˈsɪstəns",
+      "ar": "أَسِستَنس"
+    },
+    "uk": {
+      "ipa": "əˈsɪstəns",
+      "ar": "أَسِستَنس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "grievances",
+    "meaning": "الشكاوى والتظلمات الوظيفية",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "ˈɡrivənsəz",
+      "ar": "جرِيڤَنسَز"
+    },
+    "uk": {
+      "ipa": "ˈɡriːvənsɪz",
+      "ar": "جرِيڤَنسِز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "whistleblowing",
+    "meaning": "الإبلاغ عن مخالفات إدارية",
+    "pos": "noun",
+    "field": "hr",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "disciplinary",
+    "meaning": "إجراء تأديبي رسمي",
+    "pos": "adjective",
+    "field": "hr",
+    "us": {
+      "ipa": "ˈdɪsəpləˌnɛri",
+      "ar": "دِسَپلَنِرِي"
+    },
+    "uk": {
+      "ipa": "ˈdɪsɪˌplɪnəri",
+      "ar": "دِسِپلِنَرِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "reprimand",
+    "meaning": "توبيخ أو لفت نظر رسمي",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "ˈrɛprəˌmænd",
+      "ar": "رِپرَمَاند"
+    },
+    "uk": {
+      "ipa": "ˈrɛprɪˌmɑːnd",
+      "ar": "رِپرِمَاند"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "exit",
+    "meaning": "إجراءات ترك الشركة",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "ˈɛɡzɪt",
+      "ar": "إِجزِت"
+    },
+    "uk": {
+      "ipa": "ˈɛɡzɪt",
+      "ar": "إِجزِت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "relocation",
+    "meaning": "نقل الموظف لفرع آخر",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "ˌriˈloʊˈkeɪʃən",
+      "ar": "رِيلُوكِيْشَن"
+    },
+    "uk": {
+      "ipa": "rɪləʊˈkeɪʃən",
+      "ar": "رِلُوكِيْشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "expat",
+    "meaning": "موظف مغترب يعمل بالخارج",
+    "pos": "noun",
+    "field": "hr",
+    "us": null,
+    "uk": {
+      "ipa": "ɛkˈspæt",
+      "ar": "إِكسپَات"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "remuneration",
+    "meaning": "إجمالي الأجر والمزايا",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "rɪmˌjunɝˈeɪʃən",
+      "ar": "رِميُونِرِيْشَن"
+    },
+    "uk": {
+      "ipa": "rɪˌmjuːnəˈreɪʃən",
+      "ar": "رِميُونَرِيْشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "commission",
+    "meaning": "نسبة عمولة ضمن الأجر",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "kəˈmɪʃən",
+      "ar": "كَمِشَن"
+    },
+    "uk": {
+      "ipa": "kəˈmɪʃən",
+      "ar": "كَمِشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "reimbursements",
+    "meaning": "مبالغ مستردة لمصاريف شغل",
+    "pos": "noun",
+    "field": "hr",
+    "us": {
+      "ipa": "ˌriɪmˈbɝsmənts",
+      "ar": "رِيِمبِرسمَنتس"
+    },
+    "uk": {
+      "ipa": "ˌriːɪmˈbɜːsmənts",
+      "ar": "رِيِمبِيسمَنتس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "introductory",
+    "meaning": "افتتاحي أو تعريفي بالمقابلة",
+    "pos": "adjective",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˌɪntrəˈdəktɝi",
+      "ar": "إِنترَدَكتِرِي"
+    },
+    "uk": {
+      "ipa": "ˌɪntrəˈdʌktəˌri",
+      "ar": "إِنترَدَكتَرِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "overview",
+    "meaning": "نظرة عامة مختصرة عن خبرتك",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈoʊvɝvˌju",
+      "ar": "أُوڤِرڤيُو"
+    },
+    "uk": {
+      "ipa": "ˈəʊvəˌvjuː",
+      "ar": "أُوڤَڤيُو"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "summary",
+    "meaning": "ملخص مهني قوي في البداية",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈsəmɝi",
+      "ar": "سَمِرِي"
+    },
+    "uk": {
+      "ipa": "ˈsʌməri",
+      "ar": "سَمَرِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "elevator",
+    "meaning": "عرض نفسك في دقيقة (Elevator Pitch)",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈɛləˌveɪtɝ",
+      "ar": "إِلَڤِيْدِر"
+    },
+    "uk": {
+      "ipa": "ˈɛlɪˌveɪtə",
+      "ar": "إِلِڤِيْتَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "qualifications",
+    "meaning": "المؤهلات والخبرات المطلوبة",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˌkwɑləfəˈkeɪʃənz",
+      "ar": "كوَالَفَكِيْشَنز"
+    },
+    "uk": {
+      "ipa": "ˌkwɒlɪfɪˈkeɪʃənz",
+      "ar": "كوُلِفِكِيْشَنز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "competencies",
+    "meaning": "المهارات والجدارات العملية",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈkɑmpətɪnsiz",
+      "ar": "كَامپَتِنسِيز"
+    },
+    "uk": {
+      "ipa": "ˈkɒmpɪtənsiz",
+      "ar": "كُمپِتَنسِيز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "proficiency",
+    "meaning": "مستوى إتقان لغة أو أداة",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "prəˈfɪʃənsi",
+      "ar": "پرَفِشَنسِي"
+    },
+    "uk": {
+      "ipa": "prəˈfɪʃənsi",
+      "ar": "پرَفِشَنسِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "fluency",
+    "meaning": "الطلاقة في التحدث بالإنجليزية",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈfluənsi",
+      "ar": "فلُوَنسِي"
+    },
+    "uk": {
+      "ipa": "ˈfluːənsi",
+      "ar": "فلُوَنسِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "bilingual",
+    "meaning": "إجادة لغتين عمل",
+    "pos": "adjective",
+    "field": "interviews",
+    "us": {
+      "ipa": "baɪˈlɪŋɡwəl",
+      "ar": "بَايلِنجوَل"
+    },
+    "uk": {
+      "ipa": "baɪˈlɪŋɡwəl",
+      "ar": "بَايلِنجوَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "analytical",
+    "meaning": "تحليلي ومنطقي في حل المشكلات",
+    "pos": "adjective",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˌænəˈlɪtɪkəl",
+      "ar": "أَنَلِتِكَل"
+    },
+    "uk": {
+      "ipa": "ˌænəˈlɪtɪkəl",
+      "ar": "أَنَلِتِكَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "strategic",
+    "meaning": "يفكر بعقلية بعيدة المدى",
+    "pos": "adjective",
+    "field": "interviews",
+    "us": {
+      "ipa": "strəˈtidʒɪk",
+      "ar": "سترَتِيدجِك"
+    },
+    "uk": {
+      "ipa": "strəˈtiːdʒɪk",
+      "ar": "سترَتِيدجِك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "innovative",
+    "meaning": "مبدع ويقترح حلولًا جديدة",
+    "pos": "adjective",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈɪnəˌveɪtɪv",
+      "ar": "إِنَڤِيْتِڤ"
+    },
+    "uk": {
+      "ipa": "ˈɪnəˌveɪtɪv",
+      "ar": "إِنَڤِيْتِڤ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "pragmatic",
+    "meaning": "عملي وواقعي في التنفيذ",
+    "pos": "adjective",
+    "field": "interviews",
+    "us": {
+      "ipa": "præɡˈmætɪk",
+      "ar": "پرَاجمَاتِك"
+    },
+    "uk": {
+      "ipa": "præɡˈmætɪk",
+      "ar": "پرَاجمَاتِك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "diplomatic",
+    "meaning": "دبلوماسي في حل الخلافات",
+    "pos": "adjective",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˌdɪpləˈmætɪk",
+      "ar": "دِپلَمَاتِك"
+    },
+    "uk": {
+      "ipa": "ˌdɪpləˈmætɪk",
+      "ar": "دِپلَمَاتِك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "collaborator",
+    "meaning": "عضو متعاون داخل الفريق",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "kəˈlæbɝˌeɪtɝ",
+      "ar": "كَلَابِرِيْدِر"
+    },
+    "uk": {
+      "ipa": "kəˈlæbɔːˌreɪtə",
+      "ar": "كَلَابُورِيْتَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "organizer",
+    "meaning": "شخص منظم للمهام والمواعيد",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈɔrɡəˌnaɪzɝ",
+      "ar": "أُورجَنَايزِر"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "communicator",
+    "meaning": "متواصل فعّال وواضح",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "kəmˈjunəˌkeɪtɝ",
+      "ar": "كَميُونَكِيْدِر"
+    },
+    "uk": {
+      "ipa": "kəˈmjuːnɪˌkeɪtə",
+      "ar": "كَميُونِكِيْتَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "negotiator",
+    "meaning": "مفاوض بارع وهادئ",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "nəˈɡoʊʃiˌeɪtɝ",
+      "ar": "نَجُوشِيِيْدِر"
+    },
+    "uk": {
+      "ipa": "nɪˈɡəʊʃɪˌeɪtə",
+      "ar": "نِجُوشِِيْتَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "presenter",
+    "meaning": "متحدث واثق أمام الجمهور",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈprɛzəntɝ",
+      "ar": "پرِزَنتِر"
+    },
+    "uk": {
+      "ipa": "prɪˈzɛntə",
+      "ar": "پرِزِنتَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "motivator",
+    "meaning": "ملهم ويشجع من حوله",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈmoʊtəveɪtɝ",
+      "ar": "مُودَڤِيْدِر"
+    },
+    "uk": {
+      "ipa": "ˈməʊtɪˌveɪtə",
+      "ar": "مُوتِڤِيْتَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "mentor",
+    "meaning": "مرشد يساعد الأقل خبرة",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈmɛnˌtɔr",
+      "ar": "مِنتُور"
+    },
+    "uk": {
+      "ipa": "ˈmɛntɔː",
+      "ar": "مِنتُو"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "mentee",
+    "meaning": "متدرب يتعلم من مرشد",
+    "pos": "noun",
+    "field": "interviews",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "aspiration",
+    "meaning": "هدف وظيفي تسعى إليه",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˌæspɝˈeɪʃən",
+      "ar": "أَسپِرِيْشَن"
+    },
+    "uk": {
+      "ipa": "ˌæspəˈreɪʃən",
+      "ar": "أَسپَرِيْشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "curious",
+    "meaning": "شغوف بالتعلم المستمر",
+    "pos": "adjective",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈkjʊriəs",
+      "ar": "كيُرِيَس"
+    },
+    "uk": {
+      "ipa": "ˈkjʊrɪəs",
+      "ar": "كيُرِيَس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "coachability",
+    "meaning": "مرونة في تقبّل التوجيه",
+    "pos": "noun",
+    "field": "interviews",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "humility",
+    "meaning": "التواضع والاستعداد للتعلم",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "hjuˈmɪlɪti",
+      "ar": "هيُومِلِتِي"
+    },
+    "uk": {
+      "ipa": "hjuːˈmɪlɪti",
+      "ar": "هيُومِلِتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "empathy",
+    "meaning": "تفهم ظروف الزملاء والعملاء",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈɛmpəθi",
+      "ar": "إِمپَثِي"
+    },
+    "uk": {
+      "ipa": "ˈɛmpəθi",
+      "ar": "إِمپَثِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "grit",
+    "meaning": "إصرار وعزيمة رغم الصعاب",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈɡrɪt",
+      "ar": "جرِت"
+    },
+    "uk": {
+      "ipa": "ˈɡrɪt",
+      "ar": "جرِت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "perseverance",
+    "meaning": "المثابرة حتى تحقيق الهدف",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˌpɝsəˈvɪrəns",
+      "ar": "پِرسَڤِرَنس"
+    },
+    "uk": {
+      "ipa": "ˌpɜːsɪˈviərəns",
+      "ar": "پِيسِڤِيَرَنس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "adaptable",
+    "meaning": "يتأقلم بسرعة مع التغييرات",
+    "pos": "adjective",
+    "field": "interviews",
+    "us": {
+      "ipa": "əˈdæptəbəl",
+      "ar": "أَدَاپتَبَل"
+    },
+    "uk": {
+      "ipa": "əˈdæptəbəl",
+      "ar": "أَدَاپتَبَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "agile",
+    "meaning": "رشيق وسريع الاستجابة",
+    "pos": "adjective",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈædʒəl",
+      "ar": "أَدجَل"
+    },
+    "uk": {
+      "ipa": "ˈædʒaɪl",
+      "ar": "أَدجَايل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "proactivity",
+    "meaning": "المبادرة دون انتظار توجيه",
+    "pos": "noun",
+    "field": "interviews",
+    "us": null,
+    "uk": {
+      "ipa": "prəʊkˈtɪvɪti",
+      "ar": "پرُوكتِڤِتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "dependability",
+    "meaning": "الالتزام والوفاء بالوعود",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "dɪˌpɛndəˈbɪlɪti",
+      "ar": "دِپِندَبِلِتِي"
+    },
+    "uk": {
+      "ipa": "dɪˌpɛndəˈbɪlɪti",
+      "ar": "دِپِندَبِلِتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "trustworthiness",
+    "meaning": "الأمانة وحفظ أسرار العمل",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈtrəstˌwɝðinəs",
+      "ar": "ترَستوِرذِينَس"
+    },
+    "uk": {
+      "ipa": "ˈtrʌstwəðɪnəs",
+      "ar": "ترَستوَذِنَس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "punctual",
+    "meaning": "منضبط ودقيق في مواعيده",
+    "pos": "adjective",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈpəŋktʃuəl",
+      "ar": "پَنكتشُوَل"
+    },
+    "uk": {
+      "ipa": "ˈpʌŋktʃuːəl",
+      "ar": "پَنكتشُوَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "responsive",
+    "meaning": "سريع الرد والمتابعة",
+    "pos": "adjective",
+    "field": "interviews",
+    "us": {
+      "ipa": "rɪˈspɑnsɪv",
+      "ar": "رِسپَانسِڤ"
+    },
+    "uk": {
+      "ipa": "rɪˈspɒnsɪv",
+      "ar": "رِسپُنسِڤ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "preparation",
+    "meaning": "التحضير الجيد قبل المقابلة",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˌprɛpɝˈeɪʃən",
+      "ar": "پرِپِرِيْشَن"
+    },
+    "uk": {
+      "ipa": "ˌprɛpəˈreɪʃən",
+      "ar": "پرِپَرِيْشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "research",
+    "meaning": "دراسة الشركة قبل اللقاء",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈrisɝtʃ",
+      "ar": "رِيسِرتش"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "rehearsal",
+    "meaning": "التدرب المسبق على الإجابات",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "riˈhɝsəl",
+      "ar": "رِيهِرسَل"
+    },
+    "uk": {
+      "ipa": "rɪˈhɜːsəl",
+      "ar": "رِهِيسَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "enthusiasm",
+    "meaning": "حماس صادق للدور الوظيفي",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "ɪnˈθuziˌæzəm",
+      "ar": "إِنثُوزِيَازَم"
+    },
+    "uk": {
+      "ipa": "ɛnθˈjuːzɪˌæzəm",
+      "ar": "إِنثيُوزَِازَم"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "clarification",
+    "meaning": "طلب توضيح للسؤال بلباقة",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˌklɛrəfəˈkeɪʃən",
+      "ar": "كلِرَفَكِيْشَن"
+    },
+    "uk": {
+      "ipa": "ˌklærɪfɪˈkeɪʃən",
+      "ar": "كلَارِفِكِيْشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "takeaway",
+    "meaning": "الخلاصة أو الدرس المستفاد",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈteɪkəˌweɪ",
+      "ar": "تِيْكَوِيْ"
+    },
+    "uk": {
+      "ipa": "ˈteɪkəˌweɪ",
+      "ar": "تِيْكَوِيْ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "reflection",
+    "meaning": "تقييم وتأمل في تجربة سابقة",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "rɪˈflɛkʃən",
+      "ar": "رِفلِكشَن"
+    },
+    "uk": {
+      "ipa": "rɪˈflɛkʃən",
+      "ar": "رِفلِكشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "growthmindset",
+    "meaning": "عقلية تؤمن بالتطور بالتدريب",
+    "pos": "noun",
+    "field": "interviews",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "nextsteps",
+    "meaning": "الخطوات التالية بعد المقابلة",
+    "pos": "noun",
+    "field": "interviews",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "thankyou",
+    "meaning": "رسالة شكر رسمية بعد المقابلة",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈθæŋˈkju",
+      "ar": "ثَانكيُو"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "notice",
+    "meaning": "فترة الإشعار لعملك الحالي",
+    "pos": "noun",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈnoʊtəs",
+      "ar": "نُودَس"
+    },
+    "uk": {
+      "ipa": "ˈnəʊtɪs",
+      "ar": "نُوتِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "onboarding",
+    "meaning": "بداية رحلتك داخل الشركة",
+    "pos": "noun",
+    "field": "interviews",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "showcase",
+    "meaning": "استعراض أفضل مشاريعك",
+    "pos": "verb",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈʃoʊˌkeɪs",
+      "ar": "شُوكِيْس"
+    },
+    "uk": {
+      "ipa": "ˈʃəʊkeɪs",
+      "ar": "شُوكِيْس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "demonstrate",
+    "meaning": "إثبات مهارتك بمثال حقيقي",
+    "pos": "verb",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈdɛmənˌstreɪt",
+      "ar": "دِمَنسترِيْت"
+    },
+    "uk": {
+      "ipa": "ˈdɛmənˌstreɪt",
+      "ar": "دِمَنسترِيْت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "validate",
+    "meaning": "التأكد من دقة المعلومة",
+    "pos": "verb",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈvælədeɪt",
+      "ar": "ڤَالَدِيْت"
+    },
+    "uk": {
+      "ipa": "ˈvælɪˌdeɪt",
+      "ar": "ڤَالِدِيْت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "quantify",
+    "meaning": "التعبير عن إنجازك بالأرقام",
+    "pos": "verb",
+    "field": "interviews",
+    "us": {
+      "ipa": "ˈkwɑntɪˌfaɪ",
+      "ar": "كوَانتِفَاي"
+    },
+    "uk": {
+      "ipa": "ˈkwɒntɪˌfaɪ",
+      "ar": "كوُنتِفَاي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "businesscase",
+    "meaning": "حالة عملية لشرح قرارك",
+    "pos": "noun",
+    "field": "business",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "benchmarking",
+    "meaning": "مقارنة أدائك بمتوسط السوق",
+    "pos": "noun",
+    "field": "business",
+    "us": null,
+    "uk": {
+      "ipa": "ˈbɛntʃmɑːkɪŋ",
+      "ar": "بِنتشمَاكِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "turnaround",
+    "meaning": "خطة إنقاذ وتحسين الأرباح",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈtɝnɝˌaʊnd",
+      "ar": "تِرنِرَاوند"
+    },
+    "uk": {
+      "ipa": "ˈtɜːnəˌraʊnd",
+      "ar": "تِينَرَاوند"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "restructure",
+    "meaning": "إعادة هيكلة الشركة أو القسم",
+    "pos": "verb",
+    "field": "business",
+    "us": {
+      "ipa": "riˈstrəktʃɝ",
+      "ar": "رِيسترَكتشِر"
+    },
+    "uk": {
+      "ipa": "rɪˈstrʌktʃə",
+      "ar": "رِسترَكتشَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "diversification",
+    "meaning": "تنويع الاستثمارات ومصادر الدخل",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "daɪˌvɝsəfəˈkeɪʃən",
+      "ar": "دَايڤِرسَفَكِيْشَن"
+    },
+    "uk": {
+      "ipa": "daɪˌvɜːsɪfɪˈkeɪʃən",
+      "ar": "دَايڤِيسِفِكِيْشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "expansion",
+    "meaning": "التوسّع في أسواق جديدة",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ɪkˈspænʃən",
+      "ar": "إِكسپَانشَن"
+    },
+    "uk": {
+      "ipa": "ɛkˈspænʃən",
+      "ar": "إِكسپَانشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "localization",
+    "meaning": "ملاءمة المنتج للثقافة المحلية",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˌloʊkələˈzeɪʃən",
+      "ar": "لُوكَلَزِيْشَن"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "monetize",
+    "meaning": "تحويل الخدمة لمصدر دخل",
+    "pos": "verb",
+    "field": "business",
+    "us": {
+      "ipa": "ˈmɑnəˌtaɪz",
+      "ar": "مَانَتَايز"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "pricing",
+    "meaning": "استراتيجية تحديد الأسعار",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈpraɪsɪŋ",
+      "ar": "پرَايسِن"
+    },
+    "uk": {
+      "ipa": "ˈpraɪsɪŋ",
+      "ar": "پرَايسِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "subscription",
+    "meaning": "نموذج إيرادات بالاشتراك",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "səbsˈkrɪpʃən",
+      "ar": "سَبسكرِپشَن"
+    },
+    "uk": {
+      "ipa": "sʌbˈskrɪpʃən",
+      "ar": "سَبسكرِپشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "licensing",
+    "meaning": "عقد منح حقوق استخدام",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈlaɪsənsɪŋ",
+      "ar": "لَايسَنسِن"
+    },
+    "uk": {
+      "ipa": "ˈlaɪsənsɪŋ",
+      "ar": "لَايسَنسِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "franchisee",
+    "meaning": "الحاصل على حق الامتياز",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈfrænˌtʃaɪˈzi",
+      "ar": "فرَانتشَايزِي"
+    },
+    "uk": {
+      "ipa": "ˈfrɑːntʃɪˌsiː",
+      "ar": "فرَانتشِسِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "franchisor",
+    "meaning": "مانح حق الامتياز التجاري",
+    "pos": "noun",
+    "field": "business",
+    "us": null,
+    "uk": {
+      "ipa": "ˈfrɑːntʃaɪzə",
+      "ar": "فرَانتشَايزَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "distributor",
+    "meaning": "موزّع معتمد للمنتجات",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "dɪˈstrɪbjətɝ",
+      "ar": "دِسترِبيَدِر"
+    },
+    "uk": {
+      "ipa": "dɪˈstrɪbjuːtə",
+      "ar": "دِسترِبيُوتَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "wholesaler",
+    "meaning": "تاجر بيع بالجملة",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈhoʊlˌseɪlɝ",
+      "ar": "هُولسِيْلِر"
+    },
+    "uk": {
+      "ipa": "ˈhəʊlseɪlə",
+      "ar": "هُولسِيْلَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "retailer",
+    "meaning": "متجر بيع بالتجزئة",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈriˌteɪlɝ",
+      "ar": "رِيتِيْلِر"
+    },
+    "uk": {
+      "ipa": "ˈriːteɪlə",
+      "ar": "رِيتِيْلَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "procurement",
+    "meaning": "إدارة المشتريات والتعاقدات",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "proʊkˈjʊrmənt",
+      "ar": "پرُوكيُرمَنت"
+    },
+    "uk": {
+      "ipa": "prəˈkjɔːmənt",
+      "ar": "پرَكيُومَنت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "sourcing",
+    "meaning": "توفير الموردين والخامات",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈsɔrsɪŋ",
+      "ar": "سُورسِن"
+    },
+    "uk": {
+      "ipa": "ˈsɔːsɪŋ",
+      "ar": "سُوسِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "disclosure",
+    "meaning": "الإفصاح الرسمي عن البيانات",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "dɪˈskloʊʒɝ",
+      "ar": "دِسكلُوچِر"
+    },
+    "uk": {
+      "ipa": "dɪsˈkləʊʒə",
+      "ar": "دِسكلُوچَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "stakeholders",
+    "meaning": "الأطراف المتأثرة بقرارات الشركة",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈsteɪkˌhoʊldɝz",
+      "ar": "ستِيْكهُولدِرز"
+    },
+    "uk": {
+      "ipa": "ˈsteɪkhəʊldəz",
+      "ar": "ستِيْكهُولدَز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "shareholders",
+    "meaning": "المساهمون المالكون للأسهم",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈʃɛrˌhoʊldɝz",
+      "ar": "شِرهُولدِرز"
+    },
+    "uk": {
+      "ipa": "ˈʃeəhəʊldəz",
+      "ar": "شِيَهُولدَز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "subsidiaries",
+    "meaning": "الشركات التابعة للمجموعة",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "səbˈsɪdiˌɛriz",
+      "ar": "سَبسِدِيِرِيز"
+    },
+    "uk": {
+      "ipa": "sʌbˈsɪdjərɪz",
+      "ar": "سَبسِديَرِز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "conglomerate",
+    "meaning": "مجموعة شركات كبرى متعددة الأنشطة",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "kənˈɡlɑmɝət",
+      "ar": "كَنجلَامِرَت"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "holding",
+    "meaning": "شركة قابضة تملك أخرى",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈhoʊldɪŋ",
+      "ar": "هُولدِن"
+    },
+    "uk": {
+      "ipa": "ˈhəʊldɪŋ",
+      "ar": "هُولدِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "jointventure",
+    "meaning": "مشروع مشترك بين شركتين",
+    "pos": "noun",
+    "field": "business",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "copyrights",
+    "meaning": "حقوق الملكية الفكرية",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈkɑpiˌraɪts",
+      "ar": "كَاپِيرَايتس"
+    },
+    "uk": {
+      "ipa": "ˈkɒpɪˌraɪts",
+      "ar": "كُپِرَايتس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "trademarks",
+    "meaning": "العلامات التجارية المسجّلة",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈtreɪdˌmɑrks",
+      "ar": "ترِيْدمَاركس"
+    },
+    "uk": {
+      "ipa": "ˈtreɪdmɑːks",
+      "ar": "ترِيْدمَاكس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "patents",
+    "meaning": "براءات الاختراع المسجّلة",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈpætənts",
+      "ar": "پَادَنتس"
+    },
+    "uk": {
+      "ipa": "ˈpeɪtənts",
+      "ar": "پِيْتَنتس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "disputes",
+    "meaning": "النزاعات التجارية والقانونية",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "dɪˈspjuts",
+      "ar": "دِسپيُوتس"
+    },
+    "uk": {
+      "ipa": "dɪsˈpjuːts",
+      "ar": "دِسپيُوتس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "settlement",
+    "meaning": "تسوية ودّية أو مالية للنزاع",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈsɛtəlmənt",
+      "ar": "سِدَلمَنت"
+    },
+    "uk": {
+      "ipa": "ˈsɛtəlmənt",
+      "ar": "سِتَلمَنت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "litigation",
+    "meaning": "التقاضي أمام المحاكم",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˌlɪtəˈɡeɪʃən",
+      "ar": "لِدَجِيْشَن"
+    },
+    "uk": {
+      "ipa": "ˌlɪtɪˈɡeɪʃən",
+      "ar": "لِتِجِيْشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "indemnification",
+    "meaning": "ضمان التعويض القانوني",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˌɪnˌdɛmnəfɪˈkeɪʃən",
+      "ar": "إِندِمنَفِكِيْشَن"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "insurance",
+    "meaning": "وثائق التأمين ضد المخاطر",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˌɪnˈʃʊrəns",
+      "ar": "إِنشُرَنس"
+    },
+    "uk": {
+      "ipa": "ɪnˈʃɔːrəns",
+      "ar": "إِنشُورَنس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "underwriting",
+    "meaning": "تقييم المخاطر قبل التأمين",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈəndɝˈraɪtɪŋ",
+      "ar": "أَندِررَايتِن"
+    },
+    "uk": {
+      "ipa": "ˌʌndəˈraɪtɪŋ",
+      "ar": "أَندَرَايتِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "actuary",
+    "meaning": "خبير حسابات المخاطر والتأمين",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈæktʃuˈɛˌri",
+      "ar": "أَكتشُوِرِي"
+    },
+    "uk": {
+      "ipa": "ˈæktʃuːəri",
+      "ar": "أَكتشُوَرِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "brokerage",
+    "meaning": "شركة أو خدمة وساطة مالية",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈbroʊkɝɪdʒ",
+      "ar": "برُوكِرِدج"
+    },
+    "uk": {
+      "ipa": "ˈbrəʊkrɪdʒ",
+      "ar": "برُوكرِدج"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "amortize",
+    "meaning": "إطفاء أصل أو دين على سنوات",
+    "pos": "verb",
+    "field": "business",
+    "us": {
+      "ipa": "ˈæmɝˌtaɪz",
+      "ar": "أَمِرتَايز"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "depreciate",
+    "meaning": "تناقص قيمة الأصل تدريجيًا",
+    "pos": "verb",
+    "field": "business",
+    "us": {
+      "ipa": "dɪˈpriʃiˌeɪt",
+      "ar": "دِپرِيشِيِيْت"
+    },
+    "uk": {
+      "ipa": "dɪˈpriːʃɪˌeɪt",
+      "ar": "دِپرِيشِِيْت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "reconcile",
+    "meaning": "مطابقة القيود البنكية والدفاتر",
+    "pos": "verb",
+    "field": "business",
+    "us": {
+      "ipa": "ˈrɛkənˌsaɪl",
+      "ar": "رِكَنسَايل"
+    },
+    "uk": {
+      "ipa": "ˈrɛkənˌsaɪl",
+      "ar": "رِكَنسَايل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "forecasting",
+    "meaning": "التنبؤ بالمبيعات والمصروفات",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈfɔrˌkæstɪŋ",
+      "ar": "فُوركَاستِن"
+    },
+    "uk": {
+      "ipa": "ˈfɔːkɑːstɪŋ",
+      "ar": "فُوكَاستِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "payroll",
+    "meaning": "صرف رواتب الموظفين شهريًا",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈpeɪˌroʊl",
+      "ar": "پِيْرُول"
+    },
+    "uk": {
+      "ipa": "ˈpeɪrəʊl",
+      "ar": "پِيْرُول"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "receivable",
+    "meaning": "مبلغ مستحق التحصيل",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "rɪˈsivəbəl",
+      "ar": "رِسِيڤَبَل"
+    },
+    "uk": {
+      "ipa": "rɪˈsiːvəbəl",
+      "ar": "رِسِيڤَبَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "payable",
+    "meaning": "مبلغ مستحق السداد",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈpeɪəbəl",
+      "ar": "پِيَْبَل"
+    },
+    "uk": {
+      "ipa": "ˈpeɪəbəl",
+      "ar": "پِيَْبَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "funding",
+    "meaning": "تمويل لتوسيع النشاط",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈfəndɪŋ",
+      "ar": "فَندِن"
+    },
+    "uk": {
+      "ipa": "ˈfʌndɪŋ",
+      "ar": "فَندِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "investors",
+    "meaning": "المستثمرون في الشركة",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˌɪnˈvɛstɝz",
+      "ar": "إِنڤِستِرز"
+    },
+    "uk": {
+      "ipa": "ɪnˈvɛstəz",
+      "ar": "إِنڤِستَز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "nonprofit",
+    "meaning": "مؤسسة غير ربحية خيرية",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "nɑnˈprɑfət",
+      "ar": "نَانپرَافَت"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "impact",
+    "meaning": "الأثر المجتمعي أو المالي",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈɪmpækt",
+      "ar": "إِمپَاكت"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "innovation",
+    "meaning": "الابتكار وتطوير الحلول",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˌɪnəˈveɪʃən",
+      "ar": "إِنَڤِيْشَن"
+    },
+    "uk": {
+      "ipa": "ˌɪnəˈveɪʃən",
+      "ar": "إِنَڤِيْشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "excellence",
+    "meaning": "السعي للتميّز المستمر",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈɛksələns",
+      "ar": "إِكسَلَنس"
+    },
+    "uk": {
+      "ipa": "ˈɛksələns",
+      "ar": "إِكسَلَنس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "mastery",
+    "meaning": "الإتقان التام للمهارة",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈmæstɝi",
+      "ar": "مَاستِرِي"
+    },
+    "uk": {
+      "ipa": "ˈmɑːstəri",
+      "ar": "مَاستَرِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "ethics",
+    "meaning": "أخلاقيات العمل والمجتمع",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈɛθɪks",
+      "ar": "إِثِكس"
+    },
+    "uk": {
+      "ipa": "ˈɛθɪks",
+      "ar": "إِثِكس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "trust",
+    "meaning": "الثقة المتبادلة بين الأطراف",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈtrəst",
+      "ar": "ترَست"
+    },
+    "uk": {
+      "ipa": "ˈtrʌst",
+      "ar": "ترَست"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "reputation",
+    "meaning": "سمعة الشركة لدى العملاء",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˌrɛpjəˈteɪʃən",
+      "ar": "رِپيَتِيْشَن"
+    },
+    "uk": {
+      "ipa": "ˌrɛpjuːˈteɪʃən",
+      "ar": "رِپيُوتِيْشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "credibility",
+    "meaning": "مصداقية الكلام والوعود",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˌkrɛdəˈbɪlɪti",
+      "ar": "كرِدَبِلِتِي"
+    },
+    "uk": {
+      "ipa": "ˌkrɛdɪˈbɪlɪti",
+      "ar": "كرِدِبِلِتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "collaboration",
+    "meaning": "التعاون بين الإدارات",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "kəˌlæbɝˈeɪʃən",
+      "ar": "كَلَابِرِيْشَن"
+    },
+    "uk": {
+      "ipa": "kəˌlæbəˈreɪʃən",
+      "ar": "كَلَابَرِيْشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "execution",
+    "meaning": "التنفيذ الدقيق للخطة",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˌɛksəkˈjuʃən",
+      "ar": "إِكسَكيُوشَن"
+    },
+    "uk": {
+      "ipa": "ˌɛksɪˈkjuːʃən",
+      "ar": "إِكسِكيُوشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "flexibility",
+    "meaning": "المرونة أمام تقلبات السوق",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˌflɛksəˈbɪləti",
+      "ar": "فلِكسَبِلَتِي"
+    },
+    "uk": {
+      "ipa": "ˌflɛksɪˈbɪlɪti",
+      "ar": "فلِكسِبِلِتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "resilience",
+    "meaning": "الصمود والتعافي من الأزمات",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "rɪˈzɪliəns",
+      "ar": "رِزِلِيَنس"
+    },
+    "uk": {
+      "ipa": "rɪˈsɪliəns",
+      "ar": "رِسِلِيَنس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "priorities",
+    "meaning": "أولويات العمل الأهم أولًا",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "praɪˈɔrətiz",
+      "ar": "پرَايُورَتِيز"
+    },
+    "uk": {
+      "ipa": "praɪˈɒrɪtiz",
+      "ar": "پرَايُرِتِيز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "strategy",
+    "meaning": "خطة طويلة المدى للفوز",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈstrætədʒi",
+      "ar": "سترَادَدجِي"
+    },
+    "uk": {
+      "ipa": "ˈstrætədʒi",
+      "ar": "سترَاتَدجِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "tactics",
+    "meaning": "خطوات تنفيذية قصيرة المدى",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈtæktɪks",
+      "ar": "تَاكتِكس"
+    },
+    "uk": {
+      "ipa": "ˈtæktɪks",
+      "ar": "تَاكتِكس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "deliverables",
+    "meaning": "المخرجات المحددة المطلوب تسليمها",
+    "pos": "noun",
+    "field": "business",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "milestones",
+    "meaning": "المراحل الزمنية الأساسية",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈmaɪlˌstoʊnz",
+      "ar": "مَايلستُونز"
+    },
+    "uk": {
+      "ipa": "ˈmaɪlstəʊnz",
+      "ar": "مَايلستُونز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "timelines",
+    "meaning": "الجداول الزمنية للتنفيذ",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈtaɪmlaɪnz",
+      "ar": "تَايملَاينز"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "resources",
+    "meaning": "الموارد البشرية والمالية",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈrisɔrsɪz",
+      "ar": "رِيسُورسِز"
+    },
+    "uk": {
+      "ipa": "rɪˈzɔːsɪz",
+      "ar": "رِزُوسِز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "metrics",
+    "meaning": "أرقام قياس نجاح الخطة",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈmɛtrɪks",
+      "ar": "مِترِكس"
+    },
+    "uk": {
+      "ipa": "ˈmɛtrɪks",
+      "ar": "مِترِكس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "outcomes",
+    "meaning": "النتائج النهائية المحققة",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈaʊtˌkəmz",
+      "ar": "آوتكَمز"
+    },
+    "uk": {
+      "ipa": "ˈaʊtkʌmz",
+      "ar": "آوتكَمز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "feedback",
+    "meaning": "ملاحظات للتطوير والتحسين",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈfidˌbæk",
+      "ar": "فِيدبَاك"
+    },
+    "uk": {
+      "ipa": "ˈfiːdbæk",
+      "ar": "فِيدبَاك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "review",
+    "meaning": "مراجعة دورية للأداء",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˌrivˈju",
+      "ar": "رِيڤيُو"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "reporting",
+    "meaning": "إعداد تقارير دورية واضحة",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "riˈpɔrtɪŋ",
+      "ar": "رِيپُورتِن"
+    },
+    "uk": {
+      "ipa": "rɪˈpɔːtɪŋ",
+      "ar": "رِپُوتِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "clarity",
+    "meaning": "الوضوح في تحديد المسؤوليات",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈklɛrəti",
+      "ar": "كلِرَتِي"
+    },
+    "uk": {
+      "ipa": "ˈklærɪti",
+      "ar": "كلَارِتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "consistency",
+    "meaning": "الاستمرارية والثبات بالأداء",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "kənˈsɪstənsi",
+      "ar": "كَنسِستَنسِي"
+    },
+    "uk": {
+      "ipa": "kənˈsɪstənsi",
+      "ar": "كَنسِستَنسِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "ownership",
+    "meaning": "الاعتزاز بالمسؤولية عن النتيجة",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈoʊnɝˌʃɪp",
+      "ar": "أُونِرشِپ"
+    },
+    "uk": {
+      "ipa": "ˈəʊnəˌʃɪp",
+      "ar": "أُونَشِپ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "stewardship",
+    "meaning": "الأمانة في إدارة الموارد",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈstuɝdˌʃɪp",
+      "ar": "ستُوِردشِپ"
+    },
+    "uk": {
+      "ipa": "ˈstjuːədˌʃɪp",
+      "ar": "ستيُوَدشِپ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "initiative",
+    "meaning": "أخذ الخطوة الأولى دون انتظار",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˌɪˈnɪʃətɪv",
+      "ar": "إِنِشَتِڤ"
+    },
+    "uk": {
+      "ipa": "ɪˈnɪʃiəˌtɪv",
+      "ar": "إِنِشِيَتِڤ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "dedication",
+    "meaning": "التفاني والإخلاص في العمل",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˌdɛdəˈkeɪʃən",
+      "ar": "دِدَكِيْشَن"
+    },
+    "uk": {
+      "ipa": "ˌdɛdɪˈkeɪʃən",
+      "ar": "دِدِكِيْشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "commitment",
+    "meaning": "الالتزام الحقيقي بالوعد",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "kəˈmɪtmənt",
+      "ar": "كَمِتمَنت"
+    },
+    "uk": {
+      "ipa": "kəˈmɪtmənt",
+      "ar": "كَمِتمَنت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "mentality",
+    "meaning": "العقلية المهنية الناضجة",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "mɛnˈtæləti",
+      "ar": "مِنتَالَتِي"
+    },
+    "uk": {
+      "ipa": "mɛnˈtælɪti",
+      "ar": "مِنتَالِتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "opportunity",
+    "meaning": "فرصة حقيقية للتطور والنجاح",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˌɑpɝˈtunəti",
+      "ar": "آپِرتُونَتِي"
+    },
+    "uk": {
+      "ipa": "ɒpəˈtjuːnɪti",
+      "ar": "أُپَتيُونِتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "prosperity",
+    "meaning": "الازدهار وتحسن جودة الحياة",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "prɑˈspɛrəti",
+      "ar": "پرَاسپِرَتِي"
+    },
+    "uk": {
+      "ipa": "prəˈspɛrɪti",
+      "ar": "پرَسپِرِتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "security",
+    "meaning": "الأمان المهني والمالي",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "sɪkˈjʊrəti",
+      "ar": "سِكيُرَتِي"
+    },
+    "uk": {
+      "ipa": "sɪˈkjɔːrɪti",
+      "ar": "سِكيُورِتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "stability",
+    "meaning": "الاستقرار الوظيفي",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "stəˈbɪlɪti",
+      "ar": "ستَبِلِتِي"
+    },
+    "uk": {
+      "ipa": "stəˈbɪlɪti",
+      "ar": "ستَبِلِتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "mobility",
+    "meaning": "الحراك والترقي المهني",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "moʊˈbɪləti",
+      "ar": "مُوبِلَتِي"
+    },
+    "uk": {
+      "ipa": "məʊˈbɪlɪti",
+      "ar": "مُوبِلِتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "recognition",
+    "meaning": "تقدير الجهد والإنجاز",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˌrɛkəɡˈnɪʃən",
+      "ar": "رِكَجنِشَن"
+    },
+    "uk": {
+      "ipa": "ˌrɛkəɡˈnɪʃən",
+      "ar": "رِكَجنِشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "fulfillment",
+    "meaning": "الرضا المهني والشعور بالأثر",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "fʊlˈfɪlmənt",
+      "ar": "فُلفِلمَنت"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "purpose",
+    "meaning": "الرسالة والهدف الأسمى من العمل",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈpɝpəs",
+      "ar": "پِرپَس"
+    },
+    "uk": {
+      "ipa": "ˈpɜːpəs",
+      "ar": "پِيپَس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "contribution",
+    "meaning": "المساهمة الإيجابية للمجتمع",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˌkɑntrəbˈjuʃən",
+      "ar": "كَانترَبيُوشَن"
+    },
+    "uk": {
+      "ipa": "ˌkɒntrɪˈbjuːʃən",
+      "ar": "كُنترِبيُوشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "empowerment",
+    "meaning": "تمكين الشباب بالمهارة والمعرفة",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ɪmˈpaʊɝmənt",
+      "ar": "إِمپَاوِرمَنت"
+    },
+    "uk": {
+      "ipa": "ɛmˈpaʊəmənt",
+      "ar": "إِمپَاوَمَنت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "inclusion",
+    "meaning": "احتواء الجميع بلا تمييز",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˌɪnˈkluʒən",
+      "ar": "إِنكلُوچَن"
+    },
+    "uk": {
+      "ipa": "ɪnˈkluːʒən",
+      "ar": "إِنكلُوچَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "diversity",
+    "meaning": "تنوع الخلفيات والخبرات",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "daɪˈvɝsɪti",
+      "ar": "دَايڤِرسِتِي"
+    },
+    "uk": {
+      "ipa": "daɪˈvɜːsɪti",
+      "ar": "دَايڤِيسِتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "respect",
+    "meaning": "الاحترام المتبادل بالعمل",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "riˈspɛkt",
+      "ar": "رِيسپِكت"
+    },
+    "uk": {
+      "ipa": "rɪˈspɛkt",
+      "ar": "رِسپِكت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "harmony",
+    "meaning": "الانسجام داخل بيئة العمل",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈhɑrməni",
+      "ar": "هَارمَنِي"
+    },
+    "uk": {
+      "ipa": "ˈhɑːməni",
+      "ar": "هَامَنِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "progress",
+    "meaning": "التقدم خطوة بعد خطوة",
+    "pos": "noun",
+    "field": "business",
+    "us": {
+      "ipa": "ˈprɑˌɡrɛs",
+      "ar": "پرَاجرِس"
     },
     "uk": null,
     "meaning_reviewed": true,

@@ -1,16 +1,16 @@
 {
-  "total_words": 7217,
+  "total_words": 7296,
   "total_goal": 11200,
   "tracks": [
     {
       "id": "general",
       "name": "عام",
       "goal": 5400,
-      "count": 5279,
-      "needs_review": 725,
-      "unreviewed_meanings": 5279,
+      "count": 5116,
+      "needs_review": 611,
+      "unreviewed_meanings": 5116,
       "file": "data/tracks/general.json",
-      "bytes": 1204162
+      "bytes": 1171271
     },
     {
       "id": "customer-service",
@@ -26,21 +26,21 @@
       "id": "sales",
       "name": "المبيعات",
       "goal": 700,
-      "count": 163,
-      "needs_review": 35,
+      "count": 194,
+      "needs_review": 45,
       "unreviewed_meanings": 56,
       "file": "data/tracks/sales.json",
-      "bytes": 39251
+      "bytes": 47319
     },
     {
       "id": "marketing",
       "name": "التسويق",
       "goal": 700,
-      "count": 208,
-      "needs_review": 62,
+      "count": 241,
+      "needs_review": 78,
       "unreviewed_meanings": 55,
       "file": "data/tracks/marketing.json",
-      "bytes": 52337
+      "bytes": 61004
     },
     {
       "id": "it",
@@ -56,31 +56,31 @@
       "id": "business",
       "name": "البيزنس",
       "goal": 500,
-      "count": 261,
-      "needs_review": 39,
+      "count": 354,
+      "needs_review": 55,
       "unreviewed_meanings": 115,
       "file": "data/tracks/business.json",
-      "bytes": 67097
+      "bytes": 94041
     },
     {
       "id": "hr",
       "name": "الوظيفة والـ HR",
       "goal": 400,
-      "count": 161,
-      "needs_review": 40,
+      "count": 194,
+      "needs_review": 45,
       "unreviewed_meanings": 42,
       "file": "data/tracks/hr.json",
-      "bytes": 39925
+      "bytes": 49064
     },
     {
       "id": "interviews",
       "name": "المقابلات",
       "goal": 400,
-      "count": 160,
-      "needs_review": 19,
+      "count": 212,
+      "needs_review": 28,
       "unreviewed_meanings": 23,
       "file": "data/tracks/interviews.json",
-      "bytes": 45129
+      "bytes": 60269
     },
     {
       "id": "medical",

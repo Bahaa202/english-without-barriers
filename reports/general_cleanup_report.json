@@ -1,0 +1,742 @@
+{
+  "before": 7217,
+  "after": 7071,
+  "removed_count": 146,
+  "by_reason": {
+    "broken_contraction_fragment": 2,
+    "slang_or_inappropriate": 3,
+    "subtitle_first_name": 141
+  },
+  "removed": [
+    {
+      "word": "haven",
+      "meaning": "الملجأ",
+      "reason": "broken_contraction_fragment"
+    },
+    {
+      "word": "aren",
+      "meaning": "أرين",
+      "reason": "broken_contraction_fragment"
+    },
+    {
+      "word": "john",
+      "meaning": "جون",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "jack",
+      "meaning": "جاك",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "sam",
+      "meaning": "سام",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "michael",
+      "meaning": "مايكل",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "george",
+      "meaning": "جورج",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "david",
+      "meaning": "ديفيد",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "joe",
+      "meaning": "جو",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "charlie",
+      "meaning": "تشارلي",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "mike",
+      "meaning": "مايك",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "tom",
+      "meaning": "توم",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "peter",
+      "meaning": "بيتر",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "paul",
+      "meaning": "بول",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "mary",
+      "meaning": "ماري",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "ben",
+      "meaning": "المرتفع",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "james",
+      "meaning": "جيمس",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "max",
+      "meaning": "ماكس",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "henry",
+      "meaning": "هنري",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "harry",
+      "meaning": "هيري",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "danny",
+      "meaning": "داني",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "alex",
+      "meaning": "أليكس",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "jimmy",
+      "meaning": "جيمي",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "tony",
+      "meaning": "توني",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "adam",
+      "meaning": "آدم",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "steve",
+      "meaning": "ستيف",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "sarah",
+      "meaning": "سيره",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "richard",
+      "meaning": "ريتشارد",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "billy",
+      "meaning": "الإناء",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "jane",
+      "meaning": "جين",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "johnny",
+      "meaning": "جوني",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "tommy",
+      "meaning": "تومي",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "eddie",
+      "meaning": "إدي",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "jake",
+      "meaning": "جايك",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "robert",
+      "meaning": "روبرت",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "chris",
+      "meaning": "كريس",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "charles",
+      "meaning": "تشارلز",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "bobby",
+      "meaning": "الشّرطيّ",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "amy",
+      "meaning": "أمي",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "kim",
+      "meaning": "كيم",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "jeff",
+      "meaning": "جيف",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "kevin",
+      "meaning": "كيفين",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "ryan",
+      "meaning": "رايان",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "daniel",
+      "meaning": "دانيال",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "anna",
+      "meaning": "الآنة",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "eric",
+      "meaning": "إيريك",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "thomas",
+      "meaning": "توماس",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "scott",
+      "meaning": "سكوت",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "kate",
+      "meaning": "كايت",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "dave",
+      "meaning": "ديف",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "brian",
+      "meaning": "برايان",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "maria",
+      "meaning": "ماريا",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "william",
+      "meaning": "وليام",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "larry",
+      "meaning": "لاري",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "jerry",
+      "meaning": "جيري",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "jason",
+      "meaning": "جايسون",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "matt",
+      "meaning": "مات",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "lisa",
+      "meaning": "ليسا",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "emily",
+      "meaning": "إيميلي",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "kelly",
+      "meaning": "كيلي",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "alice",
+      "meaning": "أليس",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "rachel",
+      "meaning": "رايتشل",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "laura",
+      "meaning": "لورا",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "lucy",
+      "meaning": "لوسي",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "emma",
+      "meaning": "إيما",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "carl",
+      "meaning": "كارل",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "gary",
+      "meaning": "غاري",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "leo",
+      "meaning": "ليو",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "claire",
+      "meaning": "كلير",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "susan",
+      "meaning": "سوزان",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "kyle",
+      "meaning": "كايل",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "clark",
+      "meaning": "كلارك",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "elizabeth",
+      "meaning": "إليزابيث",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "karen",
+      "meaning": "كارين",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "helen",
+      "meaning": "هيلين",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "julie",
+      "meaning": "جولي",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "greg",
+      "meaning": "جريج",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "amanda",
+      "meaning": "أماندا",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "barry",
+      "meaning": "باري",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "terry",
+      "meaning": "الوبرة",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "sara",
+      "meaning": "ساره",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "molly",
+      "meaning": "مولي",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "carol",
+      "meaning": "كارول",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "jean",
+      "meaning": "جين",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "linda",
+      "meaning": "ليندا",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "bruce",
+      "meaning": "برس",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "todd",
+      "meaning": "تود",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "joseph",
+      "meaning": "يوسف",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "donna",
+      "meaning": "دونا",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "jessica",
+      "meaning": "جيسيكا",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "betty",
+      "meaning": "بيتي",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "edward",
+      "meaning": "إدوارد",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "margaret",
+      "meaning": "مارجريت",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "rebecca",
+      "meaning": "ريبيكا",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "ali",
+      "meaning": "علي",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "lucas",
+      "meaning": "لوكاس",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "hannah",
+      "meaning": "هانا",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "carlos",
+      "meaning": "كارلوس",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "brad",
+      "meaning": "المشبك",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "wayne",
+      "meaning": "وين",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "nancy",
+      "meaning": "نانسي",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "jennifer",
+      "meaning": "جينيفر",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "derek",
+      "meaning": "ديريك",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "olivia",
+      "meaning": "أوليفيا",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "ethan",
+      "meaning": "إثان",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "ashley",
+      "meaning": "أشلي",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "lois",
+      "meaning": "لويس",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "victoria",
+      "meaning": "فيكتوريا",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "ruth",
+      "meaning": "روث",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "marco",
+      "meaning": "ماركو",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "karl",
+      "meaning": "كارل",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "juan",
+      "meaning": "خوان",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "ivan",
+      "meaning": "إيفان",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "heather",
+      "meaning": "هذر",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "pierre",
+      "meaning": "بيير",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "mario",
+      "meaning": "ماريو",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "melissa",
+      "meaning": "ميليسا",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "kurt",
+      "meaning": "كورت",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "assholes",
+      "meaning": "المتسكّعون",
+      "reason": "slang_or_inappropriate"
+    },
+    {
+      "word": "hans",
+      "meaning": "هانز",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "sharon",
+      "meaning": "شارون",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "pedro",
+      "meaning": "بيدرو",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "hooker",
+      "meaning": "هوكير",
+      "reason": "slang_or_inappropriate"
+    },
+    {
+      "word": "pablo",
+      "meaning": "بابلو",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "miguel",
+      "meaning": "ميجيل",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "chad",
+      "meaning": "تشاد",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "stephanie",
+      "meaning": "ستيفاني",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "marc",
+      "meaning": "مارك",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "boris",
+      "meaning": "بوريس",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "pimp",
+      "meaning": "القوّاد",
+      "reason": "slang_or_inappropriate"
+    },
+    {
+      "word": "sophia",
+      "meaning": "صوفيا",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "tanya",
+      "meaning": "تانيا",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "isabel",
+      "meaning": "إيزابيل",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "erik",
+      "meaning": "إريك",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "roberts",
+      "meaning": "روبرتس",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "joyce",
+      "meaning": "جويس",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "ernie",
+      "meaning": "إرني",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "melanie",
+      "meaning": "ميلاني",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "cheryl",
+      "meaning": "شيريل",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "alec",
+      "meaning": "أليك",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "ella",
+      "meaning": "إيلا",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "flynn",
+      "meaning": "فلن",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "jonas",
+      "meaning": "يونس",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "bernie",
+      "meaning": "بيرني",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "bert",
+      "meaning": "بيرت",
+      "reason": "subtitle_first_name"
+    },
+    {
+      "word": "reese",
+      "meaning": "ريس",
+      "reason": "subtitle_first_name"
+    }
+  ]
+}
