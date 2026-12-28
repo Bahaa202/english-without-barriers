@@ -1,0 +1,572 @@
+word,meaning,pos,field
+job description,وصف تفصيلي لمهام وشروط الوظيفة,noun,hr
+role summary,ملخص مختصر لهدف الوظيفة,noun,hr
+core duties,المهام الأساسية اليومية للدور,noun,hr
+nice to have,مهارات إضافية مفضلة وليست شرطًا,noun,hr
+must have,متطلبات أساسية لا غنى عنها,noun,hr
+headcount,العدد المعتمد للموظفين في الفريق,noun,hr
+hiring freeze,إيقاف التوظيف مؤقتًا,noun,hr
+open role,وظيفة شاغرة متاحة للتقديم,noun,hr
+job board,منصة أو موقع لنشر الوظائف,noun,hr
+talent pool,قاعدة بيانات مرشحين مميزين,noun,hr
+sourcing,البحث الاستباقي عن مرشحين مناسبين,noun,hr
+screening call,مكالمة أولية سريعة لفرز المرشحين,noun,hr
+shortlist,القائمة المختصرة للمرشحين الأقوياء,noun,hr
+background check,فحص صحة البيانات والخبرات السابقة,noun,hr
+reference check,التواصل مع جهات تزكية المرشح,noun,hr
+offer letter,خطاب عرض العمل الرسمي,noun,hr
+job offer,عرض وظيفي يشمل الراتب والمزايا,noun,hr
+counter offer,عرض مضاد من الشركة الحالية,noun,hr
+signing bonus,مكافأة مالية عند توقيع العقد,noun,hr
+start date,تاريخ مباشرة العمل الرسمي,noun,hr
+employment contract,عقد العمل الموقّع بين الطرفين,noun,hr
+full time,دوام كامل,noun,hr
+part time,دوام جزئي,noun,hr
+freelance contract,تعاقد حر بالمشروع أو الساعة,noun,hr
+fixed term,عقد محدد المدة,noun,hr
+permanent role,وظيفة دائمة غير محددة المدة,noun,hr
+probation period,فترة تجربة لتقييم الملاءمة للعمل,noun,hr
+notice period,مهلة الإشعار قبل ترك العمل,noun,hr
+handover plan,خطة تسليم المهام قبل المغادرة,noun,hr
+exit interview,مقابلة أخيرة لفهم أسباب المغادرة,noun,hr
+final settlement,تصفية المستحقات النهائية عند الخروج,noun,hr
+experience letter,شهادة خبرة رسمية من الشركة,noun,hr
+salary band,النطاق المالي المعتمد للوظيفة,noun,hr
+base pay,الراتب الأساسي الثابت,noun,hr
+gross salary,إجمالي الراتب قبل الخصومات والضرائب,noun,hr
+net salary,صافي الراتب المستلم فعليًا,noun,hr
+pay slip,قسيمة مفردات المرتب الشهرية,noun,hr
+pay raise,زيادة سنوية أو استثنائية بالراتب,noun,hr
+annual bonus,مكافأة سنوية حسب الأداء,noun,hr
+performance bonus,مكافأة مرتبطة بتحقيق الأهداف,noun,hr
+profit sharing,توزيع نسبة من أرباح الشركة,noun,hr
+housing allowance,بدل سكن للموظف,noun,hr
+transport allowance,بدل انتقال ومواصلات,noun,hr
+meal allowance,بدل وجبات غذائية,noun,hr
+phone allowance,بدل هاتف وإنترنت للعمل,noun,hr
+overtime pay,أجر ساعات العمل الإضافي,noun,hr
+social insurance,التأمينات الاجتماعية الحكومية,noun,hr
+medical insurance,التأمين الطبي للموظف وأسرته,noun,hr
+dental coverage,تغطية علاج الأسنان بالتأمين,noun,hr
+vision coverage,تغطية النظارات وفحص العين,noun,hr
+life insurance,التأمين على الحياة,noun,hr
+paid leave,إجازة مدفوعة الأجر,noun,hr
+unpaid leave,إجازة بدون أجر,noun,hr
+annual leave,إجازة سنوية اعتيادية,noun,hr
+sick leave,إجازة مرضية,noun,hr
+casual leave,إجازة عارضة طارئة,noun,hr
+maternity leave,إجازة وضع للأم,noun,hr
+paternity leave,إجازة أبوة بعد الولادة,noun,hr
+bereavement leave,إجازة وفاة أحد الأقارب,noun,hr
+study leave,إجازة لحضور امتحانات أو دراسة,noun,hr
+public holiday,عطلة رسمية للدولة,noun,hr
+carry over,ترحيل رصيد الإجازات للسنة التالية,noun,hr
+leave balance,رصيد الإجازات المتبقي للموظف,noun,hr
+time sheet,سجل ساعات العمل اليومية,noun,hr
+clock in,تسجيل حضور وبداية الدوام,noun,hr
+clock out,تسجيل انصراف ونهاية الدوام,noun,hr
+late arrival,تأخر عن موعد بداية الدوام,noun,hr
+early leave,انصراف مبكر بإذن,noun,hr
+flexible hours,ساعات عمل مرنة,noun,hr
+core hours,الساعات الأساسية التي يجب تواجد الكل فيها,noun,hr
+hybrid work,عمل هجين بين المكتب والمنزل,noun,hr
+remote work,عمل عن بُعد من أي مكان,noun,hr
+on site work,عمل حضوري من مقر الشركة,noun,hr
+dress code,ضوابط الزي المناسب للعمل,noun,hr
+code of conduct,ميثاق السلوك المهني للشركة,noun,hr
+workplace ethics,أخلاقيات العمل والالتزام,noun,hr
+conflict of interest,تعارض المصالح الشخصية مع العمل,noun,hr
+confidentiality,سرية بيانات الشركة والعملاء,noun,hr
+data privacy,حماية خصوصية بيانات الموظفين,noun,hr
+equal opportunity,تكافؤ الفرص للجميع دون تمييز,noun,hr
+workplace safety,السلامة والصحة المهنية بالعمل,noun,hr
+mental health,الصحة النفسية وتقليل الضغط,noun,hr
+burnout risk,خطر الاحتراق والإرهاق الوظيفي,noun,hr
+work life balance,التوازن بين العمل والحياة الشخصية,noun,hr
+wellness program,برنامج لدعم صحة ونشاط الموظفين,noun,hr
+employee handbook,دليل سياسات ولوائح الموظفين,noun,hr
+company policy,السياسة الرسمية المعتمدة للشركة,noun,hr
+hr portal,بوابة إلكترونية لطلبات الموظفين,noun,hr
+hr business partner,شريك الموارد البشرية للأقسام,noun,hr
+line manager,المدير المباشر للموظف,noun,hr
+skip level,مدير مديرك في الهيكل الإداري,noun,hr
+org chart,الهيكل التنظيمي للشركة والأقسام,noun,hr
+job title,المسمى الوظيفي الرسمي,noun,hr
+job grade,الدرجة الوظيفية داخل السلم الإداري,noun,hr
+career ladder,المسار الوظيفي للترقي والتطور,noun,hr
+career path,خطة تطور الموظف مهنيًا,noun,hr
+internal transfer,انتقال موظف لقسم آخر داخليًا,noun,hr
+lateral move,انتقال أفقي لدور مماثل المستوى,noun,hr
+skill matrix,جدول يوضح مهارات كل فرد بالفريق,noun,hr
+skill gap,الفجوة بين المهارات الحالية والمطلوبة,noun,hr
+training plan,خطة تطوير وتدريب الموظفين,noun,hr
+learning budget,ميزانية مخصصة للدورات والشهادات,noun,hr
+mentorship program,برنامج إرشاد من ذوي الخبرة للجدد,noun,hr
+buddy system,تعيين زميل يساعد الموظف الجديد,noun,hr
+shadowing day,يوم متابعة عملي للتعلم من زميل,noun,hr
+performance review,تقييم الأداء الدوري للموظف,noun,hr
+self appraisal,التقييم الذاتي لأداء الموظف,noun,hr
+peer feedback,ملاحظات الزملاء حول التعاون والأداء,noun,hr
+upward feedback,تقييم الفريق لأسلوب إدارة المدير,noun,hr
+action plan,خطة تحسين واضحة بأهداف ومواعيد,noun,hr
+warning letter,إنذار رسمي مكتوب بشأن مخالفة,noun,hr
+verbal warning,تنبيه شفهي رسمي قبل الكتابي,noun,hr
+written warning,إنذار مكتوب يوثق في الملف,noun,hr
+disciplinary action,إجراء تأديبي وفق لوائح العمل,noun,hr
+grievance process,آلية رسمية لتقديم شكاوى الموظفين,noun,hr
+mediation session,جلسة وساطة لحل خلاف بالعمل,noun,hr
+team building,أنشطة لتقوية روح الفريق والتعاون,noun,hr
+town hall,اجتماع عام للإدارة مع كل الموظفين,noun,hr
+recognition award,جائزة تقدير لإنجاز متميز,noun,hr
+service anniversary,ذكرى مرور عام أو أكثر بالعمل,noun,hr
+turnover rate,معدل دوران وترك الموظفين للعمل,noun,hr
+retention plan,خطة للحفاظ على الكفاءات المميزة,noun,hr
+succession plan,خطة إعداد بدلاء للمناصب القيادية,noun,hr
+employee morale,الروح المعنوية وحماس الفريق,noun,hr
+pulse survey,استبيان قصير متكرر لقياس رضا الفريق,noun,hr
+work permit,تصريح عمل رسمي للأجانب,noun,hr
+visa sponsorship,رعاية الشركة لإصدار تأشيرة عمل,noun,hr
+relocation package,دعم مالي للانتقال لمدينة أو دولة أخرى,noun,hr
+severance pay,مكافأة نهاية خدمة عند الاستغناء,noun,hr
+layoff notice,إخطار رسمي بالاستغناء عن وظيفة,noun,hr
+redesign role,تعديل مهام الدور لتناسب التطورات,noun,hr
+job shadowing,التدريب بمراقبة زميل أثناء عمله,noun,hr
+cross training,تدريب الموظف على مهام دور مجاور,noun,hr
+backup coverage,تغطية مهام زميل أثناء إجازته,noun,hr
+attendance record,سجل الحضور والانصراف والغياب,noun,hr
+absenteeism,كثرة الغياب المتكرر عن العمل,noun,hr
+punctuality,الالتزام الدقيق بالمواعيد,noun,hr
+onboarding kit,حزمة الأجهزة والمعلومات لليوم الأول,noun,hr
+welcome lunch,غداء ترحيبي للتعارف بالموظف الجديد,noun,hr
+first ninety days,خطة أهداف أول 90 يوم بالعمل,noun,hr
+new hire,الموظف الجديد المنضم حديثًا,noun,hr
+hiring manager,المدير الذي يختار المرشح لفريقه,noun,hr
+interview panel,لجنة تضم أكثر من محاور للمرشح,noun,hr
+talent retention,الاحتفاظ بالمواهب وعدم خسارتها,noun,hr
+labor law,قانون العمل المنظّم للحقوق والواجبات,noun,hr
+minimum wage,الحد الأدنى القانوني للأجور,noun,hr
+equal pay,المساواة في الأجر لنفس العمل,noun,hr
+whistleblower policy,سياسة حماية المبلّغين عن المخالفات,noun,hr
+anti harassment,سياسة منع التحرش والتنمر بالعمل,noun,hr
+safety drill,تجربة إخلاء تدريبية للطوارئ,noun,hr
+first aid kit,صندوق الإسعافات الأولية بالمكتب,noun,hr
+badge access,بطاقة دخول إلكترونية للمقر,noun,hr
+visitor pass,تصريح دخول مؤقت للزوار,noun,hr
+remote stipend,مبلغ دعم لتجهيز مكتب المنزل,noun,hr
+equipment return,استرداد أجهزة الشركة عند المغادرة,noun,hr
+account offboarding,إغلاق حسابات وصلاحيات المغادر,noun,hr
+knowledge transfer,نقل الخبرة والملفات قبل ترك العمل,noun,hr
+team capacity,قدرة الفريق الحالية على استيعاب مهام,noun,hr
+workload balance,توزيع عادل للعمل بين أعضاء الفريق,noun,hr
+resource planning,تخطيط الكفاءات والأدوات المطلوبة,noun,hr
+annual appraisal,التقييم السنوي الشامل للأداء,noun,hr
+salary review,مراجعة دورية لمستوى الرواتب,noun,hr
+merit increase,زيادة راتب تقديرًا للأداء الممتاز,noun,hr
+cost of living,تعديل راتب لمواكبة التضخم,noun,hr
+benefit enrollment,التسجيل في خطط المزايا والتأمين,noun,hr
+pension plan,خطة معاش وادخار لما بعد الخدمة,noun,hr
+referral reward,مكافأة ترشيح مرشح تم تعيينه,noun,hr
+culture fit,توافق قيم المرشح مع ثقافة الشركة,noun,hr
+values alignment,الانسجام مع قيم ومبادئ المؤسسة,noun,hr
+diversity goal,هدف تعزيز التنوع داخل الفريق,noun,hr
+inclusion culture,ثقافة احتواء وتقدير كل الأفراد,noun,hr
+accessibility support,تهيئة بيئة العمل لذوي الهمم,noun,hr
+feedback culture,ثقافة تبادل الملاحظات البناءة بصدق,noun,hr
+psychological safety,الأمان النفسي لطرح الأفكار دون خوف,noun,hr
+employee advocacy,فخر الموظف بمكان عمله وترشيحه,noun,hr
+alumni network,شبكة التواصل مع الموظفين السابقين,noun,hr
+hr analytics,تحليل بيانات الموارد البشرية والاتجاهات,noun,hr
+business model,نموذج العمل الذي يحقق الإيراد,noun,business
+value chain,سلسلة الأنشطة التي تصنع القيمة,noun,business
+supply chain,سلسلة التوريد من المورد للعميل,noun,business
+logistics,إدارة النقل والتخزين والتوزيع,noun,business
+inventory turnover,سرعة بيع وتجديد المخزون,noun,business
+working capital,رأس المال العامل للعمليات اليومية,noun,business
+cash flow,التدفق النقدي الداخل والخارج,noun,business
+burn rate,معدل إنفاق الشركة النقدي شهريًا,noun,business
+runway,عدد الشهور المتبقية قبل نفاد السيولة,noun,business
+profit and loss,قائمة الأرباح والخسائر (P&L),noun,business
+balance sheet,الميزانية العمومية للأصول والخصوم,noun,business
+income statement,قائمة الدخل والإيرادات والمصروفات,noun,business
+operating cost,التكاليف التشغيلية المستمرة,noun,business
+fixed cost,تكلفة ثابتة لا تتغير بالإنتاج,noun,business
+variable cost,تكلفة متغيرة حسب حجم النشاط,noun,business
+unit economics,ربحية الوحدة الواحدة من المنتج,noun,business
+gross margin,هامش الربح الإجمالي,noun,business
+net income,صافي الربح بعد كل المصروفات والضرائب,noun,business
+ebitda,الأرباح قبل الفوائد والضرائب والإهلاك,noun,business
+fiscal year,السنة المالية للشركة,noun,business
+quarter close,إغلاق الحسابات الربع سنوية,noun,business
+annual budget,الميزانية السنوية المعتمدة,noun,business
+budget variance,الفرق بين المخطط والمنصرف فعليًا,noun,business
+cost cutting,خطة تقليل النفقات دون الإضرار بالجودة,noun,business
+cost center,قسم يتحمل نفقات ولا يحقق إيرادًا مباشرًا,noun,business
+profit center,قسم يولد إيرادًا وأرباحًا مباشرة,noun,business
+capital expenditure,إنفاق رأسمالي على أصول طويلة الأمد,noun,business
+return on equity,العائد على حقوق المساهمين,noun,business
+asset value,قيمة الأصول التي تملكها الشركة,noun,business
+liability,التزام مالي أو دَين على الشركة,noun,business
+depreciation,إهلاك قيمة الأصول بمرور الوقت,noun,business
+audit report,تقرير مراجعة مالية مستقل,noun,business
+compliance rule,قاعدة تنظيمية أو قانونية واجبة الالتزام,noun,business
+governance,نظام الحوكمة والإشراف المؤسسي,noun,business
+board meeting,اجتماع مجلس الإدارة الدوري,noun,business
+board deck,عرض تقديمي لنتائج الشركة للمجلس,noun,business
+shareholder value,القيمة المحققة للمساهمين والملاك,noun,business
+dividend payout,توزيع أرباح نقدية على المساهمين,noun,business
+equity stake,حصة ملكية في رأس مال الشركة,noun,business
+seed round,جولة تمويل تأسيسية مبكرة,noun,business
+venture capital,رأس مال جريء يستثمر في النمو,noun,business
+angel investor,مستثمر فردي يدعم المشاريع الناشئة,noun,business
+pitch deck,عرض مختصر لجذب المستثمرين,noun,business
+due diligence,فحص دقيق قبل الاستثمار أو الاستحواذ,noun,business
+merger deal,اندماج شركتين في كيان واحد,noun,business
+acquisition deal,استحواذ شركة على شركة أخرى,noun,business
+joint venture,مشروع مشترك بين شركتين,noun,business
+strategic alliance,تحالف استراتيجي طويل الأمد,noun,business
+vendor management,إدارة علاقات وأداء الموردين,noun,business
+procurement cycle,دورة الشراء من الطلب حتى السداد,noun,business
+service contract,عقد تقديم خدمة مستمرة,noun,business
+nda agreement,اتفاقية عدم إفشاء سرية المعلومات,noun,business
+non compete,بند عدم منافسة بعد ترك العمل,noun,business
+intellectual property,الملكية الفكرية للعلامة أو الابتكار,noun,business
+patent filing,تقديم طلب براءة اختراع رسمية,noun,business
+trademark,علامة تجارية مسجّلة قانونيًا,noun,business
+copyright law,قانون حماية حقوق التأليف والنشر,noun,business
+risk assessment,تقييم احتمالية وأثر المخاطر,noun,business
+risk mitigation,خطوات تقليل أو منع المخاطر,noun,business
+contingency plan,خطة بديلة جاهزة عند حدوث طارئ,noun,business
+business continuity,استمرارية العمل أثناء الأزمات,noun,business
+swot analysis,تحليل القوة والضعف والفرص والتهديدات,noun,business
+pestle analysis,تحليل العوامل السياسية والاقتصادية والقانونية,noun,business
+market entry,استراتيجية دخول سوق جغرافي جديد,noun,business
+growth strategy,خطة التوسّع وزيادة الحصة السوقية,noun,business
+exit strategy,خطة تخارج المالكين أو المستثمرين,noun,business
+operating model,طريقة تنظيم وتشغيل عمليات الشركة,noun,business
+business unit,وحدة عمل مستقلة داخل مجموعة,noun,business
+subsidiary,شركة تابعة مملوكة لشركة أم,noun,business
+parent company,الشركة الأم المالكة للمجموعة,noun,business
+holding company,شركة قابضة تملك حصصًا بشركات,noun,business
+cross functional,تعاون مشترك بين عدة أقسام,noun,business
+steering committee,لجنة توجيه عليا تتابع المشاريع,noun,business
+project charter,وثيقة تأسيس المشروع وأهدافه,noun,business
+project scope,حدود وما يشمله المشروع بدقة,noun,business
+critical path,أطول سلسلة مهام تحدد مدة المشروع,noun,business
+dependency map,خريطة اعتماد المهام على بعضها,noun,business
+milestone plan,جدول المراحل الرئيسية للتسليم,noun,business
+deliverable list,قائمة المخرجات المطلوب تسليمها,noun,business
+change request,طلب تعديل رسمي على نطاق المشروع,noun,business
+sign off,اعتماد وموافقة نهائية على التسليم,noun,business
+kickoff meeting,اجتماع انطلاق المشروع الرسمي,noun,business
+status update,ملخص دوري لحالة تقدم العمل,noun,business
+weekly sync,اجتماع تنسيق أسبوعي سريع,noun,business
+monthly review,مراجعة شهرية للأداء والأرقام,noun,business
+quarterly goal,هدف محدد لربع السنة,noun,business
+annual plan,الخطة التشغيلية للعام بالكامل,noun,business
+action item,مهمة محددة متفق على تنفيذها,noun,business
+meeting minutes,محضر مختصر لقرارات الاجتماع,noun,business
+agenda item,بند مدرج للنقاش في الاجتماع,noun,business
+decision log,سجل يوثق القرارات وأسبابها,noun,business
+executive summary,ملخص تنفيذي مختصر لصنّاع القرار,noun,business
+key takeaway,الخلاصة العملية الأهم من النقاش,noun,business
+bottom line,النتيجة النهائية أو صافي الربح,noun,business
+top line,إجمالي الإيرادات قبل خصم التكاليف,noun,business
+big picture,الصورة الشاملة للاستراتيجية,noun,business
+deep dive,دراسة وتحليل متعمق لموضوع,noun,business
+quick win,مكسب أو تحسين سريع قليل التكلفة,noun,business
+low hanging fruit,فرصة سهلة التحقيق بأثر مباشر,noun,business
+long term view,نظرة تخطيطية ممتدة لعدة سنوات,noun,business
+best practice,أفضل ممارسة مجربة ومعتمدة,noun,business
+standard procedure,إجراء تشغيلي قياسي (SOP),noun,business
+process mapping,رسم خطوات العملية لتبسيطها,noun,business
+bottleneck,نقطة اختناق تبطّئ سير العمل,noun,business
+efficiency gain,تحسن ملموس في السرعة أو التكلفة,noun,business
+automation rule,قاعدة توفر الجهد اليدوي تلقائيًا,noun,business
+digital transform,التحول الرقمي للعمليات الورقية,noun,business
+data driven,اتخاذ القرار بناءً على بيانات حقيقية,noun,business
+kpi dashboard,لوحة لمتابعة مؤشرات الأداء الرئيسية,noun,business
+target metric,مقياس رقمي يحدد معنى النجاح,noun,business
+baseline score,نقطة القياس الأولية قبل التحسين,noun,business
+benchmark study,مقارنة الأداء بمعايير السوق,noun,business
+peer company,شركة مشابهة تُقارن بها الأرقام,noun,business
+industry leader,شركة رائدة في مجالها,noun,business
+market share,نسبة مبيعاتك من إجمالي السوق,noun,business
+customer base,إجمالي قاعدة العملاء الفعليين,noun,business
+core competency,القدرة الأساسية التي تتقنها الشركة,noun,business
+outsourcing,إسناد مهام لجهة خارجية متخصصة,noun,business
+insourcing,تنفيذ مهام داخل الشركة بدل الخارج,noun,business
+partnership model,هيكل الشراكة وتوزيع المسؤوليات,noun,business
+franchise model,منح حق تشغيل العلامة مقابل رسوم,noun,business
+scaling up,توسيع حجم الأعمال والعمليات,noun,business
+pivot strategy,تغيير الاتجاه الاستراتيجي بناءً على السوق,noun,business
+turnaround plan,خطة إنقاذ وتحسين شركة متعثرة,noun,business
+sustainable growth,نمو مستقر ومتوازن طويل الأمد,noun,business
+corporate social,المسؤولية المجتمعية للشركات,noun,business
+brand integrity,نزاهة والتزام الشركة بقيمها,noun,business
+quality control,مراقبة وفحص جودة المخرجات,noun,business
+continuous improve,التحسين المستمر خطوة بخطوة,noun,business
+lesson learned,الدرس العملي المستفاد بعد المشروع,noun,business
+post project,تقييم شامل بعد إغلاق المشروع,noun,business
+resource allocation,توزيع الميزانية والوقت والكفاءات,noun,business
+capacity plan,تخطيط الطاقة الاستيعابية للتنفيذ,noun,business
+operational risk,مخاطر تتعلق بسير العمل اليومي,noun,business
+market risk,مخاطر تقلب الطلب أو المنافسة,noun,business
+credit risk,مخاطر تعثّر عميل في السداد,noun,business
+hedge strategy,تحوّط مالي لتقليل أثر التقلبات,noun,business
+exchange rate,سعر صرف العملة في المعاملات,noun,business
+inflation impact,أثر ارتفاع الأسعار على التكاليف,noun,business
+tax compliance,الالتزام بالقوانين والإقرارات الضريبية,noun,business
+regulatory body,الجهة الرقابية المنظّمة للقطاع,noun,business
+license renewal,تجديد التراخيص الرسمية في موعدها,noun,business
+office lease,عقد إيجار مقر الشركة,noun,business
+facility management,إدارة مرافق وصيانة المكتب,noun,business
+green initiative,مبادرة لتقليل الهدر وحماية البيئة,noun,business
+remote policy,لائحة تنظيم العمل عن بُعد,noun,business
+business travel,سفر عمل رسمي لاجتماعات أو مؤتمرات,noun,business
+expense report,تقرير مصروفات العمل للاسترداد,noun,business
+per diem,بدل معيشة يومي أثناء السفر,noun,business
+company vision,الرؤية المستقبلية الطموحة للشركة,noun,business
+strategic pillar,ركيزة استراتيجية كبرى في الخطة,noun,business
+tell me about yourself,سؤال افتتاحي للتعريف بخبرتك,noun,interviews
+elevator intro,تقديم مختصر وقوي في دقيقة واحدة,noun,interviews
+star method,أسلوب STAR (موقف، مهمة، فعل، نتيجة),noun,interviews
+behavioral question,سؤال عن موقف حقيقي مررت به,noun,interviews
+situational question,سؤال افتراضي عن تصرفك المستقبلي,noun,interviews
+technical screen,مقابلة تقنية أولية لاختبار الأساسيات,noun,interviews
+live coding,كتابة وحل مشكلة برمجية مباشرة,noun,interviews
+system design,مقابلة تصميم بنية الأنظمة الكبرى,noun,interviews
+case interview,مقابلة تحليل دراسة حالة عملية,noun,interviews
+panel interview,مقابلة مع أكثر من مسؤول معًا,noun,interviews
+phone screen,مكالمة تعريفية قصيرة قبل المقابلة,noun,interviews
+video interview,مقابلة أونلاين عبر الفيديو,noun,interviews
+in person interview,مقابلة حضورية في مقر الشركة,noun,interviews
+final round,الجولة النهائية قبل قرار التوظيف,noun,interviews
+culture interview,مقابلة لقياس التوافق مع ثقافة الفريق,noun,interviews
+take home task,مهمة عملية تنفذها من المنزل,noun,interviews
+portfolio review,استعراض أعمالك ومشاريعك السابقة,noun,interviews
+mock interview,مقابلة تجريبية للتدريب وكسر التوتر,noun,interviews
+interview prep,التحضير المسبق للأسئلة والشركة,noun,interviews
+company research,البحث عن الشركة ومنتجاتها قبل المقابلة,noun,interviews
+role alignment,مدى توافق مهاراتك مع الوظيفة,noun,interviews
+transferable skill,مهارة مكتسبة تنفع في مجال آخر,noun,interviews
+soft skill,مهارة شخصية كالتواصل والعمل الجماعي,noun,interviews
+hard skill,مهارة فنية أو تقنية محددة,noun,interviews
+domain knowledge,فهم عملي لطبيعة قطاع العمل,noun,interviews
+leadership style,أسلوبك في توجيه وقيادة الفريق,noun,interviews
+team collaboration,القدرة على التعاون بانسجام مع الآخرين,noun,interviews
+conflict resolution,حل الخلافات المهنية بهدوء واحترام,noun,interviews
+stakeholder empathy,فهم أولويات واهتمامات الأطراف المختلفة,noun,interviews
+active listening,الإنصات الجيد قبل الإجابة,noun,interviews
+clear articulation,وضوح المخارج وترتيب الأفكار بالكلام,noun,interviews
+concise answer,إجابة مختصرة ومباشرة دون إطالة,noun,interviews
+structured thinking,تفكير منطقي ومنظم خطوة بخطوة,noun,interviews
+measurable impact,أثر حقيقي مدعوم بأرقام ونسب,noun,interviews
+key achievement,أبرز إنجاز حققته في مسيرتك,noun,interviews
+proud moment,موقف مهني تشعر بالفخر تجاهه,noun,interviews
+biggest failure,موقف تعثرت فيه وما تعلمته منه,noun,interviews
+lesson learned,الخلاصة والدرس المستفاد من خطأ,noun,interviews
+career gap,فترة توقف عن العمل وتفسيرها بصدق,noun,interviews
+career pivot,التحوّل المهني من مجال لآخر,noun,interviews
+job hopping,التنقل المتكرر بين الوظائف سريعًا,noun,interviews
+notice timeline,الموعد الذي يمكنك البدء فيه بعد الإشعار,noun,interviews
+salary expectation,الراتب المتوقع للوظيفة الجديدة,noun,interviews
+total compensation,إجمالي الحزمة من راتب ومكافآت ومزايا,noun,interviews
+market benchmark,متوسط الأجور السائدة لنفس الدور,noun,interviews
+negotiation margin,مساحة مرنة للتفاوض على العرض,noun,interviews
+decision timeline,الوقت المتوقع لإعلان نتيجة المقابلة,noun,interviews
+follow up email,رسالة شكر ومتابعة بعد المقابلة,noun,interviews
+thank you note,رسالة امتنان قصيرة بعد الحوار,noun,interviews
+polite check in,متابعة مهذبة لمعرفة آخر المستجدات,noun,interviews
+offer acceptance,قبول عرض العمل رسميًا وبلباقة,noun,interviews
+offer decline,الاعتذار المهذّب عن عرض العمل,noun,interviews
+rejection email,رسالة اعتذار لعدم القبول,noun,interviews
+feedback request,طلب ملاحظات لتحسين أدائك مستقبلًا,noun,interviews
+growth mindset,عقلية التعلّم والتطور المستمر,noun,interviews
+self awareness,الوعي بنقاط قوتك ومجالات تطويرك,noun,interviews
+adaptability,المرونة وسرعة التكيّف مع التغيير,noun,interviews
+resilience,القدرة على التماسك والنهوض بعد الصعوبات,noun,interviews
+accountability,تحمّل مسؤولية النتائج دون أعذار,noun,interviews
+initiative,المبادرة لحل مشكلة دون انتظار أمر,noun,interviews
+ownership mindset,التعامل مع العمل كأنه مشروعك,noun,interviews
+curiosity,حب الاستطلاع والتعمق في الفهم,noun,interviews
+integrity,النزاهة والصدق في القول والعمل,noun,interviews
+reliability,أن تكون شخصًا يُعتمد عليه دائمًا,noun,interviews
+calm composure,رباطة الجأش والهدوء تحت الضغط,noun,interviews
+body language,لغة الجسد الواثقة والمريحة,noun,interviews
+eye contact,التواصل البصري المتزن مع المحاور,noun,interviews
+warm smile,ابتسامة طبيعية تعطي انطباعًا إيجابيًا,noun,interviews
+professional attire,ملابس رسمية أو أنيقة مناسبة للمقابلة,noun,interviews
+good posture,جلسة مستقيمة تعكس الثقة والانتباه,noun,interviews
+speaking pace,سرعة كلام هادئة وواضحة للفهم,noun,interviews
+voice projection,صوت واضح ومسموع بثقة دون صراخ,noun,interviews
+filler words,كلمات حشو مثل um وuh يجب تقليلها,noun,interviews
+pause cleanly,التوقف لحظة للتفكير بدل التردد,noun,interviews
+restate question,إعادة صياغة السؤال للتأكد من الفهم,noun,interviews
+ask clarifying,طرح سؤال توضيحي قبل الإجابة التقنية,noun,interviews
+honest gap,الاعتراف بأمانة بما لا تعرفه الآن,noun,interviews
+think out loud,مشاركة طريقة تفكيرك بصوت مسموع,noun,interviews
+smart questions,أسئلة ذكية تطرحها على المحاور آخر المقابلة,noun,interviews
+team culture,بيئة وتعاون الفريق اليومي,noun,interviews
+success metric,كيف يُقاس نجاحك في الوظيفة الجديدة,noun,interviews
+mentorship style,طريقة توجيه المدير وتطويره لك,noun,interviews
+onboarding support,الدعم المتاح لتسهيل أول شهر,noun,interviews
+growth path,فرص الترقية والتعلّم داخل الشركة,noun,interviews
+role expectations,المتوقع منك في أول 3 شهور,noun,interviews
+first impression,الانطباع الأول خلال الدقائق الأولى,noun,interviews
+rapport tone,أسلوب ودي ومحترم يكسر الجليد,noun,interviews
+quiet space,مكان هادئ للمقابلة الأونلاين,noun,interviews
+stable internet,اتصال إنترنت مستقر قبل الفيديو,noun,interviews
+camera framing,إضاءة وزاوية كاميرا واضحة للمقابلة,noun,interviews
+backup phone,هاتف احتياطي في حال انقطاع الاتصال,noun,interviews
+audio check,اختبار المايك والسماعة قبل الموعد,noun,interviews
+early login,الدخول قبل الموعد بخمس دقائق,noun,interviews
+resume copy,نسخة واضحة ومحدّثة من سيرتك الذاتية,noun,interviews
+cv alignment,مطابقة نقاط السيرة الذاتية للوظيفة,noun,interviews
+ats keyword,كلمة مفتاحية تساعد في اجتياز ATS,noun,interviews
+action verb,فعل قوي مثل Led أو Built في الـ CV,noun,interviews
+quantified bullet,سطر خبرة يحتوي على أرقام واضحة,noun,interviews
+cover letter,خطاب تقديم مختصر يبرز شغفك بالدور,noun,interviews
+linkedin profile,ملف LinkedIn محدّث ومتناسق مع الـ CV,noun,interviews
+github profile,معرض مشاريعك البرمجية على GitHub,noun,interviews
+project link,رابط مباشر لتجربة مشروعك العملي,noun,interviews
+reference list,قائمة جاهزة بأسماء وأرقام التزكية,noun,interviews
+strength story,قصة قصيرة تثبت أبرز نقطة قوة لديك,noun,interviews
+weakness fix,توضيح خطوات عملية لتحسين نقطة ضعف,noun,interviews
+pressure example,مثال تعاملت فيه بذكاء تحت ضغط,noun,interviews
+tight deadline,موعد تسليم ضيق أنجزته بنجاح,noun,interviews
+mistake recovery,إصلاح خطأ بسرعة وشفافية,noun,interviews
+customer focus,الاهتمام الفعلي باحتياج العميل النهائي,noun,interviews
+data backup,دعم رأيك بأرقام أو أدلة حقيقية,noun,interviews
+trade off reasoning,شرح أسباب اختيار حل دون آخر,noun,interviews
+big win,أكبر نجاح حققته ومقدار أثره,noun,interviews
+role enthusiasm,إظهار حماس صادق للوظيفة والشركة,noun,interviews
+career narrative,ربط محطات خبرتك في قصة منطقية,noun,interviews
+long term fit,مدى ملاءمتك لنمو الشركة مستقبلًا,noun,interviews
+remote readiness,قدرتك على الانضباط في العمل عن بُعد,noun,interviews
+time zone overlap,التنسيق مع فرق في مناطق زمنية مختلفة,noun,interviews
+cross team trust,بناء الثقة مع فرق من تخصصات مختلفة,noun,interviews
+self starter,شخص يبدأ المهام ويُنجز دون مراقبة,noun,interviews
+fast learner,سريع استيعاب الأدوات والمهام الجديدة,noun,interviews
+detail oriented,دقيق ويلاحظ التفاصيل الصغيرة المهمة,noun,interviews
+team player,متعاون ويُعلي مصلحة الفريق أولًا,noun,interviews
+problem solver,يركز على الحلول العملية لا الأعذار,noun,interviews
+results driven,موجه لتحقيق نتائج واضحة وملموسة,noun,interviews
+client facing,قادر على تمثيل الشركة أمام العملاء,noun,interviews
+executive presence,حضور واثق ومتزن أمام الإدارة العليا,noun,interviews
+salary floor,أقل عرض راتب تقبله منطقيًا,noun,interviews
+dream range,نطاق الراتب المثالي الذي تطمح إليه,noun,interviews
+offer comparison,مقارنة عرضين بالمزايا والنمو لا المال فقط,noun,interviews
+start negotiation,فتح التفاوض بلباقة واحترام,noun,interviews
+graceful close,ختام واثق ولبق يترك أثرًا طيبًا,noun,interviews
+strong handshake,مصافحة واثقة في المقابلة الحضورية,noun,interviews
+notepad ready,تجهيز ورقة وقلم لتدوين الملاحظات,noun,interviews
+written summary,ملخص سريع لما ستتعلّمه بعد المقابلة,noun,interviews
+confidence breath,نفس عميق يهدئ التوتر قبل الدخول,noun,interviews
+positive energy,طاقة إيجابية متزنة أثناء الحوار,noun,interviews
+clear english,إنجليزي واضح ومفهوم أهم من التصنّع,noun,interviews
+natural rhythm,إيقاع كلام طبيعي وسلس بدون عجلة,noun,interviews
+pronunciation clarity,وضوح نطق الحروف والكلمات المفتاحية,noun,interviews
+stress accuracy,تشديد المقطع الصحيح في الكلمة,noun,interviews
+intonation rise,نغمة صوت معبرة غير رتيبة,noun,interviews
+closing thanks,شكر المحاورين على وقتهم في النهاية,noun,interviews
+next round prep,تجهيز أفضل للجولة التالية من الملاحظات,noun,interviews
+patience mindset,الهدوء والصبر خلال فترة انتظار الرد,noun,interviews
+continuous practice,التدريب اليومي المستمر لبناء الطلاقة,noun,interviews
+interview confidence,ثقة حقيقية نابعة من التحضير الجيد,noun,interviews
+cost benefit,تحليل التكلفة مقابل العائد المتوقع,noun,business
+market forecast,توقّع حجم السوق والطلب مستقبلًا,noun,business
+profit target,هدف صافي الربح المحدد للعام,noun,business
+client portfolio,مجموعة حسابات العملاء التي تديرها,noun,business
+annual audit,مراجعة مالية رسمية سنوية,noun,business
+internal audit,تدقيق داخلي للعمليات واللوائح,noun,business
+expense approval,اعتماد وموافقة المدير على المصروف,noun,business
+risk register,سجل رسمي لمتابعة كل مخاطر المشروع,noun,business
+vendor quote,عرض سعر رسمي من مورد خارجي,noun,business
+service warranty,ضمان جودة تنفيذ الخدمة المتفق عليها,noun,business
+job posting,إعلان وظيفة شاغرة للنشر,noun,hr
+resume screen,فرز السير الذاتية للمتقدمين,noun,hr
+applicant tracking,نظام تتبع المتقدمين للوظائف (ATS),noun,hr
+offer negotiation,التفاوض على راتب ومزايا العرض,noun,hr
+welcome email,إيميل ترحيب ومعلومات اليوم الأول,noun,hr
+desk setup,تجهيز المكتب أو الجهاز للموظف الجديد,noun,hr
+probation review,تقييم الأداء في نهاية فترة التجربة,noun,hr
+confirm permanent,تثبيت الموظف رسميًا بعد التجربة,verb,hr
+shift swap,تبديل شيفت عمل بين زميلين بموافقة,noun,hr
+night shift,نوبة عمل ليلية,noun,hr
+day shift,نوبة عمل نهارية,noun,hr
+weekend shift,نوبة عمل في عطلة نهاية الأسبوع,noun,hr
+overtime approval,موافقة مسبقة على ساعات عمل إضافية,noun,hr
+leave approval,موافقة المدير على طلب الإجازة,noun,hr
+leave rejection,اعتذار عن الإجازة بسبب ضغط العمل,noun,hr
+medical note,تقرير أو شهادة طبية لتبرير الغياب,noun,hr
+emergency leave,إجازة اضطرارية لظرف عائلي عاجل,noun,hr
+compassionate leave,إجازة إنسانية لظروف وفاة أو مرض,noun,hr
+flexible start,حرية اختيار وقت بداية الدوام,noun,hr
+core team,الأعضاء الأساسيون داخل الفريق,noun,hr
+team roster,جدول توزيع الموظفين على الشيفتات,noun,hr
+employee file,ملف الموظف الرسمي بالموارد البشرية,noun,hr
+policy update,تحديث جديد في لوائح وسياسات العمل,noun,hr
+handbook sign,توقيع الموظف بالعلم بدليل السياسات,noun,hr
+training certificate,شهادة إتمام دورة تدريبية معتمدة,noun,hr
+workshop invite,دعوة لحضور ورشة عمل تطويرية,noun,hr
+skill assessment,اختبار لتقييم مستوى المهارة الفعلي,noun,hr
+promotion track,مسار واضح للترقية إلى المستوى التالي,noun,hr
+title change,تعديل المسمى الوظيفي الرسمي,noun,hr
+bonus payout,موعد صرف المكافآت المستحقة,noun,hr
+payroll cut off,آخر يوم لتسجيل متغيرات الرواتب,noun,hr
+tax deduction,الخصم الضريبي القانوني من المرتب,noun,hr
+health checkup,فحص طبي سنوي ضمن مزايا الموظفين,noun,hr
+resignation letter,خطاب استقالة رسمي مكتوب ومؤرخ,noun,hr
+exit checklist,قائمة تسليم العهد وإغلاق الحسابات,noun,hr
+open ended prompt,سؤال مفتوح يشرح خبرتك بحرية,noun,interviews
+closed prompt,سؤال مباشر يتطلب إجابة محددة,noun,interviews
+why this role,سؤال عن سبب حماسك لهذه الوظيفة تحديدًا,noun,interviews
+why our company,سؤال عن سبب اختيارك لهذه الشركة,noun,interviews
+proud project,مشروع عملي تفخر بنتيجته وتأثيره,noun,interviews
+team disagreement,خلاف مع زميل وكيف حللته بنضج,noun,interviews
+difficult manager,التعامل باحترافية مع اختلاف أسلوب المدير,noun,interviews
+difficult client,إدارة عميل صعب بهدوء وحكمة,noun,interviews
+ambiguity handling,العمل بثقة رغم عدم وضوح كل التفاصيل,noun,interviews
+multi tasking,تنظيم عدة مهام متزامنة بدون أخطاء,noun,interviews
+priority shift,تعديل أولوياتك سريعًا عند تغير الموقف,noun,interviews
+scope change,التعامل مع تعديل متطلبات المشروع,noun,interviews
+feedback example,موقف استفدت فيه من نقد بنّاء,noun,interviews
+mentoring story,موقف ساعدت فيه زميلًا جديدًا يتعلم,noun,interviews
+leadership moment,موقف قدت فيه مبادرة أو فريقًا صغيرًا,noun,interviews
+innovation idea,فكرة جديدة اقترحتها وحسّنت الشغل,noun,interviews
+process shortcut,تحسين خطوة روتينية لتوفير الوقت,noun,interviews
+error prevention,آلية اتبعتها لمنع تكرار خطأ سابق,noun,interviews
+quality mindset,الحرص على إتقان التفاصيل قبل التسليم,noun,interviews
+customer story,قصة حقيقية تعكس اهتمامك بالعميل,noun,interviews
+data example,دعم إجابتك برقم أو نتيجة قابلة للقياس,noun,interviews
+short answer,إجابة مركزة لا تتعدى دقيقة واحدة,noun,interviews
+long story trap,الاسترسال الزائد الذي يضيع الفكرة,noun,interviews
+honest admit,الاعتراف الواثق عند عدم معرفة معلومة,noun,interviews
+learning plan,خطة واضحة لتعلم مهارة ناقصة سريعًا,noun,interviews
+side project,مشروع جانبي يثبت شغفك بالمجال,noun,interviews
+volunteer work,عمل تطوعي يبرز المسؤولية والمبادرة,noun,interviews
+internship lesson,أهم ما تعلمته من فترة تدريب عملي,noun,interviews
+graduation thesis,شرح مختصر لمشروع أو بحث التخرج,noun,interviews
+career objective,الهدف المهني الواضح في مقدمة الـ CV,noun,interviews
+relocation ready,الاستعداد للانتقال لمدينة أو دولة أخرى,noun,interviews
+shift flexibility,المرونة في العمل بنظام الشيفتات,noun,interviews
+hybrid preference,تفضيل العمل الهجين بين البيت والمكتب,noun,interviews
+travel willingness,الاستعداد للسفر أحيانًا لمتطلبات العمل,noun,interviews
+work authorization,الوضع القانوني وتصريح العمل,noun,interviews
+notice flexibility,إمكانية تقليص فترة الإشعار عند الحاجة,noun,interviews
+joining date,الموعد المقترح لبدء أول يوم عمل,noun,interviews
+offer deadline,آخر موعد للرد على عرض العمل,noun,interviews
+benefits question,سؤال مهذب عن التأمين والمزايا,noun,interviews
+bonus structure,آلية حساب وصرف المكافآت السنوية,noun,interviews
+review cycle,دورية تقييم الأداء والترقيات,noun,interviews
+team size,عدد أفراد الفريق الذي ستعمل معه,noun,interviews
+reporting line,الشخص الذي ترفع إليه تقارير عملك,noun,interviews
+day to day,شكل المهام اليومية الفعلية للوظيفة,noun,interviews
+biggest win goal,أهم إنجاز مطلوب في أول 6 شهور,noun,interviews
+interview notes,ملاحظات تسجّلها بعد المقابلة مباشرة,noun,interviews
+second interview,المقابلة الثانية مع مدير القسم,noun,interviews
+executive round,مقابلة أخيرة مع قيادة الشركة,noun,interviews
+candidate experience,انطباعك وتجربتك خلال مراحل التوظيف,noun,interviews
+follow up timing,الوقت المناسب للمتابعة بعد المقابلة,noun,interviews
+polite persistence,متابعة محترمة دون إلحاح مزعج,noun,interviews
+job fit confidence,ثقة متزنة إنك إضافة حقيقية للفريق,noun,interviews

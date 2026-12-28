@@ -1,0 +1,227 @@
+word,meaning,pos,field
+api gateway,بوابة إدارة واجهات البرمجة,noun,it
+load balancing,توزيع الأحمال بين السيرفرات,noun,it
+reverse proxy,خادم وكيل عكسي أمام التطبيق,noun,it
+message broker,وسيط رسائل بين الخدمات,noun,it
+event loop,حلقة الأحداث غير المتزامنة,noun,it
+worker thread,خيط معالجة يعمل في الخلفية,noun,it
+memory cache,ذاكرة تخزين مؤقت سريعة,noun,it
+cold cache,ذاكرة مؤقتة فارغة عند البداية,noun,it
+cache invalidation,مسح وتحديث البيانات المؤقتة,noun,it
+database index,فهرس لتسريع استعلامات قاعدة البيانات,noun,it
+query plan,خطة تنفيذ الاستعلام,noun,it
+connection pool,مجموعة اتصالات جاهزة بقاعدة البيانات,noun,it
+read replica,نسخة للقراءة فقط لتخفيف الضغط,noun,it
+write lock,قفل مؤقت أثناء تعديل البيانات,noun,it
+acid compliance,معايير سلامة معاملات قواعد البيانات,noun,it
+nosql database,قاعدة بيانات غير علائقية,noun,it
+document store,تخزين البيانات كمستندات JSON,noun,it
+key value store,تخزين بسيط بنظام مفتاح وقيمة,noun,it
+graph database,قاعدة بيانات مبنية على العلاقات,noun,it
+object storage,تخزين الملفات والوسائط على السحابة,noun,it
+block storage,تخزين أقراص افتراضية للسيرفر,noun,it
+cdn edge,خادم توزيع محتوى قريب للمستخدم,noun,it
+ssl certificate,شهادة أمان لتشفير الموقع (HTTPS),noun,it
+tls handshake,خطوة تأكيد التشفير بين الجهاز والخادم,noun,it
+access token,رمز صلاحية دخول مؤقت,noun,it
+refresh token,رمز لتجديد جلسة الدخول بأمان,noun,it
+api key,مفتاح تعريف للوصول لخدمة خارجية,noun,it
+secret manager,أداة آمنة لإدارة كلمات السر والمفاتيح,noun,it
+rate limit,حد أقصى لعدد الطلبات لمنع الضغط,noun,it
+input validation,التحقق من صحة مدخلات المستخدم,noun,it
+output encoding,ترميز المخرجات لمنع ثغرات XSS,noun,it
+sql injection,ثغرة حقن أوامر في قاعدة البيانات,noun,it
+access control,نظام التحكم في صلاحيات المستخدمين,noun,it
+role based access,صلاحيات حسب دور المستخدم (RBAC),noun,it
+audit log,سجل تدقيق لكل العمليات الحساسة,noun,it
+error tracking,تتبع وتحليل أخطاء التطبيق,noun,it
+health check,فحص تلقائي للتأكد إن الخدمة شغالة,noun,it
+graceful shutdown,إيقاف الخدمة بأمان دون فقدان بيانات,noun,it
+retry policy,سياسة إعادة المحاولة عند فشل طلب,noun,it
+circuit breaker,قاطع يمنع انهيار النظام المتسلسل,noun,it
+feature flag,مفتاح لتشغيل أو إخفاء ميزة فورًا,noun,it
+blue green deploy,نشر بتبديل فوري بين نسختين,noun,it
+canary release,إطلاق تدريجي لميزة لنسبة صغيرة,noun,it
+infrastructure as code,إدارة السيرفرات بملفات كود (IaC),noun,it
+service mesh,طبقة لإدارة اتصال الخدمات المصغّرة,noun,it
+container image,صورة ثابتة تحوي التطبيق واعتمادياته,noun,it
+container registry,مخزن لحفظ صور Docker,noun,it
+pod scaling,زيادة أو تقليل نسخ التطبيق تلقائيًا,noun,it
+build artifact,الملف الناتج من عملية البناء,noun,it
+continuous integration,دمج وفحص الكود تلقائيًا (CI),noun,it
+continuous delivery,تجهيز الإصدار للنشر المستمر (CD),noun,it
+static analysis,فحص جودة الكود دون تشغيله,noun,it
+code coverage,نسبة الكود المغطى بالاختبارات,noun,it
+end to end test,اختبار رحلة المستخدم كاملة (E2E),noun,it
+mock server,خادم وهمي لاختبار الواجهات,noun,it
+semantic versioning,نظام ترقيم الإصدارات (Major.Minor.Patch),noun,it
+changelog,سجل التغييرات في كل إصدار,noun,it
+merge conflict,تعارض عند دمج نسختين من الكود,noun,it
+git bisect,أداة لإيجاد الـ commit الذي سبب الخطأ,noun,it
+branch protection,حماية الفرع الرئيسي من التعديل المباشر,noun,it
+code ownership,تحديد المسؤول عن مراجعة كل جزء,noun,it
+design pattern,نمط حل متكرر في هندسة البرمجيات,noun,it
+dependency injection,تمرير الاعتماديات لتسهيل الاختبار,noun,it
+single responsibility,مبدأ مسؤولية واحدة لكل دالة أو كلاس,noun,it
+clean architecture,تنظيم الكود في طبقات واضحة مستقلة,noun,it
+event driven,معمارية تعتمد على الأحداث والإشعارات,noun,it
+domain model,تمثيل مفاهيم العمل داخل الكود,noun,it
+data pipeline,مسار نقل ومعالجة البيانات تلقائيًا,noun,it
+stream processing,معالجة البيانات لحظة بلحظة,noun,it
+batch job,مهمة مجدولة تعالج دفعة بيانات,noun,it
+vector database,قاعدة بيانات للبحث الذكي والدلالي,noun,it
+token limit,الحد الأقصى للنص في نموذج الذكاء الاصطناعي,noun,it
+context window,حجم الذاكرة النصية لنموذج AI,noun,it
+latency spike,ارتفاع مفاجئ في زمن الاستجابة,noun,it
+throughput drop,هبوط مفاجئ في معدل معالجة الطلبات,noun,it
+disk usage,نسبة استخدام مساحة القرص,noun,it
+cpu throttle,تقييد سرعة المعالج بسبب الضغط,noun,it
+memory pressure,امتلاء الذاكرة وتباطؤ النظام,noun,it
+dns lookup,تحويل اسم الموقع لعنوان IP,noun,it
+packet inspection,فحص حزم الشبكة لأغراض الأمان,noun,it
+port forwarding,توجيه منفذ شبكة إلى جهاز محدد,noun,it
+virtual network,شبكة افتراضية معزولة على السحابة,noun,it
+zero trust,نموذج أمني يتحقق من كل طلب دومًا,noun,it
+patch window,فترة مجدولة لتثبيت التحديثات الأمنية,noun,it
+incident bridge,غرفة تواصل سريعة لإدارة الأعطال الكبرى,noun,it
+ticket number,رقم تذكرة الدعم للمتابعة,noun,customer-service
+case owner,الموظف المسؤول عن متابعة الشكوى,noun,customer-service
+service request,طلب خدمة جديد من العميل,noun,customer-service
+incident report,تقرير توثيق مشكلة أو عطل,noun,customer-service
+open ticket,تذكرة دعم مفتوحة لم تُغلق بعد,noun,customer-service
+closed ticket,تذكرة دعم تم حلها وإغلاقها,noun,customer-service
+pending reply,تذكرة بانتظار رد العميل,noun,customer-service
+reopened case,حالة أُعيد فتحها لعدم اكتمال الحل,noun,customer-service
+priority level,درجة أولوية الشكوى (عاجل/عادي),noun,customer-service
+high priority,أولوية عالية تحتاج تدخلًا سريعًا,noun,customer-service
+low priority,أولوية منخفضة يمكن معالجتها لاحقًا,noun,customer-service
+normal hours,ساعات العمل الرسمية للدعم,noun,customer-service
+after hours,الدعم خارج ساعات العمل الرسمية,noun,customer-service
+holiday coverage,تغطية خدمة العملاء في الإجازات,noun,customer-service
+shift lead,قائد شيفت خدمة العملاء,noun,customer-service
+floor support,دعم ومساعدة لحظية للوكلاء أثناء العمل,noun,customer-service
+call monitoring,الاستماع للمكالمات لتقييم الجودة,noun,customer-service
+silent listening,استماع المشرف دون أن يشعر العميل,noun,customer-service
+call whisper,توجيه الوكيل سرًا أثناء المكالمة,noun,customer-service
+call barge,تدخل المشرف في المكالمة عند الضرورة,noun,customer-service
+script adherence,الالتزام بخطوات سكريبت المكالمة,noun,customer-service
+greeting script,عبارة الترحيب المعتمدة في بداية الاتصال,noun,customer-service
+verification step,خطوة التحقق من هوية العميل,noun,customer-service
+id verification,التأكد من بطاقة أو رقم هوية العميل,noun,customer-service
+phone verification,التحقق عبر رقم هاتف العميل,noun,customer-service
+email confirmation,رسالة تأكيد تصل على البريد الإلكتروني,noun,customer-service
+sms alert,رسالة نصية قصيرة لتحديث الحالة,noun,customer-service
+push notification,إشعار فوري داخل التطبيق,noun,customer-service
+callback request,طلب إعادة الاتصال بالعميل,noun,customer-service
+scheduled callback,معاودة الاتصال في وقت متفق عليه,noun,customer-service
+queue position,ترتيب العميل في طابور الانتظار,noun,customer-service
+estimated wait,وقت الانتظار التقديري للرد,noun,customer-service
+average speed,متوسط سرعة الرد على المكالمات,noun,customer-service
+abandon rate,نسبة العملاء الذين يغلقون قبل الرد,noun,customer-service
+occupancy rate,نسبة انشغال الوكيل أثناء الشيفت,noun,customer-service
+schedule adherence,التزام الوكيل بمواعيد الشيفت والاستراحة,noun,customer-service
+break time,وقت استراحة الموظف,noun,customer-service
+shrinkage rate,نسبة الوقت غير المتاح للرد بسبب اجتماعات وإجازات,noun,customer-service
+quality score,درجة تقييم جودة المكالمة أو الشات,noun,customer-service
+coaching session,جلسة توجيه فردية لتحسين الأداء,noun,customer-service
+calibration call,اجتماع لتوحيد معايير تقييم الجودة,noun,customer-service
+mystery shopper,عميل سري يختبر جودة الخدمة,noun,customer-service
+voice of customer,آراء وملاحظات العملاء الحقيقية (VoC),noun,customer-service
+customer effort,مدى سهولة أو صعوبة حل طلب العميل,noun,customer-service
+net promoter,مؤشر ترشيح العميل للشركة (NPS),noun,customer-service
+detractor,عميل غير راضٍ قد ينتقد الخدمة,noun,customer-service
+promoter,عميل سعيد يرشّح الشركة لغيره,noun,customer-service
+passive customer,عميل راضٍ لكن بدون ولاء قوي,noun,customer-service
+follow up note,ملاحظة داخلية لمتابعة الحالة,noun,customer-service
+internal note,ملاحظة يراها الفريق فقط دون العميل,noun,customer-service
+customer note,ملاحظة مسجّلة على ملف العميل,noun,customer-service
+case summary,ملخص سريع لتفاصيل الشكوى,noun,customer-service
+escalation matrix,دليل يوضح لمن تُصعّد كل مشكلة,noun,customer-service
+tier one support,دعم المستوى الأول للطلبات الأساسية,noun,customer-service
+tier two support,دعم المستوى الثاني للمشكلات التقنية,noun,customer-service
+tier three support,دعم المستوى الثالث للحالات المعقدة,noun,customer-service
+refund request,طلب استرداد مبلغ مالي,noun,customer-service
+cancellation fee,رسوم إلغاء الخدمة قبل الموعد,noun,customer-service
+free trial end,انتهاء الفترة التجريبية المجانية,noun,customer-service
+auto renewal,التجديد التلقائي للاشتراك,noun,customer-service
+billing address,عنوان الفاتورة المسجّل,noun,customer-service
+shipping address,عنوان توصيل الطلب,noun,customer-service
+address change,طلب تعديل عنوان التوصيل,noun,customer-service
+delivery attempt,محاولة توصيل الشحنة للعميل,noun,customer-service
+failed delivery,فشل توصيل الطلب لعدم التواجد,noun,customer-service
+redelivery date,موعد إعادة محاولة التوصيل,noun,customer-service
+courier delay,تأخير من شركة الشحن,noun,customer-service
+customs hold,توقف الشحنة مؤقتًا في الجمارك,noun,customer-service
+damage photo,صورة توثّق تلف المنتج عند الاستلام,noun,customer-service
+missing part,نقص جزء أو ملحق داخل العبوة,noun,customer-service
+wrong size,وصول مقاس مختلف عن المطلوب,noun,customer-service
+wrong color,وصول لون مختلف عن المطلوب,noun,customer-service
+defective batch,دفعة منتجات بها عيب تصنيع,noun,customer-service
+recall notice,إشعار سحب منتج لوجود مشكلة,noun,customer-service
+replacement unit,وحدة بديلة جديدة تُرسل للعميل,noun,customer-service
+repair center,مركز الصيانة المعتمد,noun,customer-service
+warranty period,مدة سريان الضمان,noun,customer-service
+extended warranty,ضمان إضافي ممتد لفترة أطول,noun,customer-service
+void warranty,إلغاء الضمان بسبب سوء الاستخدام,noun,customer-service
+promo code,كود خصم ترويجي,noun,customer-service
+expired coupon,قسيمة خصم منتهية الصلاحية,noun,customer-service
+minimum spend,الحد الأدنى لقيمة الطلب للخصم,noun,customer-service
+reward points,نقاط مكافآت قابلة للاستبدال,noun,customer-service
+account locked,حساب موقوف مؤقتًا لأسباب أمنية,noun,customer-service
+login issue,مشكلة في تسجيل الدخول للحساب,noun,customer-service
+password reset,إعادة تعيين كلمة المرور,noun,customer-service
+app crash,توقف التطبيق فجأة أثناء الاستخدام,noun,customer-service
+browser cache,ذاكرة المتصفح المؤقتة,noun,customer-service
+cookie settings,إعدادات ملفات تعريف الارتباط,noun,customer-service
+clear instructions,تعليمات واضحة وسهلة التنفيذ,noun,customer-service
+step by step,شرح خطوة بخطوة,noun,customer-service
+screen share,مشاركة الشاشة لمساعدة العميل,noun,customer-service
+remote session,جلسة مساعدة تقنية عن بُعد,noun,customer-service
+help article,مقالة مساعدة داخل مركز الدعم,noun,customer-service
+faq page,صفحة الأسئلة الشائعة,noun,customer-service
+video tutorial,فيديو شرح قصير لحل المشكلة,noun,customer-service
+community forum,منتدى أسئلة ومساعدة المستخدمين,noun,customer-service
+polite refusal,رفض مهذّب ومتفهم لطلب غير متاح,noun,customer-service
+empathy statement,جملة تعاطف صادقة مع العميل,noun,customer-service
+apology email,رسالة اعتذار رسمية للعميل,noun,customer-service
+goodwill gesture,تعويض رمزي لحسن النية وإرضاء العميل,noun,customer-service
+bonus credit,رصيد مجاني إضافي كتعويض,noun,customer-service
+free month,شهر مجاني تعويضًا عن عطل,noun,customer-service
+vip customer,عميل مميز له أولوية خاصة,noun,customer-service
+repeat caller,عميل يتصل أكثر من مرة لنفس المشكلة,noun,customer-service
+silent caller,متصل صامت على الخط دون رد,noun,customer-service
+prank call,مكالمة عبثية غير جادة,noun,customer-service
+language barrier,حاجز اللغة أثناء التواصل مع العميل,noun,customer-service
+interpreter line,خط ترجمة فورية لمساعدة العميل,noun,customer-service
+tone control,التحكم في هدوء ولطف نبرة الصوت,noun,customer-service
+active empathy,التعاطف العملي مع مشاعر العميل,noun,customer-service
+positive phrasing,استخدام عبارات إيجابية بدل السلبية,noun,customer-service
+power word,كلمة قوية تبني ثقة العميل,noun,customer-service
+closing checklist,قائمة مراجعة قبل إنهاء المكالمة,noun,customer-service
+recap statement,ملخص سريع للاتفاق قبل الإغلاق,noun,customer-service
+next steps,الخطوات القادمة المتفق عليها,noun,customer-service
+service promise,وعد واضح للعميل بموعد أو إجراء,noun,customer-service
+trust building,بناء الثقة طويلة الأمد مع العميل,noun,customer-service
+customer loyalty,ولاء العميل واستمراره مع الشركة,noun,customer-service
+churn risk,خطر فقدان العميل وإلغاء اشتراكه,noun,customer-service
+win back offer,عرض لاستعادة عميل غادر الخدمة,noun,customer-service
+onboarding call,مكالمة ترحيب وتعريف بالخدمة الجديدة,noun,customer-service
+account review,مراجعة دورية لحساب العميل واحتياجاته,noun,customer-service
+feedback loop,دورة تحويل ملاحظات العملاء لتحسينات,noun,customer-service
+survey score,نتيجة استبيان رضا العميل,noun,customer-service
+verbatim comment,تعليق العميل الحرفي كما كتبه,noun,customer-service
+root cause fix,معالجة جذرية تمنع تكرار الشكوى,noun,customer-service
+preventive tip,نصيحة وقائية لتجنب المشكلة مستقبلًا,noun,customer-service
+service standard,المعيار المعتمد لجودة الخدمة,noun,customer-service
+response template,نموذج رد معتمد وسريع,noun,customer-service
+personal greeting,ترحيب شخصي باسم العميل,noun,customer-service
+courtesy hold,استئذان العميل بلطف قبل وضعه انتظار,noun,customer-service
+hold refresh,العودة للعميل كل دقيقة لطمأنته,noun,customer-service
+warm farewell,وداع مهذّب وإيجابي في ختام التواصل,noun,customer-service
+customer advocacy,دفاع العميل عن الشركة وترشيحها لغيره,noun,customer-service
+support metrics,مؤشرات قياس أداء فريق الدعم,noun,customer-service
+first reply time,زمن أول رد على رسالة العميل,noun,customer-service
+ticket backlog,تراكم التذاكر المفتوحة القديمة,noun,customer-service
+sla breach,تجاوز الوقت المتفق عليه للرد أو الحل,noun,customer-service
+sla target,الهدف الزمني المحدد في اتفاقية الخدمة,noun,customer-service
+resolution rate,نسبة الشكاوى التي تم حلها بنجاح,noun,customer-service

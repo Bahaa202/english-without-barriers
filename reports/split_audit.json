@@ -1,147 +1,63 @@
 {
-  "total_words_after": 7875,
-  "added_new_curated": 287,
-  "added_missing_ipa_count": 96,
+  "total_words_after": 9090,
+  "added_new_curated": 97,
+  "added_missing_ipa_count": 16,
   "added_missing_ipa": [
-    "celiac (medical)",
-    "colitis (medical)",
-    "conjunctivitis (medical)",
-    "diarrhea (medical)",
-    "embolus (medical)",
-    "hemorrhage (medical)",
-    "hypoglycemia (medical)",
-    "neuralgia (medical)",
-    "otitis (medical)",
-    "pancreatitis (medical)",
-    "pharyngitis (medical)",
-    "sinusitis (medical)",
-    "tonsillitis (medical)",
-    "aligner (medical)",
-    "archwire (medical)",
-    "burs (medical)",
-    "handpiece (medical)",
-    "curettage (medical)",
-    "debonding (medical)",
-    "edentulous (medical)",
-    "exodontia (medical)",
-    "gingivectomy (medical)",
-    "inlay (medical)",
-    "occlusal (medical)",
-    "onlay (medical)",
-    "overbite (medical)",
-    "temporomandibular (medical)",
-    "underbite (medical)",
-    "agonist (medical)",
-    "antidiabetic (medical)",
-    "antihypertensive (medical)",
-    "anxiolytic (medical)",
-    "ampoule (medical)",
-    "sublingual (medical)",
-    "intramuscular (medical)",
-    "transdermal (medical)",
-    "otic (medical)",
-    "otc (medical)",
-    "bioequivalence (medical)",
-    "prescription pad (medical)",
-    "pharmacopeia (medical)",
-    "stabilizer (medical)",
-    "reconstitution (medical)",
-    "deworming (medical)",
-    "parvovirus (medical)",
-    "ringworm (medical)",
-    "brucellosis (medical)",
-    "foot and mouth (medical)",
-    "colic (medical)",
-    "laminitis (medical)",
-    "scabies (medical)",
-    "coccidiosis (medical)",
-    "newcastle (medical)",
-    "parturition (medical)",
-    "dystocia (medical)",
-    "cud (medical)",
-    "udder (medical)",
-    "silage (medical)",
-    "biosecurity (medical)",
-    "mobilization (medical)",
-    "isometric (medical)",
-    "cupping (medical)",
-    "fascia (medical)",
-    "myofascial (medical)",
-    "radiculopathy (medical)",
-    "disc herniation (medical)",
-    "plantar fasciitis (medical)",
-    "bow legs (medical)",
-    "lymphedema (medical)",
-    "paraplegia (medical)",
-    "quadriplegia (medical)",
-    "cerebral palsy (medical)",
-    "neurorehab (medical)",
-    "transfer training (medical)",
-    "goniometer (medical)",
-    "venipuncture (medical)",
-    "iv line (medical)",
-    "wound care (medical)",
-    "foley catheter (medical)",
-    "nasogastric (medical)",
-    "tracheostomy (medical)",
-    "ppe (medical)",
-    "cpr (medical)",
-    "icu (medical)",
-    "shift report (medical)",
-    "ferritin level (medical)",
-    "hba1c (medical)",
-    "pcr test (medical)",
-    "elisa (medical)",
-    "hemolysis (medical)",
-    "anticoagulant tube (medical)",
-    "ct scan (medical)",
-    "mri (medical)",
-    "echocardiogram (medical)",
-    "doppler (medical)",
-    "lead apron (medical)"
+    "job posting (hr)",
+    "resume screen (hr)",
+    "welcome email (hr)",
+    "probation review (hr)",
+    "employee file (hr)",
+    "policy update (hr)",
+    "training certificate (hr)",
+    "workshop invite (hr)",
+    "proud project (interviews)",
+    "multi tasking (interviews)",
+    "process shortcut (interviews)",
+    "side project (interviews)",
+    "work authorization (interviews)",
+    "review cycle (interviews)",
+    "second interview (interviews)",
+    "job fit confidence (interviews)"
   ],
-  "removed_general_duplicates_count": 3,
-  "removed_general_duplicates": [
-    "slide",
-    "puppy",
-    "controlled"
-  ],
+  "removed_general_duplicates_count": 0,
+  "removed_general_duplicates": [],
   "tracks": {
     "general": {
       "count": 5102,
       "bytes": 1168017
     },
     "customer-service": {
-      "count": 372,
-      "bytes": 104009
+      "count": 513,
+      "bytes": 151302
     },
     "sales": {
-      "count": 260,
-      "bytes": 68506
+      "count": 506,
+      "bytes": 147398
     },
     "marketing": {
-      "count": 311,
-      "bytes": 84084
+      "count": 504,
+      "bytes": 146364
     },
     "it": {
-      "count": 440,
-      "bytes": 111059
+      "count": 525,
+      "bytes": 138045
     },
     "business": {
-      "count": 354,
-      "bytes": 94794
+      "count": 505,
+      "bytes": 145157
     },
     "hr": {
-      "count": 194,
-      "bytes": 49695
+      "count": 402,
+      "bytes": 116129
     },
     "interviews": {
-      "count": 212,
-      "bytes": 60541
+      "count": 403,
+      "bytes": 126518
     },
     "medical": {
       "count": 630,
-      "bytes": 191645
+      "bytes": 204968
     }
   }
 }
