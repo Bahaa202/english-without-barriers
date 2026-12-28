@@ -47,7 +47,7 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
     { id: "s3", emoji: "🥈", tier: "فضية", title: "سلسلة 7 أيام", met: streakInfo.streak >= 7 },
     { id: "g1", emoji: "🥇", tier: "ذهبية", title: "100 كلمة محفوظة", met: n >= 100 },
     { id: "g2", emoji: "🥇", tier: "ذهبية", title: "6 دروس قواعد", met: grammarPassed >= 6 },
-    { id: "d1", emoji: "💎", tier: "ماسية", title: "كل القواعد (9 دروس)", met: grammarPassed >= 9 },
+    { id: "d1", emoji: "💎", tier: "ماسية", title: "كل القواعد (14 درس)", met: grammarPassed >= 14 },
   ];
 
   const earned = cups.filter(c => c.met);
@@ -118,7 +118,7 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
   let tip = "";
   if (n === 0) tip = "ابدأ بحفظ أول 5 كلمات في مجال شغلك عشان تفتح أول كأس برونزية 🥉.";
   else if (grammarPassed === 0) tip = "ممتاز في الكلمات! جرّب تبويب «القواعد» وابدأ بدرس Present Simple.";
-  else if (grammarPassed < 3) tip = `قطعت شوط حلو في القواعد (${grammarPassed}/9). كمّل درس جديد النهارده!`;
+  else if (grammarPassed < 3) tip = `قطعت شوط حلو في القواعد (${grammarPassed}/14). كمّل درس جديد النهارده!`;
   else tip = `أداءك قوي جدًا! فاضلك ${nextMilestone - n} كلمة للوصول لـ ${nextMilestone} كلمة محفوظة.`;
 
   function exportProgress() {

@@ -3,7 +3,7 @@ import Toast from "./Toast";
 
 type Lesson = {
   id: string;
-  level: "A1" | "A2" | "B1" | "B2";
+  level: "A1" | "A2" | "B1" | "B2" | "C1";
   title: string;
   titleAr: string;
   formula: string;
@@ -308,6 +308,164 @@ const lessons: Lesson[] = [
     },
     quiz: "Your refund has been ___.|processed|process|processing;The email ___ yesterday.|was sent|sent|is send;The server is ___ right now.|being updated|updating|update;English ___ around the world.|is spoken|speaks|spoken;The bug ___ by the senior team.|was fixed|fixed|is fix;The report will be ___ tomorrow.|shared|share|sharing;Has the order ___ yet?|been shipped|shipped|shipping;The error ___ yesterday (no passive!).|happened|was happened|is happened;Passwords must be ___ regularly.|changed|change|changing;All tickets are ___ within 24 hours.|answered|answer|answering",
   },
+  {
+    id: "causative",
+    level: "B2",
+    title: "Causative (have / get something done)",
+    titleAr: "السببية (لما تخلي حد تاني يعملك الخدمة)",
+    formula: "Subject + have / get (in tense) + Object + V3 (Past Participle)",
+    intro:
+      "لو روحت تصلّح لابتوبك أو تغيّر تصميم موقعك عند حد متخصص، ما تقولش I repaired my laptop لو الفني هو اللي صلّحه! بنستخدم قاعدة السببية عشان نوضح إنك كلّفت شخص متخصص ينفّذ الخدمة بدالك.",
+    formation: {
+      pos: "I had my laptop repaired. / We got the contract reviewed.",
+      neg: "I didn't have the server upgraded yet.",
+      q: "Did you have your resume checked by an expert?",
+    },
+    whenToUse: [
+      "للخدمات اللي بتدفع أو بتطلب من متخصص يعملها بدالك (تصميم، تصليح، مراجعة قانونية).",
+      "get أكثر استخدامًا في الكلام اليومي، وhave أكثر رسمية في بيئة العمل.",
+    ],
+    examples: [
+      { en: "We had the security audit completed before launch.", ar: "خلّينا فريق متخصص ينجز مراجعة الأمان قبل الإطلاق." },
+      { en: "I need to get my CV reviewed before the interview.", ar: "محتاج حد متخصص يراجعلي الـ CV قبل المقابلة." },
+    ],
+    mistakes: [
+      { wrong: "I had repaired my car.", right: "I had my car repaired.", why: "المفعول به (my car) لازم ييجي بين had والتصريف التالت." },
+      { wrong: "She got her phone fix.", right: "She got her phone fixed.", why: "لازم التصريف التالت (fixed) مش المصدر." },
+    ],
+    youtube: {
+      title: "شرح قاعدة السببية (have / get something done)",
+      channel: "د. عمر أحمد عبد الفتاح",
+      url: "https://www.youtube.com/watch?v=uH3JmoMhEZg",
+    },
+    quiz: "I had my laptop ___ yesterday.|repaired|repair|repairing;We got the contract ___ by a lawyer.|reviewed|review|reviewing;She is ___ her office painted this week.|having|have|had;Did you ___ your CV checked?|have|had|having;They will have the server ___ tonight.|updated|update|updating;He got his passport ___ quickly.|renewed|renew|renewing;We need to have the invoice ___.|approved|approve|approving;I didn't ___ the design changed.|get|got|getting;She has her reports ___ every Friday.|printed|print|printing;You should get your eyes ___.|tested|test|testing",
+  },
+  {
+    id: "mixed-conditionals",
+    level: "C1",
+    title: "Mixed Conditionals",
+    titleAr: "الجمل الشرطية المختلطة (ربط الماضي بالحاضر)",
+    formula: "Type 3 → 2: If + had + V3, would + V1 (now)   |   Type 2 → 3: If + V2, would have + V3 (past)",
+    intro:
+      "في الحياة الواقعية، قرار في الماضي أحيانًا نتيجته لسه ظاهرة النهارده! عشان كده بنخلط الشرطية التالتة مع التانية: «لو كنت ذاكرت إنجليزي زمان (ماضي)، كان زماني شغال في شركة عالمية دلوقتي (حاضر)». والعكس صحيح لو صفة ثابتة فيك أثّرت على قرار في الماضي.",
+    formation: {
+      pos: "If I had learned Excel earlier, I would have a better job now.",
+      neg: "If he weren't so careful, we wouldn't have caught the bug.",
+      q: "Where would we be now if we hadn't automated that process?",
+    },
+    whenToUse: [
+      "سبب في الماضي ← نتيجة مستمرة في الحاضر (If + had V3, would + V1 now).",
+      "حالة دائمة أو حاضرة ← نتيجة افتراضية في الماضي (If + V2/were, would have V3).",
+    ],
+    examples: [
+      { en: "If I had practiced speaking earlier, I would feel more confident now.", ar: "لو كنت اتدربت على الكلام بدري، كان زماني واثق أكتر دلوقتي." },
+      { en: "If she were less organized, she would have missed the deadline.", ar: "لو ما كانتش منظّمة كده، كانت هتفوّت المعاد النهائي." },
+    ],
+    mistakes: [
+      { wrong: "If I had saved money, I would have a car yesterday.", right: "If I had saved money, I would have bought a car yesterday.", why: "لنتيجة في الماضي نستخدم would have + V3 مش would + V1." },
+    ],
+    youtube: {
+      title: "شرح الحالات المختلطة لـ IF (Mixed Conditionals)",
+      channel: "Mixed Conditionals Guide",
+      url: "https://www.youtube.com/watch?v=QQYBx4ZmMEE",
+    },
+    quiz: "If I had learned Linux, I ___ a senior role now.|would have|would had|will have;If she weren't fluent, she ___ the job last week.|wouldn't have gotten|wouldn't get|won't get;We wouldn't be behind if they ___ earlier.|had replied|replied|reply;If I ___ more patient, I would have calmed him down.|were|am|will be;If you had taken that course, you ___ confident today.|would feel|would felt|felt;If he didn't live abroad, he ___ the wedding yesterday.|would have attended|would attend|attended;She ___ tired now if she had slept enough.|wouldn't be|wouldn't have been|isn't;If they had tested the code, it ___ working now.|would be|would been|is;I ___ that mistake if I knew more then.|wouldn't have made|wouldn't make|don't make;Where would you be now if you ___ earlier?|had started|started|start",
+  },
+  {
+    id: "inversion",
+    level: "C1",
+    title: "Inversion for Emphasis",
+    titleAr: "القلب اللغوي للتوكيد (أسلوب احترافي متقدم)",
+    formula: "Negative/Restrictive Adverb + Auxiliary + Subject + Main Verb",
+    intro:
+      "لما تحب تبدأ جملتك بتأكيد قوي ورسمي جدًا (في التقارير، المقالات، أو إجابة إنترفيو مميزة) بحاجات زي Never أو Rarely أو Not only أو Hardly، لازم «تقلب» الفاعل مع الفعل المساعد كأنك بتكوّن سؤال — بس بدون علامة استفهام!",
+    formation: {
+      pos: "Never have I seen such teamwork. / Not only did we finish early, we also cut costs.",
+      neg: "Little did they know about the risk.",
+      q: "Formal conditional inversion: Had I known, I would have acted sooner.",
+    },
+    whenToUse: [
+      "بعد ظروف النفي والتقييد في بداية الجملة: Never, Rarely, Seldom, Not only, Little, Only after.",
+      "للاختصار الرسمي في الشرطيات: Had I known (= If I had known) / Were you to (= If you were to).",
+    ],
+    examples: [
+      { en: "Not only did the team fix the outage, but they also prevented it from returning.", ar: "الفريق مش بس حل العطل، لكنه كمان منع تكراره." },
+      { en: "Had we checked the logs earlier, we would have saved hours.", ar: "لو كنا راجعنا السجلات بدري، كنا وفّرنا ساعات." },
+    ],
+    mistakes: [
+      { wrong: "Never I have seen this error.", right: "Never have I seen this error.", why: "بعد ظرف النفي في البداية لازم نضع الفعل المساعد قبل الفاعل." },
+      { wrong: "Not only he finished, he helped us.", right: "Not only did he finish, he also helped us.", why: "في الماضي البسيط بنستعين بـ did قبل الفاعل ونرجّع الفعل للمصدر." },
+    ],
+    youtube: {
+      title: "شرح قاعدة القلب اللغوي بالعربي (Grammar Inversion)",
+      channel: "Arabic Grammar Explanation",
+      url: "https://www.youtube.com/watch?v=EadpbF7qGkA",
+    },
+    quiz: "Never ___ seen such a dedicated team.|have I|I have|I did;Not only ___ late, but he also forgot the report.|was he|he was|is he;Rarely ___ such high accuracy.|do we see|we see|we did see;___ I known about the bug, I would have warned you.|Had|If had|Have;Little ___ realize how big the market was.|did she|she did|she had;Seldom ___ a second chance like this.|does one get|one gets|one get;Only after the review ___ deploy the update.|did we|we did|we;___ you to accept the offer, we would start Monday.|Were|Are|If were;Hardly ___ arrived when the call started.|had I|I had|did I;Under no circumstances ___ share your password.|should you|you should|you must",
+  },
+  {
+    id: "cleft-sentences",
+    level: "C1",
+    title: "Cleft Sentences (Emphasis)",
+    titleAr: "الجمل المنشقة للتركيز على معلومة محددة",
+    formula: "It is/was + [FOCUS] + that/who ...   |   What + clause + is/was + [FOCUS]",
+    intro:
+      "أحيانًا في عرض أو مقابلة عمل بتبقى عايز تسلّط الضوء على تفصيلة واحدة تحديدًا (الفكرة، الشخص، أو السبب). الجمل المنشقة بتقسّم الجملة نصّين عشان عين وودن اللي بيسمعك تمسك المعلومة دي فورًا!",
+    formation: {
+      pos: "It was Sara who led the migration. / What matters most is consistency.",
+      neg: "It wasn't the budget that delayed us; it was the deadline.",
+      q: "What I really need is five minutes to explain.",
+    },
+    whenToUse: [
+      "It-cleft: لتحديد شخص أو وقت أو سبب بعينه.",
+      "What-cleft: للتركيز على الشيء الأهم أو الفكرة الرئيسية في حديثك المهني.",
+    ],
+    examples: [
+      { en: "What sets our team apart is clear communication.", ar: "اللي بيميز فريقنا فعلاً هو وضوح التواصل." },
+      { en: "It was last quarter that sales doubled.", ar: "الربع اللي فات تحديدًا هو اللي المبيعات اتضاعفت فيه." },
+    ],
+    mistakes: [
+      { wrong: "What I need are a quick update.", right: "What I need is a quick update.", why: "العبارة الاسمية What I need بتُعامل كمفرد لما الخبر يكون مفرد (is)." },
+    ],
+    youtube: {
+      title: "شرح قاعدة Cleft Sentences و Inversion",
+      channel: "المعلمة آلاء الشريف",
+      url: "https://www.youtube.com/watch?v=u9e6gcaIZOo",
+    },
+    quiz: "___ I need most right now is practice.|What|It|That;It was the senior engineer ___ fixed the outage.|who|what|which;It ___ until Monday that we got approval.|wasn't|didn't|isn't;What ___ me is her calm tone with angry clients.|impresses|impress|are impressing;It is clear communication ___ builds trust.|that|what|whose;What we decided ___ to postpone the launch.|was|were|did;It was in Cairo ___ we opened our first branch.|that|who|what;All I want ___ a fair chance to prove myself.|is|are|be;It ___ the price that stopped them; it was timing.|wasn't|weren't|didn't;What really matters ___ how fast you learn.|is|are|be",
+  },
+  {
+    id: "subjunctive",
+    level: "C1",
+    title: "The Subjunctive Mood",
+    titleAr: "صيغة الطلب والإلزام الرسمية (Subjunctive)",
+    formula: "insist / suggest / recommend / essential + that + Subject + (not) + Base Verb (V1)",
+    intro:
+      "دي لمسة C1 اللي بتفرّق الإيميل الرسمي المحترف: بعد أفعال زي suggest, insist, recommend, demand أو تعبيرات زي It is essential / vital / crucial that، الفعل بيفضل في المصدر الصافي بدون s حتى مع he / she / it — وبنستخدم be بدل is/are!",
+    formation: {
+      pos: "The manager insisted that he attend the call. / It is vital that she be on time.",
+      neg: "They recommended that we not share the link.",
+      q: "Is it essential that every applicant submit a portfolio?",
+    },
+    whenToUse: [
+      "في التوصيات والقرارات الرسمية والسياسات المكتوبة.",
+      "مع أفعال: recommend, suggest, insist, demand, require, request.",
+    ],
+    examples: [
+      { en: "It is essential that every employee follow the security policy.", ar: "من الضروري أن يلتزم كل موظف بسياسة الأمان." },
+      { en: "The doctor recommended that he be monitored closely.", ar: "أوصى الطبيب بأن يُتابَع عن قرب." },
+    ],
+    mistakes: [
+      { wrong: "She insisted that he attends the meeting.", right: "She insisted that he attend the meeting.", why: "في صيغة Subjunctive نحذف الـ s من الفعل ونرجّعه للمصدر." },
+      { wrong: "It is vital that he is here.", right: "It is vital that he be here.", why: "فعل الكون في Subjunctive يكون be دائمًا." },
+    ],
+    youtube: {
+      title: "شرح قاعدة Subjunctive Mood (suggest / recommend / essential)",
+      channel: "Subjunctive Mood Arabic Guide",
+      url: "https://www.youtube.com/watch?v=3kbx26S07eY",
+    },
+    quiz: "The manager insisted that he ___ on time.|be|is|was;It is essential that she ___ the form today.|submit|submits|submitted;They recommended that we ___ the file publicly.|not share|don't share|not sharing;I suggest that he ___ more speaking practice.|do|does|did;It is crucial that every server ___ backed up.|be|is|are;She demanded that the error ___ fixed immediately.|be|is|was;HR requires that an applicant ___ fluent in English.|be|is|being;He proposed that the meeting ___ postponed.|be|is|were;It is important that you ___ calm during the interview.|stay|stays|stayed;The policy mandates that staff ___ badges at all times.|wear|wears|wearing",
+  },
 ];
 
 export default function Grammar() {
@@ -321,7 +479,7 @@ export default function Grammar() {
   const [score, setScore] = useState<number | null>(null);
   const [toastMsg, setToastMsg] = useState<string | null>(null);
 
-  const levels = ["A1", "A2", "B1", "B2"] as const;
+  const levels = ["A1", "A2", "B1", "B2", "C1"] as const;
 
   const markRead = (id: string) => {
     if (!readDone.includes(id)) {
@@ -336,7 +494,7 @@ export default function Grammar() {
     return (
       <main>
         <div className="page-intro">
-          <h2>أكاديمية القواعد المتدرّجة (A1 → B2)</h2>
+          <h2>أكاديمية القواعد المتدرّجة (A1 → C1)</h2>
           <p>اقرأ الشرح العربي المبسّط ← علّم «خلصت القراءة» ← اجتز الكويز بـ 7 من 10 عشان يفتحلك الدرس اللي بعده. لو وقعت، الرفيق هيرشحلك فيديو عربي موثوق يشرحها لك.</p>
           <p className="progress-line">التقدم: {Math.min(passed, lessons.length)} / {lessons.length} دروس مجتازة</p>
           <progress value={Math.min(passed, lessons.length)} max={lessons.length} />
@@ -349,7 +507,15 @@ export default function Grammar() {
               <h3 className="level-title">
                 <span className="pill">{lvl}</span>
                 <span>
-                  {lvl === "A1" ? "المستوى التأسيسي" : lvl === "A2" ? "المستوى الأساسي" : lvl === "B1" ? "المستوى المتوسط" : "فوق المتوسط (للشغل والإنترفيو)"}
+                  {lvl === "A1"
+                    ? "المستوى التأسيسي"
+                    : lvl === "A2"
+                    ? "المستوى الأساسي"
+                    : lvl === "B1"
+                    ? "المستوى المتوسط"
+                    : lvl === "B2"
+                    ? "فوق المتوسط (للشغل والإنترفيو)"
+                    : "المستوى المتقدم (C1 — احتراف الإيميلات والمقابلات)"}
                 </span>
               </h3>
               <div className="lesson-grid">
