@@ -59,11 +59,12 @@ main { max-width: 78rem; margin: auto; padding: clamp(1rem, 3vw, 2.25rem) clamp(
   z-index: 15;
   display: flex;
   gap: 0.45rem;
-  max-width: 44rem;
+  max-width: 52rem;
   margin: 0 auto;
   padding: 0.85rem 1rem 0.65rem;
   background: color-mix(in srgb, var(--bg) 90%, transparent);
   backdrop-filter: blur(8px);
+  overflow-x: auto;
 }
 .tabs button {
   flex: 1;

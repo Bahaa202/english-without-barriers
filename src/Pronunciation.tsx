@@ -1,0 +1,236 @@
+import { useState } from "react";
+
+type Example = { word: string; tip: string; ipaUk?: string; ipaUs?: string };
+type PronLesson = {
+  id: string;
+  title: string;
+  badge: string;
+  summary: string;
+  howTo: string[];
+  examples: Example[];
+};
+
+const LESSONS: PronLesson[] = [
+  {
+    id: "p-b",
+    title: "الفرق بين P و B (أشهر غلطة عند المصريين)",
+    badge: "أساسي جدًا",
+    summary:
+      "في العربي معندناش صوت /p/ الهوائي، فناس كتير بتنطق paper زي baber أو support زي subbort. في الإنترفيو الفرق ده بيغيّر معنى الكلمة تمامًا وبيبان فورًا!",
+    howTo: [
+      "حط إيدك قدّام بُقك وقول P: لازم تحس نفخة هوا واضحة جدًا (زي ما بتنفخ شمعة خفيفة).",
+      "جرّب B بنفس المكان: مفيش نفخة هوا قوية، بس في اهتزاز واضح في الحنجرة (أحبالك الصوتية).",
+    ],
+    examples: [
+      { word: "pay / bay", tip: "يدفع / خليج — اسمع النفخة في أول pay", ipaUk: "/peɪ/ · /beɪ/" },
+      { word: "park / bark", tip: "يركن / نباح", ipaUk: "/pɑːk/ · /bɑːk/", ipaUs: "/pɑːrk/ · /bɑːrk/" },
+      { word: "price", tip: "سعر — مهم جدًا في المبيعات", ipaUk: "/praɪs/" },
+      { word: "support", tip: "دعم — ركّز على النفخة في الـ p الأولى", ipaUk: "/səˈpɔːt/", ipaUs: "/səˈpɔːrt/" },
+    ],
+  },
+  {
+    id: "f-v",
+    title: "الفرق بين F و V",
+    badge: "أساسي جدًا",
+    summary:
+      "العربي فيه (ف) بس معندوش (ڤ). لما تقول safe بدل save أو ferry بدل very المعنى بيتغير خالص قدام العميل الأجنبي.",
+    howTo: [
+      "الأسنان الفوقانية بتلمس الشفة السفلية في الصوتين بنفس الوضع بالظبط.",
+      "في F: هوا فقط بدون صوت من الحنجرة. في V: شغّل صوتك واهتزاز الحنجرة مع نفس اللمسة.",
+    ],
+    examples: [
+      { word: "fast / vast", tip: "سريع / واسع جدًا", ipaUk: "/fɑːst/ · /vɑːst/", ipaUs: "/fæst/ · /væst/" },
+      { word: "safe / save", tip: "آمن / يحفظ — قارن آخر صوت", ipaUk: "/seɪf/ · /seɪv/" },
+      { word: "very", tip: "جدًا — مش ferry!", ipaUk: "/ˈver.i/" },
+      { word: "interview", tip: "مقابلة عمل — ركّز على صوت v", ipaUk: "/ˈɪn.tə.vjuː/", ipaUs: "/ˈɪn.t̬ɚ.vjuː/" },
+    ],
+  },
+  {
+    id: "th",
+    title: "صوت TH: ث (/θ/) و ذ (/ð/)",
+    badge: "مفتاح الأكسنت",
+    summary:
+      "كتير مننا بينطق think زي sink وthis زي zis. السر إنك تطّلع طرف لسانك سنة بسيطة بين الأسنان، زي (ث) و(ذ) في اللغة العربية الفصحى بالظبط!",
+    howTo: [
+      "لصوت /θ/ (ث): think, three, thank you, month — هوا ناعم بدون اهتزاز.",
+      "لصوت /ð/ (ذ): this, that, they, there, weather — مع اهتزاز الحنجرة.",
+    ],
+    examples: [
+      { word: "thank you", tip: "ثانك يو (مش سانك يو!)", ipaUk: "/ˈθæŋk juː/" },
+      { word: "three", tip: "رقم 3 (ثري — مش تري ومش سري)", ipaUk: "/θriː/" },
+      { word: "this", tip: "ذِس (مش زِس)", ipaUk: "/ðɪs/" },
+      { word: "there", tip: "ذير", ipaUk: "/ðeə/", ipaUs: "/ðer/" },
+    ],
+  },
+  {
+    id: "uk-us-r",
+    title: "فرق UK و US: حرف الـ R",
+    badge: "UK vs US",
+    summary:
+      "أوضح فرق بين اللهجة البريطانية والأمريكية هو حرف الـ r في آخر الكلمة أو قبل حرف ساكن. في الأمريكية بننطقه دايمًا بوضوح، وفي البريطانية غالبًا بنسيبه خفيف أو مش بيتنطق!",
+    howTo: [
+      "لو بتتدرّب على الأمريكية (US): لفّ طرف لسانك لفوق شوية من غير ما يلمس سقف الحلق.",
+      "لو بتتدرّب على البريطانية (UK): مدّ الحركة اللي قبل الـ r وخلي النهاية ناعمة.",
+    ],
+    examples: [
+      { word: "customer", tip: "عميل — اسمع آخر الكلمة بين UK و US", ipaUk: "/ˈkʌs.tə.mə/", ipaUs: "/ˈkʌs.tə.mɚ/" },
+      { word: "server", tip: "سيرفر", ipaUk: "/ˈsɜː.və/", ipaUs: "/ˈsɝː.vɚ/" },
+      { word: "manager", tip: "مدير", ipaUk: "/ˈmæn.ɪ.dʒə/", ipaUs: "/ˈmæn.ə.dʒɚ/" },
+      { word: "order", tip: "طلب", ipaUk: "/ˈɔː.də/", ipaUs: "/ˈɔːr.dɚ/" },
+    ],
+  },
+  {
+    id: "flap-t",
+    title: "الـ Flap T في الأكسنت الأمريكية",
+    badge: "US Accent",
+    summary:
+      "لما حرف t ييجي بين صوتين متحركين (زي water أو meeting)، الأمريكان بينطقوه بسرعة خفيفة أقرب لـ d ناعمة أو (ر) سريعة، عشان كده الكلام الأمريكي بيبدو سلس وسريع!",
+    howTo: [
+      "في البريطانية (UK): انطق الـ t واضحة ومحددة (wɔː-tə).",
+      "في الأمريكية (US): المس سقف الحلق بطرف لسانك لمسة خاطفة (wɑː-dɚ).",
+    ],
+    examples: [
+      { word: "water", tip: "أشهر مثال في العالم!", ipaUk: "/ˈwɔː.tə/", ipaUs: "/ˈwɑː.t̬ɚ/" },
+      { word: "meeting", tip: "اجتماع", ipaUk: "/ˈmiː.tɪŋ/", ipaUs: "/ˈmiː.t̬ɪŋ/" },
+      { word: "better", tip: "أفضل", ipaUk: "/ˈbet.ə/", ipaUs: "/ˈbet̬.ɚ/" },
+      { word: "data", tip: "بيانات — مهم في الـ IT", ipaUk: "/ˈdeɪ.tə/", ipaUs: "/ˈdeɪ.t̬ə/" },
+    ],
+  },
+  {
+    id: "ed-endings",
+    title: "نطق نهاية -ed في الماضي (تلات أصوات!)",
+    badge: "مهم للإنترفيو",
+    summary:
+      "أوعى تنطق كل الأفعال الماضية بـ «إد» في الآخر (زي worked = ووركيد ❌)! نهاية -ed ليها 3 أصوات بس حسب آخر حرف قبلها.",
+    howTo: [
+      "/t/ (ت خفيفة): بعد الأصوات المهموسة (k, p, f, s, sh, ch) → worked, fixed, launched.",
+      "/d/ (د خفيفة): بعد باقي الأصوات المجهورة وحروف العلة → called, solved, improved.",
+      "/ɪd/ (إِد): فقط لو الفعل أصلًا بينتهي بـ t أو d → updated, started, escalated.",
+    ],
+    examples: [
+      { word: "fixed", tip: "تُنطق /fɪkst/ (مقطع واحد بس!)", ipaUk: "/fɪkst/" },
+      { word: "worked", tip: "تُنطق /wɜːkt/ مش ووركيد", ipaUk: "/wɜːkt/", ipaUs: "/wɝːkt/" },
+      { word: "resolved", tip: "تُنطق /rɪˈzɒlvd/ بدال ناعمة", ipaUk: "/rɪˈzɒlvd/", ipaUs: "/rɪˈzɑːlvd/" },
+      { word: "updated", tip: "تُنطق /ʌpˈdeɪ.tɪd/ لأنها تنتهي بـ t", ipaUk: "/ʌpˈdeɪ.tɪd/" },
+    ],
+  },
+  {
+    id: "silent-letters",
+    title: "الحروف الصامتة اللي ما بتتنطقش",
+    badge: "شائعة جدًا",
+    summary:
+      "الفرق بين الكتابة والنطق في الإنجليزي بيخلي ناس كتير تغلط في كلمات شغل يومية زي answer وreceipt وknowledge.",
+    howTo: [
+      "في answer: حرف w صامت تمامًا.",
+      "في receipt: حرف p صامت!",
+      "في knowledge وknow: حرف k صامت! وفي design: حرف g صامت!",
+      "في listen: حرف t صامت! وفي debt وdoubt: حرف b صامت!",
+    ],
+    examples: [
+      { word: "answer", tip: "الـ w صامتة تمامًا", ipaUk: "/ˈɑːn.sə/", ipaUs: "/ˈæn.sɚ/" },
+      { word: "receipt", tip: "إيصال — الـ p صامتة!", ipaUk: "/rɪˈsiːt/" },
+      { word: "schedule", tip: "فرق شهير: UK ش / US سك", ipaUk: "/ˈʃed.juːl/", ipaUs: "/ˈskedʒ.uːl/" },
+      { word: "knowledge", tip: "الـ k صامتة", ipaUk: "/ˈnɒl.ɪdʒ/", ipaUs: "/ˈnɑː.lɪdʒ/" },
+    ],
+  },
+  {
+    id: "word-stress",
+    title: "التشديد (Word Stress) — سر الفهم من أول مرة",
+    badge: "احترافي",
+    summary:
+      "لو شدّدت على المقطع الصح في الكلمة، الأجنبي هيفهمك فورًا حتى لو في حرف بسيط مش مثالي. التشديد معناه إن مقطع واحد بيتقال أعلى وأطول وأوضح شوية.",
+    howTo: [
+      "الأسماء من مقطعين غالبًا التشديد على الأول: REcord (سجل)، PROject (مشروع)، CONtract (عقد).",
+      "الأفعال من نفس الشكل غالبًا التشديد على التاني: reCORD (يسجّل)، proJECT (يتوقع).",
+      "كلمات زي develop وdevelopment: التشديد بيتحرك! (de-VEL-op).",
+    ],
+    examples: [
+      { word: "development", tip: "de-VEL-op-ment (المقطع التاني)", ipaUk: "/dɪˈvel.əp.mənt/" },
+      { word: "interview", tip: "IN-ter-view (المقطع الأول)", ipaUk: "/ˈɪn.tə.vjuː/", ipaUs: "/ˈɪn.t̬ɚ.vjuː/" },
+      { word: "opportunity", tip: "op-por-TU-ni-ty (المقطع التالت)", ipaUk: "/ˌɒp.əˈtʃuː.nə.ti/", ipaUs: "/ˌɑː.pɚˈtuː.nə.t̬i/" },
+      { word: "infrastructure", tip: "IN-fra-struc-ture (الأول)", ipaUk: "/ˈɪn.frə.strʌk.tʃə/", ipaUs: "/ˈɪn.frə.strʌk.tʃɚ/" },
+    ],
+  },
+];
+
+function speak(text: string, lang: "en-GB" | "en-US", rate: number) {
+  if (!("speechSynthesis" in window)) return;
+  const u = new SpeechSynthesisUtterance(text.replace(/\s*\/\s*/g, ", "));
+  u.lang = lang;
+  u.rate = rate;
+  const voice = speechSynthesis.getVoices().find(v => v.lang.replace("_", "-") === lang);
+  if (voice) u.voice = voice;
+  speechSynthesis.cancel();
+  speechSynthesis.speak(u);
+}
+
+export default function Pronunciation() {
+  const [slow, setSlow] = useState(true);
+  const [doneIds, setDoneIds] = useState<string[]>(() => {
+    try { return JSON.parse(localStorage.getItem("pron_done") ?? "[]"); }
+    catch { return []; }
+  });
+
+  const toggleDone = (id: string) => {
+    const next = doneIds.includes(id) ? doneIds.filter(x => x !== id) : [...doneIds, id];
+    setDoneIds(next);
+    localStorage.setItem("pron_done", JSON.stringify(next));
+  };
+
+  return (
+    <main>
+      <div className="page-intro">
+        <h2>دروس النطق والأكسنت للمتحدث العربي (UK vs US)</h2>
+        <p>8 قواعد نطق عملية تعالج أشهر الأخطاء اللي بتوقع الشباب في الإنترفيو. اضغط <b>UK</b> أو <b>US</b>، اسمع ببطء، وكرّر بصوت عالي ورا النطق.</p>
+        <div className="tools" style={{ marginBlock: "0.75rem 0" }}>
+          <label className="slow-toggle">
+            <input type="checkbox" checked={slow} onChange={e => setSlow(e.target.checked)} />
+            نطق بطيء للتدريب (0.65×)
+          </label>
+          <span className="pill">مكتمل: {doneIds.length} / {LESSONS.length}</span>
+        </div>
+        <progress value={doneIds.length} max={LESSONS.length} style={{ marginTop: "0.6rem" }} />
+      </div>
+
+      <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
+        {LESSONS.map(l => {
+          const isDone = doneIds.includes(l.id);
+          return (
+            <section key={l.id} className="box" style={{ marginBottom: 0 }}>
+              <div className="lesson-topbar">
+                <span className="pill">{l.badge}</span>
+                <button className={`btn-ghost ${isDone ? "checked" : ""}`} onClick={() => toggleDone(l.id)}>
+                  {isDone ? "✅ اتدرّبت عليه" : "علّم إنك اتدرّبت"}
+                </button>
+              </div>
+              <h3>{l.title}</h3>
+              <p style={{ color: "var(--ink)" }}>{l.summary}</p>
+              <ul style={{ margin: "0.5rem 0 0.85rem", paddingInlineStart: "1.25rem", fontSize: "0.92rem" }}>
+                {l.howTo.map(h => <li key={h}>{h}</li>)}
+              </ul>
+              <div className="grid" style={{ gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 15rem), 1fr))" }}>
+                {l.examples.map(ex => (
+                  <div key={ex.word} className="example-card" style={{ marginBottom: 0 }}>
+                    <strong dir="ltr" style={{ fontSize: "1.05rem" }}>{ex.word}</strong>
+                    <small style={{ color: "var(--muted)" }}>{ex.tip}</small>
+                    {(ex.ipaUk || ex.ipaUs) && (
+                      <small dir="ltr" style={{ fontFamily: "ui-monospace, monospace", opacity: 0.8 }}>
+                        {ex.ipaUk ? `UK ${ex.ipaUk}` : ""}{ex.ipaUs ? ` · US ${ex.ipaUs}` : ""}
+                      </small>
+                    )}
+                    <div style={{ display: "flex", gap: "0.4rem", marginTop: "0.35rem" }}>
+                      <button className="uk" style={{ margin: 0, padding: "0.4rem 0.65rem", fontSize: "0.82rem" }}
+                        onClick={() => speak(ex.word, "en-GB", slow ? 0.65 : 0.95)}>UK ▶</button>
+                      <button className="us" style={{ margin: 0, padding: "0.4rem 0.65rem", fontSize: "0.82rem" }}
+                        onClick={() => speak(ex.word, "en-US", slow ? 0.65 : 0.95)}>US ▶</button>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </section>
+          );
+        })}
+      </div>
+    </main>
+  );
+}

@@ -1,4 +1,5 @@
 import Grammar from "./Grammar";
+import Pronunciation from "./Pronunciation";
 import { StrictMode, useState } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
@@ -17,12 +18,80 @@ function makeQuiz(words: W[]): Q[] {
   });
 }
 
-function say(text: string, lang: string) {
+function say(text: string, lang: string, rate = 0.85) {
+  if (!("speechSynthesis" in window)) return;
   const u = new SpeechSynthesisUtterance(text);
   u.lang = lang;
-  u.rate = 0.85;
+  u.rate = rate;
+  const voice = speechSynthesis.getVoices().find(v => v.lang.replace("_", "-") === lang);
+  if (voice) u.voice = voice;
   speechSynthesis.cancel();
   speechSynthesis.speak(u);
+}
+
+const SENTENCE_TRACKS = [
+  ["all", "الكل"],
+  ["interviews", "المقابلات"],
+  ["customer-service", "خدمة العملاء"],
+  ["sales", "المبيعات والتفاوض"],
+  ["marketing", "التسويق"],
+  ["it", "الـ IT"],
+  ["hr", "الـ HR"],
+  ["business", "بيئة العمل"],
+];
+
+function SentencesTab() {
+  const [track, setTrack] = useState("all");
+  const [q, setQ] = useState("");
+  const [slow, setSlow] = useState(false);
+
+  const shown = sentences.filter(s =>
+    (track === "all" || s.track === track) &&
+    (s.en.toLowerCase().includes(q.toLowerCase()) || s.ar.includes(q) || s.when.toLowerCase().includes(q.toLowerCase()))
+  );
+
+  return (
+    <main>
+      <div className="page-intro">
+        <h2>جمل الشغل والإنترفيو ({sentences.length} جملة جاهزة)</h2>
+        <p>اختار مجالك، اسمع الجملة بلهجة بريطانية أو أمريكية، وكرّرها بصوت عالي لحد ما لسانك يتعود عليها.</p>
+      </div>
+
+      <nav className="tracks" style={{ maxWidth: "60rem", marginInline: "auto" }}>
+        {SENTENCE_TRACKS.map(([id, label]) => {
+          const cnt = id === "all" ? sentences.length : sentences.filter(s => s.track === id).length;
+          return (
+            <button key={id} className={track === id ? "active" : ""} onClick={() => setTrack(id)}>
+              <b>{label}</b>
+              <small dir="ltr">{cnt}</small>
+            </button>
+          );
+        })}
+      </nav>
+
+      <div className="tools">
+        <input value={q} onChange={e => setQ(e.target.value)} placeholder="دوّر في الجمل بالعربي أو الإنجليزي..." aria-label="بحث في الجمل" />
+        <label className="slow-toggle">
+          <input type="checkbox" checked={slow} onChange={e => setSlow(e.target.checked)} />
+          نطق بطيء
+        </label>
+      </div>
+
+      <section className="grid">
+        {shown.map(s => (
+          <article key={s.en}>
+            <div className="card-head">
+              <span className="pill subtle">{s.when}</span>
+            </div>
+            <h2 dir="ltr" style={{ fontSize: "1.08rem" }}>{s.en}</h2>
+            <p className="meaning">{s.ar}</p>
+            <button className="uk" onClick={() => say(s.en, "en-GB", slow ? 0.6 : 0.9)}><b>UK ▶</b><span>استماع بريطاني</span></button>
+            <button className="us" onClick={() => say(s.en, "en-US", slow ? 0.6 : 0.9)}><b>US ▶</b><span>استماع أمريكي</span></button>
+          </article>
+        ))}
+      </section>
+    </main>
+  );
 }
 
 function Root() {
@@ -40,28 +109,29 @@ function Root() {
   return (
     <div dir="rtl">
       <nav className="tabs">
-        {[["words", "الكلمات"], ["sentences", "الجمل"], ["grammar", "القواعد"], ["quiz", "كويز"]]
-          .map(([id, label]) => (
-            <button key={id} className={tab === id ? "active" : ""} onClick={() => open(id)}>{label}</button>
-          ))}
+        {[
+          ["words", "الكلمات"],
+          ["sentences", "الجمل"],
+          ["pronunciation", "النطق"],
+          ["grammar", "القواعد"],
+          ["quiz", "كويز"],
+        ].map(([id, label]) => (
+          <button key={id} className={tab === id ? "active" : ""} onClick={() => open(id)}>
+            {label}
+          </button>
+        ))}
       </nav>
 
       {tab === "words" && <App />}
-      {tab === "words" && <p className="credits">Sources: FreeDict eng-ara (GPL), FrequencyWords (CC BY-SA 4.0), ipa-dict. Automatic meanings are not reviewed yet.</p>}
-
-      {tab === "sentences" && (
-        <main className="grid">
-          {sentences.map(s => (
-            <article key={s.en}>
-              <h2 dir="ltr">{s.en}</h2>
-              <p>{s.ar}</p>
-              <p>تستخدمها: {s.when}</p>
-              <button className="uk" onClick={() => say(s.en, "en-GB")}>UK ▶</button>
-              <button className="us" onClick={() => say(s.en, "en-US")}>US ▶</button>
-            </article>
-          ))}
-        </main>
+      {tab === "words" && (
+        <p className="credits">
+          Sources: FreeDict eng-ara (GPL), FrequencyWords (CC BY-SA 4.0), ipa-dict. Automatic meanings marked «غير مراجَع» are not reviewed yet.
+        </p>
       )}
+
+      {tab === "sentences" && <SentencesTab />}
+
+      {tab === "pronunciation" && <Pronunciation />}
 
       {tab === "grammar" && <Grammar />}
 
