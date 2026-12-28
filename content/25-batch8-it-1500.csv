@@ -1,0 +1,864 @@
+word,meaning,pos,field
+hexagonal architecture,معمارية سداسية تفصل المنطق الأساسي عن الأدوات الخارجية,noun,it
+onion architecture,معمارية البصلة متعددة الطبقات لحماية قلب النظام,noun,it
+layered architecture,معمارية طبقات تفصل العرض والمنطق والبيانات,noun,it
+event-driven architecture,معمارية مدفوعة بالأحداث للتفاعل غير المتزامن,noun,it
+domain-driven design,تصميم موجّه بمجال العمل ونماذجه الفعلية,noun,it
+bounded context,سياق محدود يحدد حدود النموذج داخل النظام,noun,it
+aggregate root,الجذر المجمّع المسؤول عن سلامة بيانات مجموعة كيانات,noun,it
+value object,كائن قيمة يُميَّز بخصائصه لا بهوية فريدة,noun,it
+domain event,حدث يعبر عن تغيير مهم وقع في منطق العمل,noun,it
+anti-corruption layer,طبقة حماية تمنع تسرّب نموذج خارجي غير متوافق,noun,it
+command query separation,فصل أوامر تعديل البيانات عن استعلامات القراءة,noun,it
+strangler fig pattern,نمط تحديث تدريجي للأنظمة القديمة دون إيقافها,noun,it
+bulkhead pattern,نمط عزل الموارد لمنع فشل جزء من إسقاط النظام كله,noun,it
+graceful degradation,استمرار العمل بمزايا أقل عند تعطل بعض الخدمات,noun,it
+active-active,تشغيل خادمين نشطين معًا لتوزيع الحمل والاستمرارية,noun,it
+active-passive,تشغيل خادم أساسي وآخر احتياطي جاهز للتدخل,noun,it
+single point of failure,نقطة فشل وحيدة يؤدي تعطلها لتوقف النظام كاملًا,noun,it
+high availability,توفر عالٍ يضمن بقاء الخدمة عاملة أطول وقت ممكن,noun,it
+fault tolerance,قدرة النظام على الاستمرار رغم تعطل بعض مكوناته,noun,it
+horizontal scaling,توسيع أفقي بإضافة خوادم جديدة لتوزيع الضغط,noun,it
+vertical scaling,توسيع رأسي برفع موارد الخادم نفسه كالمعالج والذاكرة,noun,it
+elasticity,مرونة النظام في زيادة أو تقليص موارده تلقائيًا,noun,it
+multi-tenancy,معمارية تخدم عدة عملاء على نفس البنية مع عزل بياناتهم,noun,it
+single-tenant,بنية مخصصة لعميل واحد ببيئة مستقلة تمامًا,noun,it
+polyrepo,تقسيم الخدمات إلى مستودعات كود منفصلة,noun,it
+serverless architecture,معمارية بدون إدارة خوادم تعتمد على دوال عند الطلب,noun,it
+warm start,تشغيل سريع للدالة السحابية من بيئة جاهزة بالذاكرة,noun,it
+stateless service,خدمة لا تحتفظ بحالة الجلسة بين الطلبات,noun,it
+separation of concerns,فصل المسؤوليات بحيث يعالج كل جزء مهمة واحدة,noun,it
+inversion of control,عكس التحكم بحيث يدير الإطار تدفق التنفيذ والتبعيات,noun,it
+composition over inheritance,تفضيل تركيب المكونات على الوراثة المعقدة,noun,it
+interface segregation,تقسيم الواجهات الكبيرة إلى واجهات صغيرة محددة,noun,it
+liskov substitution,مبدأ إمكانية استبدال الفئة الأب بأي فئة فرعية بأمان,noun,it
+open-closed principle,مبدأ قابلية الكود للتوسعة دون تعديل أصله,noun,it
+dependency inversion,مبدأ اعتماد الطبقات العليا على التجريدات لا التفاصيل,noun,it
+factory method,نمط تصميم ينشئ الكائنات عبر دالة مصنع مرنة,noun,it
+abstract factory,نمط لإنشاء عائلات من الكائنات المترابطة دون ربط صريح,noun,it
+builder pattern,نمط بناء الكائنات المعقدة خطوة بخطوة,noun,it
+command pattern,نمط تغليف الطلب ككائن لدعم الطوابير والتراجع,noun,it
+mediator pattern,نمط يقلل الترابط المباشر عبر وسيط مركزي للتواصل,noun,it
+flyweight pattern,نمط تقليل استهلاك الذاكرة بمشاركة البيانات المشتركة,noun,it
+chain of responsibility,سلسلة معالجة تمرّر الطلب عبر معالجات متتابعة,noun,it
+template method,نمط يحدد هيكل الخوارزمية ويترك خطواتها للفئات الفرعية,noun,it
+repository pattern,طبقة تفصل منطق العمل عن تفاصيل الوصول لقاعدة البيانات,noun,it
+unit of work,نمط يجمع عدة تعديلات بقاعدة البيانات في معاملة واحدة,noun,it
+data transfer object,كائن بسيط لنقل البيانات بين طبقات النظام أو الشبكة,noun,it
+anti-pattern,ممارسة شائعة في التصميم لكنها تضر بالنظام على المدى الطويل,noun,it
+tight coupling,ترابط وثيق بين المكونات يصعّب التعديل والاختبار,noun,it
+loose coupling,ترابط مرن يقلل اعتماد المكونات على بعضها,noun,it
+high cohesion,تماسك عالٍ يجمع الوظائف المرتبطة معًا داخل وحدة واحدة,noun,it
+distributed transaction,معاملة تشمل عدة خدمات أو قواعد بيانات منفصلة,noun,it
+two-phase commit,بروتوكول التزام على مرحلتين لتنسيق معاملات موزعة,noun,it
+consensus algorithm,خوارزمية يتفق بها عدد من العقد على قيمة واحدة,noun,it
+leader election,انتخاب عقدة قائدة لتنسيق العمل في نظام موزع,noun,it
+quorum,أغلبية العقد المطلوبة لاعتماد قراءة أو كتابة موزعة,noun,it
+causal consistency,اتساق يحفظ ترتيب الأحداث المرتبطة سببيًا ببعضها,noun,it
+linearizability,أعلى مستوى اتساق يجعل النظام يبدو وكأنه نسخة واحدة,noun,it
+vector clock,ساعة منطقية لتتبع ترتيب الأحداث في أنظمة موزعة,noun,it
+lamport timestamp,طابع زمني منطقي لترتيب الأحداث دون ساعة مركزية,noun,it
+consistent hashing,توزيع متوازن للمفاتيح يقلل إعادة التوزيع عند تغيّر العقد,noun,it
+hash ring,حلقة تجزئة تُستخدم لتوزيع البيانات بين الخوادم,noun,it
+write amplification,كتابة بيانات فعلية أكثر بكثير مما طلبه التطبيق,noun,it
+read amplification,قراءة بيانات إضافية كثيرة للإجابة عن استعلام واحد,noun,it
+flow control,التحكم في معدل تدفق البيانات لمنع إغراق المستقبل,noun,it
+publish subscribe,نموذج نشر واشتراك يوصل الرسالة لجميع المشتركين,noun,it
+consumer group,مجموعة مستهلكين تتقاسم قراءة رسائل موضوع واحد,noun,it
+message partition,تقسيم فرعي لموضوع الرسائل لتوزيع المعالجة بالتوازي,noun,it
+offset commit,تسجيل آخر موضع تمت قراءته من دفق الرسائل,noun,it
+at-least-once delivery,ضمان تسليم الرسالة مرة على الأقل مع احتمال التكرار,noun,it
+at-most-once delivery,تسليم الرسالة مرة واحدة كحد أقصى دون إعادة محاولة,noun,it
+exactly-once delivery,تسليم ومعالجة الرسالة مرة واحدة فقط دون تكرار أو فقد,noun,it
+poison pill,رسالة تالفة تفشل معالجتها باستمرار وتُعطّل الطابور,noun,it
+visibility timeout,مدة مؤقتة تُخفى فيها الرسالة عن باقي المستهلكين أثناء معالجتها,noun,it
+fan-out,إرسال نفس الحدث أو الرسالة لعدة مستهلكين بالتوازي,noun,it
+fan-in,تجميع نتائج أو رسائل من عدة مصادر في مسار واحد,noun,it
+snapshot isolation,عزل يتيح لكل معاملة قراءة لقطة ثابتة من البيانات,noun,it
+batch processing,معالجة كميات كبيرة من البيانات على دفعات مجدولة,noun,it
+tombstone record,سجل خاص يدل على حذف عنصر سابق في أنظمة التخزين والرسائل,noun,it
+compaction,دمج وتنظيف السجلات القديمة لتوفير المساحة وتسريع القراءة,noun,it
+write-ahead log,سجل يُكتب فيه التغيير قبل تطبيقه لضمان سلامة البيانات,noun,it
+heartbeat,إشارة دورية تثبت أن الخدمة أو العقدة ما زالت حية,noun,it
+service discovery,اكتشاف عناوين الخدمات تلقائيًا داخل النظام الموزع,noun,it
+service registry,دليل مركزي يسجل أماكن وحالات كل الخدمات المتاحة,noun,it
+lease,صلاحية مؤقتة لقفل أو ملكية تنتهي تلقائيًا إذا لم تُجدّد,noun,it
+network partition,انقطاع اتصال الشبكة بين مجموعتين من العقد في النظام,noun,it
+clock skew,اختلاف الوقت بين ساعات الخوادم في النظام الموزع,noun,it
+tail latency,زمن استجابة أبطأ شريحة من الطلبات مثل p99,noun,it
+head-of-line blocking,تأخر طلبات سريعة بسبب انتظار طلب بطيء أمامها,noun,it
+thundering herd,اندفاع عدد ضخم من الطلبات نحو الخادم في نفس اللحظة,noun,it
+cache stampede,تكدس استعلامات قاعدة البيانات فور انتهاء صلاحية عنصر مخبأ,noun,it
+cache aside,نمط يقرأ من الكاش أولًا ويملؤه من القاعدة عند فقدانه,noun,it
+write through,كتابة البيانات للكاش وقاعدة البيانات معًا في نفس اللحظة,noun,it
+write behind,كتابة سريعة للكاش ثم تحديث قاعدة البيانات لاحقًا,noun,it
+read through,جلب البيانات تلقائيًا من القاعدة عند غيابها عن الكاش,noun,it
+cache eviction,إزالة عناصر قديمة من الكاش عند امتلاء المساحة,noun,it
+lru cache,كاش يُزيل العنصر الأقل استخدامًا مؤخرًا أولًا,noun,it
+time to live,مدة بقاء البيانات أو السجل قبل انتهاء صلاحيته تلقائيًا,noun,it
+etag,مُعرّف لنسخة المورد يُستخدم للتحقق من تغيّره وتقليل النقل,noun,it
+conditional request,طلب يعيد البيانات فقط إذا تغيرت عن النسخة المخبأة,noun,it
+content negotiation,تحديد صيغة أو لغة الرد المناسبة عبر ترويسات HTTP,noun,it
+hateoas,أسلوب REST يضمّن روابط الإجراءات الممكنة داخل الرد,noun,it
+cursor pagination,تقسيم الصفحات باستخدام مؤشر لآخر عنصر لثبات الأداء,noun,it
+offset pagination,تقسيم الصفحات باستخدام رقم البداية وعدد العناصر,noun,it
+keyset pagination,تقسيم صفحات سريع يعتمد على قيمة مفهرسة لآخر سجل,noun,it
+bulk endpoint,نقطة نهاية تعالج عدة عناصر في طلب واحد لتقليل الشبكة,noun,it
+batch endpoint,واجهة ترسل مجموعة عمليات مجمعة دفعة واحدة,noun,it
+webhook signature,توقيع رقمي للتحقق من أن إشعار الويب من المصدر الصحيح,noun,it
+replay attack,إعادة إرسال طلب صالح سابقًا بغرض التلاعب أو التكرار,noun,it
+nonce,رقم عشوائي يُستخدم مرة واحدة لمنع إعادة إرسال الطلبات,noun,it
+api versioning,ترقيم إصدارات الواجهة البرمجية لتجنب كسر العملاء القدامى,noun,it
+backward compatibility,توافق التحديث الجديد مع العملاء والإصدارات الأقدم,noun,it
+forward compatibility,قدرة النسخة القديمة على التعامل مع بيانات من نسخة أحدث,noun,it
+deprecation policy,سياسة الإعلان التدريجي عن إيقاف ميزة أو إصدار قديم,noun,it
+sunset header,ترويسة HTTP توضح تاريخ إيقاف نقطة النهاية رسميًا,noun,it
+openapi specification,مواصفة قياسية لوصف واجهات REST وتوليد توثيقها,noun,it
+graphql schema,مخطط يحدد الأنواع والاستعلامات والتعديلات في GraphQL,noun,it
+resolver,دالة تجلب البيانات الفعلية لحقل محدد في GraphQL,noun,it
+n plus one problem,مشكلة تنفيذ استعلام إضافي لكل سجل بدل جلبها معًا,noun,it
+dataloader,أداة تجمع الطلبات المتشابهة وتمنع مشكلة N+1,noun,it
+federated graphql,دمج عدة مخططات GraphQL من خدمات مختلفة في واجهة واحدة,noun,it
+protocol buffers,صيغة تسلسل ثنائية سريعة ومضغوطة تُستخدم مع gRPC,noun,it
+server-sent events,تقنية لإرسال تحديثات فورية باتجاه واحد من الخادم للمتصفح,noun,it
+short polling,إرسال طلبات دورية متكررة للتحقق من وجود تحديثات,noun,it
+websocket handshake,خطوة ترقية اتصال HTTP إلى اتصال ثنائي مستمر,noun,it
+keep-alive,إبقاء اتصال TCP مفتوحًا لإعادة استخدامه في عدة طلبات,noun,it
+connection pooling,إعادة استخدام مجموعة اتصالات جاهزة بدل فتح اتصال لكل طلب,noun,it
+http pipelining,إرسال عدة طلبات HTTP متتالية دون انتظار كل رد,noun,it
+multiplexing,تمرير عدة تدفقات بيانات متزامنة عبر اتصال واحد,noun,it
+forward proxy,خادم وسيط ينقل طلبات العملاء إلى الإنترنت الخارجي,noun,it
+backend for frontend,خادم وسيط مخصص لاحتياجات واجهة واحدة كالهاتف أو الويب,noun,it
+request coalescing,دمج الطلبات المتطابقة المتزامنة في طلب واحد نحو المصدر,noun,it
+rate limiter,آلية تحدد عدد الطلبات المسموح بها لكل عميل في زمن محدد,noun,it
+token bucket,خوارزمية لتحديد المعدل تسمح بدفعات قصيرة ضمن حد ثابت,noun,it
+leaky bucket,خوارزمية لتنظيم معدل الطلبات بإخراج ثابت ومنتظم,noun,it
+correlation id,معرّف فريد يتتبع نفس الطلب عبر جميع الخدمات والسجلات,noun,it
+trace context,سياق يُمرَّر في الترويسات لربط مراحل تتبع الطلب الموزع,noun,it
+timeout budget,المدة الكلية المتاحة للطلب عبر كل الخدمات المتداخلة,noun,it
+payload validation,التحقق من صحة شكل ونوع بيانات الطلب قبل معالجتها,noun,it
+schema registry,سجل مركزي يحفظ إصدارات مخططات البيانات والرسائل,noun,it
+base properties,خصائص الأنظمة الموزعة المرنة التي تقبل الاتساق التدريجي,noun,it
+isolation level,مستوى العزل بين المعاملات المتزامنة في قاعدة البيانات,noun,it
+read uncommitted,أقل مستوى عزل وقد يقرأ بيانات لم تُحفظ بعد,noun,it
+read committed,مستوى عزل يمنع قراءة البيانات غير المثبتة,noun,it
+repeatable read,مستوى عزل يضمن ثبات القراءات المتكررة داخل المعاملة,noun,it
+serializable,أعلى مستوى عزل يجعل المعاملات تبدو وكأنها متتابعة,noun,it
+dirty read,قراءة بيانات عدّلتها معاملة أخرى ثم تراجعت عنها,noun,it
+phantom read,ظهور صفوف جديدة عند إعادة نفس الاستعلام داخل معاملة,noun,it
+lost update,ضياع تعديل معاملة بسبب كتابة معاملة أخرى فوقه,noun,it
+optimistic locking,تجنب التعارض بالتحقق من رقم النسخة عند الحفظ فقط,noun,it
+pessimistic locking,حجز السجل مبكرًا لمنع أي معاملة أخرى من تعديله,noun,it
+row-level locking,قفل صف محدد فقط دون تعطيل باقي صفوف الجدول,noun,it
+table lock,قفل الجدول كاملًا مما يوقف القراءة أو الكتابة المتزامنة,noun,it
+deadlock detection,رصد توقف متبادل بين معاملتين وإلغاء إحداهما,noun,it
+btree index,فهرس شجري متوازن يسرّع البحث والنطاقات في SQL,noun,it
+hash index,فهرس تجزئة سريع جدًا للمطابقة التامة فقط,noun,it
+gin index,فهرس معكوس للبحث السريع داخل JSON والنصوص والمصفوفات,noun,it
+gist index,فهرس مرن للبيانات الجغرافية والنطاقات المتداخلة,noun,it
+composite index,فهرس مركب على أكثر من عمود مع أهمية ترتيب الأعمدة,noun,it
+clustered index,فهرس يحدد الترتيب الفعلي لتخزين صفوف الجدول على القرص,noun,it
+index scan,قراءة الفهرس للعثور على الصفوف المطلوبة بكفاءة,noun,it
+sequential scan,مسح الجدول بالكامل صفًا بصف عند غياب فهرس مناسب,noun,it
+query planner,محرك يختار أسرع خطة ممكنة لتنفيذ استعلام SQL,noun,it
+execution plan,الخطوات الفعلية التي تتخذها القاعدة لتنفيذ الاستعلام,noun,it
+table partitioning,تقسيم جدول ضخم لأجزاء أصغر لتحسين الأداء والصيانة,noun,it
+range partitioning,تقسيم الجدول حسب نطاقات مثل التواريخ أو الأرقام,noun,it
+hash partitioning,تقسيم الصفوف بالتساوي عبر دالة تجزئة للمفتاح,noun,it
+common table expression,استعلام مؤقت مُسمّى داخل SQL لتحسين وضوح الكود,noun,it
+database trigger,كود يعمل تلقائيًا عند إدراج أو تعديل أو حذف صف,noun,it
+foreign key constraint,قيد يضمن صحة الرابط بين جدولين مترابطين,noun,it
+cascading delete,حذف الصفوف المرتبطة تلقائيًا عند حذف الصف الأب,noun,it
+surrogate key,مفتاح أساسي صناعي لا يحمل معنى تجاريًا كمعرّف تسلسلي,noun,it
+natural key,مفتاح أساسي مشتق من بيانات فعلية كرقم الهوية,noun,it
+denormalization,تكرار محسوب لبعض البيانات لتسريع القراءة وتقليل الربط,noun,it
+third normal form,مستوى تطبيع يمنع التكرار والاعتماد غير المباشر بين الأعمدة,noun,it
+point-in-time recovery,استعادة قاعدة البيانات لحالة ثانية محددة بدقة,noun,it
+primary replica,النسخة الأساسية المسؤولة عن عمليات الكتابة,noun,it
+replication lag,تأخر وصول التعديلات من الخادم الأساسي لنسخة القراءة,noun,it
+cdc,التقاط تغييرات البيانات لحظيًا من سجل قاعدة البيانات,noun,it
+columnar database,قاعدة بيانات تخزن الأعمدة معًا لتسريع التحليلات,noun,it
+time-series database,قاعدة بيانات مصممة لقياسات وبيانات زمنية متتابعة,noun,it
+key-value store,قاعدة بيانات فائقة السرعة تربط كل مفتاح بقيمته مباشرة,noun,it
+wide-column store,قاعدة بيانات موزعة تنظم البيانات في أعمدة مرنة عالية السعة,noun,it
+inverted index,فهرس يربط كل كلمة بقائمة المستندات التي تحتويها,noun,it
+full-text search,بحث متقدم في النصوص يدعم الجذور والترتيب والتشابه,noun,it
+fuzzy search,بحث يتحمل الأخطاء الإملائية البسيطة ويعيد أقرب نتائج,noun,it
+zero-downtime migration,ترحيل بنية القاعدة دون إيقاف التطبيق أو كسر الطلبات,noun,it
+backfill,ملء بيانات الحقول الجديدة في السجلات القديمة تدريجيًا,noun,it
+vacuuming,عملية تنظيف المساحة المحذوفة وتحسين إحصائيات الجدول,noun,it
+kubernetes pod,أصغر وحدة تشغيل في Kubernetes تضم حاوية أو أكثر,noun,it
+deployment manifest,ملف YAML يصف الحالة المطلوبة لتشغيل التطبيق,noun,it
+replicaset,مكوّن يضمن بقاء عدد محدد من نسخ الـ Pod عاملة,noun,it
+statefulset,وحدة تشغيل في Kubernetes للخدمات ذات الحالة والتخزين الثابت,noun,it
+daemonset,آلية تشغّل نسخة واحدة من الـ Pod على كل عقدة,noun,it
+cronjob,مهمة مجدولة تعمل تلقائيًا في أوقات محددة داخل العنقود,noun,it
+configmap,مورد لتخزين الإعدادات غير السرية منفصلة عن صورة الحاوية,noun,it
+kubernetes secret,مورد لحفظ البيانات الحساسة ككلمات المرور والمفاتيح,noun,it
+persistent volume,مساحة تخزين دائمة تبقى بعد حذف أو إعادة إنشاء الحاوية,noun,it
+persistent volume claim,طلب مساحة تخزين دائمة بمواصفات محددة للتطبيق,noun,it
+storage class,تعريف نوع وسياسة إنشاء التخزين التلقائي في السحابة,noun,it
+ingress controller,مكوّن يوجه طلبات HTTP الخارجية إلى الخدمات الداخلية,noun,it
+network policy,قواعد جدار حماية تتحكم في التواصل بين الـ Pods,noun,it
+horizontal pod autoscaler,مقياس يزيد أو يقلل عدد الـ Pods تلقائيًا حسب الحمل,noun,it
+vertical pod autoscaler,أداة تضبط طلبات وحدود المعالج والذاكرة للحاويات,noun,it
+cluster autoscaler,مكوّن يضيف أو يحذف خوادم العنقود حسب الحاجة,noun,it
+startup probe,فحص يمنح التطبيق البطيء وقتًا كافيًا لبدء التشغيل,noun,it
+taint and toleration,قواعد تتحكم في أي Pods يُسمح لها بالعمل على عقد معينة,noun,it
+node affinity,توجيه الـ Pods للعمل على عقد ذات خصائص محددة,noun,it
+pod disruption budget,حد يضمن بقاء عدد كافٍ من النسخ أثناء الصيانة,noun,it
+sidecar container,حاوية مساعدة تعمل بجانب التطبيق لجمع السجلات أو التوجيه,noun,it
+init container,حاوية تجهيز تعمل قبل تشغيل الحاوية الأساسية وتنتهي,noun,it
+kustomize,أداة تخصيص ملفات YAML لبيئات مختلفة دون قوالب معقدة,noun,it
+gitops,أسلوب يجعل مستودع Git المصدر الوحيد لإدارة البنية والتشغيل,noun,it
+immutable infrastructure,بنية لا تُعدّل يدويًا بل تُستبدل بصور جديدة كاملة,noun,it
+terraform module,مجموعة موارد IaC قابلة لإعادة الاستخدام عبر مشاريع متعددة,noun,it
+multi-stage build,بناء صورة Docker على مراحل لتقليل حجمها وزيادة أمانها,noun,it
+distroless image,صورة حاوية مصغرة بدون نظام كامل لتقليل ثغرات الأمان,noun,it
+buildkit,محرك بناء حديث وأسرع لصور الحاويات مع تخزين مؤقت متقدم,noun,it
+container orchestration,أتمتة تشغيل وتوزيع ومراقبة مئات الحاويات,noun,it
+worker node,الخادم الفعلي الذي يشغّل حاويات التطبيقات,noun,it
+edge location,نقطة توزيع قريبة جغرافيًا من المستخدم لتقليل زمن الاستجابة,noun,it
+vpc peering,ربط شبكي خاص ومباشر بين شبكتين سحابيتين معزولتين,noun,it
+bastion host,خادم عبور محصّن للوصول الإداري إلى الشبكة الخاصة,noun,it
+iam role,دور صلاحيات مؤقت يُمنح للخدمات أو المستخدمين دون مفاتيح دائمة,noun,it
+auto scaling group,مجموعة خوادم تتمدد وتنكمش تلقائيًا حسب قواعد الحمل,noun,it
+cloudformation,أداة AWS لوصف وبناء موارد البنية التحتية ككود,noun,it
+finops,ممارسة إدارة ومراقبة وتحسين تكاليف السحابة باستمرار,noun,it
+egress cost,تكلفة خروج البيانات من مزوّد السحابة إلى الإنترنت,noun,it
+service level indicator,مقياس رقمي فعلي لأداء الخدمة كزمن الاستجابة أو الخطأ,noun,it
+service level objective,الهدف الداخلي المستهدف لمؤشر أداء الخدمة,noun,it
+service level agreement,الاتفاق الرسمي مع العميل حول نسبة التوفر والتعويض,noun,it
+toil,العمل التشغيلي اليدوي المتكرر الذي يمكن أتمتته,noun,it
+playbook,إجراء منظّم للاستجابة لحادثة أو سيناريو تشغيلي متكامل,noun,it
+on-call rotation,جدول مناوبات الفريق للرد على الأعطال خارج أوقات العمل,noun,it
+incident commander,قائد إدارة الحادثة المسؤول عن تنسيق الحل والتواصل,noun,it
+blameless postmortem,مراجعة تركز على تحسين النظام لا إلقاء اللوم على الأشخاص,noun,it
+root cause analysis,تحليل عميق للوصول إلى السبب الحقيقي وراء العطل,noun,it
+mean time to detect,متوسط الوقت اللازم لاكتشاف وجود مشكلة بالنظام,noun,it
+mean time to recover,متوسط الوقت اللازم لاستعادة الخدمة بعد العطل,noun,it
+change failure rate,نسبة التحديثات التي تتسبب في عطل يتطلب إصلاحًا,noun,it
+deployment frequency,معدل تكرار نشر التحديثات الجديدة في الإنتاج,noun,it
+lead time for changes,الوقت من كتابة التعديل حتى وصوله لبيئة الإنتاج,noun,it
+canary deployment,نشر التحديث لنسبة صغيرة من المستخدمين قبل تعميمه,noun,it
+blue-green deployment,التبديل بين بيئتين متطابقتين لنشر تحديث دون توقف,noun,it
+rolling update,استبدال الخوادم تدريجيًا بالنسخة الجديدة دون قطع الخدمة,noun,it
+shadow deployment,توجيه نسخة من حركة المرور لاختبار الإصدار الجديد بصمت,noun,it
+progressive delivery,إطلاق تدريجي وآمن للميزات مع مراقبة المؤشرات باستمرار,noun,it
+artifact repository,مخزن لحفظ مخرجات البناء والإصدارات الجاهزة للنشر,noun,it
+build pipeline,سلسلة خطوات مؤتمتة لتجميع واختبار وتجهيز التطبيق,noun,it
+trunk-based development,دمج تعديلات صغيرة يوميًا مباشرة في الفرع الرئيسي,noun,it
+structured logging,تسجيل السجلات بصيغة منظمة مثل JSON لتسهيل البحث والتحليل,noun,it
+log aggregation,جمع سجلات كل الخدمات في منصة مركزية واحدة للبحث,noun,it
+distributed tracing,تتبع مسار الطلب الواحد عبر كل الخدمات المصغرة,noun,it
+opentelemetry,معيار مفتوح لجمع المقاييس والسجلات والتتبعات,noun,it
+cardinality explosion,تضخم عدد السلاسل الزمنية للمقاييس مما يرهق نظام المراقبة,noun,it
+synthetic monitoring,فحص استباقي مستمر يحاكي خطوات مستخدم حقيقي,noun,it
+chaos engineering,اختبار صمود النظام بافتعال أعطال محكومة عمدًا,noun,it
+capacity planning,تخطيط الموارد المستقبلية بناءً على نمو الزيارات المتوقع,noun,it
+load shedding,رفض بعض الطلبات غير الضرورية لحماية النظام من الانهيار,noun,it
+defense in depth,تطبيق عدة طبقات حماية متتابعة بدل الاعتماد على طبقة واحدة,noun,it
+attack surface,مجموع النقاط والمسارات التي يمكن للمهاجم استغلالها,noun,it
+threat modeling,تحليل المخاطر والهجمات المحتملة قبل كتابة الكود,noun,it
+cross-site scripting,ثغرة تسمح بحقن شيفرة JavaScript ضارة في متصفح الضحية,noun,it
+cross-site request forgery,خداع متصفح المستخدم لإرسال طلب غير مقصود لموقع موثوق,noun,it
+server-side request forgery,خداع الخادم لإرسال طلبات إلى موارد داخلية محمية,noun,it
+broken access control,ثغرة تتيح للمستخدم الوصول لبيانات أو صلاحيات لا يملكها,noun,it
+privilege escalation,استغلال ثغرة لرفع صلاحيات مستخدم عادي إلى مدير,noun,it
+remote code execution,ثغرة خطيرة تتيح تنفيذ أوامر برمجية عن بُعد على الخادم,noun,it
+buffer overflow,تجاوز سعة الذاكرة المخصصة مما قد يؤدي لتعطل أو اختراق,noun,it
+path traversal,التلاعب بمسار الملف للوصول لملفات حساسة خارج المجلد المسموح,noun,it
+insecure deserialization,معالجة بيانات محوّلة غير موثوقة تسمح بتنفيذ كود ضار,noun,it
+man in the middle,اعتراض الاتصال بين طرفين لقراءة أو تعديل البيانات,noun,it
+supply chain attack,اختراق مكتبة أو أداة بناء خارجية لاستهداف المستخدمين,noun,it
+dependency confusion,هجوم يرفع حزمة عامة بنفس اسم حزمة داخلية خاصة,noun,it
+typosquatting,نشر حزمة ضارة باسم يشبه اسم مكتبة مشهورة بخطأ إملائي,noun,it
+software bill of materials,قائمة تفصيلية بكل المكتبات والمكونات داخل التطبيق,noun,it
+static application security testing,فحص الكود المصدري تلقائيًا لاكتشاف الثغرات قبل التشغيل,noun,it
+dynamic application security testing,اختبار التطبيق أثناء تشغيله لاكتشاف الثغرات الأمنية,noun,it
+software composition analysis,فحص المكتبات الخارجية لاكتشاف الثغرات والتراخيص,noun,it
+secret scanning,البحث الآلي عن مفاتيح وكلمات مرور متسرّبة داخل المستودع,noun,it
+penetration testing,اختبار اختراق محكوم لتقييم صلابة النظام ضد الهجمات,noun,it
+bug bounty,برنامج مكافآت للباحثين الأمنيين عند إبلاغهم عن ثغرات,noun,it
+zero-day vulnerability,ثغرة أمنية مكتشفة حديثًا لا يتوفر لها إصلاح بعد,noun,it
+common vulnerabilities and exposures,معرّف قياسي عالمي لتتبع الثغرات الأمنية المعروفة,noun,it
+security patch,تحديث أمني يعالج ثغرة مكتشفة في النظام أو المكتبة,noun,it
+hardening,تقليل سطح الهجوم وإغلاق الخدمات غير الضرورية لتأمين الخادم,noun,it
+password hashing,تحويل كلمة المرور لبصمة غير قابلة للعكس قبل حفظها,noun,it
+salting,إضافة قيمة عشوائية فريدة لكل كلمة مرور قبل التجزئة,noun,it
+key stretching,إبطاء عملية تجزئة كلمة المرور عمدًا لإفشال التخمين السريع,noun,it
+symmetric encryption,تشفير وفك تشفير البيانات باستخدام نفس المفتاح السري,noun,it
+asymmetric encryption,تشفير بمفتاح عام وفك تشفير بمفتاح خاص مرتبط به,noun,it
+digital signature,توقيع تشفيري يثبت هوية المرسل وسلامة البيانات,noun,it
+certificate authority,جهة موثوقة تصدر شهادات الأمان الرقمية للمواقع,noun,it
+mutual tls,تشفير وتوثيق متبادل يثبت فيه العميل والخادم هويتهما معًا,noun,it
+key rotation,تغيير مفاتيح التشفير والوصول دوريًا لتقليل أثر التسريب,noun,it
+hardware security module,جهاز مادي مخصص لحماية وإدارة مفاتيح التشفير بأمان,noun,it
+oauth2,بروتوكول تفويض يتيح تطبيقات الوصول لصلاحيات محدودة دون كلمة مرور,noun,it
+openid connect,طبقة هوية مبنية على OAuth2 لتسجيل الدخول الموحد,noun,it
+single sign-on,تسجيل دخول مرة واحدة للوصول إلى عدة أنظمة مترابطة,noun,it
+multi-factor authentication,تأكيد الهوية بأكثر من عامل مثل كلمة مرور ورمز تحقق,noun,it
+passkey,مفتاح دخول تشفيري بدون كلمة مرور يعتمد على الجهاز والبصمة,noun,it
+role-based access control,منح الصلاحيات للمستخدمين بناءً على أدوارهم الوظيفية,noun,it
+attribute-based access control,تحديد الصلاحيات بناءً على خصائص المستخدم والمورد والبيئة,noun,it
+content security policy,ترويسة أمان تحدد المصادر المسموح بتحميل السكربتات منها,noun,it
+cross-origin resource sharing,قواعد المتصفح التي تتحكم في طلب الموارد من نطاق مختلف,noun,it
+same-origin policy,سياسة أمان تمنع موقعًا من قراءة بيانات موقع بنطاق مختلف,noun,it
+http-only cookie,كوكي لا يستطيع JavaScript قراءتها لحمايتها من XSS,noun,it
+samesite cookie,إعداد يمنع إرسال الكوكي تلقائيًا مع طلبات المواقع الأخرى,noun,it
+data encryption at rest,تشفير البيانات المخزنة على الأقراص وقواعد البيانات,noun,it
+data encryption in transit,تشفير البيانات أثناء انتقالها عبر الشبكة بـ TLS,noun,it
+pii,معلومات شخصية يمكن أن تحدد هوية الفرد كالبريد والهاتف,noun,it
+data masking,إخفاء أو تشويه البيانات الحساسة في بيئات الاختبار,noun,it
+incident response,خطة التعامل المنظّم مع الاختراقات والحوادث الأمنية,noun,it
+core web vitals,مؤشرات Google الأساسية لقياس سرعة وتفاعل وثبات الصفحة,noun,it
+largest contentful paint,وقت ظهور أكبر عنصر مرئي رئيسي داخل الصفحة,noun,it
+cumulative layout shift,مقياس قفزات وتغير تخطيط الصفحة المفاجئ أثناء التحميل,noun,it
+interaction to next paint,مقياس سرعة استجابة الصفحة لتفاعل المستخدم ونقراته,noun,it
+first contentful paint,أول لحظة يظهر فيها نص أو صورة للمستخدم على الشاشة,noun,it
+time to first byte,الزمن من طلب الصفحة حتى وصول أول بايت من الخادم,noun,it
+dynamic import,استيراد وحدة برمجية عند الطلب وقت التشغيل لا بالبداية,noun,it
+partial hydration,تفعيل التفاعل فقط للأجزاء الديناميكية لتقليل العبء,noun,it
+server-side rendering,توليد HTML على الخادم عند كل طلب لتحسين SEO والسرعة,noun,it
+static site generation,توليد صفحات HTML ثابتة وقت البناء لأعلى سرعة وأمان,noun,it
+incremental static regeneration,تحديث الصفحات الثابتة تلقائيًا بالخلفية دون إعادة بناء كاملة,noun,it
+client-side rendering,رسم واجهة الصفحة بالكامل داخل متصفح المستخدم,noun,it
+web component,عنصر HTML مخصص وقابل لإعادة الاستخدام عبر أي إطار,noun,it
+microtask queue,طابور مهام دقيقة مثل Promises يُنفذ قبل المهام العادية,noun,it
+reflow,إعادة حساب مواقع وأحجام العناصر في الصفحة عند تغيّر التخطيط,noun,it
+repaint,إعادة رسم المظهر كالألوان دون تغيير موقع العناصر,noun,it
+optimistic update,تحديث الواجهة فورًا قبل وصول تأكيد الخادم لتحسين السرعة,noun,it
+controlled component,حقل إدخال تُدار قيمته بالكامل عبر حالة الواجهة,noun,it
+uncontrolled component,حقل إدخال يحتفظ بقيمته داخل الـ DOM نفسه,noun,it
+web accessibility,تطوير مواقع قابلة للاستخدام لذوي الإعاقات وقارئات الشاشة,noun,it
+focus trap,إبقاء تركيز لوحة المفاتيح داخل النافذة المنبثقة حتى إغلاقها,noun,it
+keyboard navigation,إمكانية التنقل واستخدام التطبيق كاملًا بلوحة المفاتيح,noun,it
+color contrast,وضوح تباين لون النص مع الخلفية لسهولة القراءة,noun,it
+responsive typography,تكيّف حجم الخطوط تلقائيًا مع مختلف مقاسات الشاشات,noun,it
+flexbox,نظام تخطيط مرن لترتيب العناصر في صف أو عمود,noun,it
+design token,متغير تصميم موحد للون أو المسافة أو الخط عبر التطبيق,noun,it
+progressive enhancement,تقديم تجربة أساسية تعمل دائمًا مع تحسينها للمتصفحات الحديثة,noun,it
+graceful markup,تجنب انهيار التخطيط مع النصوص الطويلة أو اللغات المختلفة,noun,it
+bidirectional layout,دعم اتجاهي RTL وLTR بسلاسة في نفس الواجهة,noun,it
+prefetching,تحميل الموارد المتوقعة مسبقًا بالخلفية قبل نقر المستخدم,noun,it
+preconnect,فتح اتصال مبكر بخادم خارجي لتسريع أول طلب إليه,noun,it
+native app,تطبيق مبني بلغة المنصة نفسها كـ Swift أو Kotlin,noun,it
+cross-platform app,تطبيق يعمل على iOS وAndroid من قاعدة كود واحدة,noun,it
+hybrid app,تطبيق يدمج واجهة ويب داخل غلاف تطبيق محمول,noun,it
+push notification,إشعار يرسله الخادم مباشرة لجهاز المستخدم,noun,it
+deep linking,رابط يفتح شاشة معينة داخل التطبيق مباشرة,noun,it
+universal link,رابط ويب يفتح التطبيق إن كان مثبتًا وإلا يفتح الموقع,noun,it
+offline-first,تصميم التطبيق للعمل محليًا أولًا والمزامنة عند عودة الإنترنت,noun,it
+background sync,مزامنة البيانات بالخلفية عند استعادة الاتصال دون تدخل المستخدم,noun,it
+app bundle,صيغة حزمة النشر المحسّنة لتطبيقات Android على المتجر,noun,it
+over-the-air update,تحديث جزء من التطبيق أو إعداده دون انتظار موافقة المتجر,noun,it
+crash reporting,تسجيل تقارير أعطال التطبيق تلقائيًا لتسهيل إصلاحها,noun,it
+biometric authentication,تأكيد هوية المستخدم عبر البصمة أو التعرف على الوجه,noun,it
+machine learning pipeline,خطوات متسلسلة لتحضير البيانات وتدريب النموذج وتقييمه,noun,it
+supervised learning,تعلم آلي يدرّب النموذج على بيانات موسومة بالإجابات,noun,it
+unsupervised learning,تعلم آلي يكتشف أنماطًا وتجميعات في بيانات غير موسومة,noun,it
+reinforcement learning,تعلم عبر المكافأة والعقاب لتحسين قرارات النموذج,noun,it
+fine-tuning,إعادة تدريب نموذج جاهز على بيانات متخصصة لمهمة محددة,noun,it
+transfer learning,استخدام معرفة نموذج مدرب مسبقًا في مهمة جديدة قريبة,noun,it
+retrieval augmented generation,تعزيز إجابات النموذج اللغوي بمعلومات مسترجعة من مصادر موثوقة,noun,it
+tokenization,تقسيم النص إلى وحدات صغيرة (توكنز) يفهمها النموذج,noun,it
+temperature parameter,معامل يتحكم في عشوائية وتنوع إجابات النموذج اللغوي,noun,it
+quantization,ضغط أوزان النموذج لتقليل استهلاك الذاكرة وتسريع التشغيل,noun,it
+inference latency,الزمن المستغرق لإنتاج توقع أو إجابة من النموذج,noun,it
+data drift,تغيّر توزيع البيانات الفعلية مقارنة ببيانات التدريب,noun,it
+feature engineering,استخلاص وتحسين المتغيرات لتحسين دقة نموذج التعلم الآلي,noun,it
+underfitting,ضعف قدرة النموذج على تعلم حتى النمط الأساسي للبيانات,noun,it
+cross-validation,تقييم النموذج بتقسيم البيانات لعدة أجزاء متبادلة,noun,it
+confusion matrix,جدول يقارن التوقعات الصحيحة والخاطئة لكل فئة,noun,it
+precision metric,نسبة التوقعات الإيجابية الصحيحة من كل ما توقعه النموذج إيجابيًا,noun,it
+recall metric,نسبة الحالات الإيجابية الحقيقية التي نجح النموذج في اكتشافها,noun,it
+f1 score,المتوسط التوافقي الذي يوازن بين الدقة والاستدعاء,noun,it
+hyperparameter tuning,ضبط الإعدادات الخارجية للنموذج للوصول لأفضل أداء,noun,it
+gradient descent,خوارزمية تحسين تعدّل الأوزان تدريجيًا لتقليل الخطأ,noun,it
+transformer architecture,معمارية اعتماد الانتباه الذاتي وراء معظم النماذج اللغوية,noun,it
+self-attention,آلية تزن علاقة كل كلمة بباقي الكلمات داخل الجملة,noun,it
+mlops,تطبيق ممارسات DevOps لإدارة دورة حياة نماذج الذكاء الاصطناعي,noun,it
+model registry,سجل مركزي يحفظ إصدارات النماذج ونتائج تقييمها,noun,it
+shadow inference,تشغيل نموذج جديد بالتوازي للتقييم دون التأثير على المستخدم,noun,it
+data lakehouse,بنية تدمج مرونة بحيرة البيانات مع تنظيم المستودع التحليلي,noun,it
+elt pipeline,تحميل البيانات الخام أولًا ثم تحويلها داخل مستودع البيانات,noun,it
+data quality check,فحص تلقائي لاكتشاف القيم المفقودة أو الشاذة في البيانات,noun,it
+star schema,تصميم جداول تحليلية يضع جدول الحقائق بالوسط وحوله الأبعاد,noun,it
+fact table,جدول تحليلي يسجل الأحداث والأرقام القابلة للقياس,noun,it
+dimension table,جدول وصفي يحدد سياق القياسات كالتاريخ والعميل والمنتج,noun,it
+idempotent pipeline,خط بيانات يعطي نفس النتيجة لو أُعيد تشغيله عدة مرات,noun,it
+end-to-end test,اختبار يحاكي رحلة مستخدم حقيقية كاملة من البداية للنهاية,noun,it
+smoke test,فحص سريع أساسي بعد النشر للتأكد من عمل الوظائف الحيوية,noun,it
+sanity test,فحص مركز وسريع بعد تعديل محدود قبل الاختبار الشامل,noun,it
+property-based testing,توليد مدخلات عشوائية كثيرة لاختبار خصائص الدالة العامة,noun,it
+mutation testing,حقن تغييرات صغيرة بالكود لقياس مدى قوة الاختبارات في كشفها,noun,it
+load testing,قياس أداء النظام تحت حجم زيارات طبيعي ومرتفع متوقع,noun,it
+stress testing,دفع النظام لأقصى حدوده لمعرفة نقطة الانهيار والتعافي,noun,it
+soak testing,تشغيل النظام تحت ضغط متوسط لمدة طويلة لرصد تسرب الموارد,noun,it
+spike testing,اختبار استجابة النظام لارتفاع مفاجئ وسريع جدًا في الطلبات,noun,it
+mocking,استبدال اعتماد خارجي بكائن محاكى أثناء الاختبار,noun,it
+stubbing,تجهيز ردود ثابتة مسبقًا لدالة أو خدمة داخل الاختبار,noun,it
+test fixture,بيانات أو بيئة جاهزة وموحدة يبدأ منها كل اختبار,noun,it
+test-driven development,كتابة الاختبار الفاشل أولًا ثم الكود ثم التحسين,noun,it
+behavior-driven development,توصيف السلوك المتوقع بصيغة واضحة يشارك فيها العمل والتقنية,noun,it
+type checking,التحقق من توافق أنواع البيانات قبل تشغيل البرنامج,noun,it
+cyclomatic complexity,مقياس تعقيد الدالة بناءً على عدد مسارات التفرع فيها,noun,it
+code review checklist,قائمة مراجعة توحّد معايير جودة وأمان مراجعة الكود,noun,it
+context switching,التنقل المتكرر بين المهام مما يقلل التركيز والإنتاجية,noun,it
+kernel space,منطقة نظام التشغيل ذات الصلاحيات الكاملة لإدارة العتاد,noun,it
+user space,منطقة تشغيل التطبيقات العادية بصلاحيات محدودة وآمنة,noun,it
+system call,طلب من التطبيق لنواة النظام لتنفيذ عملية كفتح ملف أو شبكة,noun,it
+file descriptor,معرّف رقمي يستخدمه نظام التشغيل لتتبع ملف أو اتصال مفتوح,noun,it
+virtual memory,آلية تمنح كل برنامج مساحة ذاكرة افتراضية مستقلة,noun,it
+page fault,توقف مؤقت لتحميل صفحة ذاكرة من القرص إلى RAM,noun,it
+garbage collection,تحرير تلقائي للذاكرة التي لم تعد الكائنات تستخدمها,noun,it
+mutex,قفل يمنع أكثر من خيط من دخول نفس المقطع الحرج معًا,noun,it
+livelock,انشغال مستمر بتغيير الحالة دون إحراز أي تقدم فعلي,noun,it
+starvation,حرمان عملية من الموارد لمدة طويلة بسبب أولويات أخرى,noun,it
+memory barrier,تعليمة تضمن ترتيب قراءة وكتابة الذاكرة بين المعالجات,noun,it
+atomic operation,عملية تنفّذ بالكامل كخطوة واحدة لا يمكن مقاطعتها,noun,it
+dns propagation,الوقت اللازم لانتشار تحديث سجلات DNS حول العالم,noun,it
+dns resolver,خادم يحوّل اسم النطاق إلى عنوان IP عند تصفح الموقع,noun,it
+round-trip time,الوقت اللازم لرحلة طلب من العميل للخادم ثم عودة الرد,noun,it
+bandwidth throttling,تقييد سرعة نقل البيانات عمدًا لإدارة الموارد,noun,it
+cidr notation,صيغة مختصرة لتمثيل نطاق عناوين IP وعدد البتات المحجوزة,noun,it
+bgp routing,بروتوكول توجيه حركة البيانات بين الشبكات الكبرى على الإنترنت,noun,it
+anycast,توجيه المستخدم تلقائيًا لأقرب خادم يشترك في نفس عنوان IP,noun,it
+unicast,إرسال البيانات من مرسل واحد إلى مستقبل واحد محدد,noun,it
+multicast,إرسال نفس البيانات من مصدر واحد لمجموعة مشتركين معًا,noun,it
+firewall rule,قاعدة تسمح أو تمنع حركة الشبكة حسب المنفذ والعنوان,noun,it
+mount point,المسار الذي يُربط فيه قرص أو نظام ملفات داخل شجرة النظام,noun,it
+cron expression,تعبير نصي يحدد جدولة تشغيل مهمة تلقائيًا بدقة,noun,it
+shell scripting,كتابة سكربتات سطر الأوامر لأتمتة المهام المتكررة,noun,it
+signal handling,استجابة البرنامج لإشارات النظام مثل إيقاف التشغيل الآمن,noun,it
+standard output,مجرى الإخراج الأساسي للبرنامج في سطر الأوامر,noun,it
+standard error,مجرى مخصص لطباعة رسائل الأخطاء منفصلًا عن الإخراج العادي,noun,it
+exit code,رقم يعيده البرنامج عند انتهائه يوضح النجاح أو نوع الخطأ,noun,it
+daemon process,عملية خلفية تعمل باستمرار دون واجهة تفاعلية,noun,it
+reverse dns,البحث عن اسم النطاق المرتبط بعنوان IP معين,noun,it
+architecture decision record,وثيقة قصيرة تشرح سبب اختيار قرار معماري وتبعاته,noun,it
+request for comments,وثيقة مقترح تقني تُناقش مع الفريق قبل التنفيذ الكبير,noun,it
+sprint velocity,متوسط حجم العمل الذي ينجزه الفريق في كل Sprint,noun,it
+technical spike,مهمة استكشافية محددة الوقت لتقليل غموض قرار تقني,noun,it
+onboarding guide,دليل عملي يسرّع انضمام مطور جديد وبدء مساهمته,noun,it
+monetization pipeline,بنية تقنية متكاملة لقياس الاستخدام والفوترة والخطط,noun,it
+entitlement check,التحقق من الميزات المسموح بها حسب خطة أو صلاحية المستخدم,noun,it
+audit trail,سجل زمني غير قابل للتعديل يوثق من فعل ماذا ومتى,noun,it
+cherry-pick,نقل commit محدد واحد من فرع آخر دون دمجه كاملًا,noun,it
+fast-forward merge,نقل مؤشر الفرع للأمام مباشرة عند عدم وجود تفرع متعارض,noun,it
+pre-commit hook,فحص تلقائي يعمل قبل تسجيل الـ commit لمنع أخطاء بسيطة,noun,it
+pull request template,قالب موحد يوضح وصف التغيير والاختبارات داخل طلب الدمج,noun,it
+submodules,تضمين مستودع Git آخر داخل المستودع الرئيسي بإصدار محدد,noun,it
+interactive rebase,تعديل وترتيب ودمج commits محلية قبل رفعها للمستودع,noun,it
+lifecycle policy,قواعد نقل الملفات القديمة لتخزين أرخص أو حذفها تلقائيًا,noun,it
+presigned url,رابط مؤقت موقّع يتيح رفع أو تحميل ملف خاص بأمان,noun,it
+multipart upload,رفع ملف ضخم على أجزاء متوازية لتحسين السرعة والمرونة,noun,it
+checksum verification,التحقق من سلامة الملف بعد النقل بمقارنة بصمته الرقمية,noun,it
+compression ratio,نسبة تقليص حجم البيانات بعد ضغطها,noun,it
+lossless compression,ضغط يعيد البيانات الأصلية بالكامل دون فقدان أي بت,noun,it
+lossy compression,ضغط يقلل الحجم بدرجة كبيرة مع فقدان تفاصيل غير ملحوظة,noun,it
+eventual delete,حذف مؤجل ينفذ بالخلفية عبر مهام دورية دون إبطاء الطلب,noun,it
+idempotency window,المدة التي يتذكر فيها النظام مفتاح عدم التكرار لمنع الإعادة,noun,it
+dead letter queue replay,إعادة إرسال الرسائل الفاشلة من طابور الأخطاء بعد إصلاح العطل,noun,it
+blue-green cutover,لحظة تحويل حركة المرور الكاملة من البيئة القديمة للجديدة,noun,it
+canary analysis,مقارنة آلية لمؤشرات الإصدار الجديد بالقديم لاتخاذ قرار الإطلاق,noun,it
+readiness check,تحقق شامل قبل قبول حركة مرور الإنتاج على الخدمة الجديدة,noun,it
+graceful rollback,تراجع منظم يعيد النسخة السابقة دون قطع اتصالات المستخدمين,noun,it
+schema evolution,تطوير بنية البيانات تدريجيًا مع الحفاظ على التوافق,noun,it
+backward compatible migration,ترحيل قاعدة بيانات يظل متوافقًا مع الكود الأقدم العامل,noun,it
+dual write,كتابة البيانات مؤقتًا لمصدرين معًا أثناء الانتقال بين نظامين,noun,it
+shadow read,مقارنة نتائج القراءة من النظام الجديد بالقديم بصمت دون عرضها,noun,it
+cutover plan,خطة دقيقة لتوقيت وخطوات الانتقال النهائي للنظام الجديد,noun,it
+data reconciliation,مراجعة ومطابقة البيانات بين نظامين للتأكد من عدم فقدان شيء,noun,it
+hot partition,قسم بيانات يستقبل حملًا أكبر بكثير من باقي الأقسام,noun,it
+partition key,الحقل الذي يحدد في أي قسم أو عقدة تُخزن البيانات,noun,it
+sort key,الحقل الذي يحدد ترتيب السجلات داخل نفس القسم,noun,it
+global secondary index,فهرس إضافي يسمح بالاستعلام بحقل غير المفتاح الأساسي,noun,it
+local secondary index,فهرس إضافي يعمل ضمن نفس مفتاح القسم بسرعة,noun,it
+ttl expiration,حذف تلقائي للسجلات عند انتهاء مدة صلاحيتها المحددة,noun,it
+compaction lag,تأخر دمج ملفات البيانات مما يبطئ الاستعلامات مؤقتًا,noun,it
+skip list,قائمة مرتبة متعددة المستويات تسرّع البحث والإدراج,noun,it
+radix tree,شجرة بادئات مضغوطة تُستخدم في توجيه المسارات والمحركات,noun,it
+trie,شجرة حروف تُستخدم بكفاءة في الإكمال التلقائي والبحث بالبادئة,noun,it
+lru eviction,سياسة إخراج الأقدم استخدامًا عند امتلاء الذاكرة المخبأة,noun,it
+lfu eviction,سياسة إخراج الأقل تكرارًا في الاستخدام من الكاش,noun,it
+binary heap,شجرة ثنائية تُستخدم لتنفيذ طوابير الأولوية بكفاءة,noun,it
+topological sort,ترتيب عقد الرسم البياني بحسب التبعيات قبل التنفيذ,noun,it
+dynamic programming,تقنية حل المسائل بتقسيمها وحفظ نتائج الأجزاء المتكررة,noun,it
+greedy algorithm,خوارزمية تختار أفضل خيار محلي متاح في كل خطوة,noun,it
+sliding window technique,أسلوب فعّال لمعالجة نطاقات متجاورة من المصفوفة أو النص,noun,it
+breadth-first search,بحث بالعرض يستكشف الجيران الأقرب قبل التعمق,noun,it
+depth-first search,بحث بالعمق يتتبع مسارًا للنهاية قبل التراجع للخلف,noun,it
+dijkstra algorithm,خوارزمية إيجاد أقصر مسار في رسم بياني بأوزان موجبة,noun,it
+amortized complexity,متوسط تكلفة العملية الواحدة عبر سلسلة طويلة من العمليات,noun,it
+big o notation,صيغة رياضية لوصف الحد الأعلى لنمو أداء الخوارزمية,noun,it
+bitwise operation,عملية مباشرة على البتات لتسريع المهام منخفضة المستوى,noun,it
+serialization format,الصيغة التي تُحوَّل بها الكائنات لنص أو بايتات للنقل أو الحفظ,noun,it
+binary protocol,بروتوكول يتبادل بيانات ثنائية مضغوطة وأسرع من النصوص,noun,it
+memory alignment,ترتيب البيانات في الذاكرة لتسريع قراءتها من المعالج,noun,it
+cache locality,استفادة المعالج من قرب البيانات المتتالية داخل الذاكرة,noun,it
+branch prediction,توقع المعالج لمسار الشرط القادم لتجنب تعطيل الأداء,noun,it
+simd,تعليمات تعالج عدة قيم متشابهة في دورة معالج واحدة,noun,it
+zero-copy,نقل البيانات دون نسخها المتكرر بين مخازن الذاكرة لتسريع الأداء,noun,it
+epoll,آلية Linux عالية الكفاءة لمراقبة آلاف الاتصالات المتزامنة,noun,it
+reverse shell,اتصال يفتحه الجهاز المخترَق نحو المهاجم لتنفيذ الأوامر,noun,it
+sandbox environment,بيئة معزولة آمنة لتجربة كود أو ملف مشبوه دون خطر,noun,it
+container escape,ثغرة تسمح بكسر عزل الحاوية والوصول للخادم المضيف,noun,it
+core dump,ملف يحفظ حالة الذاكرة وقت تعطل البرنامج لتحليل السبب,noun,it
+stack trace,قائمة استدعاءات الدوال وقت حدوث الخطأ لتحديد مكانه,noun,it
+cpu profiling,تحليل استهلاك كل دالة من وقت المعالج لتحسين السرعة,noun,it
+memory profiling,تتبع تخصيص وتحرير الذاكرة للعثور على الاختناقات,noun,it
+benchmarking,قياس أداء الكود مقارنة بنسخة سابقة أو بديل آخر بدقة,noun,it
+non-blocking io,تنفيذ عمليات الملفات والشبكة دون إيقاف الخيط منتظرًا,noun,it
+asynchronous runtime,بيئة تشغل آلاف المهام غير المتزامنة بكفاءة على خيوط قليلة,noun,it
+work stealing,آلية توزع المهام من طوابير الخيوط المزدحمة إلى الفارغة,noun,it
+backporting,نقل إصلاح أمني من إصدار حديث لإصدار أقدم ما زال مدعومًا,noun,it
+long-term support,إصدار مستقر يحصل على تحديثات أمنية لعدة سنوات,noun,it
+end of life,تاريخ إيقاف الدعم الرسمي والتحديثات لإصدار برنامج معين,noun,it
+vendor lock-in,اعتماد شديد على مزود سحابة يصعّب الانتقال لغيره,noun,it
+multi-cloud,تشغيل النظام على أكثر من مزوّد سحابة لتقليل الاعتماد,noun,it
+hybrid cloud,دمج خوادم داخلية خاصة مع خدمات السحابة العامة,noun,it
+recovery point objective,أقصى قدر مسموح به من فقدان البيانات بالزمن عند العطل,noun,it
+recovery time objective,أقصى وقت مسموح به لاستعادة الخدمة بعد التوقف,noun,it
+warm standby,بيئة احتياطية شبه جاهزة تعمل بسعة منخفضة لسرعة التعافي,noun,it
+cold standby,بيئة احتياطية مطفأة تُشغَّل فقط عند وقوع كارثة فعلية,noun,it
+pilot light,أقل نواة احتياطية مشغّلة لتسريع إعادة بناء النظام وقت الطوارئ,noun,it
+chaos experiment,تجربة عطل محكومة للتأكد من فعالية خطط التعافي والتنبيه,noun,it
+synthetic check,اختبار دوري تلقائي لصفحة أو API للتأكد من عملها,noun,it
+status page,صفحة عامة تبلّغ المستخدمين بحالة الخدمة والأعطال الجارية,noun,it
+maintenance window,فترة مجدولة ومعلنة مسبقًا لتنفيذ تحديثات حساسة,noun,it
+change advisory board,لجنة تراجع التغييرات الكبيرة قبل اعتمادها في الأنظمة الحرجة,noun,it
+freeze window,فترة يُمنع فيها نشر تحديثات غير طارئة خلال المواسم الحرجة,noun,it
+service catalog,دليل يوثق جميع الخدمات التقنية وملاكها وروابطها,noun,it
+internal developer platform,منصة داخلية تسهل على المطورين النشر وإدارة الخدمات ذاتيًا,noun,it
+golden path,مسار قياسي موصى به وأسهل لإنشاء ونشر خدمة جديدة,noun,it
+platform engineering,بناء أدوات ومنصات داخلية ترفع إنتاجية فرق التطوير,noun,it
+developer experience,مدى سلاسة ومتعة أدوات وعمليات التطوير اليومية,noun,it
+api documentation,مرجع يوضح نقاط النهاية والمدخلات والمخرجات والأمثلة,noun,it
+sandbox api,بيئة تجريبية آمنة لاختبار تكامل الخدمات دون بيانات حقيقية,noun,it
+webhook retry,إعادة إرسال الإشعار تلقائيًا عند فشل وصوله للعميل,noun,it
+dead letter monitor,مراقبة وتنبيه عند تراكم رسائل غير قابلة للمعالجة في طابور الأخطاء,noun,it
+schema diff,مقارنة الفروقات بين نسختين من مخطط قاعدة البيانات أو API,noun,it
+contract registry,سجل مركزي يجمع العقود والاختبارات بين الخدمات المترابطة,noun,it
+build cache,ذاكرة مؤقتة تعيد استخدام مخرجات بناء سابقة لتسريع الـ CI,noun,it
+remote cache,كاش بناء مشترك بين جميع أعضاء الفريق وخوادم الـ CI,noun,it
+monorepo orchestration,إدارة بناء واختبار المشاريع المتأثرة فقط داخل مستودع واحد,noun,it
+incremental build,إعادة بناء الأجزاء المتغيرة فقط بدل المشروع كاملًا,noun,it
+reproducible build,ضمان إنتاج نفس المخرجات تمامًا من نفس الكود كل مرة,noun,it
+hermetic build,بناء معزول لا يتأثر بالملفات أو الإعدادات المثبتة على الجهاز,noun,it
+sbom generation,توليد قائمة المكتبات تلقائيًا أثناء البناء لأغراض الأمان,noun,it
+attestation,إثبات رقمي يوثق كيف ومن أين تم بناء حزمة البرنامج,noun,it
+image signing,توقيع صور الحاويات رقميًا لمنع تشغيل صور معدّلة أو مجهولة,noun,it
+policy as code,كتابة قواعد الأمان والحوكمة ككود يُفحص تلقائيًا في الـ CI,noun,it
+admission controller,مكوّن Kubernetes يفحص ويقبل أو يرفض الموارد قبل إنشائها,noun,it
+open policy agent,محرك عام لتطبيق قواعد الأمان والحوكمة عبر الخدمات,noun,it
+secret injection,حقن الأسرار في التطبيق وقت التشغيل من خزنة آمنة,noun,it
+vault,خزنة مركزية لإدارة وتدوير الأسرار والمفاتيح والشهادات,noun,it
+ephemeral environment,بيئة مؤقتة تُنشأ لكل طلب دمج وتُحذف بعد إغلاقه,noun,it
+preview deployment,رابط نشر معاينة لكل تعديل لمراجعته قبل الدمج,noun,it
+staging parity,تشابه بيئة الاختبار مع بيئة الإنتاج قدر الإمكان,noun,it
+seed data,بيانات تجريبية أولية تُملأ بها قاعدة البيانات للتطوير والاختبار,noun,it
+data anonymization,إزالة الهوية الشخصية نهائيًا من البيانات لحماية الخصوصية,noun,it
+gdpr compliance,الالتزام بقواعد حماية خصوصية بيانات المستخدمين الأوروبية,noun,it
+soc2 compliance,معيار تدقيق يثبت التزام الشركة بضوابط الأمان والخصوصية,noun,it
+iso 27001,معيار دولي لإدارة أنظمة أمن المعلومات داخل المؤسسات,noun,it
+access revocation,إلغاء صلاحيات ومفاتيح مستخدم فور مغادرته أو الاشتباه به,noun,it
+session hijacking,الاستيلاء على رمز جلسة المستخدم لانتحال هويته,noun,it
+token expiration,انتهاء صلاحية رمز الوصول بعد مدة قصيرة لتقليل الخطر,noun,it
+refresh token rotation,تبديل رمز التحديث مع كل استخدام لمنع إساءة استغلاله,noun,it
+pkce,إضافة أمنية تحمي تدفق OAuth2 في تطبيقات الويب والهاتف,noun,it
+jwt claims,الحقول والبيانات المضمّنة داخل رمز JWT كالهوية والصلاحية,noun,it
+signature verification,التحقق من صحة توقيع الرمز قبل الوثوق ببياناته,noun,it
+key derivation function,دالة تحوّل كلمة مرور أو سر إلى مفتاح تشفير قوي,noun,it
+envelope encryption,تشفير البيانات بمفتاح محلي ثم تشفير المفتاح بمفتاح رئيسي,noun,it
+kms,خدمة سحابية لإدارة مفاتيح التشفير وتدويرها بأمان,noun,it
+waf,جدار حماية لتطبيقات الويب يصد هجمات الحقن والشائعة,noun,it
+ddos mitigation,حماية وتشتيت هجمات إغراق الخدمة لإبقاء الموقع متاحًا,noun,it
+bot protection,تمييز ومنع الزيارات الآلية الضارة عن المستخدمين الحقيقيين,noun,it
+captcha bypass defense,حماية النماذج والواجهات من تجاوز التحقق البشري آليًا,noun,it
+audit logging,تسجيل العمليات الحساسة وتغييرات الصلاحيات للمراجعة والأمان,noun,it
+siem,منصة تجمع وتحليل السجلات الأمنية لاكتشاف التهديدات مبكرًا,noun,it
+ids,نظام رصد التسلل الذي ينبّه عند نشاط شبكي مشبوه,noun,it
+ips,نظام منع التسلل الذي يوقف الهجمات تلقائيًا فور رصدها,noun,it
+edr,حماية ومراقبة متقدمة للأجهزة الطرفية لرصد السلوك الضار,noun,it
+endpoint hardening,تأمين أجهزة الموظفين والخوادم بتعطيل المنافذ غير اللازمة,noun,it
+red team,فريق أمني يحاكي هجمات حقيقية لاختبار دفاعات المؤسسة,noun,it
+blue team,فريق الدفاع الأمني المسؤول عن المراقبة والصد والاستجابة,noun,it
+purple team,تعاون فريقي الهجوم والدفاع لتحسين القدرة الأمنية معًا,noun,it
+tabletop exercise,تدريب نظري جماعي على خطة الاستجابة لحادثة أمنية افتراضية,noun,it
+security champion,مطور داخل الفريق يركز على نشر ممارسات الأمان اليومية,noun,it
+codeql,محرك تحليل دلالي للبحث عن الثغرات داخل الكود المصدري,noun,it
+dependabot,أداة تراقب المكتبات وتقترح تحديثات تلقائية عند وجود ثغرة,noun,it
+lockfile,ملف يثبت الإصدارات الدقيقة لكل المكتبات لضمان ثبات البناء,noun,it
+transitive dependency,مكتبة غير مباشرة تحتاجها إحدى مكتبات مشروعك الأساسية,noun,it
+peer dependency,مكتبة يتوقع المكون وجودها مثبتة مسبقًا في المشروع المضيف,noun,it
+version pinning,تثبيت رقم إصدار محدد للمكتبة لتجنب تغييرات مفاجئة,noun,it
+dependency graph,رسم بياني يوضح علاقة واعتماد كل مكتبة وحزمة بالأخرى,noun,it
+circular dependency,اعتماد دائري بين وحدتين يعقّد التحميل والاختبار,noun,it
+dead code elimination,حذف الدوال والأسطر التي لا يمكن الوصول إليها أبدًا,noun,it
+minification,تصغير حجم الكود بحذف المسافات واختصار أسماء المتغيرات,noun,it
+subresource integrity,التحقق من بصمة ملف خارجي قبل تشغيله بالمتصفح لضمان سلامته,noun,it
+preload hint,توجيه المتصفح لتحميل مورد حرج مبكرًا لتحسين سرعة العرض,noun,it
+lazy hydration,تأجيل تفعيل JavaScript للأجزاء غير الظاهرة حتى التمرير لها,noun,it
+island architecture,شحن HTML ثابت بالكامل مع جزر صغيرة تفاعلية فقط,noun,it
+streaming ssr,إرسال أجزاء الصفحة تدريجيًا من الخادم فور جهوزيتها,noun,it
+edge rendering,توليد الصفحات عند أقرب نقطة توزيع جغرافية للمستخدم,noun,it
+isr revalidation,إعادة توليد الصفحة الثابتة بالخلفية عند انتهاء مدة صلاحيتها,noun,it
+stale-while-revalidate,عرض النسخة المخبأة فورًا ثم تحديثها بالخلفية للطلب القادم,noun,it
+cache purge,حذف فوري للنسخ المخبأة من شبكة توزيع المحتوى,noun,it
+origin shield,طبقة كاش وسيطة تحمي الخادم الأصلي من كثرة طلبات CDN,noun,it
+http3,الجيل الأحدث من HTTP مبني على بروتوكول QUIC لسرعة أعلى,noun,it
+quic protocol,بروتوكول نقل حديث فوق UDP يسرّع إنشاء الاتصال المشفر,noun,it
+tls termination,فك تشفير TLS عند الموازن أو البوابة قبل التوجيه للداخل,noun,it
+ocsp stapling,إرفاق إثبات صلاحية شهادة SSL مع الاتصال لتسريع التحقق,noun,it
+hsts header,ترويسة تجبر المتصفح على استخدام HTTPS دائمًا للموقع,noun,it
+domain fronting,تقنية إخفاء الوجهة الحقيقية داخل ترويسة مختلفة عبر CDN,noun,it
+ip allowlisting,السماح بالوصول فقط لعناوين IP محددة وموثوقة,noun,it
+geo blocking,منع أو تقييد الوصول للخدمة من مناطق جغرافية معينة,noun,it
+ddos scrubbing,تنقية حركة المرور الضارة وتمرير الطلبات السليمة فقط,noun,it
+anycast dns,خدمة DNS موزعة عالميًا تجيب من أقرب خادم جغرافي,noun,it
+cname flattening,حلّ اسم النطاق الأساسي تلقائيًا عند ربطه بـ CNAME,noun,it
+dkim,توقيع تشفيري يثبت أصالة رسائل البريد الإلكتروني ويمنع التزوير,noun,it
+spf record,سجل DNS يحدد الخوادم المسموح لها بإرسال بريد باسم نطاقك,noun,it
+dmarc policy,سياسة تحمي النطاق من انتحال البريد عبر التحقق من SPF وDKIM,noun,it
+smtp relay,خادم يمرّر رسائل البريد الصادرة ويزيد موثوقية وصولها,noun,it
+deliverability,نسبة وصول الرسائل لصندوق الوارد بدل البريد المزعج,noun,it
+bounce handling,التعامل مع رسائل البريد المرتدة وإزالة العناوين غير الصالحة,noun,it
+transactional email,رسالة بريد تلقائية لإجراء مثل تأكيد الحساب أو استعادة كلمة المرور,noun,it
+notification fanout,توزيع الإشعارات عبر عدة قنوات كالبريد والهاتف وداخل التطبيق,noun,it
+webhook delivery log,سجل يوثق كل محاولة إرسال Webhook وحالة رد العميل,noun,it
+pagination cursor,مؤشر فريد لجلب الصفحة التالية بكفاءة دون تخطي سجلات,noun,it
+soft timeout,مهلة أولى لإطلاق بديل أو تنبيه قبل إنهاء الطلب نهائيًا,noun,it
+hard timeout,الحد الأقصى الصارم الذي يُقطع عنده الاتصال أو العملية فورًا,noun,it
+deadline propagation,تمرير الوقت المتبقي للطلب لكل خدمة فرعية لمنع العمل الضائع,noun,it
+circuit breaker half-open,حالة تجريبية تسمح ببعض الطلبات للتأكد من تعافي الخدمة,noun,it
+bulkhead isolation,تقسيم طوابير أو خيوط التنفيذ لعزل فشل خدمة عن أخرى,noun,it
+read-after-write consistency,ضمان رؤية المستخدم لتعديله فورًا بعد الحفظ مباشرة,noun,it
+monotonic reads,ضمان عدم قراءة المستخدم لنسخة أقدم مما قرأه سابقًا,noun,it
+write skew,تعارض دقيق يحدث عندما تعدّل معاملتان صفوفًا مختلفة بناءً على قراءة مشتركة,noun,it
+mvcc,تحكم متعدد الإصدارات يسمح بالقراءة دون حجز أثناء الكتابة,noun,it
+freeze vacuum,عملية صيانة في PostgreSQL تحمي السجلات القديمة من لفّ أرقام المعاملات,noun,it
+autovacuum,عملية تلقائية تنظف الصفوف الميتة وتحافظ على أداء القاعدة,noun,it
+connection multiplexer,أداة مثل PgBouncer تدير آلاف الاتصالات بعدد محدود من الجلسات,noun,it
+explain analyze,أمر يشغل الاستعلام ويعرض خطة التنفيذ وزمن كل خطوة فعليًا,noun,it
+bind parameter,تمرير القيم منفصلة عن نص الاستعلام لمنع SQL injection,noun,it
+prepared statement,استعلام مُجمع مسبقًا يُعاد استخدامه بأمان وسرعة أعلى,noun,it
+sql injection prevention,منع حقن أوامر SQL عبر الاستعلامات المُعاملة والتحقق,noun,it
+orm overhead,العبء الإضافي أو بطء الاستعلامات الناتج عن استخدام ORM غير مضبوط,noun,it
+lazy loading relation,جلب العلاقات المرتبطة من القاعدة فقط عند الوصول إليها,noun,it
+eager loading,جلب العلاقات المطلوبة معًا باستعلام واحد لتفادي مشكلة N+1,noun,it
+batch insert,إدراج مئات السجلات في استعلام واحد لتسريع الكتابة,noun,it
+upsert,إدراج سجل جديد أو تحديثه تلقائيًا إن كان موجودًا مسبقًا,noun,it
+cte recursion,استخدام استعلام مؤقت متكرر لتمثيل الشجرات والهياكل الهرمية,noun,it
+full outer join,دمج كل صفوف الجدولين حتى التي لا تجد مقابلًا في الآخر,noun,it
+cross join,ناتج ديكارتي يربط كل صف من الأول بكل صف من الثاني,noun,it
+self join,ربط جدول بنفسه لمقارنة صفوفه أو بناء تسلسل هرمي,noun,it
+window partition,تقسيم الصفوف لمجموعات داخل دالة تحليلية دون تقليصها,noun,it
+running total,مجموع تراكمي متزايد يُحسب صفًا بعد صف داخل SQL,noun,it
+materialized path,تخزين مسار العقدة كاملًا لتسريع استعلامات الأشجار,noun,it
+adjacency list,تمثيل الشجرة بتخزين معرّف الأب في كل صف,noun,it
+nested set,تمثيل الأشجار بأرقام يمين ويسار لتسريع قراءة الفروع كاملة,noun,it
+full-table lock,حجز الجدول كاملًا مما يمنع القراءة والكتابة مؤقتًا,noun,it
+lock contention,تزاحم عدة معاملات على نفس القفل مما يبطئ النظام,noun,it
+query timeout,مهلة قصوى لإنهاء أي استعلام بطيء قبل إرهاق قاعدة البيانات,noun,it
+slow query log,سجل يسرد أبطأ الاستعلامات لتحسين فهارسها وأدائها,noun,it
+replica promotion,ترقية نسخة قراءة لتصبح الخادم الأساسي عند تعطل الأصل,noun,it
+split-brain mitigation,آليات تمنع وجود قائدين متنافسين في عنقود قاعدة البيانات,noun,it
+backup verification,اختبار استعادة النسخ الاحتياطية دوريًا للتأكد من سلامتها,noun,it
+wal archiving,حفظ سجلات الكتابة باستمرار لدعم الاستعادة لأي لحظة زمنية,noun,it
+logical replication,نسخ التعديلات على مستوى الصفوف والجداول لا الملفات,noun,it
+physical replication,نسخ مطابق للكتل الثنائية بين خادم القاعدة ونسخته,noun,it
+multi-region failover,تحويل الخدمة كاملة لمنطقة جغرافية أخرى عند انقطاع المنطقة,noun,it
+geo-distributed database,قاعدة بيانات موزعة عالميًا تقرّب التخزين من المستخدمين,noun,it
+read locality,جلب البيانات من أقرب نسخة جغرافية لتقليل زمن الاستجابة,noun,it
+write forwarding,إرسال عمليات الكتابة من المنطقة البعيدة نحو الخادم الأساسي,noun,it
+sharding key,المفتاح الذي يحدد في أي جزء قاعدة بيانات يُحفظ السجل,noun,it
+resharding,إعادة توزيع البيانات بين الشرائح عند نمو الحجم أو اختلال الحمل,noun,it
+dual-read validation,مقارنة نتائج القاعدة الجديدة بالقديمة قبل إكمال الترحيل,noun,it
+data retention policy,سياسة تحدد مدة الاحتفاظ بالبيانات قبل أرشفتها أو حذفها,noun,it
+data sovereignty,الالتزام بتخزين بيانات المستخدمين داخل نطاقهم القانوني أو بلدهم,noun,it
+cold storage,تخزين سحابي منخفض التكلفة للملفات والنسخ نادرة الاستخدام,noun,it
+hot storage,تخزين سريع ومرتفع التكلفة للبيانات كثيرة الاستخدام يوميًا,noun,it
+warm storage,تخزين متوسط السرعة والتكلفة بين الحار والبارد,noun,it
+erasure coding,تقسيم وحماية البيانات بتكلفة مساحة أقل من النسخ الكامل,noun,it
+raid array,تجميع عدة أقراص لزيادة السرعة أو الحماية من فقد البيانات,noun,it
+nvme ssd,قرص تخزين فائق السرعة متصل مباشرة عبر ناقل PCIe,noun,it
+iops,عدد عمليات القراءة والكتابة العشوائية في الثانية على القرص,noun,it
+disk throughput,مقدار البيانات المقروءة أو المكتوبة في الثانية بالميجابايت,noun,it
+cgroups,ميزة Linux تحدد وتراقب موارد المعالج والذاكرة لكل حاوية,noun,it
+linux namespaces,ميزة عزل تسمح للحاويات برؤية عملياتها وشبكتها الخاصة فقط,noun,it
+seccomp profile,ملف يحدد استدعاءات النظام المسموح بها للحاوية لتعزيز أمانها,noun,it
+rootless container,تشغيل الحاوية بدون صلاحيات مدير لتقليل خطر الاختراق,noun,it
+readonly filesystem,جعل ملفات الحاوية للقراءة فقط لمنع حقن ملفات ضارة,noun,it
+network overlay,شبكة افتراضية تربط الحاويات عبر عدة خوادم مختلفة,noun,it
+kubelet,عميل Kubernetes على كل عقدة يشغّل ويراقب الحاويات محليًا,noun,it
+etcd,مخزن مفاتيح وقيم موزع يحفظ حالة عنقود Kubernetes بالكامل,noun,it
+ingress tls,تأمين حركة المرور الداخلة عبر بوابة Ingress بشهادة HTTPS,noun,it
+pod security admission,سياسة مدمجة تمنع تشغيل حاويات غير آمنة داخل العنقود,noun,it
+topology spread constraints,قواعد توزّع الـ Pods بالتساوي بين مناطق التوفر,noun,it
+custom resource definition,توسعة API في Kubernetes لإضافة موارد مخصصة للتطبيق,noun,it
+operator pattern,أتمتة إدارة الأنظمة المعقدة داخل Kubernetes عبر متحكم مخصص,noun,it
+reconciliation loop,حلقة مراقبة مستمرة تعيد الحالة الفعلية لمطابقة المطلوبة,noun,it
+argocd,أداة GitOps تنشر وتزامن تطبيقات Kubernetes من مستودع Git,noun,it
+fluxcd,أداة GitOps أخرى تراقب Git وتطبق التحديثات داخل العنقود,noun,it
+pulumi,أداة بنية تحتية ككود تستخدم لغات برمجة حقيقية كـ TypeScript,noun,it
+packer,أداة لبناء صور خوادم وحاويات موحدة وجاهزة مسبقًا,noun,it
+golden image,صورة خادم قياسية محدّثة ومؤمّنة تُستخدم لكل عمليات النشر,noun,it
+configuration drift,انحراف إعدادات الخوادم يدويًا عن الحالة المعرّفة بالكود,noun,it
+prometheus scraping,سحب المقاييس دوريًا من نقاط نهاية الخدمات لمراقبتها,noun,it
+grafana dashboard,لوحة مرئية تعرض المقاييس والرسوم البيانية لحالة النظام,noun,it
+alertmanager,مكوّن يجمع ويفلتر ويرسل التنبيهات للفريق المناسب,noun,it
+burn rate alert,تنبيه ذكي يبلغ عند استهلاك ميزانية الأخطاء بسرعة خطيرة,noun,it
+slo dashboard,لوحة تتابع التزام الخدمة بأهداف الأداء وميزانية الأخطاء,noun,it
+jaeger,نظام مفتوح المصدر لتتبع الطلبات الموزعة وتحليل زمنها,noun,it
+loki,نظام تجميع سجلات خفيف يعتمد على الوسوم بدل فهرسة النص كاملًا,noun,it
+fluent bit,عميل خفيف جدًا لجمع وتوجيه السجلات من الحاويات,noun,it
+session replay,إعادة عرض تفاعل المستخدم مع الواجهة لتشخيص الأخطاء بسهولة,noun,it
+real user monitoring,قياس سرعة وأخطاء التطبيق الفعلية من متصفحات المستخدمين,noun,it
+uptime monitor,فحص خارجي مستمر يؤكد بقاء الموقع متاحًا من عدة دول,noun,it
+incident triage,تقييم سريع لخطورة الحادثة وتحديد الفريق المسؤول عن الحل,noun,it
+escalation policy,سياسة تصعيد تلقائي للتنبيه إذا لم يستجب المناوب الأول,noun,it
+pager fatigue,استنزاف المهندسين بسبب التنبيهات المتكررة غير العاجلة,noun,it
+on-call handoff,اجتماع تسليم الحالات المفتوحة والملاحظات للمناوب التالي,noun,it
+action item,مهمة محددة بمسؤول وموعد تُسجّل لمنع تكرار الحادثة,noun,it
+service ownership,تحمّل فريق واحد مسؤولية بناء وتشغيل وحراسة الخدمة بالكامل,noun,it
+production readiness review,مراجعة شاملة قبل إطلاق خدمة جديدة لضمان جاهزيتها للتشغيل,noun,it
+game day,محاكاة عملية لحادثة كبيرة لاختبار جاهزية الفريق والنظام,noun,it
+capacity buffer,هامش موارد احتياطي لاستيعاب الزيادات المفاجئة دون عطل,noun,it
+cost anomaly detection,رصد الارتفاعات المفاجئة وغير المتوقعة في فاتورة السحابة,noun,it
+rightsizing,ضبط حجم الخوادم ليتطابق مع الاستخدام الفعلي دون هدر,noun,it
+reserved instance,حجز سعة سحابية مسبقًا لفترة محددة مقابل خصم كبير,noun,it
+data transfer fee,رسوم مزود السحابة على نقل البيانات بين المناطق أو للإنترنت,noun,it
+cold tier archival,نقل السجلات والملفات القديمة إلى طبقة أرشفة رخيصة جدًا,noun,it
+developer portal,بوابة مركزية تضم توثيق الخدمات والواجهات وأدوات الفريق,noun,it
+code scaffolding,توليد الهيكل الأساسي للمشروع أو الخدمة الجديدة تلقائيًا,noun,it
+template repository,مستودع جاهز بالإعدادات القياسية لبدء أي مشروع بسرعة,noun,it
+commit convention,صيغة موحدة لرسائل الـ commit لتسهيل التتبع وتوليد السجل,noun,it
+trunk protection,منع الدفع المباشر للفرع الرئيسي وإلزام المراجعة والفحوصات,noun,it
+required status check,فحص CI إلزامي يجب نجاحه قبل السماح بدمج أي تعديل,noun,it
+auto merge,دمج تلقائي لطلب السحب فور نجاح الفحوصات والموافقة,noun,it
+merge queue,طابور ينسق دمج الطلبات المتعددة لضمان سلامة الفرع الرئيسي,noun,it
+release candidate,نسخة شبه نهائية تُختبر قبل اعتمادها كإصدار رسمي,noun,it
+staged rollout,إطلاق الإصدار تدريجيًا بنسب متصاعدة مع مراقبة الأعطال,noun,it
+kill switch,زر إيقاف فوري يعطّل ميزة أو خدمة تسببت في مشكلة,noun,it
+dark launch,إطلاق ميزة خلفية بالخفاء لاختبار أدائها قبل إظهارها للمستخدم,noun,it
+experimentation platform,منصة تشغيل اختبارات A/B وتحليل أثر الميزات بالأرقام,noun,it
+guardrail metric,مقياس حماية يُراقَب لمنع تضرر الأداء أو الإيرادات أثناء التجربة,noun,it
+api deprecation notice,إشعار رسمي مبكر للمطورين بإيقاف واجهة قديمة قريبًا,noun,it
+sdk,حزمة أدوات برمجية جاهزة تسهل التكامل مع خدمة أو منصة,noun,it
+cli tool,أداة سطر أوامر لتنفيذ المهام والأتمتة مباشرة من الطرفية,noun,it
+workspace monorepo,تنظيم عدة حزم مترابطة داخل مستودع واحد بأوامر موحدة,noun,it
+hot module replacement,تحديث الجزء المعدّل في الواجهة لحظيًا دون إعادة تحميل الصفحة,noun,it
+live reload,إعادة تحميل الصفحة تلقائيًا بمجرد حفظ تغييرات الكود,noun,it
+dotfile,ملف إعدادات مخفي يضبط أدوات التطوير والطرفية,noun,it
+environment parity,تطابق بيئات التطوير والاختبار والإنتاج لتفادي المفاجآت,noun,it
+twelve-factor app,منهجية قياسية لبناء تطبيقات ويب قابلة للتوسع والصيانة,noun,it
+technical roadmap,خطة زمنية تطور البنية والمنصة لتدعم أهداف العمل,noun,it
+legacy modernization,تحديث الأنظمة القديمة تدريجيًا لتقليل المخاطر والتكاليف,noun,it
+migration path,مسار واضح للانتقال من تقنية أو إصدار قديم إلى الجديد,noun,it
+rfc review,مراجعة جماعية للمقترح التقني قبل الالتزام بالتنفيذ,noun,it
+pair debugging,تعاون مطورين معًا لتشخيص وحل عطل معقد أسرع,noun,it
+rubber duck debugging,شرح المشكلة بصوت عالٍ لاكتشاف الحل والخطأ بنفسك,noun,it
+post-incident review,مراجعة شاملة بعد الحادثة لاستخلاص الدروس وتقوية النظام,noun,it
+knowledge base,مكتبة موثقة تضم شروحات وحلول ومراجع الفريق الهندسي,noun,it
+diagram as code,رسم المخططات المعمارية باستخدام نصوص قابلة للتتبع في Git,noun,it
+sequence diagram,مخطط يوضح ترتيب تبادل الرسائل بين الخدمات عبر الزمن,noun,it
+entity relationship diagram,مخطط يوضح الجداول والحقول والعلاقات داخل قاعدة البيانات,noun,it
+data flow diagram,مخطط يتتبع حركة البيانات عبر مكونات النظام وحدود الثقة,noun,it
+component diagram,مخطط يوضح وحدات النظام الرئيسية واعتماداتها المتبادلة,noun,it
+deployment diagram,مخطط يوضح أماكن تشغيل الخدمات والخوادم والشبكات فعليًا,noun,it
+context diagram,مخطط عام يُظهر حدود النظام وتفاعله مع المستخدمين والأنظمة الخارجية,noun,it
+system blueprint,تصور معماري شامل يوجه بناء النظام وتوسيعه مستقبلًا,noun,it
+technical specification,وثيقة تفصيلية تحدد التصميم والواجهات والقيود قبل البرمجة,noun,it
+proof of concept,نموذج أولي صغير يثبت جدوى فكرة تقنية قبل الاستثمار الكبير,noun,it
+minimum viable product,أبسط نسخة صالحة للإطلاق تختبر القيمة الأساسية عند المستخدمين,noun,it
+feasibility study,دراسة تحدد إمكانية تنفيذ الفكرة تقنيًا وماديًا وزمنيًا,noun,it
+trade-off analysis,مقارنة واضحة بين مزايا وعيوب كل خيار تقني قبل القرار,noun,it
+build vs buy,قرار المفاضلة بين بناء أداة داخليًا أو شراء خدمة جاهزة,noun,it
+service decomposition,تقسيم نظام كبير لخدمات أصغر واضحة الحدود والمسؤوليات,noun,it
+api contract,اتفاق واضح يحدد شكل الطلب والرد والأخطاء بين طرفين,noun,it
+data contract,اتفاق يحدد جودة وهيكل وتكرار تحديث البيانات بين الفرق,noun,it
+sla breach,تجاوز حدود الاتفاقية الرسمية مما يفعّل التنبيه أو التعويض,noun,it
+error taxonomy,تصنيف موحد لأنواع الأخطاء ورموزها لتسهيل التشخيص,noun,it
+retry budget,حد أقصى لنسبة الطلبات المعاد محاولتها لمنع إرهاق الخادم,noun,it
+fallback mechanism,خطة بديلة تعيد نتيجة مؤقتة أو افتراضية عند تعطل المصدر,noun,it
+degraded mode,وضع تشغيل احتياطي يحفظ الوظائف الحرجة أثناء الأعطال,noun,it
+brownout,تعطيل مقصود لبعض الميزات الثانوية لتخفيف الضغط مؤقتًا,noun,it
+grace period,مهلة انتقالية يُسمح فيها باستخدام الإصدار القديم أو الصلاحية,noun,it
+rate limit header,ترويسة تخبر العميل بعدد الطلبات المتبقية ووقت إعادة التعيين,noun,it
+exponential retry,إعادة محاولة تتضاعف فواصلها الزمنية مع كل فشل,noun,it
+queue depth,عدد الرسائل المنتظرة داخل الطابور بانتظار المعالجة,noun,it
+consumer lag,الفارق بين أحدث رسالة مرسلة وآخر رسالة تمت معالجتها,noun,it
+throughput bottleneck,نقطة الاختناق التي تحدد السقف الأقصى لأداء النظام كاملًا,noun,it
+cpu saturation,وصول استخدام المعالج لدرجة تُراكم فيها المهام وتبطئ الرد,noun,it
+io wait,الوقت الذي ينتظره المعالج لإتمام عمليات القرص أو الشبكة,noun,it
+thread contention,تنافس عدة خيوط على نفس المورد مما يقلل كفاءة التوازي,noun,it
+context switch overhead,الوقت الضائع عند انتقال المعالج من مهمة أو خيط لآخر,noun,it
+garbage collection pause,توقف مؤقت للتطبيق أثناء تنظيف الذاكرة غير المستخدمة,noun,it
+heap fragmentation,تشتت المساحات الفارغة بالذاكرة مما يعيق تخصيص كتل كبيرة,noun,it
+memory footprint,إجمالي الذاكرة التي يستهلكها التطبيق أثناء تشغيله,noun,it
+warm-up phase,فترة أولية لتحسين الأداء وملء الكاش قبل استقبال الضغط الكامل,noun,it
+steady state,حالة الاستقرار التشغيلي بعد انتهاء مرحلة البدء والتهيئة,noun,it
+peak traffic,أعلى حجم زيارات أو طلبات يواجهه النظام خلال اليوم أو الموسم,noun,it
+baseline performance,الأداء المرجعي المقاس للنظام للمقارنة به بعد أي تعديل,noun,it
+performance regression,تراجع ملحوظ في سرعة أو استهلاك موارد النظام بعد تحديث,noun,it
+performance budget,سقف محدد لحجم الملفات أو زمن الاستجابة لا يُسمح بتجاوزه,noun,it
+accessibility audit,مراجعة شاملة للتأكد من توافق الواجهة مع معايير إتاحة الوصول,noun,it
+seo audit,فحص تقني لتحسين ظهور وفهرسة الصفحات في محركات البحث,noun,it
+structured data,وسوم منظمة تساعد محركات البحث على فهم محتوى الصفحة,noun,it
+canonical tag,وسم يحدد الرابط الأصلي للصفحة لتجنب تكرار المحتوى في البحث,noun,it
+sitemap,ملف يسرد روابط الموقع لتسهيل فهرستها من محركات البحث,noun,it
+robots file,ملف يحدد أي صفحات يُسمح لمحركات البحث بزيارتها أو تجاهلها,noun,it
+open graph,وسوم تحدد العنوان والصورة عند مشاركة الرابط على الشبكات الاجتماعية,noun,it
+cache storage,مساحة تخزين متصفح تتيح حفظ الملفات والردود للعمل أوفلاين,noun,it
+indexeddb,قاعدة بيانات داخل المتصفح لحفظ بيانات منظمة كبيرة محليًا,noun,it
+broadcast channel,قناة تواصل بسيطة بين عدة تبويبات مفتوحة لنفس الموقع,noun,it
+abort controller,أداة لإلغاء طلبات الشبكة أو العمليات الجارية عند عدم الحاجة,noun,it
+intersection observer,واجهة متصفح تراقب ظهور العنصر داخل الشاشة بكفاءة عالية,noun,it
+mutation observer,واجهة تراقب أي تغييرات تطرأ على عناصر شجرة الـ DOM,noun,it
+resize observer,واجهة تتابع تغير أبعاد عنصر معين لتحديث التصميم فورًا,noun,it
+web crypto api,واجهة متصفح مدمجة للتشفير والتجزئة وتوقيع البيانات بأمان,noun,it
+web assembly,صيغة ثنائية سريعة لتشغيل كود لغات أخرى داخل المتصفح,noun,it
+webgpu,واجهة حديثة للرسوميات وحوسبة الذكاء الاصطناعي داخل المتصفح,noun,it
+speech synthesis,واجهة متصفح لتحويل النص إلى نطق مسموع مجانًا,noun,it
+clipboard sanitization,تنقية المحتوى الملصوق لمنع إدخال شيفرة أو تنسيق ضار,noun,it
+html escaping,تحويل الرموز الخاصة في النصوص لمنع تفسيرها كأكواد HTML,noun,it
+input sanitization,تنظيف مدخلات المستخدم لإزالة أي أحرف أو أوامر خطرة,noun,it
+honeypot field,حقل مخفي في النموذج يكشف البوتات الآلية التي تملأ كل الحقول,noun,it
+account takeover,استيلاء مهاجم على حساب مستخدم حقيقي عبر سرقة بياناته,noun,it
+credential stuffing,تجربة بيانات دخول مسرّبة من مواقع أخرى آليًا لاختراق الحسابات,noun,it
+brute force attack,محاولة تخمين كلمة المرور بتجربة آلاف الاحتمالات آليًا,noun,it
+dictionary attack,تخمين كلمة المرور باستخدام قوائم كلمات شائعة ومسرّبة,noun,it
+passwordless login,تسجيل دخول يعتمد على روابط أو مفاتيح تشفير بدل كلمة المرور,noun,it
+magic link,رابط دخول مؤقت يُرسل للبريد الإلكتروني للاستخدام مرة واحدة,noun,it
+device fingerprinting,تمييز الجهاز عبر خصائص المتصفح والشاشة لرصد السلوك المشبوه,noun,it
+anomaly detection,رصد أنماط غير طبيعية في البيانات أو حركة المرور تلقائيًا,noun,it
+zero-knowledge proof,إثبات معرفة سر أو حقيقة دون كشف السر نفسه أبدًا,noun,it
+homomorphic encryption,تشفير يسمح بإجراء حسابات على البيانات دون فك تشفيرها,noun,it
+differential privacy,إضافة ضوضاء محسوبة للبيانات الإحصائية لحماية خصوصية الأفراد,noun,it
+federated learning,تدريب نماذج الذكاء الاصطناعي عبر عدة أجهزة دون نقل بياناتها الخام,noun,it
+edge ai,تشغيل نماذج الذكاء الاصطناعي مباشرة على جهاز المستخدم لا السحابة,noun,it
+model distillation,نقل قدرة نموذج ضخم إلى نموذج أصغر وأسرع وأقل تكلفة,noun,it
+lora,تقنية فعالة لضبط النماذج اللغوية بتعديل نسبة ضئيلة من الأوزان,noun,it
+chain of thought,أسلوب توجيه يطلب من النموذج عرض خطوات التفكير قبل الإجابة,noun,it
+few-shot prompting,تقديم أمثلة قليلة داخل الطلب لتحسين دقة إجابة النموذج,noun,it
+zero-shot prompting,طلب مهمة من النموذج مباشرة دون أمثلة سابقة,noun,it
+ai guardrail,قواعد فحص تمنع النموذج من إنتاج مخرجات خطرة أو غير دقيقة,noun,it
+grounding,ربط إجابات النموذج ببيانات ومصادر فعلية لتقليل الاختلاق,noun,it
+evaluation harness,إطار مؤتمت لقياس جودة ودقة النموذج عبر مجموعة اختبارات,noun,it
+benchmark dataset,مجموعة بيانات قياسية لمقارنة أداء النماذج بموضوعية,noun,it
+token budget,حد أقصى لعدد التوكنز المسموح بها لكل طلب للتحكم بالتكلفة,noun,it
+streaming response,إظهار مخرجات النموذج كلمة بكلمة فور توليدها لتحسين التجربة,noun,it
+reranking,إعادة ترتيب النتائج المسترجعة بنموذج أدق قبل إرسالها للنموذج,noun,it
+hybrid search,دمج البحث الدلالي بالبحث النصي الحرفي للحصول على أدق نتائج,noun,it
+chunking strategy,طريقة تقسيم المستندات الطويلة لفقرات مناسبة للفهرسة والبحث,noun,it
+metadata filtering,تصفية النتائج حسب خصائص مثل التاريخ أو القسم قبل البحث الدلالي,noun,it
+approximate nearest neighbor,خوارزمية بحث سريعة عن أقرب المتجهات ضمن ملايين العناصر,noun,it
+data versioning,تتبع إصدارات مجموعات البيانات بنفس أسلوب تتبع الكود في Git,noun,it
+experiment tracking,تسجيل معاملات ونتائج كل تجربة تدريب لمقارنتها لاحقًا,noun,it
+feature flag rollout,تفعيل الميزة تدريجيًا لنسب أو فئات مستخدمين محددة,noun,it
+user cohort,مجموعة مستخدمين تشترك في خاصية أو تاريخ انضمام محدد,noun,it
+funnel analysis,تحليل نسب انتقال المستخدمين بين خطوات مسار محدد,noun,it
+retention curve,منحنى يقيس نسبة المستخدمين العائدين للتطبيق عبر الوقت,noun,it
+event taxonomy,تسمية وتنظيم موحد لأحداث التتبع والتحليلات داخل المنتج,noun,it
+crash-free rate,نسبة الجلسات أو المستخدمين الذين لم يتعرضوا لأي عطل بالتطبيق,noun,it

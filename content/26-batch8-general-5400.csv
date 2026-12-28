@@ -1,0 +1,378 @@
+word,meaning,pos,field
+abbreviate,يختصر كلمة أو عبارة,verb,general
+abolish,يُلغي رسميًا (قانونًا أو عادة),verb,general
+abrupt,مفاجئ وغير متوقع,adjective,general
+absorb,يمتصّ أو يستوعب,verb,general
+abundant,وفير وبكثرة,adjective,general
+accelerate,يُسرّع وتيرة شيء,verb,general
+accessible,سهل الوصول إليه أو استخدامه,adjective,general
+accomplish,يُنجز هدفًا أو مهمة بنجاح,verb,general
+accordingly,بناءً على ذلك / وفقًا لذلك,adverb,general
+accustomed,معتاد على شيء,adjective,general
+acknowledge,يُقرّ أو يعترف بشيء,verb,general
+acquire,يكتسب أو يحصل على,verb,general
+adequate,كافٍ ومناسب للغرض,adjective,general
+adjust,يُعدّل أو يضبط,verb,general
+admirable,جدير بالإعجاب والتقدير,adjective,general
+adolescent,مراهق في سن النمو,noun,general
+adopt,يتبنى فكرة أو منهجًا,verb,general
+affordable,بأسعار معقولة وفي المتناول,adjective,general
+aggravate,يُفاقم المشكلة أو يزيدها سوءًا,verb,general
+allocate,يخصّص موارد أو وقتًا لهدف,verb,general
+alter,يُغيّر أو يعدّل جزئيًا,verb,general
+ambiguous,غامض ويحتمل أكثر من معنى,adjective,general
+ambitious,طموح يسعى لتحقيق أهداف كبيرة,adjective,general
+amend,يُعدّل نصًا أو قانونًا رسميًا,verb,general
+ample,وافٍ وأكثر من الكافي,adjective,general
+analyze,يُحلّل بالتفصيل,verb,general
+ancestor,سلف أو جدّ قديم,noun,general
+anticipate,يتوقع حدوث شيء مسبقًا,verb,general
+apparent,واضح وظاهر للعيان,adjective,general
+applaud,يُصفّق استحسانًا أو يثني على,verb,general
+appliance,جهاز كهربائي منزلي,noun,general
+approximate,تقريبي غير دقيق تمامًا,adjective,general
+arbitrary,عشوائي بلا معيار واضح,adjective,general
+arise,ينشأ أو يظهر فجأة,verb,general
+artificial,صناعي غير طبيعي,adjective,general
+aspire,يطمح للوصول إلى هدف رفيع,verb,general
+assemble,يُجمّع أجزاءً أو يجتمع,verb,general
+assert,يؤكّد بثقة وحزم,verb,general
+assess,يُقيّم مستوى أو حالة,verb,general
+assign,يُكلّف بمهمة أو يعيّن,verb,general
+astonish,يُدهش بدرجة كبيرة,verb,general
+attach,يُرفق أو يربط بشيء آخر,verb,general
+attain,يحقق أو يبلغ هدفًا,verb,general
+authentic,أصيل وحقيقي غير مزيف,adjective,general
+authorize,يُخوّل أو يسمح رسميًا,verb,general
+autonomous,مستقل يدير نفسه بنفسه,adjective,general
+backbone,عمود فقري أو أساس متين,noun,general
+balanced,متوازن وعادل,adjective,general
+banish,يبعد أو ينفي,verb,general
+barrier,حاجز أو عائق,noun,general
+beneficial,مفيد ونافع,adjective,general
+boast,يتفاخر أو يتباهى,verb,general
+boost,يعزّز أو يرفع بشكل ملحوظ,verb,general
+boundary,حدّ أو فاصل واضح,noun,general
+brace,يستعدّ لصدمة أو يدعم,verb,general
+breadth,اتساع أو مدى شمولية,noun,general
+briefly,باختصار وإيجاز,adverb,general
+broaden,يوسّع الأفق أو النطاق,verb,general
+calculate,يحسب رقمًا أو تقديرًا,verb,general
+calmly,بهدوء ورباطة جأش,adverb,general
+captivate,يأسر الانتباه أو يسحر,verb,general
+careless,مهمل وغير منتبه,adjective,general
+cautious,حذر ومنتبه للمخاطر,adjective,general
+certainty,يقين وثقة تامة,noun,general
+characteristic,سمة مميّزة أو صفة أساسية,noun,general
+cheerful,مبهج ومرح,adjective,general
+circulate,ينشر أو يوزّع على نطاق واسع,verb,general
+circumstance,ظرف أو حالة محيطة بموقف,noun,general
+clarify,يُوضّح فكرة أو لبسًا,verb,general
+classify,يُصنّف في فئات منظمة,verb,general
+clumsy,أخرق أو قليل المهارة في الحركة,adjective,general
+coherent,متماسك ومنطقي في تسلسله,adjective,general
+coincide,يتزامن أو يتصادف مع,verb,general
+collaborate,يتعاون مع آخرين لتحقيق هدف,verb,general
+collide,يصطدم بشيء آخر بقوة,verb,general
+commence,يبدأ رسميًا,verb,general
+commend,يشيد بشخص أو يثني عليه,verb,general
+compassion,رحمة وتعاطف مع الآخرين,noun,general
+compatible,متوافق ويعمل بسلاسة معًا,adjective,general
+compensate,يعوّض عن خسارة أو نقص,verb,general
+competent,كفء ومؤهل بشكل جيد,adjective,general
+compile,يجمع أو يرتب معلومات في قائمة,verb,general
+complacent,متراخٍ أو راضٍ عن النفس أكثر من اللازم,adjective,general
+complement,يُكمّل شيئًا آخر ليصبح أفضل,verb,general
+complicate,يُعقّد أمرًا أو يجعله أصعب,verb,general
+comply,يلتزم بقواعد أو تعليمات,verb,general
+compose,يؤلّف أو يكتب أو يهدّئ نفسه,verb,general
+comprehend,يفهم ويستوعب بعمق,verb,general
+comprehensive,شامل يغطي كل الجوانب,adjective,general
+compulsory,إلزامي لا خيار في تركه,adjective,general
+conceal,يُخفي سرًا أو حقيقة,verb,general
+concede,يعترف بصحة رأي أو يتنازل,verb,general
+conclude,يستنتج أو ينهي حديثًا,verb,general
+condemn,يدين أو يستنكر بشدة,verb,general
+confine,يحصر أو يقيّد ضمن حدود,verb,general
+conform,يتطابق مع معيار أو قاعدة,verb,general
+confront,يواجه مشكلة أو شخصًا بصراحة,verb,general
+confuse,يربك أو يخلط بين شيئين,verb,general
+consecutive,متتالٍ دون انقطاع,adjective,general
+consequence,نتيجة أو عاقبة لفعل ما,noun,general
+conservative,محافظ يفضّل التغيير البطيء,adjective,general
+considerable,كبير وملموس وله وزن,adjective,general
+consolidate,يوحّد أو يعزّز أو يثبت,verb,general
+conspicuous,بارز وملفت للنظر بوضوح,adjective,general
+constitute,يشكّل أو يتألف من,verb,general
+constrain,يقيّد أو يفرض حدودًا على,verb,general
+construct,يبني أو يشيّد أو يصوغ,verb,general
+consult,يستشير خبيرًا أو يراجع مرجعًا,verb,general
+consume,يستهلك وقتًا أو طعامًا أو طاقة,verb,general
+contemporary,معاصر ينتمي للزمن الحالي,adjective,general
+contentment,رضا وقناعة داخلية,noun,general
+contradict,يناقض كلامًا أو حقيقة أخرى,verb,general
+contribute,يساهم في إنجاح عمل أو هدف,verb,general
+controversial,مثير للجدل وانقسام الآراء,adjective,general
+conventional,تقليدي ومعتاد وشائع,adjective,general
+convey,ينقل معنى أو شعورًا أو رسالة,verb,general
+coordinate,ينسّق بين جهود ومواعيد مختلفة,verb,general
+cope,يتأقلم أو يتعامل مع ضغط وصعوبة,verb,general
+cordial,ودي ولطيف في التعامل,adjective,general
+correspond,يتطابق أو يتراسل مع,verb,general
+courageous,شجاع ومقدام رغم الخوف,adjective,general
+criteria,معايير يُحكم بها على الجودة,noun,general
+cultivate,ينمّي عادة أو مهارة أو يزرع,verb,general
+customary,معتاد ومألوف وفق العرف,adjective,general
+decade,عقد زمني مدته عشر سنوات,noun,general
+decline,يرفض بأدب أو ينخفض تدريجيًا,verb,general
+dedicate,يكرّس وقته أو جهده لهدف,verb,general
+deduce,يستنبط نتيجة من دلائل,verb,general
+deficiency,نقص أو عجز في عنصر أساسي,noun,general
+definite,مؤكّد وواضح لا شك فيه,adjective,general
+deliberate,متعمّد أو مدروس بتأنٍ,adjective,general
+dense,كثيف ومتلاصق,adjective,general
+depict,يصف أو يصور بدقة,verb,general
+derive,يستمدّ أو يشتقّ من أصل,verb,general
+desirable,مرغوب فيه ومحبّب,adjective,general
+detach,يفصل أو ينزع جزءًا عن آخر,verb,general
+deter,يردع أو يمنع من الإقدام على شيء,verb,general
+devote,يكرّس أو يهب وقته لشيء,verb,general
+dilemma,معضلة أو خياران صعبان معًا,noun,general
+diligent,مجتهد ومثابر في عمله,adjective,general
+diminish,يتضاءل أو يقل تدريجيًا,verb,general
+disclose,يكشف أو يفصح عن معلومة,verb,general
+discourage,يُثبّط أو يُفقد الحماس,verb,general
+discrete,منفصل ومستقل عن غيره,adjective,general
+discriminate,يميّز بدقة أو يتحيّز ظلمًا,verb,general
+disrupt,يعطّل أو يقطع سير أمر ما,verb,general
+distinct,متميّز أو مختلف بوضوح,adjective,general
+distinguish,يميز ويفرّق بين شيئين,verb,general
+distract,يُشتّت الانتباه والتركيز,verb,general
+diverse,متنوّع من خلفيات متعددة,adjective,general
+dominant,مسيطر أو غالب أو سائد,adjective,general
+donate,يتبرع بمال أو وقت لجهة خيرية,verb,general
+drastic,جذري وشديد الأثر,adjective,general
+durable,متين يدوم طويلًا دون تلف,adjective,general
+earnings,أرباح أو مكاسب مالية,noun,general
+elaborate,يفصّل بالشرح أو متقن ومعقد,verb,general
+eligible,مؤهّل ويستوفي شروط الاختيار,adjective,general
+eloquent,بليغ وطليق في الكلام,adjective,general
+emerge,يظهر أو يبرز للعيان,verb,general
+emphasize,يؤكد على أهمية نقطة ما,verb,general
+enable,يمكّن أو يتيح القدرة على فعل,verb,general
+endure,يتحمل الصعاب أو يصمد طويلًا,verb,general
+enforce,يطبق قاعدة أو قانونًا بحزم,verb,general
+enhance,يحسّن الجودة أو الأداء,verb,general
+equip,يجهّز بالأدوات أو المهارات,verb,general
+equivalent,مكافئ أو مساوٍ في القيمة,adjective,general
+erratic,متقلب وغير منتظم,adjective,general
+estimate,يقدّر قيمة أو مدة تقريبًا,verb,general
+evaluate,يقيّم الجودة أو النتيجة بموضوعية,verb,general
+evident,ظاهر وواضح بدليل,adjective,general
+evolve,يتطور ويتغير تدريجيًا للأفضل,verb,general
+exaggerate,يبالغ في الوصف فوق الحقيقة,verb,general
+excessive,مفرط وزائد عن الحد المعقول,adjective,general
+exclude,يستبعد أو يمنع من الدخول,verb,general
+execute,ينفّذ خطة أو أمرًا بدقة,verb,general
+exhaust,ينهك أو يستنفد الموارد,verb,general
+exhibit,يعرض أو يُظهر صفة بوضوح,verb,general
+expand,يتوسّع أو يزداد حجمًا ونطاقًا,verb,general
+explicit,صريح وواضح دون تلميح,adjective,general
+extensive,واسع وشامل يغطي مساحة كبيرة,adjective,general
+extract,يستخلص جزءًا من كل,verb,general
+facilitate,يُيسّر ويسهّل حدوث عملية,verb,general
+factual,واقعي مبني على حقائق,adjective,general
+fade,يتلاشى أو يبهت تدريجيًا,verb,general
+feasible,قابل للتنفيذ وعملي,adjective,general
+fierce,شرس أو شديد القوة,adjective,general
+flourish,يزدهر وينمو بنجاح,verb,general
+fluctuate,يتقلب صعودًا وهبوطًا,verb,general
+fluent,طليق ومتقن في التحدث بلغة,adjective,general
+foresee,يتنبأ بما سيحدث لاحقًا,verb,general
+formulate,يصوغ خطة أو عبارة بدقة,verb,general
+fortify,يقوّي أو يحصّن,verb,general
+frequent,متكرر الحدوث باستمرار,adjective,general
+frustrate,يحبط أو يعيق التقدم,verb,general
+fundamental,جوهري وأساسي لا غنى عنه,adjective,general
+furthermore,علاوة على ذلك / إضافة إلى ما سبق,adverb,general
+generate,يولّد أو ينتج فكرة أو طاقة,verb,general
+glimpse,لمحة سريعة أو نظرة خاطفة,noun,general
+gradual,تدريجي يحدث خطوة بخطوة,adjective,general
+guidance,توجيه وإرشاد للطريق الصحيح,noun,general
+habitual,معتاد يحدث كعادة يومية,adjective,general
+hardship,مشقة أو ظروف حياة صعبة,noun,general
+highlight,يُبرز نقطة مهمة أو يضيء عليها,verb,general
+hinder,يعيق أو يبطئ التقدم,verb,general
+hospitality,كرم الضيافة وحسن الاستقبال,noun,general
+hurdle,عقبة أو تحدٍّ يجب تخطيه,noun,general
+hypothesis,فرضية علمية تحتاج اختبارًا,noun,general
+illustrate,يوضّح بمثال أو رسم,verb,general
+immense,ضخم وشاسع للغاية,adjective,general
+imminent,وشيك الحدوث قريبًا جدًا,adjective,general
+impartial,محايد وعادل لا ينحاز,adjective,general
+imply,يُلمّح أو يشير ضمنيًا,verb,general
+impose,يفرض قرارًا أو قاعدة بالقوة,verb,general
+inadequate,غير كافٍ أو دون المستوى,adjective,general
+inclined,مائل إلى أو يميل لفعل شيء,adjective,general
+incorporate,يدمج أو يضمّن جزءًا داخل كل,verb,general
+indispensable,لا غنى عنه إطلاقًا,adjective,general
+inevitable,حتمي ولا مفر من حدوثه,adjective,general
+infer,يستنتج من السياق والدليل,verb,general
+infinite,لا نهائي وبلا حدود,adjective,general
+influential,مؤثّر وصاحب نفوذ كبير,adjective,general
+inherit,يرث صفة أو مالًا أو مشروعًا,verb,general
+inspire,يلهم الآخرين ويحفزهم للعمل,verb,general
+integral,أساسي ومتكامل ضمن البنية,adjective,general
+intellectual,فكري أو مثقف,adjective,general
+interact,يتفاعل ويتواصل مع الآخرين,verb,general
+interpret,يفسّر معنى أو يترجم شفهيًا,verb,general
+intervene,يتدخل لحل مشكلة أو منع ضرر,verb,general
+intricate,دقيق ومعقد التفاصيل,adjective,general
+isolate,يعزل شيئًا أو شخصًا عن غيره,verb,general
+justify,يبرر قرارًا أو فعلًا بحجة,verb,general
+lenient,متساهل وغير متشدد,adjective,general
+lifestyle,نمط الحياة والعادات اليومية,noun,general
+likewise,وبالمثل / وكذلك الأمر,adverb,general
+limitation,قيد أو حد من الإمكانيات,noun,general
+mandatory,إلزامي ومفروض تنفيذه,adjective,general
+manipulate,يتلاعب بمعلومات أو أشخاص,verb,general
+maximize,يعظّم أو يصل إلى أقصى حد,verb,general
+mediate,يتوسط للتوفيق وحل النزاع,verb,general
+melancholy,كآبة أو حزن هادئ عميق,noun,general
+memorable,لا يُنسى ويبقى بالذاكرة,adjective,general
+merit,جدارة أو استحقاق أو ميزة,noun,general
+minimize,يقلّل إلى أدنى حد ممكن,verb,general
+mislead,يضلّل أو يعطي انطباعًا خاطئًا,verb,general
+moderate,معتدل ومتوسط الشدة,adjective,general
+modest,متواضع أو بسيط غير مبالغ فيه,adjective,general
+modify,يُعدّل ليصبح أنسب,verb,general
+momentum,زخم وقوة دفع مستمرة,noun,general
+monotonous,رتيب وممل لتكراره,adjective,general
+narrative,سرد قصصي أو رواية أحداث,noun,general
+neglect,يهمل واجبًا أو رعاية,verb,general
+nonetheless,مع ذلك / رغم كل ذلك,adverb,general
+notable,ملحوظ وجدير بالذكر,adjective,general
+notion,فكرة أو تصور مبدئي,noun,general
+novice,مبتدئ حديث العهد بالمجال,noun,general
+nuance,فرق دقيق ولطيف في المعنى,noun,general
+oblige,يلزم أو يسدي معروفًا,verb,general
+obscure,غامض أو غير معروف جيدًا,adjective,general
+obstacle,عقبة تعيق الوصول للهدف,noun,general
+obtain,يحصل على أو ينال,verb,general
+occasional,متقطع يحدث أحيانًا,adjective,general
+occupy,يشغل مكانًا أو وقتًا,verb,general
+omit,يحذف أو يغفل عن ذكر شيء,verb,general
+ongoing,جارٍ ومستمر حاليًا,adjective,general
+optimistic,متفائل وينظر للجانب الإيجابي,adjective,general
+optional,اختياري غير إجباري,adjective,general
+originate,ينشأ أو يعود أصله إلى,verb,general
+outlook,نظرة مستقبلية أو توقع عام,noun,general
+overlook,يتغاضى عن خطأ أو يطلّ على,verb,general
+overwhelm,يغمر أو يثقل فوق الطاقة,verb,general
+participate,يشارك بفعالية في نشاط,verb,general
+peculiar,غريب وغير معتاد ومميّز,adjective,general
+perceive,يدرك أو ينظر إلى أمر بطريقته,verb,general
+persist,يُصرّ ويستمر رغم الصعاب,verb,general
+phenomenon,ظاهرة ملحوظة في المجتمع أو الطبيعة,noun,general
+plausible,معقول ومقبول عقليًا,adjective,general
+ponder,يتأمل ويفكر بعمق,verb,general
+portion,جزء أو حصة من الكل,noun,general
+portray,يجسّد أو يصف شخصية أو حدثًا,verb,general
+postpone,يؤجّل إلى وقت لاحق,verb,general
+precaution,إجراء احترازي للوقاية مسبقًا,noun,general
+predict,يتنبأ بما قد يحدث مستقبلًا,verb,general
+preliminary,تمهيدي أو مبدئي قبل النهائي,adjective,general
+preserve,يحافظ على أو يصون من التلف,verb,general
+prevail,يسود أو ينتصر في النهاية,verb,general
+profound,عميق الأثر أو الفهم,adjective,general
+prohibit,يحظر أو يمنع رسميًا,verb,general
+prominent,بارز ومشهور وذو مكانة,adjective,general
+promptly,فورًا ودون تأخير,adverb,general
+proportion,نسبة أو توازن بين أجزاء,noun,general
+prosper,ينجح ويزدهر ماليًا أو عمليًا,verb,general
+qualify,يتأهل أو يستوفي الشروط,verb,general
+radical,جذري وأساسي في التغيير,adjective,general
+rational,عقلاني ومنطقي,adjective,general
+reckless,متهور غير مبالي بالعواقب,adjective,general
+reflect,يعكس أو يتأمل في تجربته,verb,general
+refresh,ينعش أو يجدد النشاط,verb,general
+reinforce,يدعّم ويقوّي فكرة أو سلوكًا,verb,general
+relieve,يخفّف ألمًا أو توترًا,verb,general
+reluctant,متردد وغير راغب كثيرًا,adjective,general
+remedy,علاج أو حل لمشكلة,noun,general
+renew,يجدد عقدًا أو نشاطًا أو أملًا,verb,general
+resemble,يشبه في الشكل أو الطبع,verb,general
+reside,يقيم أو يسكن في مكان,verb,general
+resilient,مرن وقادر على التعافي بسرعة,adjective,general
+restrain,يكبح أو يمنع اندفاعًا,verb,general
+restrict,يقيّد أو يحدّ من الحرية أو الوصول,verb,general
+retain,يحتفظ بشيء ولا يفقده,verb,general
+reveal,يكشف سرًا أو حقيقة مستورة,verb,general
+revise,يراجع ويحسّن نصًا أو درسًا,verb,general
+rewarding,مجزٍ ويمنح شعورًا بالرضا,adjective,general
+rigid,صلب وغير مرن في القواعد,adjective,general
+rigorous,دقيق وصارم ومتقن,adjective,general
+robust,قوي ومتين ويصمد أمام التحديات,adjective,general
+safeguard,يحمي ويصون من الخطر,verb,general
+satisfy,يُرضي أو يلبّي حاجة أو شرطًا,verb,general
+scarce,نادر وقليل التوفر,adjective,general
+scatter,ينثر أو يوزّع بعشوائية,verb,general
+scrutinize,يفحص بدقة وعناية فائقة,verb,general
+seldom,نادرًا / قلّما يحدث,adverb,general
+shallow,سطحي وغير عميق,adjective,general
+shortage,نقص أو عجز في التوفر,noun,general
+simplify,يبسّط أمرًا ليكون أسهل فهمًا,verb,general
+simultaneous,متزامن يحدث في نفس اللحظة,adjective,general
+skeptical,متشكك ويطلب دليلًا قبل التصديق,adjective,general
+smoothly,بسلاسة ودون عقبات,adverb,general
+solely,فقط / حصريًا دون غيره,adverb,general
+spark,شرارة أو يثير فكرة أو حماسًا,verb,general
+spontaneous,عفوي وتلقائي بلا تخطيط مسبق,adjective,general
+stamina,قوة تحمل جسدية أو ذهنية,noun,general
+steadily,بثبات وانتظام تدريجي,adverb,general
+stimulate,يحفّز وينشّط التفكير أو النمو,verb,general
+straightforward,مباشر وواضح وسهل الفهم,adjective,general
+strenuous,مجهد ويتطلب جهدًا كبيرًا,adjective,general
+strive,يجاهد ويسعى بجد لهدف,verb,general
+subtle,دقيق وخفي وغير صارخ,adjective,general
+sufficient,كافٍ بالغرض المطلوب,adjective,general
+summarize,يلخص الفكرة الأساسية بإيجاز,verb,general
+superb,رائع وممتاز للغاية,adjective,general
+supportive,داعم ومشجع ومعاون,adjective,general
+suppress,يكبت أو يمنع ظهور شيء,verb,general
+surpass,يتفوق على أو يتجاوز التوقعات,verb,general
+surrounding,محيط أو مجاور لمكان,adjective,general
+sustain,يحافظ على استمرارية شيء طويلًا,verb,general
+swift,سريع وخفيف الحركة,adjective,general
+tackle,يعالج مشكلة أو يتصدى لتحدٍّ,verb,general
+tangible,ملموس وواقعي يمكن قياسه,adjective,general
+tedious,ممل وطويل ورتيب,adjective,general
+tendency,ميل أو نزعة متكررة لسلوك,noun,general
+thrive,ينمو ويزدهر بنجاح كبير,verb,general
+tolerant,متسامح ومتقبّل للاختلاف,adjective,general
+transform,يحوّل أو يغيّر جذريًا للأفضل,verb,general
+transparent,شفاف وواضح لا يخفي شيئًا,adjective,general
+trivial,تافه أو بسيط غير مهم,adjective,general
+undergo,يمرّ بتجربة أو تغيير,verb,general
+underline,يؤكد على أو يضع خطًا تحت,verb,general
+undertake,يتولى مهمة أو مسؤولية جديدة,verb,general
+unfold,ينكشف أو يتكشف تدريجيًا,verb,general
+uniformly,بشكل موحد ومتساوٍ,adverb,general
+unite,يتحد أو يجمع معًا,verb,general
+unpredictable,لا يمكن التنبؤ به,adjective,general
+utilize,يستخدم ويستفيد من مورد بذكاء,verb,general
+utterly,تمامًا وبشكل كامل,adverb,general
+vague,غامض وغير واضح المعالم,adjective,general
+valid,صالح وصحيح ومقبول,adjective,general
+vanish,يختفي فجأة ودون أثر,verb,general
+verify,يتحقق من صحة ودقة شيء,verb,general
+viable,عملي وقابل للنجاح والاستمرار,adjective,general
+vibrant,نابض بالحياة والنشاط,adjective,general
+vigorous,قوي ومليء بالحيوية,adjective,general
+virtue,فضيلة وخلق حسن,noun,general
+visible,مرئي وواضح للعين,adjective,general
+vivid,حي وواضح ومشرق بالذهن,adjective,general
+voluntary,تطوعي وبإرادة حرة دون إجبار,adjective,general
+withstand,يصمد أمام ضغط أو اختبار صعب,verb,general
+yield,يُنتج ثمرة أو يتنازل أو يفسح الطريق,verb,general
+zealous,شديد الحماس والغيرة على هدف,adjective,general

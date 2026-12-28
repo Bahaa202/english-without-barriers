@@ -1,16 +1,16 @@
 {
-  "total_words": 10435,
+  "total_words": 11673,
   "total_goal": 11200,
   "tracks": [
     {
       "id": "general",
       "name": "عام",
       "goal": 5400,
-      "count": 5102,
-      "needs_review": 609,
-      "unreviewed_meanings": 5101,
+      "count": 5477,
+      "needs_review": 639,
+      "unreviewed_meanings": 4779,
       "file": "data/tracks/general.json",
-      "bytes": 1168017
+      "bytes": 1280132
     },
     {
       "id": "customer-service",
@@ -46,11 +46,11 @@
       "id": "it",
       "name": "تكنولوجيا المعلومات",
       "goal": 1500,
-      "count": 1007,
-      "needs_review": 340,
+      "count": 1870,
+      "needs_review": 673,
       "unreviewed_meanings": 0,
       "file": "data/tracks/it.json",
-      "bytes": 280656
+      "bytes": 585210
     },
     {
       "id": "business",
