@@ -200,7 +200,7 @@
       "ar": "دِسِچَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -375,7 +375,7 @@
   },
   {
     "word": "achieve",
-    "meaning": "يحقق",
+    "meaning": "يُحقّق",
     "pos": "verb",
     "field": "business",
     "us": {
@@ -387,12 +387,12 @@
       "ar": "أَتشِيڤ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "advice",
-    "meaning": "نصيحة",
+    "meaning": "نصيحة / استشارة",
     "pos": "noun",
     "field": "business",
     "us": {
@@ -404,12 +404,12 @@
       "ar": "أَدڤَايس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "confident",
-    "meaning": "واثق",
+    "meaning": "واثق من نفسه",
     "pos": "adjective",
     "field": "interviews",
     "us": {
@@ -421,12 +421,12 @@
       "ar": "كُنفِدَنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "explain",
-    "meaning": "يشرح",
+    "meaning": "يشرح / يوضّح",
     "pos": "verb",
     "field": "customer-service",
     "us": {
@@ -438,7 +438,7 @@
       "ar": "إِكسپلِيْن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -511,7 +511,7 @@
   },
   {
     "word": "increase",
-    "meaning": "يزوّد",
+    "meaning": "زيادة / يزداد",
     "pos": "verb",
     "field": "business",
     "us": {
@@ -520,7 +520,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -3792,7 +3792,7 @@
   },
   {
     "word": "please",
-    "meaning": "رجاء",
+    "meaning": "من فضلك / لو سمحت",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -3804,7 +3804,7 @@
       "ar": "پلِيز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -3877,7 +3877,7 @@
   },
   {
     "word": "sorry",
-    "meaning": "آسف",
+    "meaning": "آسف / أعتذر",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -3889,7 +3889,7 @@
       "ar": "سُرِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -3928,7 +3928,7 @@
   },
   {
     "word": "thank",
-    "meaning": "إشكر",
+    "meaning": "يشكر",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -3940,7 +3940,7 @@
       "ar": "ثَانك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -4268,7 +4268,7 @@
   },
   {
     "word": "work",
-    "meaning": "العمل",
+    "meaning": "العمل / يشتغل",
     "pos": "",
     "field": "hr",
     "us": {
@@ -4280,7 +4280,7 @@
       "ar": "وِيك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -4404,7 +4404,7 @@
   },
   {
     "word": "call",
-    "meaning": "النداء",
+    "meaning": "مكالمة / يتصل",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -4416,7 +4416,7 @@
       "ar": "كُول"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -4786,7 +4786,7 @@
   },
   {
     "word": "money",
-    "meaning": "المال",
+    "meaning": "المال / الفلوس",
     "pos": "",
     "field": "sales",
     "us": {
@@ -4798,7 +4798,7 @@
       "ar": "مَنِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -5137,7 +5137,7 @@
   },
   {
     "word": "thanks",
-    "meaning": "شكرا",
+    "meaning": "شكرًا",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -5149,7 +5149,7 @@
       "ar": "ثَانكس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -5171,7 +5171,7 @@
   },
   {
     "word": "kind",
-    "meaning": "النوع",
+    "meaning": "لطيف / نوع",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -5183,7 +5183,7 @@
       "ar": "كَايند"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -5270,7 +5270,7 @@
   },
   {
     "word": "course",
-    "meaning": "الفصل",
+    "meaning": "دورة تدريبية / كورس",
     "pos": "",
     "field": "hr",
     "us": {
@@ -5282,7 +5282,7 @@
       "ar": "كُوس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -5420,7 +5420,7 @@
   },
   {
     "word": "wrong",
-    "meaning": "الخطأ",
+    "meaning": "خاطئ / غير صحيح",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -5432,7 +5432,7 @@
       "ar": "رُن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -5522,7 +5522,7 @@
   },
   {
     "word": "listen",
-    "meaning": "إستمع",
+    "meaning": "يستمع باهتمام",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -5534,7 +5534,7 @@
       "ar": "لِسَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -6066,7 +6066,7 @@
   },
   {
     "word": "job",
-    "meaning": "الشغل",
+    "meaning": "وظيفة / شغل",
     "pos": "",
     "field": "hr",
     "us": {
@@ -6075,7 +6075,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -6986,7 +6986,7 @@
   },
   {
     "word": "phone",
-    "meaning": "الهاتف",
+    "meaning": "هاتف / تليفون",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -6998,7 +6998,7 @@
       "ar": "فُون"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -7037,7 +7037,7 @@
   },
   {
     "word": "problem",
-    "meaning": "المشكلة",
+    "meaning": "مشكلة",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -7049,7 +7049,7 @@
       "ar": "پرُبلَم"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -7289,7 +7289,7 @@
   },
   {
     "word": "business",
-    "meaning": "التّجارة",
+    "meaning": "الأعمال التجارية / بيزنس",
     "pos": "",
     "field": "business",
     "us": {
@@ -7301,7 +7301,7 @@
       "ar": "بِزنَس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -7677,7 +7677,7 @@
   },
   {
     "word": "working",
-    "meaning": "العمل",
+    "meaning": "العمل / يعمل",
     "pos": "",
     "field": "hr",
     "us": {
@@ -7689,7 +7689,7 @@
       "ar": "وِيكِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -7762,7 +7762,7 @@
   },
   {
     "word": "late",
-    "meaning": "متأخرا",
+    "meaning": "متأخر",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -7774,7 +7774,7 @@
       "ar": "لِيْت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -7861,7 +7861,7 @@
   },
   {
     "word": "pay",
-    "meaning": "الدفع",
+    "meaning": "يدفع / الراتب",
     "pos": "",
     "field": "sales",
     "us": {
@@ -7873,7 +7873,7 @@
       "ar": "پِيْ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -8201,7 +8201,7 @@
   },
   {
     "word": "check",
-    "meaning": "المراقبة",
+    "meaning": "يتحقق من / يفحص",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -8213,7 +8213,7 @@
       "ar": "تشِك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -8668,7 +8668,7 @@
   },
   {
     "word": "story",
-    "meaning": "القصّة",
+    "meaning": "قصة تسويقية / ستوري",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -8680,7 +8680,7 @@
       "ar": "ستُورِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -9356,7 +9356,7 @@
   },
   {
     "word": "trouble",
-    "meaning": "المشكلة",
+    "meaning": "مشكلة / عطل",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -9368,7 +9368,7 @@
       "ar": "ترَبَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -9475,7 +9475,7 @@
   },
   {
     "word": "office",
-    "meaning": "المكتب",
+    "meaning": "مكتب",
     "pos": "",
     "field": "business",
     "us": {
@@ -9487,7 +9487,7 @@
       "ar": "أُفِس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -9543,7 +9543,7 @@
   },
   {
     "word": "welcome",
-    "meaning": "مرحّب",
+    "meaning": "أهلًا وسهلًا / على الرحب والسعة",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -9555,7 +9555,7 @@
       "ar": "وِلكَم"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -9764,7 +9764,7 @@
   },
   {
     "word": "buy",
-    "meaning": "اشتر",
+    "meaning": "يشتري",
     "pos": "",
     "field": "sales",
     "us": {
@@ -9776,7 +9776,7 @@
       "ar": "بَاي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -9849,7 +9849,7 @@
   },
   {
     "word": "team",
-    "meaning": "الفريق",
+    "meaning": "فريق عمل",
     "pos": "",
     "field": "business",
     "us": {
@@ -9861,7 +9861,7 @@
       "ar": "تِيم"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -10053,7 +10053,7 @@
   },
   {
     "word": "save",
-    "meaning": "أنقذ",
+    "meaning": "يحفظ (ملفًا أو تعديلًا)",
     "pos": "",
     "field": "it",
     "us": {
@@ -10065,7 +10065,7 @@
       "ar": "سِيْڤ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -10254,7 +10254,7 @@
   },
   {
     "word": "order",
-    "meaning": "الطلب",
+    "meaning": "طلب شراء (أوردر)",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -10266,7 +10266,7 @@
       "ar": "أُودَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -10526,7 +10526,7 @@
   },
   {
     "word": "plan",
-    "meaning": "الخطّة",
+    "meaning": "خطة / يُخطّط",
     "pos": "",
     "field": "business",
     "us": {
@@ -10538,7 +10538,7 @@
       "ar": "پلَان"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -10945,7 +10945,7 @@
   },
   {
     "word": "sick",
-    "meaning": "مريض",
+    "meaning": "مريض (إجازة مرضية)",
     "pos": "",
     "field": "hr",
     "us": {
@@ -10957,12 +10957,12 @@
       "ar": "سِك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "company",
-    "meaning": "الشركة",
+    "meaning": "شركة",
     "pos": "",
     "field": "business",
     "us": {
@@ -10974,7 +10974,7 @@
       "ar": "كَمپَنِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -11299,7 +11299,7 @@
   },
   {
     "word": "drive",
-    "meaning": "الدافع",
+    "meaning": "قرص تخزين / مساحة سحابية",
     "pos": "",
     "field": "it",
     "us": {
@@ -11311,7 +11311,7 @@
       "ar": "درَايڤ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -11784,7 +11784,7 @@
       "ar": "مِلِيَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -11973,7 +11973,7 @@
   },
   {
     "word": "worked",
-    "meaning": "عمل",
+    "meaning": "عمِل / اشتغل",
     "pos": "",
     "field": "hr",
     "us": {
@@ -11985,7 +11985,7 @@
       "ar": "وِيكت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -12109,7 +12109,7 @@
   },
   {
     "word": "return",
-    "meaning": "يعود أدراجه",
+    "meaning": "إرجاع منتج / يُرجع",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -12118,7 +12118,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -12766,7 +12766,7 @@
   },
   {
     "word": "president",
-    "meaning": "الرئيس",
+    "meaning": "رئيس (الشركة أو المؤسسة)",
     "pos": "",
     "field": "business",
     "us": {
@@ -12778,7 +12778,7 @@
       "ar": "پرِزِدَنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -12996,7 +12996,7 @@
       "ar": "لُو"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -13035,7 +13035,7 @@
   },
   {
     "word": "missing",
-    "meaning": "الفقدان",
+    "meaning": "مفقود / ناقص من الطلب",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -13047,7 +13047,7 @@
       "ar": "مِسِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -13086,7 +13086,7 @@
   },
   {
     "word": "chief",
-    "meaning": "الرئيس",
+    "meaning": "رئيس / مسؤول أول",
     "pos": "",
     "field": "business",
     "us": {
@@ -13098,7 +13098,7 @@
       "ar": "تشِيف"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -13188,7 +13188,7 @@
   },
   {
     "word": "decided",
-    "meaning": "حازم",
+    "meaning": "اتّخذ قرارًا / مقرَّر",
     "pos": "",
     "field": "business",
     "us": {
@@ -13200,7 +13200,7 @@
       "ar": "دِسَايدِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -13457,7 +13457,7 @@
   },
   {
     "word": "ship",
-    "meaning": "السفينة",
+    "meaning": "يشحن الطلب",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -13469,7 +13469,7 @@
       "ar": "شِپ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -13525,7 +13525,7 @@
   },
   {
     "word": "sell",
-    "meaning": "البيع",
+    "meaning": "يبيع",
     "pos": "",
     "field": "sales",
     "us": {
@@ -13537,7 +13537,7 @@
       "ar": "سِل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -13576,7 +13576,7 @@
   },
   {
     "word": "system",
-    "meaning": "النظام",
+    "meaning": "نظام",
     "pos": "",
     "field": "it",
     "us": {
@@ -13588,7 +13588,7 @@
       "ar": "سِستَم"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -13828,7 +13828,7 @@
   },
   {
     "word": "security",
-    "meaning": "الأمن",
+    "meaning": "الأمن السيبراني / الحماية",
     "pos": "",
     "field": "it",
     "us": {
@@ -13840,7 +13840,7 @@
       "ar": "سِكيُورِتِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -13930,7 +13930,7 @@
   },
   {
     "word": "train",
-    "meaning": "القطار",
+    "meaning": "يُدرّب (موظفين)",
     "pos": "",
     "field": "hr",
     "us": {
@@ -13942,7 +13942,7 @@
       "ar": "ترِيْن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -14298,7 +14298,7 @@
   },
   {
     "word": "message",
-    "meaning": "الرسالة",
+    "meaning": "رسالة",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -14310,7 +14310,7 @@
       "ar": "مِسِدج"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -14434,7 +14434,7 @@
   },
   {
     "word": "paid",
-    "meaning": "مدفوع",
+    "meaning": "مدفوع الأجر",
     "pos": "",
     "field": "sales",
     "us": {
@@ -14446,7 +14446,7 @@
       "ar": "پِيْد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -14536,7 +14536,7 @@
   },
   {
     "word": "spend",
-    "meaning": "إصرف",
+    "meaning": "ينفق / يصرف",
     "pos": "",
     "field": "sales",
     "us": {
@@ -14548,7 +14548,7 @@
       "ar": "سپِند"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -14621,7 +14621,7 @@
   },
   {
     "word": "bill",
-    "meaning": "الفاتورة",
+    "meaning": "فاتورة",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -14633,7 +14633,7 @@
       "ar": "بِل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -14698,7 +14698,7 @@
       "ar": "بُوت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -15224,7 +15224,7 @@
   },
   {
     "word": "charge",
-    "meaning": "الأجرة",
+    "meaning": "يخصم رسمًا / تكلفة",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -15233,7 +15233,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -15289,7 +15289,7 @@
   },
   {
     "word": "radio",
-    "meaning": "الراديو",
+    "meaning": "إعلان راديو / إذاعة",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -15301,7 +15301,7 @@
       "ar": "رِيْدِيَُ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -15714,7 +15714,7 @@
   },
   {
     "word": "problems",
-    "meaning": "المشاكل",
+    "meaning": "مشاكل",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -15726,7 +15726,7 @@
       "ar": "پرُبلَمز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -15850,7 +15850,7 @@
   },
   {
     "word": "record",
-    "meaning": "السجلّ",
+    "meaning": "سجل / يوثّق",
     "pos": "",
     "field": "business",
     "us": {
@@ -15859,7 +15859,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -15915,7 +15915,7 @@
   },
   {
     "word": "bank",
-    "meaning": "البنك",
+    "meaning": "بنك / مصرف",
     "pos": "",
     "field": "business",
     "us": {
@@ -15927,7 +15927,7 @@
       "ar": "بَانك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -15980,7 +15980,7 @@
   },
   {
     "word": "public",
-    "meaning": "الجمهور",
+    "meaning": "الجمهور العام",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -15992,7 +15992,7 @@
       "ar": "پَبلِك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -16045,7 +16045,7 @@
   },
   {
     "word": "fix",
-    "meaning": "المأزق",
+    "meaning": "يُصلح مشكلة",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -16057,7 +16057,7 @@
       "ar": "فِكس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -16096,7 +16096,7 @@
   },
   {
     "word": "service",
-    "meaning": "الخدمة",
+    "meaning": "خدمة",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -16108,7 +16108,7 @@
       "ar": "سِيڤِس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -16232,7 +16232,7 @@
   },
   {
     "word": "agent",
-    "meaning": "الوكيل",
+    "meaning": "موظف خدمة عملاء",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -16244,7 +16244,7 @@
       "ar": "إيْدجَنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -16351,7 +16351,7 @@
   },
   {
     "word": "saved",
-    "meaning": "منقذ",
+    "meaning": "تم حفظه",
     "pos": "",
     "field": "it",
     "us": {
@@ -16363,7 +16363,7 @@
       "ar": "سِيْڤد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -16521,7 +16521,7 @@
   },
   {
     "word": "share",
-    "meaning": "السهم",
+    "meaning": "يُشارك المحتوى (شير)",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -16533,7 +16533,7 @@
       "ar": "شِيَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -16657,7 +16657,7 @@
   },
   {
     "word": "broken",
-    "meaning": "انكسر",
+    "meaning": "مكسور / لا يعمل",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -16669,7 +16669,7 @@
       "ar": "برُوكَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -16759,7 +16759,7 @@
   },
   {
     "word": "spent",
-    "meaning": "مستهلك",
+    "meaning": "مُنفَق / تم صرفه",
     "pos": "",
     "field": "sales",
     "us": {
@@ -16771,7 +16771,7 @@
       "ar": "سپِنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -17079,7 +17079,7 @@
   },
   {
     "word": "machine",
-    "meaning": "آلة",
+    "meaning": "جهاز / آلة",
     "pos": "",
     "field": "it",
     "us": {
@@ -17091,7 +17091,7 @@
       "ar": "مَشِين"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -17600,7 +17600,7 @@
   },
   {
     "word": "contact",
-    "meaning": "الإتصال",
+    "meaning": "يتواصل / جهة اتصال",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -17609,7 +17609,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -17682,7 +17682,7 @@
   },
   {
     "word": "store",
-    "meaning": "المخزن",
+    "meaning": "متجر / محل",
     "pos": "",
     "field": "sales",
     "us": {
@@ -17694,7 +17694,7 @@
       "ar": "ستُو"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -17733,7 +17733,7 @@
   },
   {
     "word": "lawyer",
-    "meaning": "المحامي",
+    "meaning": "محامٍ",
     "pos": "",
     "field": "business",
     "us": {
@@ -17745,7 +17745,7 @@
       "ar": "لُويَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -17801,7 +17801,7 @@
   },
   {
     "word": "shop",
-    "meaning": "الدكان",
+    "meaning": "محل / يتسوّق",
     "pos": "",
     "field": "sales",
     "us": {
@@ -17813,7 +17813,7 @@
       "ar": "شُپ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -17886,7 +17886,7 @@
   },
   {
     "word": "quit",
-    "meaning": "متحرر",
+    "meaning": "يستقيل / يترك العمل",
     "pos": "",
     "field": "hr",
     "us": {
@@ -17898,7 +17898,7 @@
       "ar": "كوِت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -18056,7 +18056,7 @@
   },
   {
     "word": "cash",
-    "meaning": "النقد",
+    "meaning": "الدفع نقدًا (كاش)",
     "pos": "",
     "field": "sales",
     "us": {
@@ -18068,7 +18068,7 @@
       "ar": "كَاش"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -18339,7 +18339,7 @@
   },
   {
     "word": "board",
-    "meaning": "اللّوحة",
+    "meaning": "مجلس الإدارة",
     "pos": "",
     "field": "business",
     "us": {
@@ -18351,7 +18351,7 @@
       "ar": "بُود"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -18424,7 +18424,7 @@
   },
   {
     "word": "support",
-    "meaning": "الدعم",
+    "meaning": "الدعم الفني / مساعدة",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -18436,7 +18436,7 @@
       "ar": "سَپُوت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -18475,7 +18475,7 @@
   },
   {
     "word": "partner",
-    "meaning": "الشريك",
+    "meaning": "شريك تجاري",
     "pos": "",
     "field": "business",
     "us": {
@@ -18487,12 +18487,12 @@
       "ar": "پَاتنَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "reach",
-    "meaning": "الوصول",
+    "meaning": "مدى الوصول للجمهور",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -18504,7 +18504,7 @@
       "ar": "رِيتش"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -18656,7 +18656,7 @@
   },
   {
     "word": "computer",
-    "meaning": "الحاسوب",
+    "meaning": "حاسوب / كمبيوتر",
     "pos": "",
     "field": "it",
     "us": {
@@ -18668,7 +18668,7 @@
       "ar": "كَمپيُوتَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -18755,7 +18755,7 @@
   },
   {
     "word": "search",
-    "meaning": "البحث",
+    "meaning": "بحث / يبحث",
     "pos": "",
     "field": "it",
     "us": {
@@ -18767,7 +18767,7 @@
       "ar": "سِيتش"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -18959,7 +18959,7 @@
   },
   {
     "word": "grow",
-    "meaning": "إنم",
+    "meaning": "ينمو / يتوسع",
     "pos": "",
     "field": "business",
     "us": {
@@ -18971,7 +18971,7 @@
       "ar": "جرُو"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -19126,7 +19126,7 @@
   },
   {
     "word": "listening",
-    "meaning": "الإستماع",
+    "meaning": "الاستماع الفعّال",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -19138,7 +19138,7 @@
       "ar": "لِسَنِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -19347,7 +19347,7 @@
   },
   {
     "word": "decide",
-    "meaning": "قرّر",
+    "meaning": "يُقرّر",
     "pos": "",
     "field": "business",
     "us": {
@@ -19359,7 +19359,7 @@
       "ar": "دِسَايد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -19395,7 +19395,7 @@
   },
   {
     "word": "press",
-    "meaning": "الصحافة",
+    "meaning": "الصحافة والبيانات الصحفية",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -19407,7 +19407,7 @@
       "ar": "پرِس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -19596,7 +19596,7 @@
   },
   {
     "word": "risk",
-    "meaning": "الخطر",
+    "meaning": "مخاطرة / خطر",
     "pos": "",
     "field": "business",
     "us": {
@@ -19608,7 +19608,7 @@
       "ar": "رِسك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -19681,7 +19681,7 @@
   },
   {
     "word": "orders",
-    "meaning": "الطلبات",
+    "meaning": "طلبات العملاء",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -19693,7 +19693,7 @@
       "ar": "أُودَز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -19724,7 +19724,7 @@
       "ar": "پرَايس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -19882,7 +19882,7 @@
   },
   {
     "word": "director",
-    "meaning": "المدير",
+    "meaning": "مدير إدارة / عضو مجلس إدارة",
     "pos": "",
     "field": "business",
     "us": {
@@ -19894,7 +19894,7 @@
       "ar": "دَايرِكتَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -20100,7 +20100,7 @@
   },
   {
     "word": "dollars",
-    "meaning": "الدولارات",
+    "meaning": "دولارات",
     "pos": "",
     "field": "sales",
     "us": {
@@ -20112,7 +20112,7 @@
       "ar": "دُلَز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -20168,7 +20168,7 @@
   },
   {
     "word": "department",
-    "meaning": "القسم",
+    "meaning": "قسم / إدارة",
     "pos": "",
     "field": "business",
     "us": {
@@ -20180,7 +20180,7 @@
       "ar": "دِپَاتمَنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -20961,7 +20961,7 @@
   },
   {
     "word": "sold",
-    "meaning": "مباع",
+    "meaning": "تم بيعه / مُباع",
     "pos": "",
     "field": "sales",
     "us": {
@@ -20973,7 +20973,7 @@
       "ar": "سُولد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -21080,7 +21080,7 @@
   },
   {
     "word": "track",
-    "meaning": "المسار",
+    "meaning": "يتتبع الطلب أو الشحنة",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -21092,7 +21092,7 @@
       "ar": "ترَاك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -21216,7 +21216,7 @@
   },
   {
     "word": "engine",
-    "meaning": "المحرّك",
+    "meaning": "محرّك (مثل محرّك البحث)",
     "pos": "",
     "field": "it",
     "us": {
@@ -21228,7 +21228,7 @@
       "ar": "إِندجِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -21267,7 +21267,7 @@
   },
   {
     "word": "video",
-    "meaning": "الفيديو",
+    "meaning": "فيديو تسويقي",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -21279,7 +21279,7 @@
       "ar": "ڤِدِيَُ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -21536,7 +21536,7 @@
   },
   {
     "word": "cost",
-    "meaning": "الكلفة",
+    "meaning": "التكلفة / يكلّف",
     "pos": "",
     "field": "sales",
     "us": {
@@ -21548,7 +21548,7 @@
       "ar": "كُست"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -21587,7 +21587,7 @@
   },
   {
     "word": "memory",
-    "meaning": "الذاكرة",
+    "meaning": "الذاكرة (RAM)",
     "pos": "",
     "field": "it",
     "us": {
@@ -21599,7 +21599,7 @@
       "ar": "مِمَرِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -21672,7 +21672,7 @@
   },
   {
     "word": "plans",
-    "meaning": "الخطط",
+    "meaning": "خطط",
     "pos": "",
     "field": "business",
     "us": {
@@ -21684,7 +21684,7 @@
       "ar": "پلَانز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -21941,7 +21941,7 @@
   },
   {
     "word": "client",
-    "meaning": "الزبون",
+    "meaning": "عميل",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -21953,7 +21953,7 @@
       "ar": "كلَايَنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -22423,7 +22423,7 @@
       "ar": "فِيْمَس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -22530,7 +22530,7 @@
   },
   {
     "word": "local",
-    "meaning": "محليّ",
+    "meaning": "محلي",
     "pos": "",
     "field": "business",
     "us": {
@@ -22542,7 +22542,7 @@
       "ar": "لُوكَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -23255,7 +23255,7 @@
   },
   {
     "word": "code",
-    "meaning": "الرمز",
+    "meaning": "كود برمجي / شيفرة",
     "pos": "",
     "field": "it",
     "us": {
@@ -23267,7 +23267,7 @@
       "ar": "كُود"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -23442,7 +23442,7 @@
   },
   {
     "word": "leader",
-    "meaning": "الزعيم",
+    "meaning": "قائد",
     "pos": "",
     "field": "business",
     "us": {
@@ -23454,7 +23454,7 @@
       "ar": "لِيدَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -23731,7 +23731,7 @@
   },
   {
     "word": "stories",
-    "meaning": "القصص",
+    "meaning": "قصص العلامة التجارية / ستوريز",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -23743,12 +23743,12 @@
       "ar": "ستُورِز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "health",
-    "meaning": "الصحة",
+    "meaning": "الصحة (التأمين الصحي)",
     "pos": "",
     "field": "hr",
     "us": {
@@ -23760,7 +23760,7 @@
       "ar": "هِلث"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -23952,7 +23952,7 @@
   },
   {
     "word": "account",
-    "meaning": "التّقرير",
+    "meaning": "حساب العميل",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -23964,7 +23964,7 @@
       "ar": "أَكَاونت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -23986,7 +23986,7 @@
   },
   {
     "word": "file",
-    "meaning": "الملف",
+    "meaning": "ملف",
     "pos": "",
     "field": "it",
     "us": {
@@ -23995,7 +23995,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -24114,7 +24114,7 @@
       "ar": "مَانِدجَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -24170,7 +24170,7 @@
   },
   {
     "word": "career",
-    "meaning": "المهنة",
+    "meaning": "المسار المهني",
     "pos": "",
     "field": "interviews",
     "us": {
@@ -24182,7 +24182,7 @@
       "ar": "كَرِيَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -24306,7 +24306,7 @@
   },
   {
     "word": "copy",
-    "meaning": "النسخة",
+    "meaning": "نسخة / ينسخ",
     "pos": "",
     "field": "it",
     "us": {
@@ -24318,7 +24318,7 @@
       "ar": "كُپِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -24425,7 +24425,7 @@
   },
   {
     "word": "operation",
-    "meaning": "العملية",
+    "meaning": "عملية تشغيلية",
     "pos": "",
     "field": "business",
     "us": {
@@ -24437,12 +24437,12 @@
       "ar": "أُپَرِيْشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "crew",
-    "meaning": "الطاقم",
+    "meaning": "طاقم العمل",
     "pos": "",
     "field": "hr",
     "us": {
@@ -24454,12 +24454,12 @@
       "ar": "كرُو"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "market",
-    "meaning": "السوق",
+    "meaning": "السوق / يُسوّق",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -24471,7 +24471,7 @@
       "ar": "مَاكِت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -24657,7 +24657,7 @@
   },
   {
     "word": "photo",
-    "meaning": "الصورة",
+    "meaning": "صورة",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -24669,7 +24669,7 @@
       "ar": "فُوتُو"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -24810,7 +24810,7 @@
   },
   {
     "word": "coach",
-    "meaning": "الحافلة",
+    "meaning": "مدرّب / موجّه مهني",
     "pos": "",
     "field": "hr",
     "us": {
@@ -24822,7 +24822,7 @@
       "ar": "كُوتش"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -24839,12 +24839,12 @@
       "ar": "پلَانِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "checked",
-    "meaning": "مفحوص",
+    "meaning": "تم التحقق منه / مفحوص",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -24856,7 +24856,7 @@
       "ar": "تشِكت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -25082,7 +25082,7 @@
   },
   {
     "word": "project",
-    "meaning": "المشروع",
+    "meaning": "مشروع",
     "pos": "",
     "field": "business",
     "us": {
@@ -25091,7 +25091,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -25159,7 +25159,7 @@
       "ar": "سَايَنس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -25244,7 +25244,7 @@
       "ar": "پِيِْن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -25391,7 +25391,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -25566,7 +25566,7 @@
   },
   {
     "word": "concerned",
-    "meaning": "قلق",
+    "meaning": "قلق / مهتم بمشكلة",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -25578,12 +25578,12 @@
       "ar": "كَنسِيند"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "credit",
-    "meaning": "الإئتمان",
+    "meaning": "ائتمان / دفع بالآجل",
     "pos": "",
     "field": "sales",
     "us": {
@@ -25595,7 +25595,7 @@
       "ar": "كرِدِت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -25668,7 +25668,7 @@
   },
   {
     "word": "view",
-    "meaning": "وجهة النظر",
+    "meaning": "مشاهدة (لفيديو أو منشور)",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -25680,7 +25680,7 @@
       "ar": "ڤيُو"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -25719,7 +25719,7 @@
   },
   {
     "word": "strike",
-    "meaning": "الضربة",
+    "meaning": "إضراب عمّالي",
     "pos": "",
     "field": "hr",
     "us": {
@@ -25731,7 +25731,7 @@
       "ar": "سترَايك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -26138,7 +26138,7 @@
   },
   {
     "word": "release",
-    "meaning": "الإطلاق",
+    "meaning": "إصدار جديد / إطلاق",
     "pos": "",
     "field": "it",
     "us": {
@@ -26147,7 +26147,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -26322,7 +26322,7 @@
   },
   {
     "word": "program",
-    "meaning": "البرنامج",
+    "meaning": "برنامج",
     "pos": "",
     "field": "it",
     "us": {
@@ -26334,7 +26334,7 @@
       "ar": "پرُوجرَام"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -26572,7 +26572,7 @@
       "ar": "سِلِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -26837,7 +26837,7 @@
   },
   {
     "word": "social",
-    "meaning": "إجتماعي",
+    "meaning": "اجتماعي (تواصل اجتماعي)",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -26849,7 +26849,7 @@
       "ar": "سُوشَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -27273,7 +27273,7 @@
   },
   {
     "word": "issue",
-    "meaning": "القضية",
+    "meaning": "مشكلة / بلاغ عميل",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -27285,7 +27285,7 @@
       "ar": "إِشُو"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -27307,7 +27307,7 @@
   },
   {
     "word": "process",
-    "meaning": "العملية",
+    "meaning": "إجراء / عملية منظّمة",
     "pos": "",
     "field": "business",
     "us": {
@@ -27316,7 +27316,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -27621,7 +27621,7 @@
   },
   {
     "word": "interview",
-    "meaning": "المقابلة",
+    "meaning": "مقابلة عمل (إنترفيو)",
     "pos": "",
     "field": "interviews",
     "us": {
@@ -27633,7 +27633,7 @@
       "ar": "إِنتَڤيُو"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -27754,7 +27754,7 @@
   },
   {
     "word": "staff",
-    "meaning": "الموظّفون",
+    "meaning": "فريق الموظفين",
     "pos": "",
     "field": "hr",
     "us": {
@@ -27766,7 +27766,7 @@
       "ar": "ستَاف"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -27839,7 +27839,7 @@
   },
   {
     "word": "introduce",
-    "meaning": "قدّم",
+    "meaning": "يُقدّم (نفسه أو شخصًا)",
     "pos": "",
     "field": "interviews",
     "us": {
@@ -27851,7 +27851,7 @@
       "ar": "إِنترَديُوس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -28026,7 +28026,7 @@
   },
   {
     "word": "signed",
-    "meaning": "موقّع",
+    "meaning": "موقّع رسميًا",
     "pos": "",
     "field": "business",
     "us": {
@@ -28038,7 +28038,7 @@
       "ar": "سَايند"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -28193,7 +28193,7 @@
   },
   {
     "word": "access",
-    "meaning": "المدخل، الوصول",
+    "meaning": "صلاحية الدخول / الوصول",
     "pos": "",
     "field": "it",
     "us": {
@@ -28205,7 +28205,7 @@
       "ar": "أَكسِس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -28459,7 +28459,7 @@
   },
   {
     "word": "community",
-    "meaning": "الجالية",
+    "meaning": "مجتمع الجمهور / الكوميونتي",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -28471,7 +28471,7 @@
       "ar": "كَميُونِتِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -28510,7 +28510,7 @@
   },
   {
     "word": "signal",
-    "meaning": "الإشارة",
+    "meaning": "إشارة",
     "pos": "",
     "field": "it",
     "us": {
@@ -28522,7 +28522,7 @@
       "ar": "سِجنَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -28924,7 +28924,7 @@
       "ar": "سَكسِس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -28980,7 +28980,7 @@
   },
   {
     "word": "manage",
-    "meaning": "أدر",
+    "meaning": "يُدير",
     "pos": "",
     "field": "business",
     "us": {
@@ -28992,12 +28992,12 @@
       "ar": "مَانِدج"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "safety",
-    "meaning": "السلامة",
+    "meaning": "السلامة المهنية",
     "pos": "",
     "field": "hr",
     "us": {
@@ -29009,12 +29009,12 @@
       "ar": "سِيْفتِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "returned",
-    "meaning": "عاد أدراجه",
+    "meaning": "مُرتجَع / تم إرجاعه",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -29026,7 +29026,7 @@
       "ar": "رِتِيند"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -29198,7 +29198,7 @@
   },
   {
     "word": "trade",
-    "meaning": "التجارة",
+    "meaning": "التجارة / يتاجر",
     "pos": "",
     "field": "sales",
     "us": {
@@ -29210,7 +29210,7 @@
       "ar": "ترِيْد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -29733,7 +29733,7 @@
   },
   {
     "word": "permission",
-    "meaning": "الرخصة",
+    "meaning": "إذن / تصريح",
     "pos": "",
     "field": "business",
     "us": {
@@ -29745,12 +29745,12 @@
       "ar": "پَمِشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "expensive",
-    "meaning": "غالي",
+    "meaning": "غالي الثمن",
     "pos": "",
     "field": "sales",
     "us": {
@@ -29762,12 +29762,12 @@
       "ar": "إِكسپِنسِڤ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "tickets",
-    "meaning": "التذاكر",
+    "meaning": "تذاكر الدعم الفني",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -29779,7 +29779,7 @@
       "ar": "تِكِتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -29926,7 +29926,7 @@
       "ar": "لِيجَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -29982,7 +29982,7 @@
   },
   {
     "word": "owner",
-    "meaning": "المالك",
+    "meaning": "مالك / صاحب الشركة",
     "pos": "",
     "field": "business",
     "us": {
@@ -29994,7 +29994,7 @@
       "ar": "أُونَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -30067,7 +30067,7 @@
   },
   {
     "word": "secretary",
-    "meaning": "السكرتير",
+    "meaning": "سكرتير / مساعد إداري",
     "pos": "",
     "field": "business",
     "us": {
@@ -30079,7 +30079,7 @@
       "ar": "سِكرَترِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -30132,7 +30132,7 @@
   },
   {
     "word": "connection",
-    "meaning": "الإتّصال",
+    "meaning": "الاتصال (بالشبكة أو الخادم)",
     "pos": "",
     "field": "it",
     "us": {
@@ -30144,12 +30144,12 @@
       "ar": "كَنِكشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "assistant",
-    "meaning": "المساعد",
+    "meaning": "مساعد خدمة عملاء",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -30161,7 +30161,7 @@
       "ar": "أَسِستَنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -30469,7 +30469,7 @@
   },
   {
     "word": "professional",
-    "meaning": "المحترف",
+    "meaning": "محترف / مهني",
     "pos": "",
     "field": "interviews",
     "us": {
@@ -30481,7 +30481,7 @@
       "ar": "پرَفِشَنَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -30715,7 +30715,7 @@
   },
   {
     "word": "buying",
-    "meaning": "الشّراء",
+    "meaning": "الشراء",
     "pos": "",
     "field": "sales",
     "us": {
@@ -30727,7 +30727,7 @@
       "ar": "بَايِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -30916,7 +30916,7 @@
   },
   {
     "word": "planned",
-    "meaning": "مخطّط",
+    "meaning": "مخطَّط له",
     "pos": "",
     "field": "business",
     "us": {
@@ -30928,7 +30928,7 @@
       "ar": "پلَاند"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -31052,7 +31052,7 @@
   },
   {
     "word": "crash",
-    "meaning": "التحطّم",
+    "meaning": "تعطّل مفاجئ للنظام أو التطبيق",
     "pos": "",
     "field": "it",
     "us": {
@@ -31064,7 +31064,7 @@
       "ar": "كرَاش"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -31177,7 +31177,7 @@
       "ar": "رِزَلتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -31199,7 +31199,7 @@
   },
   {
     "word": "event",
-    "meaning": "الحدث",
+    "meaning": "فعالية / حدث تسويقي",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -31211,7 +31211,7 @@
       "ar": "إِڤِنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -31284,7 +31284,7 @@
   },
   {
     "word": "cheap",
-    "meaning": "رخيص",
+    "meaning": "رخيص / منخفض السعر",
     "pos": "",
     "field": "sales",
     "us": {
@@ -31296,7 +31296,7 @@
       "ar": "تشِيپ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -31525,7 +31525,7 @@
       "ar": "دجُبز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -31578,7 +31578,7 @@
   },
   {
     "word": "insurance",
-    "meaning": "التأمين",
+    "meaning": "التأمين (الطبي أو الاجتماعي)",
     "pos": "",
     "field": "hr",
     "us": {
@@ -31590,7 +31590,7 @@
       "ar": "إِنشُورَنس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -31760,7 +31760,7 @@
       "ar": "فُوتُوز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -31966,7 +31966,7 @@
   },
   {
     "word": "hired",
-    "meaning": "مستأجر",
+    "meaning": "تم تعيينه / مُوظَّف",
     "pos": "",
     "field": "interviews",
     "us": {
@@ -31978,7 +31978,7 @@
       "ar": "هَايَد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -32221,7 +32221,7 @@
   },
   {
     "word": "fixed",
-    "meaning": "ثابت",
+    "meaning": "تم إصلاحه",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -32233,12 +32233,12 @@
       "ar": "فِكست"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "request",
-    "meaning": "الطلب",
+    "meaning": "طلب",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -32250,7 +32250,7 @@
       "ar": "رِكوِست"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -32272,7 +32272,7 @@
   },
   {
     "word": "pounds",
-    "meaning": "الباونات",
+    "meaning": "جنيهات (إسترليني أو مصري)",
     "pos": "",
     "field": "sales",
     "us": {
@@ -32284,7 +32284,7 @@
       "ar": "پَاوندز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -32301,7 +32301,7 @@
       "ar": "دِيْتَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -32595,7 +32595,7 @@
   },
   {
     "word": "deliver",
-    "meaning": "سلّم",
+    "meaning": "يُسلّم الطلب",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -32607,7 +32607,7 @@
       "ar": "دِلِڤَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -32697,7 +32697,7 @@
   },
   {
     "word": "offered",
-    "meaning": "معروض",
+    "meaning": "معروض للبيع / مُقدَّم",
     "pos": "",
     "field": "sales",
     "us": {
@@ -32709,7 +32709,7 @@
       "ar": "أُفَد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -32963,7 +32963,7 @@
   },
   {
     "word": "television",
-    "meaning": "التلفزيون",
+    "meaning": "التلفزيون (إعلانات التلفاز)",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -32975,7 +32975,7 @@
       "ar": "تِلِڤِچَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -33048,7 +33048,7 @@
   },
   {
     "word": "image",
-    "meaning": "الصورة",
+    "meaning": "الصورة الذهنية / صورة",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -33060,7 +33060,7 @@
       "ar": "إِمِدج"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -33317,7 +33317,7 @@
   },
   {
     "word": "charges",
-    "meaning": "الأجور",
+    "meaning": "رسوم / تكاليف إضافية",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -33326,7 +33326,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -33659,7 +33659,7 @@
   },
   {
     "word": "managed",
-    "meaning": "مدار",
+    "meaning": "تحت الإدارة / مُدار",
     "pos": "",
     "field": "business",
     "us": {
@@ -33671,7 +33671,7 @@
       "ar": "مَانِدجد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -34022,7 +34022,7 @@
       "ar": "شُپِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -34347,7 +34347,7 @@
   },
   {
     "word": "vacation",
-    "meaning": "العطلة",
+    "meaning": "إجازة سنوية",
     "pos": "",
     "field": "hr",
     "us": {
@@ -34359,7 +34359,7 @@
       "ar": "ڤِيْكِيْشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -34429,7 +34429,7 @@
   },
   {
     "word": "firm",
-    "meaning": "الشركة",
+    "meaning": "شركة / مكتب مهني",
     "pos": "",
     "field": "business",
     "us": {
@@ -34441,7 +34441,7 @@
       "ar": "فِيم"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -34480,7 +34480,7 @@
   },
   {
     "word": "talent",
-    "meaning": "الموهبة",
+    "meaning": "موهبة / كفاءة",
     "pos": "",
     "field": "interviews",
     "us": {
@@ -34492,7 +34492,7 @@
       "ar": "تَالَنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -34514,7 +34514,7 @@
   },
   {
     "word": "license",
-    "meaning": "الرخصة",
+    "meaning": "ترخيص رسمي",
     "pos": "",
     "field": "business",
     "us": {
@@ -34526,7 +34526,7 @@
       "ar": "لَايسَنس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -34565,7 +34565,7 @@
   },
   {
     "word": "concern",
-    "meaning": "القلق",
+    "meaning": "قلق / استفسار العميل",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -34577,7 +34577,7 @@
       "ar": "كَنسِين"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -34628,7 +34628,7 @@
       "ar": "ڤَاليُو"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -34650,7 +34650,7 @@
   },
   {
     "word": "union",
-    "meaning": "الإتحاد",
+    "meaning": "نقابة عمّالية",
     "pos": "",
     "field": "hr",
     "us": {
@@ -34662,7 +34662,7 @@
       "ar": "يُونِيَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -34701,7 +34701,7 @@
   },
   {
     "word": "media",
-    "meaning": "أجهزة الإعلام",
+    "meaning": "وسائل الإعلام",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -34713,7 +34713,7 @@
       "ar": "مِيدِيَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -35137,7 +35137,7 @@
   },
   {
     "word": "grateful",
-    "meaning": "ممتن",
+    "meaning": "ممتن / شاكر",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -35149,7 +35149,7 @@
       "ar": "جرِيْتفَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -35256,7 +35256,7 @@
   },
   {
     "word": "result",
-    "meaning": "النتيجة",
+    "meaning": "نتيجة",
     "pos": "",
     "field": "business",
     "us": {
@@ -35268,7 +35268,7 @@
       "ar": "رِزَلت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -35460,7 +35460,7 @@
   },
   {
     "word": "rate",
-    "meaning": "النسبة",
+    "meaning": "معدّل / نسبة",
     "pos": "",
     "field": "business",
     "us": {
@@ -35472,7 +35472,7 @@
       "ar": "رِيْت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -35808,7 +35808,7 @@
   },
   {
     "word": "holiday",
-    "meaning": "العطلة",
+    "meaning": "إجازة رسمية",
     "pos": "",
     "field": "hr",
     "us": {
@@ -35820,7 +35820,7 @@
       "ar": "هُلِدِيْ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -35992,7 +35992,7 @@
   },
   {
     "word": "issues",
-    "meaning": "القضايا",
+    "meaning": "مشكلات / بلاغات",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -36004,7 +36004,7 @@
       "ar": "إِشُوز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -36077,7 +36077,7 @@
   },
   {
     "word": "claim",
-    "meaning": "الإدّعاء",
+    "meaning": "مطالبة / شكوى رسمية",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -36089,7 +36089,7 @@
       "ar": "كلِيْم"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -36173,7 +36173,7 @@
   },
   {
     "word": "solve",
-    "meaning": "حلّ",
+    "meaning": "يحلّ (المشكلة)",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -36185,7 +36185,7 @@
       "ar": "سُلڤ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -36572,7 +36572,7 @@
   },
   {
     "word": "popular",
-    "meaning": "شعبي",
+    "meaning": "رائج / محبوب لدى الجمهور",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -36584,7 +36584,7 @@
       "ar": "پُپيُلَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -36802,7 +36802,7 @@
       "ar": "إِنتَنِت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -36841,7 +36841,7 @@
   },
   {
     "word": "technology",
-    "meaning": "التقنية",
+    "meaning": "التكنولوجيا / التقنية",
     "pos": "",
     "field": "it",
     "us": {
@@ -36853,7 +36853,7 @@
       "ar": "تِكنُلَدجِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -37107,7 +37107,7 @@
   },
   {
     "word": "uniform",
-    "meaning": "الزيّ الرسمي",
+    "meaning": "الزيّ الرسمي للشغل",
     "pos": "",
     "field": "hr",
     "us": {
@@ -37119,7 +37119,7 @@
       "ar": "يُونِفُوم"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -37175,7 +37175,7 @@
   },
   {
     "word": "exchange",
-    "meaning": "التبادل",
+    "meaning": "استبدال منتج",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -37187,7 +37187,7 @@
       "ar": "إِكستشِيْندج"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -37223,7 +37223,7 @@
   },
   {
     "word": "convince",
-    "meaning": "إقتنع",
+    "meaning": "يُقنع (العميل)",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -37235,7 +37235,7 @@
       "ar": "كَنڤِنس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -37286,7 +37286,7 @@
       "ar": "فَايلز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -37405,7 +37405,7 @@
       "ar": "سَكسِسفَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -37591,7 +37591,7 @@
   },
   {
     "word": "shift",
-    "meaning": "التغيير",
+    "meaning": "نوبة عمل / شيفت",
     "pos": "",
     "field": "hr",
     "us": {
@@ -37603,7 +37603,7 @@
       "ar": "شِفت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -37871,7 +37871,7 @@
   },
   {
     "word": "sale",
-    "meaning": "البيع",
+    "meaning": "عملية بيع / تخفيض",
     "pos": "",
     "field": "sales",
     "us": {
@@ -37883,7 +37883,7 @@
       "ar": "سِيْل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -38038,7 +38038,7 @@
   },
   {
     "word": "solution",
-    "meaning": "الحلّ",
+    "meaning": "حل",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -38050,7 +38050,7 @@
       "ar": "سَلُوشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -38237,7 +38237,7 @@
       "ar": "رِپُوتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -38777,7 +38777,7 @@
   },
   {
     "word": "magazine",
-    "meaning": "المجلة",
+    "meaning": "مجلة",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -38789,7 +38789,7 @@
       "ar": "مَاجَزِين"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -38879,7 +38879,7 @@
   },
   {
     "word": "connected",
-    "meaning": "مرتبط",
+    "meaning": "متصل بالشبكة",
     "pos": "",
     "field": "it",
     "us": {
@@ -38891,7 +38891,7 @@
       "ar": "كَنِكتِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -39080,7 +39080,7 @@
   },
   {
     "word": "newspaper",
-    "meaning": "الصحيفة",
+    "meaning": "صحيفة / جريدة",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -39092,7 +39092,7 @@
       "ar": "نيُوزپِيْپَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -39176,7 +39176,7 @@
   },
   {
     "word": "engaged",
-    "meaning": "مشغول",
+    "meaning": "متفاعل مع المحتوى",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -39188,7 +39188,7 @@
       "ar": "إِنجِيْدجد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -39253,7 +39253,7 @@
       "ar": "سپِندِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -39542,12 +39542,12 @@
       "ar": "سكرِين"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "workers",
-    "meaning": "العمّال",
+    "meaning": "العمّال / الموظفون",
     "pos": "",
     "field": "hr",
     "us": {
@@ -39559,7 +39559,7 @@
       "ar": "وِيكَز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -39615,7 +39615,7 @@
   },
   {
     "word": "understanding",
-    "meaning": "الفهم",
+    "meaning": "التفهّم والتعاطف",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -39627,7 +39627,7 @@
       "ar": "أَندَستَاندِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -39813,7 +39813,7 @@
   },
   {
     "word": "international",
-    "meaning": "دولي",
+    "meaning": "دولي / عالمي",
     "pos": "",
     "field": "business",
     "us": {
@@ -39825,7 +39825,7 @@
       "ar": "إِنتَنَاشَنَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -39847,7 +39847,7 @@
   },
   {
     "word": "hire",
-    "meaning": "التأجير",
+    "meaning": "توظيف / تعيين",
     "pos": "",
     "field": "interviews",
     "us": {
@@ -39859,7 +39859,7 @@
       "ar": "هَايَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -39943,7 +39943,7 @@
   },
   {
     "word": "customers",
-    "meaning": "الزبائن",
+    "meaning": "العملاء / الزبائن",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -39955,7 +39955,7 @@
       "ar": "كَستَمَز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -39991,7 +39991,7 @@
   },
   {
     "word": "device",
-    "meaning": "الأداة",
+    "meaning": "جهاز",
     "pos": "",
     "field": "it",
     "us": {
@@ -40003,7 +40003,7 @@
       "ar": "دِڤَايس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -40042,7 +40042,7 @@
   },
   {
     "word": "design",
-    "meaning": "التصميم",
+    "meaning": "التصميم / يُصمّم",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -40054,7 +40054,7 @@
       "ar": "دِزَاين"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -40212,7 +40212,7 @@
   },
   {
     "word": "clients",
-    "meaning": "الزبائن",
+    "meaning": "العملاء",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -40224,7 +40224,7 @@
       "ar": "كلَايَنتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -40478,7 +40478,7 @@
   },
   {
     "word": "debt",
-    "meaning": "الدين",
+    "meaning": "دَيْن / مديونية",
     "pos": "",
     "field": "business",
     "us": {
@@ -40490,7 +40490,7 @@
       "ar": "دِت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -40594,7 +40594,7 @@
   },
   {
     "word": "stock",
-    "meaning": "السهم",
+    "meaning": "المخزون المتاح",
     "pos": "",
     "field": "sales",
     "us": {
@@ -40606,7 +40606,7 @@
       "ar": "ستُك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -40645,7 +40645,7 @@
   },
   {
     "word": "percent",
-    "meaning": "بالمائة",
+    "meaning": "في المائة (%)",
     "pos": "",
     "field": "business",
     "us": {
@@ -40657,7 +40657,7 @@
       "ar": "پَسِنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -40982,7 +40982,7 @@
   },
   {
     "word": "agency",
-    "meaning": "الوكالة",
+    "meaning": "وكالة",
     "pos": "",
     "field": "business",
     "us": {
@@ -40994,7 +40994,7 @@
       "ar": "إيْدجَنسِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -41067,7 +41067,7 @@
   },
   {
     "word": "reputation",
-    "meaning": "السمعة",
+    "meaning": "السمعة (للعلامة التجارية)",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -41079,12 +41079,12 @@
       "ar": "رِپيُوتِيْشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "confidence",
-    "meaning": "الثقة",
+    "meaning": "الثقة بالنفس",
     "pos": "",
     "field": "interviews",
     "us": {
@@ -41096,7 +41096,7 @@
       "ar": "كُنفِدَنس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -41178,7 +41178,7 @@
       "ar": "سكِلز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -41379,7 +41379,7 @@
       "ar": "سِيڤِسِز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -41599,7 +41599,7 @@
   },
   {
     "word": "chat",
-    "meaning": "الدردشة",
+    "meaning": "محادثة فورية (شات)",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -41611,12 +41611,12 @@
       "ar": "تشَات"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "events",
-    "meaning": "الأحداث",
+    "meaning": "الفعاليات والأحداث",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -41628,7 +41628,7 @@
       "ar": "إِڤِنتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -41899,7 +41899,7 @@
   },
   {
     "word": "agreement",
-    "meaning": "الاتّفاقيّة",
+    "meaning": "اتفاقية بيع / عقد",
     "pos": "",
     "field": "sales",
     "us": {
@@ -41911,7 +41911,7 @@
       "ar": "أَجرِيمَنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -41998,7 +41998,7 @@
   },
   {
     "word": "culture",
-    "meaning": "الثقافة",
+    "meaning": "ثقافة بيئة العمل",
     "pos": "",
     "field": "hr",
     "us": {
@@ -42010,7 +42010,7 @@
       "ar": "كَلتشَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -42284,7 +42284,7 @@
   },
   {
     "word": "guarantee",
-    "meaning": "الضمان",
+    "meaning": "ضمان / كفالة",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -42296,7 +42296,7 @@
       "ar": "جَارَانتِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -42335,7 +42335,7 @@
   },
   {
     "word": "policy",
-    "meaning": "السياسة",
+    "meaning": "سياسة الشركة",
     "pos": "",
     "field": "business",
     "us": {
@@ -42347,7 +42347,7 @@
       "ar": "پُلِسِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -42502,7 +42502,7 @@
   },
   {
     "word": "online",
-    "meaning": "على الإنترنت",
+    "meaning": "متصل بالإنترنت (أونلاين)",
     "pos": "",
     "field": "it",
     "us": {
@@ -42514,7 +42514,7 @@
       "ar": "أُنلَاين"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -42638,7 +42638,7 @@
   },
   {
     "word": "identity",
-    "meaning": "الهوية",
+    "meaning": "الهوية البصرية / هوية العلامة",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -42650,7 +42650,7 @@
       "ar": "آيدِنتِتِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -42904,7 +42904,7 @@
   },
   {
     "word": "capital",
-    "meaning": "الرأسمال",
+    "meaning": "رأس المال",
     "pos": "",
     "field": "business",
     "us": {
@@ -42916,7 +42916,7 @@
       "ar": "كَاپِتَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -43051,7 +43051,7 @@
   },
   {
     "word": "urgent",
-    "meaning": "مستعجل",
+    "meaning": "عاجل / طارئ",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -43063,7 +43063,7 @@
       "ar": "إيدجَنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -43170,7 +43170,7 @@
   },
   {
     "word": "explanation",
-    "meaning": "التفسير",
+    "meaning": "شرح / توضيح",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -43182,7 +43182,7 @@
       "ar": "إِكسپلَنِيْشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -43238,7 +43238,7 @@
   },
   {
     "word": "billion",
-    "meaning": "بليون",
+    "meaning": "مليار",
     "pos": "",
     "field": "business",
     "us": {
@@ -43250,7 +43250,7 @@
       "ar": "بِلِيَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -43289,7 +43289,7 @@
   },
   {
     "word": "agents",
-    "meaning": "الوكلاء",
+    "meaning": "موظفو خدمة العملاء",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -43301,7 +43301,7 @@
       "ar": "إيْدجَنتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -43476,7 +43476,7 @@
   },
   {
     "word": "loan",
-    "meaning": "القرض",
+    "meaning": "قرض بنكي",
     "pos": "",
     "field": "business",
     "us": {
@@ -43488,7 +43488,7 @@
       "ar": "لُون"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -43578,7 +43578,7 @@
   },
   {
     "word": "channel",
-    "meaning": "القناة",
+    "meaning": "قناة تسويقية / قناة تواصل",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -43590,7 +43590,7 @@
       "ar": "تشَانَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -43680,7 +43680,7 @@
   },
   {
     "word": "quarter",
-    "meaning": "الربع",
+    "meaning": "ربع سنوي (3 شهور)",
     "pos": "",
     "field": "business",
     "us": {
@@ -43692,7 +43692,7 @@
       "ar": "كوُوتَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -43731,7 +43731,7 @@
   },
   {
     "word": "article",
-    "meaning": "القطعة",
+    "meaning": "مقالة",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -43743,12 +43743,12 @@
       "ar": "آتِكَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "guide",
-    "meaning": "الدليل",
+    "meaning": "دليل إرشادي",
     "pos": "",
     "field": "business",
     "us": {
@@ -43760,7 +43760,7 @@
       "ar": "جَايد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -43799,7 +43799,7 @@
   },
   {
     "word": "quality",
-    "meaning": "النوعية",
+    "meaning": "الجودة",
     "pos": "",
     "field": "business",
     "us": {
@@ -43811,7 +43811,7 @@
       "ar": "كوُلِتِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -43997,7 +43997,7 @@
   },
   {
     "word": "clicks",
-    "meaning": "النقرات",
+    "meaning": "النقرات (على الإعلان أو الرابط)",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -44009,7 +44009,7 @@
       "ar": "كلِكس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -44164,7 +44164,7 @@
   },
   {
     "word": "supply",
-    "meaning": "التجهيز",
+    "meaning": "التوريد / المعروض",
     "pos": "",
     "field": "sales",
     "us": {
@@ -44173,7 +44173,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -44243,7 +44243,7 @@
   },
   {
     "word": "dollar",
-    "meaning": "الدولار",
+    "meaning": "دولار",
     "pos": "",
     "field": "sales",
     "us": {
@@ -44255,7 +44255,7 @@
       "ar": "دُلَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -44311,7 +44311,7 @@
   },
   {
     "word": "demand",
-    "meaning": "المطلب",
+    "meaning": "الطلب (في السوق)",
     "pos": "",
     "field": "sales",
     "us": {
@@ -44323,7 +44323,7 @@
       "ar": "دِمَاند"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -44558,7 +44558,7 @@
       "ar": "لُوز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -44580,7 +44580,7 @@
   },
   {
     "word": "package",
-    "meaning": "الرزمة",
+    "meaning": "طرد / شحنة",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -44592,12 +44592,12 @@
       "ar": "پَاكِدج"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "trained",
-    "meaning": "متدرب",
+    "meaning": "مُدرَّب",
     "pos": "",
     "field": "hr",
     "us": {
@@ -44609,7 +44609,7 @@
       "ar": "ترِيْند"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -45075,7 +45075,7 @@
       "ar": "دِسِچَنز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -45097,7 +45097,7 @@
   },
   {
     "word": "mobile",
-    "meaning": "نقّال",
+    "meaning": "هاتف محمول / تطبيق موبايل",
     "pos": "",
     "field": "it",
     "us": {
@@ -45106,12 +45106,12 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "customer",
-    "meaning": "الزبون",
+    "meaning": "عميل / زبون",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -45123,7 +45123,7 @@
       "ar": "كَستَمَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -45258,7 +45258,7 @@
   },
   {
     "word": "balance",
-    "meaning": "التّوازن",
+    "meaning": "الرصيد المتبقي",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -45270,7 +45270,7 @@
       "ar": "بَالَنس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -45309,7 +45309,7 @@
   },
   {
     "word": "wallet",
-    "meaning": "المحفظة",
+    "meaning": "المحفظة (النقدية أو الإلكترونية)",
     "pos": "",
     "field": "sales",
     "us": {
@@ -45321,7 +45321,7 @@
       "ar": "وُلِت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -45456,7 +45456,7 @@
   },
   {
     "word": "version",
-    "meaning": "النسخة",
+    "meaning": "إصدار / نسخة",
     "pos": "",
     "field": "it",
     "us": {
@@ -45468,7 +45468,7 @@
       "ar": "ڤِيشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -45646,7 +45646,7 @@
       "ar": "پَاتنَز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -45906,7 +45906,7 @@
   },
   {
     "word": "reported",
-    "meaning": "مخبر عنه",
+    "meaning": "تم الإبلاغ عنه / مُسجَّل",
     "pos": "",
     "field": "business",
     "us": {
@@ -45918,7 +45918,7 @@
       "ar": "رِپُوتِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -46121,7 +46121,7 @@
   },
   {
     "word": "costs",
-    "meaning": "الكلف",
+    "meaning": "التكاليف",
     "pos": "",
     "field": "sales",
     "us": {
@@ -46133,7 +46133,7 @@
       "ar": "كُستس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -46220,7 +46220,7 @@
   },
   {
     "word": "messages",
-    "meaning": "رسائل",
+    "meaning": "الرسائل",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -46232,7 +46232,7 @@
       "ar": "مِسِدجِز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -46673,7 +46673,7 @@
   },
   {
     "word": "tax",
-    "meaning": "الضريبة",
+    "meaning": "ضريبة",
     "pos": "",
     "field": "business",
     "us": {
@@ -46685,7 +46685,7 @@
       "ar": "تَاكس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -46868,7 +46868,7 @@
   },
   {
     "word": "print",
-    "meaning": "الطبعة",
+    "meaning": "طباعة / يطبع",
     "pos": "",
     "field": "it",
     "us": {
@@ -46880,7 +46880,7 @@
       "ar": "پرِنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -46897,7 +46897,7 @@
       "ar": "بِلز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -47344,12 +47344,12 @@
       "ar": "فَاينَانشَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "industry",
-    "meaning": "الصناعة",
+    "meaning": "قطاع / صناعة",
     "pos": "",
     "field": "business",
     "us": {
@@ -47361,7 +47361,7 @@
       "ar": "إِندَسترِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -47485,7 +47485,7 @@
   },
   {
     "word": "script",
-    "meaning": "المخطوطة",
+    "meaning": "سكربت / ملف أوامر برمجية",
     "pos": "",
     "field": "it",
     "us": {
@@ -47497,12 +47497,12 @@
       "ar": "سكرِپت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "degree",
-    "meaning": "الدرجة",
+    "meaning": "شهادة جامعية / درجة علمية",
     "pos": "",
     "field": "interviews",
     "us": {
@@ -47514,7 +47514,7 @@
       "ar": "دِجرِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -47664,7 +47664,7 @@
       "ar": "أَترَاكتِڤ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -47686,7 +47686,7 @@
   },
   {
     "word": "virus",
-    "meaning": "الفيروس",
+    "meaning": "فيروس برمجي",
     "pos": "",
     "field": "it",
     "us": {
@@ -47698,7 +47698,7 @@
       "ar": "ڤَايرَس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -47881,7 +47881,7 @@
   },
   {
     "word": "robot",
-    "meaning": "الإنسان الآلي",
+    "meaning": "روبوت / برنامج آلي",
     "pos": "",
     "field": "it",
     "us": {
@@ -47893,7 +47893,7 @@
       "ar": "رُوبُت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -47949,7 +47949,7 @@
   },
   {
     "word": "division",
-    "meaning": "القسم",
+    "meaning": "قطاع / قسم رئيسي",
     "pos": "",
     "field": "business",
     "us": {
@@ -47961,7 +47961,7 @@
       "ar": "دِڤِچَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -48226,7 +48226,7 @@
   },
   {
     "word": "standard",
-    "meaning": "المعيار",
+    "meaning": "معيار قياسي",
     "pos": "",
     "field": "business",
     "us": {
@@ -48238,7 +48238,7 @@
       "ar": "ستَاندَد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -48342,7 +48342,7 @@
   },
   {
     "word": "status",
-    "meaning": "المنزلة",
+    "meaning": "حالة الطلب",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -48354,7 +48354,7 @@
       "ar": "ستِيْتَس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -48410,7 +48410,7 @@
   },
   {
     "word": "charged",
-    "meaning": "مشحون",
+    "meaning": "تم خصم المبلغ",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -48422,7 +48422,7 @@
       "ar": "تشَادجد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -48444,7 +48444,7 @@
   },
   {
     "word": "delivered",
-    "meaning": "مسلّم",
+    "meaning": "تم التسليم",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -48456,7 +48456,7 @@
       "ar": "دِلِڤَد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -48535,7 +48535,7 @@
       "ar": "كَنفِيمد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -48608,7 +48608,7 @@
   },
   {
     "word": "response",
-    "meaning": "الردّ",
+    "meaning": "رد / استجابة",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -48620,7 +48620,7 @@
       "ar": "رِسپُنس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -48860,7 +48860,7 @@
   },
   {
     "word": "link",
-    "meaning": "الوصلة",
+    "meaning": "رابط إلكتروني",
     "pos": "",
     "field": "it",
     "us": {
@@ -48872,7 +48872,7 @@
       "ar": "لِنك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -48925,7 +48925,7 @@
   },
   {
     "word": "teams",
-    "meaning": "الفرق",
+    "meaning": "فرق العمل",
     "pos": "",
     "field": "business",
     "us": {
@@ -48937,7 +48937,7 @@
       "ar": "تِيمز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -48954,7 +48954,7 @@
       "ar": "پرُدَكت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -49041,7 +49041,7 @@
   },
   {
     "word": "chip",
-    "meaning": "الرقاقة",
+    "meaning": "شريحة إلكترونية / معالج",
     "pos": "",
     "field": "it",
     "us": {
@@ -49053,7 +49053,7 @@
       "ar": "تشِپ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -49149,7 +49149,7 @@
       "ar": "سِستَمز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -49236,7 +49236,7 @@
   },
   {
     "word": "headquarters",
-    "meaning": "المقر",
+    "meaning": "المقر الرئيسي للشركة",
     "pos": "",
     "field": "business",
     "us": {
@@ -49248,7 +49248,7 @@
       "ar": "هِدكوُوتَز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -49437,7 +49437,7 @@
   },
   {
     "word": "bug",
-    "meaning": "البقّة",
+    "meaning": "خطأ برمجي (Bug)",
     "pos": "",
     "field": "it",
     "us": {
@@ -49449,7 +49449,7 @@
       "ar": "بَج"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -49726,7 +49726,7 @@
   },
   {
     "word": "patience",
-    "meaning": "الصبر",
+    "meaning": "الصبر / سعة الصدر",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -49738,7 +49738,7 @@
       "ar": "پِيْشَنس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -50216,7 +50216,7 @@
       "ar": "إِلِكترِك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -50385,7 +50385,7 @@
   },
   {
     "word": "satisfied",
-    "meaning": "راضي",
+    "meaning": "راضٍ عن الخدمة",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -50397,7 +50397,7 @@
       "ar": "سَاتِسفَايد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -50436,7 +50436,7 @@
   },
   {
     "word": "documents",
-    "meaning": "الوثائق",
+    "meaning": "مستندات / وثائق",
     "pos": "",
     "field": "business",
     "us": {
@@ -50445,7 +50445,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -50564,7 +50564,7 @@
       "ar": "بَانكس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -50651,7 +50651,7 @@
   },
   {
     "word": "replace",
-    "meaning": "إستبدل",
+    "meaning": "يستبدل (بمنتج جديد)",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -50663,7 +50663,7 @@
       "ar": "رِپلِيْس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -50829,7 +50829,7 @@
   },
   {
     "word": "machines",
-    "meaning": "المكائن",
+    "meaning": "الأجهزة / الماكينات",
     "pos": "",
     "field": "it",
     "us": {
@@ -50841,7 +50841,7 @@
       "ar": "مَشِينز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -51412,7 +51412,7 @@
   },
   {
     "word": "benefit",
-    "meaning": "الفائدة",
+    "meaning": "ميزة وظيفية / منفعة",
     "pos": "",
     "field": "hr",
     "us": {
@@ -51424,7 +51424,7 @@
       "ar": "بِنِفِت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -51458,7 +51458,7 @@
       "ar": "أَپُلَدجِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -51681,7 +51681,7 @@
   },
   {
     "word": "loyal",
-    "meaning": "موالي",
+    "meaning": "مُخلِص للعلامة التجارية",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -51693,7 +51693,7 @@
       "ar": "لُويَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -51910,7 +51910,7 @@
   },
   {
     "word": "organization",
-    "meaning": "المنظمة",
+    "meaning": "منظمة / مؤسسة",
     "pos": "",
     "field": "business",
     "us": {
@@ -51919,7 +51919,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -51992,7 +51992,7 @@
   },
   {
     "word": "comment",
-    "meaning": "التعليق",
+    "meaning": "تعليق / يُعلّق",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -52004,7 +52004,7 @@
       "ar": "كُمِنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -52575,7 +52575,7 @@
   },
   {
     "word": "chairman",
-    "meaning": "الرئيس",
+    "meaning": "رئيس مجلس الإدارة",
     "pos": "",
     "field": "business",
     "us": {
@@ -52587,7 +52587,7 @@
       "ar": "تشِيَمَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -52853,7 +52853,7 @@
       "ar": "لُويَز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -53056,7 +53056,7 @@
   },
   {
     "word": "worker",
-    "meaning": "العامل",
+    "meaning": "عامل / موظف",
     "pos": "",
     "field": "hr",
     "us": {
@@ -53068,7 +53068,7 @@
       "ar": "وِيكَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -53472,7 +53472,7 @@
   },
   {
     "word": "cloud",
-    "meaning": "الغيمة",
+    "meaning": "السحابة الإلكترونية (Cloud)",
     "pos": "",
     "field": "it",
     "us": {
@@ -53484,7 +53484,7 @@
       "ar": "كلَاود"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -53566,12 +53566,12 @@
       "ar": "سِجنِتشَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "complain",
-    "meaning": "إشتك",
+    "meaning": "يشتكي",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -53583,7 +53583,7 @@
       "ar": "كَمپلِيْن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -53605,7 +53605,7 @@
   },
   {
     "word": "claims",
-    "meaning": "الإدّعاءات",
+    "meaning": "مطالبات / شكاوى",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -53617,7 +53617,7 @@
       "ar": "كلِيْمز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -53849,7 +53849,7 @@
       "ar": "كَمپَنِز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -53888,7 +53888,7 @@
   },
   {
     "word": "pitch",
-    "meaning": "الدرجة",
+    "meaning": "عرض بيعي مقنع",
     "pos": "",
     "field": "sales",
     "us": {
@@ -53900,7 +53900,7 @@
       "ar": "پِتش"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -54265,7 +54265,7 @@
       "ar": "سِيْلز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -54635,7 +54635,7 @@
   },
   {
     "word": "accounts",
-    "meaning": "التّقارير",
+    "meaning": "حسابات العملاء",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -54647,7 +54647,7 @@
       "ar": "أَكَاونتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -54797,7 +54797,7 @@
       "ar": "سَايَنتِفِك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -54901,7 +54901,7 @@
   },
   {
     "word": "chips",
-    "meaning": "الرقائق",
+    "meaning": "شرائح إلكترونية / رقائق",
     "pos": "",
     "field": "it",
     "us": {
@@ -54913,7 +54913,7 @@
       "ar": "تشِپس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -55034,7 +55034,7 @@
   },
   {
     "word": "respond",
-    "meaning": "ردّ",
+    "meaning": "يرد / يستجيب",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -55046,7 +55046,7 @@
       "ar": "رِسپُند"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -55068,7 +55068,7 @@
   },
   {
     "word": "procedure",
-    "meaning": "الإجراء",
+    "meaning": "إجراء رسمي",
     "pos": "",
     "field": "business",
     "us": {
@@ -55080,7 +55080,7 @@
       "ar": "پرَسِيدجَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -55541,7 +55541,7 @@
   },
   {
     "word": "commercial",
-    "meaning": "الإعلان التجاري",
+    "meaning": "إعلان تجاري",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -55553,7 +55553,7 @@
       "ar": "كَمِيشَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -55787,7 +55787,7 @@
   },
   {
     "word": "shared",
-    "meaning": "مشترك",
+    "meaning": "تمّت مشاركته / مُشترك",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -55799,7 +55799,7 @@
       "ar": "شِيَد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -55835,7 +55835,7 @@
   },
   {
     "word": "engineer",
-    "meaning": "المهندس",
+    "meaning": "مهندس",
     "pos": "",
     "field": "it",
     "us": {
@@ -55847,7 +55847,7 @@
       "ar": "إِندجِنِيَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -56381,7 +56381,7 @@
   },
   {
     "word": "experienced",
-    "meaning": "مجرّب",
+    "meaning": "صاحب خبرة",
     "pos": "",
     "field": "interviews",
     "us": {
@@ -56393,7 +56393,7 @@
       "ar": "إِكسپِيَرِيَنست"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -56429,7 +56429,7 @@
   },
   {
     "word": "loyalty",
-    "meaning": "الولاء",
+    "meaning": "ولاء العملاء",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -56441,7 +56441,7 @@
       "ar": "لُويَلتِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -56797,7 +56797,7 @@
   },
   {
     "word": "remote",
-    "meaning": "بعيد",
+    "meaning": "العمل عن بُعد (أونلاين)",
     "pos": "",
     "field": "hr",
     "us": {
@@ -56809,7 +56809,7 @@
       "ar": "رِمُوت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -56995,7 +56995,7 @@
   },
   {
     "word": "helpful",
-    "meaning": "مساعد",
+    "meaning": "متعاون / مفيد",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -57007,7 +57007,7 @@
       "ar": "هِلپفَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -57029,7 +57029,7 @@
   },
   {
     "word": "sync",
-    "meaning": "المصاحبة",
+    "meaning": "مزامنة البيانات",
     "pos": "",
     "field": "it",
     "us": {
@@ -57041,7 +57041,7 @@
       "ar": "سِنك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -57853,7 +57853,7 @@
       "ar": "تَالَنتِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -58376,7 +58376,7 @@
   },
   {
     "word": "development",
-    "meaning": "التطوير",
+    "meaning": "التطوير (البرمجي)",
     "pos": "",
     "field": "it",
     "us": {
@@ -58388,7 +58388,7 @@
       "ar": "دِڤِلَپمَنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -58405,7 +58405,7 @@
       "ar": "إِمِدجِز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -58439,7 +58439,7 @@
       "ar": "جلُوبَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -58461,7 +58461,7 @@
   },
   {
     "word": "sharing",
-    "meaning": "الإشتراك",
+    "meaning": "مشاركة المحتوى",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -58473,7 +58473,7 @@
       "ar": "شِيَرِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -58755,7 +58755,7 @@
   },
   {
     "word": "tracking",
-    "meaning": "التتبع",
+    "meaning": "تتبع الشحنات",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -58767,7 +58767,7 @@
       "ar": "ترَاكِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -58803,7 +58803,7 @@
   },
   {
     "word": "connect",
-    "meaning": "أوصل",
+    "meaning": "يتصل / يربط",
     "pos": "",
     "field": "it",
     "us": {
@@ -58815,7 +58815,7 @@
       "ar": "كَنِكت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -58970,7 +58970,7 @@
   },
   {
     "word": "solved",
-    "meaning": "محلول",
+    "meaning": "تم حلّها",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -58982,12 +58982,12 @@
       "ar": "سُلڤد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "wealth",
-    "meaning": "الثروة",
+    "meaning": "ثروة",
     "pos": "",
     "field": "business",
     "us": {
@@ -58999,7 +58999,7 @@
       "ar": "وِلث"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -59157,7 +59157,7 @@
   },
   {
     "word": "colleague",
-    "meaning": "الزميل",
+    "meaning": "زميل عمل",
     "pos": "",
     "field": "hr",
     "us": {
@@ -59169,7 +59169,7 @@
       "ar": "كُلِيج"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -59403,7 +59403,7 @@
   },
   {
     "word": "appeal",
-    "meaning": "يستأنف",
+    "meaning": "جاذبية / يستهوي الجمهور",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -59415,7 +59415,7 @@
       "ar": "أَپِيل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -59615,7 +59615,7 @@
   },
   {
     "word": "branch",
-    "meaning": "الفرع",
+    "meaning": "فرع",
     "pos": "",
     "field": "business",
     "us": {
@@ -59627,7 +59627,7 @@
       "ar": "برَانتش"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -59797,7 +59797,7 @@
       "ar": "مَانِدجمَنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -60113,7 +60113,7 @@
   },
   {
     "word": "employees",
-    "meaning": "المستخدمون",
+    "meaning": "الموظفون",
     "pos": "",
     "field": "hr",
     "us": {
@@ -60125,7 +60125,7 @@
       "ar": "إِمپلُويِيز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -60385,7 +60385,7 @@
   },
   {
     "word": "leaders",
-    "meaning": "الزعماء",
+    "meaning": "القادة",
     "pos": "",
     "field": "business",
     "us": {
@@ -60397,7 +60397,7 @@
       "ar": "لِيدَز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -60665,7 +60665,7 @@
   },
   {
     "word": "cable",
-    "meaning": "السلك",
+    "meaning": "كابل / سلك توصيل",
     "pos": "",
     "field": "it",
     "us": {
@@ -60677,7 +60677,7 @@
       "ar": "كِيْبَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -60849,7 +60849,7 @@
   },
   {
     "word": "explained",
-    "meaning": "موضّح",
+    "meaning": "تم شرحه / موضَّح",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -60861,7 +60861,7 @@
       "ar": "إِكسپلِيْند"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -60985,7 +60985,7 @@
   },
   {
     "word": "payment",
-    "meaning": "الدفعة",
+    "meaning": "الدفعة المالية / السداد",
     "pos": "",
     "field": "sales",
     "us": {
@@ -60997,7 +60997,7 @@
       "ar": "پِيْمَنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -61135,7 +61135,7 @@
   },
   {
     "word": "colleagues",
-    "meaning": "الزملاء",
+    "meaning": "زملاء العمل",
     "pos": "",
     "field": "hr",
     "us": {
@@ -61147,7 +61147,7 @@
       "ar": "كُلِيجز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -61336,7 +61336,7 @@
   },
   {
     "word": "battery",
-    "meaning": "البطّاريّة",
+    "meaning": "البطارية",
     "pos": "",
     "field": "it",
     "us": {
@@ -61348,7 +61348,7 @@
       "ar": "بَاتَرِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -61370,7 +61370,7 @@
   },
   {
     "word": "pound",
-    "meaning": "الباون",
+    "meaning": "جنيه (إسترليني أو مصري)",
     "pos": "",
     "field": "sales",
     "us": {
@@ -61382,7 +61382,7 @@
       "ar": "پَاوند"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -61984,7 +61984,7 @@
   },
   {
     "word": "labor",
-    "meaning": "العمل",
+    "meaning": "القوى العاملة / عمالة",
     "pos": "",
     "field": "hr",
     "us": {
@@ -61996,7 +61996,7 @@
       "ar": "لِيْبَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -62103,7 +62103,7 @@
   },
   {
     "word": "meetings",
-    "meaning": "اجتماعات",
+    "meaning": "الاجتماعات",
     "pos": "",
     "field": "business",
     "us": {
@@ -62115,7 +62115,7 @@
       "ar": "مِيتِنز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -62230,7 +62230,7 @@
   },
   {
     "word": "satellite",
-    "meaning": "القمر الصناعي",
+    "meaning": "قمر صناعي",
     "pos": "",
     "field": "it",
     "us": {
@@ -62242,7 +62242,7 @@
       "ar": "سَاتَلَايت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -62793,7 +62793,7 @@
   },
   {
     "word": "retired",
-    "meaning": "متقاعد",
+    "meaning": "متقاعد / على المعاش",
     "pos": "",
     "field": "hr",
     "us": {
@@ -62805,7 +62805,7 @@
       "ar": "رِتَايَد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -62892,7 +62892,7 @@
   },
   {
     "word": "patch",
-    "meaning": "الرقعة",
+    "meaning": "تحديث أمني / ترقيع برمجي",
     "pos": "",
     "field": "it",
     "us": {
@@ -62904,7 +62904,7 @@
       "ar": "پَاتش"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -62994,7 +62994,7 @@
   },
   {
     "word": "returns",
-    "meaning": "يعاود",
+    "meaning": "المرتجعات",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -63006,7 +63006,7 @@
       "ar": "رِتِينز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -63107,7 +63107,7 @@
   },
   {
     "word": "creative",
-    "meaning": "مبدع",
+    "meaning": "إبداعي / مبدع",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -63119,7 +63119,7 @@
       "ar": "كرِيِيْتِڤ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -63594,7 +63594,7 @@
   },
   {
     "word": "bid",
-    "meaning": "العرض",
+    "meaning": "عرض سعر / مزايدة",
     "pos": "",
     "field": "sales",
     "us": {
@@ -63606,7 +63606,7 @@
       "ar": "بِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -63925,7 +63925,7 @@
   },
   {
     "word": "damaged",
-    "meaning": "متضرّر",
+    "meaning": "تالف / متضرّر",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -63937,7 +63937,7 @@
       "ar": "دَامِدجد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -64095,7 +64095,7 @@
   },
   {
     "word": "fund",
-    "meaning": "الصندوق",
+    "meaning": "صندوق تمويل / يموّل",
     "pos": "",
     "field": "business",
     "us": {
@@ -64107,7 +64107,7 @@
       "ar": "فَند"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -64146,7 +64146,7 @@
   },
   {
     "word": "web",
-    "meaning": "شبكة",
+    "meaning": "الويب / شبكة الإنترنت",
     "pos": "",
     "field": "it",
     "us": {
@@ -64158,7 +64158,7 @@
       "ar": "وِب"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -64259,7 +64259,7 @@
   },
   {
     "word": "editor",
-    "meaning": "المحرّر",
+    "meaning": "محرّر محتوى",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -64271,7 +64271,7 @@
       "ar": "إِدِتَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -64989,7 +64989,7 @@
   },
   {
     "word": "computers",
-    "meaning": "الحاسبات",
+    "meaning": "أجهزة الحاسوب",
     "pos": "",
     "field": "it",
     "us": {
@@ -65001,7 +65001,7 @@
       "ar": "كَمپيُوتَز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -65153,7 +65153,7 @@
   },
   {
     "word": "repair",
-    "meaning": "التصليح",
+    "meaning": "إصلاح / صيانة",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -65162,7 +65162,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -65181,7 +65181,7 @@
   },
   {
     "word": "executive",
-    "meaning": "المدير التنفيذي",
+    "meaning": "مدير تنفيذي",
     "pos": "",
     "field": "business",
     "us": {
@@ -65193,7 +65193,7 @@
       "ar": "إِجزِكيُوتِڤ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -65588,7 +65588,7 @@
   },
   {
     "word": "operations",
-    "meaning": "العمليات",
+    "meaning": "العمليات التشغيلية",
     "pos": "",
     "field": "business",
     "us": {
@@ -65600,7 +65600,7 @@
       "ar": "أُپَرِيْشَنز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -65953,7 +65953,7 @@
   },
   {
     "word": "click",
-    "meaning": "إنقر",
+    "meaning": "نقرة / ينقر",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -65965,7 +65965,7 @@
       "ar": "كلِك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -66658,7 +66658,7 @@
   },
   {
     "word": "bugs",
-    "meaning": "البقّ",
+    "meaning": "أخطاء برمجية (Bugs)",
     "pos": "",
     "field": "it",
     "us": {
@@ -66670,7 +66670,7 @@
       "ar": "بَجز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -67371,7 +67371,7 @@
   },
   {
     "word": "boot",
-    "meaning": "الحذاء",
+    "meaning": "إقلاع النظام / تشغيل الجهاز",
     "pos": "",
     "field": "it",
     "us": {
@@ -67383,7 +67383,7 @@
       "ar": "بُوت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -67453,7 +67453,7 @@
   },
   {
     "word": "concerns",
-    "meaning": "المخاوف",
+    "meaning": "مخاوف / ملاحظات العميل",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -67465,7 +67465,7 @@
       "ar": "كَنسِينز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -67555,7 +67555,7 @@
   },
   {
     "word": "fee",
-    "meaning": "الأجر",
+    "meaning": "رسوم خدمة",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -67567,7 +67567,7 @@
       "ar": "فِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -67606,7 +67606,7 @@
   },
   {
     "word": "holidays",
-    "meaning": "العطل",
+    "meaning": "الإجازات الرسمية",
     "pos": "",
     "field": "hr",
     "us": {
@@ -67618,7 +67618,7 @@
       "ar": "هُلِدِيْز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -67821,7 +67821,7 @@
   },
   {
     "word": "candidate",
-    "meaning": "المرشّح",
+    "meaning": "مرشّح للوظيفة",
     "pos": "",
     "field": "interviews",
     "us": {
@@ -67833,7 +67833,7 @@
       "ar": "كَاندِدِيْت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -68113,7 +68113,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -68446,7 +68446,7 @@
   },
   {
     "word": "cart",
-    "meaning": "العربة",
+    "meaning": "عربة التسوّق",
     "pos": "",
     "field": "sales",
     "us": {
@@ -68458,7 +68458,7 @@
       "ar": "كَات"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -69428,7 +69428,7 @@
   },
   {
     "word": "scan",
-    "meaning": "المسح",
+    "meaning": "فحص (للفيروسات أو الشبكة)",
     "pos": "",
     "field": "it",
     "us": {
@@ -69440,7 +69440,7 @@
       "ar": "سكَان"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -69457,7 +69457,7 @@
       "ar": "إِلِكترُنِك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -69688,7 +69688,7 @@
   },
   {
     "word": "economy",
-    "meaning": "الإقتصاد",
+    "meaning": "الاقتصاد",
     "pos": "",
     "field": "business",
     "us": {
@@ -69700,7 +69700,7 @@
       "ar": "إِكُنَمِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -69883,7 +69883,7 @@
   },
   {
     "word": "document",
-    "meaning": "الوثيقة",
+    "meaning": "مستند / وثيقة",
     "pos": "",
     "field": "business",
     "us": {
@@ -69892,7 +69892,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -70265,7 +70265,7 @@
   },
   {
     "word": "deposit",
-    "meaning": "الإيداع",
+    "meaning": "عربون / إيداع",
     "pos": "",
     "field": "sales",
     "us": {
@@ -70277,7 +70277,7 @@
       "ar": "دِپُسِت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -70291,7 +70291,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -70466,7 +70466,7 @@
   },
   {
     "word": "assistance",
-    "meaning": "المساعدة",
+    "meaning": "مساعدة",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -70478,7 +70478,7 @@
       "ar": "أَسِستَنس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -70681,7 +70681,7 @@
   },
   {
     "word": "apologies",
-    "meaning": "الاعتذارات",
+    "meaning": "اعتذارات",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -70693,12 +70693,12 @@
       "ar": "أَپُلَدجِز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "personnel",
-    "meaning": "الموظفون",
+    "meaning": "شؤون الموظفين",
     "pos": "",
     "field": "hr",
     "us": {
@@ -70710,7 +70710,7 @@
       "ar": "پِيسَنِل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -70907,7 +70907,7 @@
   },
   {
     "word": "journalist",
-    "meaning": "الصحفي",
+    "meaning": "صحفي",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -70919,7 +70919,7 @@
       "ar": "دجِينَلِست"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -70941,7 +70941,7 @@
   },
   {
     "word": "operator",
-    "meaning": "المشغل",
+    "meaning": "موظف سنترال / تشغيل",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -70953,7 +70953,7 @@
       "ar": "أُپَرِيْتَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -71283,7 +71283,7 @@
   },
   {
     "word": "error",
-    "meaning": "الخطأ",
+    "meaning": "خطأ تقني",
     "pos": "",
     "field": "it",
     "us": {
@@ -71295,7 +71295,7 @@
       "ar": "إِرَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -72202,7 +72202,7 @@
   },
   {
     "word": "application",
-    "meaning": "الطّلب",
+    "meaning": "تطبيق / برنامج",
     "pos": "",
     "field": "it",
     "us": {
@@ -72214,7 +72214,7 @@
       "ar": "أَپلِكِيْشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -72231,7 +72231,7 @@
       "ar": "پرَفِشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -72315,7 +72315,7 @@
   },
   {
     "word": "crashed",
-    "meaning": "متحطّم",
+    "meaning": "تعطّل فجأة / انهار",
     "pos": "",
     "field": "it",
     "us": {
@@ -72327,7 +72327,7 @@
       "ar": "كرَاشت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -72482,7 +72482,7 @@
   },
   {
     "word": "visual",
-    "meaning": "بصري",
+    "meaning": "بصري / مرئي",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -72494,7 +72494,7 @@
       "ar": "ڤِچُوَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -72742,7 +72742,7 @@
   },
   {
     "word": "bargain",
-    "meaning": "البيعة الرّابحة",
+    "meaning": "صفقة رابحة / سعر ممتاز",
     "pos": "",
     "field": "sales",
     "us": {
@@ -72754,7 +72754,7 @@
       "ar": "بَاجِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -73359,7 +73359,7 @@
   },
   {
     "word": "corporate",
-    "meaning": "الشركة",
+    "meaning": "خاص بالشركات / مؤسسي",
     "pos": "",
     "field": "business",
     "us": {
@@ -73371,7 +73371,7 @@
       "ar": "كُوپَرَت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -73407,7 +73407,7 @@
   },
   {
     "word": "replaced",
-    "meaning": "إستبدل",
+    "meaning": "تم استبداله",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -73419,7 +73419,7 @@
       "ar": "رِپلِيْست"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -73543,7 +73543,7 @@
   },
   {
     "word": "requested",
-    "meaning": "مطلوب",
+    "meaning": "مطلوب / تم طلبه",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -73555,7 +73555,7 @@
       "ar": "رِكوِستِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -73973,7 +73973,7 @@
   },
   {
     "word": "risks",
-    "meaning": "الأخطار",
+    "meaning": "المخاطر",
     "pos": "",
     "field": "business",
     "us": {
@@ -73985,7 +73985,7 @@
       "ar": "رِسكس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -74109,7 +74109,7 @@
   },
   {
     "word": "relations",
-    "meaning": "العلاقات",
+    "meaning": "العلاقات (العامة)",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -74121,7 +74121,7 @@
       "ar": "رِلِيْشَنز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -74581,7 +74581,7 @@
   },
   {
     "word": "certificate",
-    "meaning": "الشهادة",
+    "meaning": "شهادة معتمدة",
     "pos": "",
     "field": "interviews",
     "us": {
@@ -74590,7 +74590,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -75019,7 +75019,7 @@
   },
   {
     "word": "tech",
-    "meaning": "التقنية",
+    "meaning": "التقنية / التكنولوجيا",
     "pos": "",
     "field": "it",
     "us": {
@@ -75028,7 +75028,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -75316,7 +75316,7 @@
   },
   {
     "word": "designer",
-    "meaning": "المصمم",
+    "meaning": "مصمم جرافيك / تصميم",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -75328,7 +75328,7 @@
       "ar": "دِزَاينَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -75583,7 +75583,7 @@
       "ar": "دِيلز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -75690,7 +75690,7 @@
   },
   {
     "word": "tender",
-    "meaning": "العرض",
+    "meaning": "مناقصة / عطاء رسمي",
     "pos": "",
     "field": "sales",
     "us": {
@@ -75702,7 +75702,7 @@
       "ar": "تِندَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -76141,7 +76141,7 @@
       "ar": "إِلِكترِكَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -76375,7 +76375,7 @@
   },
   {
     "word": "published",
-    "meaning": "منشور",
+    "meaning": "منشور (محتوى)",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -76387,7 +76387,7 @@
       "ar": "پَبلِشت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -76573,7 +76573,7 @@
   },
   {
     "word": "technical",
-    "meaning": "تقني",
+    "meaning": "تقني / فني",
     "pos": "",
     "field": "it",
     "us": {
@@ -76585,7 +76585,7 @@
       "ar": "تِكنِكَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -76802,7 +76802,7 @@
   },
   {
     "word": "retire",
-    "meaning": "تقاعد",
+    "meaning": "يتقاعد / يخرج معاش",
     "pos": "",
     "field": "hr",
     "us": {
@@ -76814,7 +76814,7 @@
       "ar": "رِتَايَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -77679,7 +77679,7 @@
   },
   {
     "word": "funds",
-    "meaning": "الأموال",
+    "meaning": "الأموال / التمويل",
     "pos": "",
     "field": "business",
     "us": {
@@ -77691,7 +77691,7 @@
       "ar": "فَندز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -77807,7 +77807,7 @@
       "ar": "إِندجِنِيَرِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -77846,7 +77846,7 @@
   },
   {
     "word": "broadcast",
-    "meaning": "البرنامج",
+    "meaning": "بث إذاعي أو تلفزيوني",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -77858,7 +77858,7 @@
       "ar": "برُودكَاست"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -78327,7 +78327,7 @@
   },
   {
     "word": "protocol",
-    "meaning": "النظام",
+    "meaning": "بروتوكول اتصال",
     "pos": "",
     "field": "it",
     "us": {
@@ -78339,7 +78339,7 @@
       "ar": "پرُوتَكُل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -78407,7 +78407,7 @@
       "ar": "پرُدَكتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -78480,7 +78480,7 @@
   },
   {
     "word": "discipline",
-    "meaning": "الإنضباط",
+    "meaning": "الانضباط الوظيفي",
     "pos": "",
     "field": "hr",
     "us": {
@@ -78492,7 +78492,7 @@
       "ar": "دِسِپلِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -78514,7 +78514,7 @@
   },
   {
     "word": "absence",
-    "meaning": "الغياب، انعدام",
+    "meaning": "الغياب عن العمل",
     "pos": "",
     "field": "hr",
     "us": {
@@ -78526,7 +78526,7 @@
       "ar": "أَبسَنس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -78809,7 +78809,7 @@
       "ar": "ڤَاليُوز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -78964,7 +78964,7 @@
   },
   {
     "word": "celebrity",
-    "meaning": "المشهور",
+    "meaning": "شخصية مشهورة / مؤثر",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -78976,7 +78976,7 @@
       "ar": "سَلِبرِتِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -78998,7 +78998,7 @@
   },
   {
     "word": "stores",
-    "meaning": "المخازن",
+    "meaning": "المتاجر / المحلات",
     "pos": "",
     "field": "sales",
     "us": {
@@ -79010,7 +79010,7 @@
       "ar": "ستُوز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -79134,7 +79134,7 @@
   },
   {
     "word": "bonus",
-    "meaning": "المكافأة",
+    "meaning": "مكافأة مالية / بونص",
     "pos": "",
     "field": "sales",
     "us": {
@@ -79146,7 +79146,7 @@
       "ar": "بُونَس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -79417,7 +79417,7 @@
   },
   {
     "word": "sector",
-    "meaning": "القطاع",
+    "meaning": "قطاع اقتصادي",
     "pos": "",
     "field": "business",
     "us": {
@@ -79429,7 +79429,7 @@
       "ar": "سِكتَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -79446,7 +79446,7 @@
       "ar": "إِنكَم"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -79686,7 +79686,7 @@
   },
   {
     "word": "shares",
-    "meaning": "الأسهم",
+    "meaning": "أسهم الشركة",
     "pos": "",
     "field": "business",
     "us": {
@@ -79698,7 +79698,7 @@
       "ar": "شِيَز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -80221,7 +80221,7 @@
       "ar": "دِتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -80359,7 +80359,7 @@
   },
   {
     "word": "laptop",
-    "meaning": "الحاسوب النقال",
+    "meaning": "كمبيوتر محمول (لابتوب)",
     "pos": "",
     "field": "it",
     "us": {
@@ -80371,7 +80371,7 @@
       "ar": "لَاپتُپ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -80469,7 +80469,7 @@
   },
   {
     "word": "expenses",
-    "meaning": "النفقات",
+    "meaning": "المصروفات / النفقات",
     "pos": "",
     "field": "sales",
     "us": {
@@ -80481,7 +80481,7 @@
       "ar": "إِكسپِنسِز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -80602,7 +80602,7 @@
   },
   {
     "word": "retirement",
-    "meaning": "التقاعد",
+    "meaning": "التقاعد / المعاش",
     "pos": "",
     "field": "hr",
     "us": {
@@ -80614,12 +80614,12 @@
       "ar": "رِتَايَمَنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
     "word": "platform",
-    "meaning": "الرصيف",
+    "meaning": "منصّة برمجية",
     "pos": "",
     "field": "it",
     "us": {
@@ -80631,7 +80631,7 @@
       "ar": "پلَاتفُوم"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -80902,7 +80902,7 @@
   },
   {
     "word": "owners",
-    "meaning": "المالكون",
+    "meaning": "الملّاك / أصحاب العمل",
     "pos": "",
     "field": "business",
     "us": {
@@ -80914,7 +80914,7 @@
       "ar": "أُونَز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -80953,7 +80953,7 @@
   },
   {
     "word": "enterprise",
-    "meaning": "المشروع",
+    "meaning": "مؤسسة / مشروع تجاري",
     "pos": "",
     "field": "business",
     "us": {
@@ -80965,7 +80965,7 @@
       "ar": "إِنتَپرَايز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -81236,7 +81236,7 @@
   },
   {
     "word": "scheduled",
-    "meaning": "محدّد",
+    "meaning": "مُجدوَل / له موعد محدد",
     "pos": "",
     "field": "hr",
     "us": {
@@ -81248,7 +81248,7 @@
       "ar": "شِديُولد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -81389,7 +81389,7 @@
   },
   {
     "word": "reference",
-    "meaning": "الإشارة",
+    "meaning": "مرجع / جهة تزكية في السيرة الذاتية",
     "pos": "",
     "field": "interviews",
     "us": {
@@ -81401,7 +81401,7 @@
       "ar": "رِفرَنس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -81621,7 +81621,7 @@
       "ar": "پرَايسِز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -81773,7 +81773,7 @@
   },
   {
     "word": "password",
-    "meaning": "كلمة السر",
+    "meaning": "كلمة المرور",
     "pos": "",
     "field": "it",
     "us": {
@@ -81785,7 +81785,7 @@
       "ar": "پَاسوِيد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -81977,7 +81977,7 @@
       "ar": "أُفَز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -82047,7 +82047,7 @@
   },
   {
     "word": "approval",
-    "meaning": "الموافقة",
+    "meaning": "موافقة / اعتماد رسمي",
     "pos": "",
     "field": "business",
     "us": {
@@ -82059,7 +82059,7 @@
       "ar": "أَپرُوڤَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -82296,7 +82296,7 @@
   },
   {
     "word": "domestic",
-    "meaning": "محلي",
+    "meaning": "محلي / داخلي",
     "pos": "",
     "field": "business",
     "us": {
@@ -82308,7 +82308,7 @@
       "ar": "دَمِستِك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -82330,7 +82330,7 @@
   },
   {
     "word": "hack",
-    "meaning": "المأجور",
+    "meaning": "اختراق / حل برمجي سريع",
     "pos": "",
     "field": "it",
     "us": {
@@ -82342,7 +82342,7 @@
       "ar": "هَاك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -82570,7 +82570,7 @@
   },
   {
     "word": "reply",
-    "meaning": "الإجابة",
+    "meaning": "رد / يجيب",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -82582,7 +82582,7 @@
       "ar": "رِپلَاي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -82884,7 +82884,7 @@
   },
   {
     "word": "economic",
-    "meaning": "إقتصادي",
+    "meaning": "اقتصادي",
     "pos": "",
     "field": "business",
     "us": {
@@ -82896,7 +82896,7 @@
       "ar": "إيكَنُمِك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -83421,7 +83421,7 @@
   },
   {
     "word": "email",
-    "meaning": "البريد الإلكترونيّ",
+    "meaning": "البريد الإلكتروني (إيميل)",
     "pos": "",
     "field": "it",
     "us": {
@@ -83430,7 +83430,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -83845,7 +83845,7 @@
   },
   {
     "word": "publicity",
-    "meaning": "الدعاية والإعلان",
+    "meaning": "الدعاية والتغطية الإعلامية",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -83857,7 +83857,7 @@
       "ar": "پَبلِسِتِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -84110,7 +84110,7 @@
   },
   {
     "word": "presentation",
-    "meaning": "التقديم",
+    "meaning": "عرض تقديمي (برزنتيشن)",
     "pos": "",
     "field": "business",
     "us": {
@@ -84122,7 +84122,7 @@
       "ar": "پرِزَنتِيْشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -84209,7 +84209,7 @@
   },
   {
     "word": "accomplished",
-    "meaning": "بارع، مُتمّم",
+    "meaning": "مُنجِز / صاحب إنجازات بارزة",
     "pos": "",
     "field": "interviews",
     "us": {
@@ -84221,7 +84221,7 @@
       "ar": "أَكُمپلِشت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -84291,7 +84291,7 @@
   },
   {
     "word": "exception",
-    "meaning": "الإستثناء",
+    "meaning": "استثناء برمجي (Exception)",
     "pos": "",
     "field": "it",
     "us": {
@@ -84303,7 +84303,7 @@
       "ar": "إِكسِپشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -84354,7 +84354,7 @@
       "ar": "سِجنَلز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -86381,7 +86381,7 @@
       "ar": "ستَاندَدز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -86471,7 +86471,7 @@
   },
   {
     "word": "targets",
-    "meaning": "الأهداف",
+    "meaning": "الأهداف المستهدفة (تارجت)",
     "pos": "",
     "field": "business",
     "us": {
@@ -86483,7 +86483,7 @@
       "ar": "تَاجِتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -86851,7 +86851,7 @@
       "ar": "سِلز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -86958,7 +86958,7 @@
   },
   {
     "word": "engage",
-    "meaning": "إشغل",
+    "meaning": "يتفاعل / يجذب تفاعل الجمهور",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -86970,7 +86970,7 @@
       "ar": "إِنجِيْدج"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -87151,7 +87151,7 @@
       "ar": "كَمپلِيْنتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -87207,7 +87207,7 @@
   },
   {
     "word": "qualified",
-    "meaning": "مؤهّل",
+    "meaning": "مؤهّل للوظيفة",
     "pos": "",
     "field": "interviews",
     "us": {
@@ -87219,7 +87219,7 @@
       "ar": "كوُلِفَايد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -87369,7 +87369,7 @@
       "ar": "لِيدَشِپ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -87403,7 +87403,7 @@
       "ar": "أَمبِشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -88044,7 +88044,7 @@
   },
   {
     "word": "cancelled",
-    "meaning": "ملغي",
+    "meaning": "ملغى (الصيغة البريطانية)",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -88056,7 +88056,7 @@
       "ar": "كَانسَلد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -88129,7 +88129,7 @@
   },
   {
     "word": "canceled",
-    "meaning": "ملغي",
+    "meaning": "ملغى (الصيغة الأمريكية)",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -88138,7 +88138,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -89042,7 +89042,7 @@
   },
   {
     "word": "approved",
-    "meaning": "وافق",
+    "meaning": "مُعتمَد / موافَق عليه",
     "pos": "",
     "field": "business",
     "us": {
@@ -89054,7 +89054,7 @@
       "ar": "أَپرُوڤد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -89076,7 +89076,7 @@
   },
   {
     "word": "annual",
-    "meaning": "النّبات الحوليّ",
+    "meaning": "سنوي",
     "pos": "",
     "field": "business",
     "us": {
@@ -89088,7 +89088,7 @@
       "ar": "أَنيُوَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -89183,7 +89183,7 @@
   },
   {
     "word": "graduated",
-    "meaning": "متدرّج",
+    "meaning": "تخرّج / خريج",
     "pos": "",
     "field": "interviews",
     "us": {
@@ -89195,7 +89195,7 @@
       "ar": "جرَاديُوِيْتِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -89333,7 +89333,7 @@
   },
   {
     "word": "shops",
-    "meaning": "الدكاكين",
+    "meaning": "المتاجر / المحلات",
     "pos": "",
     "field": "sales",
     "us": {
@@ -89345,7 +89345,7 @@
       "ar": "شُپس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -89743,7 +89743,7 @@
   },
   {
     "word": "welfare",
-    "meaning": "الرفاهية",
+    "meaning": "رعاية الموظفين ورفاهيتهم",
     "pos": "",
     "field": "hr",
     "us": {
@@ -89755,7 +89755,7 @@
       "ar": "وِلفِيَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -89811,7 +89811,7 @@
   },
   {
     "word": "advertising",
-    "meaning": "الإعلان",
+    "meaning": "الإعلانات والترويج",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -89823,7 +89823,7 @@
       "ar": "أَدڤَتَايزِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -89910,7 +89910,7 @@
   },
   {
     "word": "circuit",
-    "meaning": "الدائرة",
+    "meaning": "دائرة إلكترونية",
     "pos": "",
     "field": "it",
     "us": {
@@ -89922,7 +89922,7 @@
       "ar": "سِيكِت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -90471,7 +90471,7 @@
       "ar": "إِندَسترِيَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -90493,7 +90493,7 @@
   },
   {
     "word": "labour",
-    "meaning": "العمل",
+    "meaning": "القوى العاملة (الصيغة البريطانية)",
     "pos": "",
     "field": "hr",
     "us": {
@@ -90505,7 +90505,7 @@
       "ar": "لِيْبَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -91025,7 +91025,7 @@
   },
   {
     "word": "videos",
-    "meaning": "الفيديوات",
+    "meaning": "مقاطع الفيديو",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -91037,7 +91037,7 @@
       "ar": "ڤِدِيَُز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -91280,7 +91280,7 @@
   },
   {
     "word": "update",
-    "meaning": "التجديد",
+    "meaning": "تحديث / يُحدّث",
     "pos": "",
     "field": "it",
     "us": {
@@ -91289,7 +91289,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -91464,7 +91464,7 @@
   },
   {
     "word": "representative",
-    "meaning": "الممثل",
+    "meaning": "ممثل خدمة العملاء",
     "pos": "",
     "field": "customer-service",
     "us": {
@@ -91476,7 +91476,7 @@
       "ar": "رِپرِزِنتَتِڤ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -91959,7 +91959,7 @@
   },
   {
     "word": "corporation",
-    "meaning": "الشركة",
+    "meaning": "شركة كبرى / مؤسسة",
     "pos": "",
     "field": "business",
     "us": {
@@ -91971,7 +91971,7 @@
       "ar": "كُوپَرِيْشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -91988,7 +91988,7 @@
       "ar": "بَايز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -92259,7 +92259,7 @@
   },
   {
     "word": "graduation",
-    "meaning": "التخّرج",
+    "meaning": "التخرّج",
     "pos": "",
     "field": "interviews",
     "us": {
@@ -92271,7 +92271,7 @@
       "ar": "جرَاديُوِيْشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -92426,7 +92426,7 @@
   },
   {
     "word": "software",
-    "meaning": "البرامج",
+    "meaning": "البرمجيات (سوفت وير)",
     "pos": "",
     "field": "it",
     "us": {
@@ -92438,7 +92438,7 @@
       "ar": "سُفتوِيَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -92899,7 +92899,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -93213,7 +93213,7 @@
       "ar": "أُفِسِز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -93793,7 +93793,7 @@
   },
   {
     "word": "objective",
-    "meaning": "الهدف",
+    "meaning": "هدف",
     "pos": "",
     "field": "business",
     "us": {
@@ -93805,7 +93805,7 @@
       "ar": "أُبدجِكتِڤ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -93827,7 +93827,7 @@
   },
   {
     "word": "attract",
-    "meaning": "اجذب",
+    "meaning": "يجذب (العملاء)",
     "pos": "",
     "field": "marketing",
     "us": {
@@ -93839,7 +93839,7 @@
       "ar": "أَترَاكت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -94079,7 +94079,7 @@
   },
   {
     "word": "achieved",
-    "meaning": "حقّق",
+    "meaning": "تم تحقيقه / أنجز",
     "pos": "",
     "field": "business",
     "us": {
@@ -94091,7 +94091,7 @@
       "ar": "أَتشِيڤد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -94444,7 +94444,7 @@
   },
   {
     "word": "resign",
-    "meaning": "إستقل",
+    "meaning": "يستقيل رسميًا",
     "pos": "",
     "field": "hr",
     "us": {
@@ -94453,7 +94453,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {
@@ -94892,7 +94892,7 @@
       "ar": "دِدجِتَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": true
   },
   {

@@ -1,0 +1,2800 @@
+{
+  "updated_count": 464,
+  "remaining_specialist_unreviewed": 0,
+  "remaining_details": [],
+  "by_track": {
+    "interviews": 23,
+    "hr": 42,
+    "marketing": 55,
+    "sales": 56,
+    "it": 76,
+    "customer-service": 97,
+    "business": 115
+  },
+  "changes": [
+    {
+      "field": "business",
+      "word": "decision",
+      "old": "قرار",
+      "new": "قرار"
+    },
+    {
+      "field": "business",
+      "word": "achieve",
+      "old": "يحقق",
+      "new": "يُحقّق"
+    },
+    {
+      "field": "business",
+      "word": "advice",
+      "old": "نصيحة",
+      "new": "نصيحة / استشارة"
+    },
+    {
+      "field": "interviews",
+      "word": "confident",
+      "old": "واثق",
+      "new": "واثق من نفسه"
+    },
+    {
+      "field": "customer-service",
+      "word": "explain",
+      "old": "يشرح",
+      "new": "يشرح / يوضّح"
+    },
+    {
+      "field": "business",
+      "word": "increase",
+      "old": "يزوّد",
+      "new": "زيادة / يزداد"
+    },
+    {
+      "field": "customer-service",
+      "word": "please",
+      "old": "رجاء",
+      "new": "من فضلك / لو سمحت"
+    },
+    {
+      "field": "customer-service",
+      "word": "sorry",
+      "old": "آسف",
+      "new": "آسف / أعتذر"
+    },
+    {
+      "field": "customer-service",
+      "word": "thank",
+      "old": "إشكر",
+      "new": "يشكر"
+    },
+    {
+      "field": "hr",
+      "word": "work",
+      "old": "العمل",
+      "new": "العمل / يشتغل"
+    },
+    {
+      "field": "customer-service",
+      "word": "call",
+      "old": "النداء",
+      "new": "مكالمة / يتصل"
+    },
+    {
+      "field": "sales",
+      "word": "money",
+      "old": "المال",
+      "new": "المال / الفلوس"
+    },
+    {
+      "field": "customer-service",
+      "word": "thanks",
+      "old": "شكرا",
+      "new": "شكرًا"
+    },
+    {
+      "field": "customer-service",
+      "word": "kind",
+      "old": "النوع",
+      "new": "لطيف / نوع"
+    },
+    {
+      "field": "hr",
+      "word": "course",
+      "old": "الفصل",
+      "new": "دورة تدريبية / كورس"
+    },
+    {
+      "field": "customer-service",
+      "word": "wrong",
+      "old": "الخطأ",
+      "new": "خاطئ / غير صحيح"
+    },
+    {
+      "field": "customer-service",
+      "word": "listen",
+      "old": "إستمع",
+      "new": "يستمع باهتمام"
+    },
+    {
+      "field": "hr",
+      "word": "job",
+      "old": "الشغل",
+      "new": "وظيفة / شغل"
+    },
+    {
+      "field": "customer-service",
+      "word": "phone",
+      "old": "الهاتف",
+      "new": "هاتف / تليفون"
+    },
+    {
+      "field": "customer-service",
+      "word": "problem",
+      "old": "المشكلة",
+      "new": "مشكلة"
+    },
+    {
+      "field": "business",
+      "word": "business",
+      "old": "التّجارة",
+      "new": "الأعمال التجارية / بيزنس"
+    },
+    {
+      "field": "hr",
+      "word": "working",
+      "old": "العمل",
+      "new": "العمل / يعمل"
+    },
+    {
+      "field": "customer-service",
+      "word": "late",
+      "old": "متأخرا",
+      "new": "متأخر"
+    },
+    {
+      "field": "sales",
+      "word": "pay",
+      "old": "الدفع",
+      "new": "يدفع / الراتب"
+    },
+    {
+      "field": "customer-service",
+      "word": "check",
+      "old": "المراقبة",
+      "new": "يتحقق من / يفحص"
+    },
+    {
+      "field": "marketing",
+      "word": "story",
+      "old": "القصّة",
+      "new": "قصة تسويقية / ستوري"
+    },
+    {
+      "field": "customer-service",
+      "word": "trouble",
+      "old": "المشكلة",
+      "new": "مشكلة / عطل"
+    },
+    {
+      "field": "business",
+      "word": "office",
+      "old": "المكتب",
+      "new": "مكتب"
+    },
+    {
+      "field": "customer-service",
+      "word": "welcome",
+      "old": "مرحّب",
+      "new": "أهلًا وسهلًا / على الرحب والسعة"
+    },
+    {
+      "field": "sales",
+      "word": "buy",
+      "old": "اشتر",
+      "new": "يشتري"
+    },
+    {
+      "field": "business",
+      "word": "team",
+      "old": "الفريق",
+      "new": "فريق عمل"
+    },
+    {
+      "field": "it",
+      "word": "save",
+      "old": "أنقذ",
+      "new": "يحفظ (ملفًا أو تعديلًا)"
+    },
+    {
+      "field": "customer-service",
+      "word": "order",
+      "old": "الطلب",
+      "new": "طلب شراء (أوردر)"
+    },
+    {
+      "field": "business",
+      "word": "plan",
+      "old": "الخطّة",
+      "new": "خطة / يُخطّط"
+    },
+    {
+      "field": "hr",
+      "word": "sick",
+      "old": "مريض",
+      "new": "مريض (إجازة مرضية)"
+    },
+    {
+      "field": "business",
+      "word": "company",
+      "old": "الشركة",
+      "new": "شركة"
+    },
+    {
+      "field": "it",
+      "word": "drive",
+      "old": "الدافع",
+      "new": "قرص تخزين / مساحة سحابية"
+    },
+    {
+      "field": "business",
+      "word": "million",
+      "old": "مليون",
+      "new": "مليون"
+    },
+    {
+      "field": "hr",
+      "word": "worked",
+      "old": "عمل",
+      "new": "عمِل / اشتغل"
+    },
+    {
+      "field": "customer-service",
+      "word": "return",
+      "old": "يعود أدراجه",
+      "new": "إرجاع منتج / يُرجع"
+    },
+    {
+      "field": "business",
+      "word": "president",
+      "old": "الرئيس",
+      "new": "رئيس (الشركة أو المؤسسة)"
+    },
+    {
+      "field": "business",
+      "word": "law",
+      "old": "القانون",
+      "new": "القانون"
+    },
+    {
+      "field": "customer-service",
+      "word": "missing",
+      "old": "الفقدان",
+      "new": "مفقود / ناقص من الطلب"
+    },
+    {
+      "field": "business",
+      "word": "chief",
+      "old": "الرئيس",
+      "new": "رئيس / مسؤول أول"
+    },
+    {
+      "field": "business",
+      "word": "decided",
+      "old": "حازم",
+      "new": "اتّخذ قرارًا / مقرَّر"
+    },
+    {
+      "field": "customer-service",
+      "word": "ship",
+      "old": "السفينة",
+      "new": "يشحن الطلب"
+    },
+    {
+      "field": "sales",
+      "word": "sell",
+      "old": "البيع",
+      "new": "يبيع"
+    },
+    {
+      "field": "it",
+      "word": "system",
+      "old": "النظام",
+      "new": "نظام"
+    },
+    {
+      "field": "it",
+      "word": "security",
+      "old": "الأمن",
+      "new": "الأمن السيبراني / الحماية"
+    },
+    {
+      "field": "hr",
+      "word": "train",
+      "old": "القطار",
+      "new": "يُدرّب (موظفين)"
+    },
+    {
+      "field": "customer-service",
+      "word": "message",
+      "old": "الرسالة",
+      "new": "رسالة"
+    },
+    {
+      "field": "sales",
+      "word": "paid",
+      "old": "مدفوع",
+      "new": "مدفوع الأجر"
+    },
+    {
+      "field": "sales",
+      "word": "spend",
+      "old": "إصرف",
+      "new": "ينفق / يصرف"
+    },
+    {
+      "field": "customer-service",
+      "word": "bill",
+      "old": "الفاتورة",
+      "new": "فاتورة"
+    },
+    {
+      "field": "sales",
+      "word": "bought",
+      "old": "اشترى",
+      "new": "اشترى"
+    },
+    {
+      "field": "customer-service",
+      "word": "charge",
+      "old": "الأجرة",
+      "new": "يخصم رسمًا / تكلفة"
+    },
+    {
+      "field": "marketing",
+      "word": "radio",
+      "old": "الراديو",
+      "new": "إعلان راديو / إذاعة"
+    },
+    {
+      "field": "customer-service",
+      "word": "problems",
+      "old": "المشاكل",
+      "new": "مشاكل"
+    },
+    {
+      "field": "business",
+      "word": "record",
+      "old": "السجلّ",
+      "new": "سجل / يوثّق"
+    },
+    {
+      "field": "business",
+      "word": "bank",
+      "old": "البنك",
+      "new": "بنك / مصرف"
+    },
+    {
+      "field": "marketing",
+      "word": "public",
+      "old": "الجمهور",
+      "new": "الجمهور العام"
+    },
+    {
+      "field": "customer-service",
+      "word": "fix",
+      "old": "المأزق",
+      "new": "يُصلح مشكلة"
+    },
+    {
+      "field": "customer-service",
+      "word": "service",
+      "old": "الخدمة",
+      "new": "خدمة"
+    },
+    {
+      "field": "customer-service",
+      "word": "agent",
+      "old": "الوكيل",
+      "new": "موظف خدمة عملاء"
+    },
+    {
+      "field": "it",
+      "word": "saved",
+      "old": "منقذ",
+      "new": "تم حفظه"
+    },
+    {
+      "field": "marketing",
+      "word": "share",
+      "old": "السهم",
+      "new": "يُشارك المحتوى (شير)"
+    },
+    {
+      "field": "customer-service",
+      "word": "broken",
+      "old": "انكسر",
+      "new": "مكسور / لا يعمل"
+    },
+    {
+      "field": "sales",
+      "word": "spent",
+      "old": "مستهلك",
+      "new": "مُنفَق / تم صرفه"
+    },
+    {
+      "field": "it",
+      "word": "machine",
+      "old": "آلة",
+      "new": "جهاز / آلة"
+    },
+    {
+      "field": "customer-service",
+      "word": "contact",
+      "old": "الإتصال",
+      "new": "يتواصل / جهة اتصال"
+    },
+    {
+      "field": "sales",
+      "word": "store",
+      "old": "المخزن",
+      "new": "متجر / محل"
+    },
+    {
+      "field": "business",
+      "word": "lawyer",
+      "old": "المحامي",
+      "new": "محامٍ"
+    },
+    {
+      "field": "sales",
+      "word": "shop",
+      "old": "الدكان",
+      "new": "محل / يتسوّق"
+    },
+    {
+      "field": "hr",
+      "word": "quit",
+      "old": "متحرر",
+      "new": "يستقيل / يترك العمل"
+    },
+    {
+      "field": "sales",
+      "word": "cash",
+      "old": "النقد",
+      "new": "الدفع نقدًا (كاش)"
+    },
+    {
+      "field": "business",
+      "word": "board",
+      "old": "اللّوحة",
+      "new": "مجلس الإدارة"
+    },
+    {
+      "field": "customer-service",
+      "word": "support",
+      "old": "الدعم",
+      "new": "الدعم الفني / مساعدة"
+    },
+    {
+      "field": "business",
+      "word": "partner",
+      "old": "الشريك",
+      "new": "شريك تجاري"
+    },
+    {
+      "field": "marketing",
+      "word": "reach",
+      "old": "الوصول",
+      "new": "مدى الوصول للجمهور"
+    },
+    {
+      "field": "it",
+      "word": "computer",
+      "old": "الحاسوب",
+      "new": "حاسوب / كمبيوتر"
+    },
+    {
+      "field": "it",
+      "word": "search",
+      "old": "البحث",
+      "new": "بحث / يبحث"
+    },
+    {
+      "field": "business",
+      "word": "grow",
+      "old": "إنم",
+      "new": "ينمو / يتوسع"
+    },
+    {
+      "field": "customer-service",
+      "word": "listening",
+      "old": "الإستماع",
+      "new": "الاستماع الفعّال"
+    },
+    {
+      "field": "business",
+      "word": "decide",
+      "old": "قرّر",
+      "new": "يُقرّر"
+    },
+    {
+      "field": "marketing",
+      "word": "press",
+      "old": "الصحافة",
+      "new": "الصحافة والبيانات الصحفية"
+    },
+    {
+      "field": "business",
+      "word": "risk",
+      "old": "الخطر",
+      "new": "مخاطرة / خطر"
+    },
+    {
+      "field": "customer-service",
+      "word": "orders",
+      "old": "الطلبات",
+      "new": "طلبات العملاء"
+    },
+    {
+      "field": "sales",
+      "word": "price",
+      "old": "السعر",
+      "new": "السعر"
+    },
+    {
+      "field": "business",
+      "word": "director",
+      "old": "المدير",
+      "new": "مدير إدارة / عضو مجلس إدارة"
+    },
+    {
+      "field": "sales",
+      "word": "dollars",
+      "old": "الدولارات",
+      "new": "دولارات"
+    },
+    {
+      "field": "business",
+      "word": "department",
+      "old": "القسم",
+      "new": "قسم / إدارة"
+    },
+    {
+      "field": "sales",
+      "word": "sold",
+      "old": "مباع",
+      "new": "تم بيعه / مُباع"
+    },
+    {
+      "field": "customer-service",
+      "word": "track",
+      "old": "المسار",
+      "new": "يتتبع الطلب أو الشحنة"
+    },
+    {
+      "field": "it",
+      "word": "engine",
+      "old": "المحرّك",
+      "new": "محرّك (مثل محرّك البحث)"
+    },
+    {
+      "field": "marketing",
+      "word": "video",
+      "old": "الفيديو",
+      "new": "فيديو تسويقي"
+    },
+    {
+      "field": "sales",
+      "word": "cost",
+      "old": "الكلفة",
+      "new": "التكلفة / يكلّف"
+    },
+    {
+      "field": "it",
+      "word": "memory",
+      "old": "الذاكرة",
+      "new": "الذاكرة (RAM)"
+    },
+    {
+      "field": "business",
+      "word": "plans",
+      "old": "الخطط",
+      "new": "خطط"
+    },
+    {
+      "field": "customer-service",
+      "word": "client",
+      "old": "الزبون",
+      "new": "عميل"
+    },
+    {
+      "field": "marketing",
+      "word": "famous",
+      "old": "مشهور",
+      "new": "مشهور"
+    },
+    {
+      "field": "business",
+      "word": "local",
+      "old": "محليّ",
+      "new": "محلي"
+    },
+    {
+      "field": "it",
+      "word": "code",
+      "old": "الرمز",
+      "new": "كود برمجي / شيفرة"
+    },
+    {
+      "field": "business",
+      "word": "leader",
+      "old": "الزعيم",
+      "new": "قائد"
+    },
+    {
+      "field": "marketing",
+      "word": "stories",
+      "old": "القصص",
+      "new": "قصص العلامة التجارية / ستوريز"
+    },
+    {
+      "field": "hr",
+      "word": "health",
+      "old": "الصحة",
+      "new": "الصحة (التأمين الصحي)"
+    },
+    {
+      "field": "customer-service",
+      "word": "account",
+      "old": "التّقرير",
+      "new": "حساب العميل"
+    },
+    {
+      "field": "it",
+      "word": "file",
+      "old": "الملف",
+      "new": "ملف"
+    },
+    {
+      "field": "business",
+      "word": "manager",
+      "old": "مدير",
+      "new": "مدير"
+    },
+    {
+      "field": "interviews",
+      "word": "career",
+      "old": "المهنة",
+      "new": "المسار المهني"
+    },
+    {
+      "field": "it",
+      "word": "copy",
+      "old": "النسخة",
+      "new": "نسخة / ينسخ"
+    },
+    {
+      "field": "business",
+      "word": "operation",
+      "old": "العملية",
+      "new": "عملية تشغيلية"
+    },
+    {
+      "field": "hr",
+      "word": "crew",
+      "old": "الطاقم",
+      "new": "طاقم العمل"
+    },
+    {
+      "field": "marketing",
+      "word": "market",
+      "old": "السوق",
+      "new": "السوق / يُسوّق"
+    },
+    {
+      "field": "marketing",
+      "word": "photo",
+      "old": "الصورة",
+      "new": "صورة"
+    },
+    {
+      "field": "hr",
+      "word": "coach",
+      "old": "الحافلة",
+      "new": "مدرّب / موجّه مهني"
+    },
+    {
+      "field": "business",
+      "word": "planning",
+      "old": "التخطيط",
+      "new": "التخطيط"
+    },
+    {
+      "field": "customer-service",
+      "word": "checked",
+      "old": "مفحوص",
+      "new": "تم التحقق منه / مفحوص"
+    },
+    {
+      "field": "business",
+      "word": "project",
+      "old": "المشروع",
+      "new": "مشروع"
+    },
+    {
+      "field": "it",
+      "word": "science",
+      "old": "العلم",
+      "new": "العلم"
+    },
+    {
+      "field": "sales",
+      "word": "paying",
+      "old": "الدفع",
+      "new": "الدفع"
+    },
+    {
+      "field": "business",
+      "word": "records",
+      "old": "السجلات",
+      "new": "السجلات"
+    },
+    {
+      "field": "customer-service",
+      "word": "concerned",
+      "old": "قلق",
+      "new": "قلق / مهتم بمشكلة"
+    },
+    {
+      "field": "sales",
+      "word": "credit",
+      "old": "الإئتمان",
+      "new": "ائتمان / دفع بالآجل"
+    },
+    {
+      "field": "marketing",
+      "word": "view",
+      "old": "وجهة النظر",
+      "new": "مشاهدة (لفيديو أو منشور)"
+    },
+    {
+      "field": "hr",
+      "word": "strike",
+      "old": "الضربة",
+      "new": "إضراب عمّالي"
+    },
+    {
+      "field": "it",
+      "word": "release",
+      "old": "الإطلاق",
+      "new": "إصدار جديد / إطلاق"
+    },
+    {
+      "field": "it",
+      "word": "program",
+      "old": "البرنامج",
+      "new": "برنامج"
+    },
+    {
+      "field": "sales",
+      "word": "selling",
+      "old": "البيع",
+      "new": "البيع"
+    },
+    {
+      "field": "marketing",
+      "word": "social",
+      "old": "إجتماعي",
+      "new": "اجتماعي (تواصل اجتماعي)"
+    },
+    {
+      "field": "customer-service",
+      "word": "issue",
+      "old": "القضية",
+      "new": "مشكلة / بلاغ عميل"
+    },
+    {
+      "field": "business",
+      "word": "process",
+      "old": "العملية",
+      "new": "إجراء / عملية منظّمة"
+    },
+    {
+      "field": "interviews",
+      "word": "interview",
+      "old": "المقابلة",
+      "new": "مقابلة عمل (إنترفيو)"
+    },
+    {
+      "field": "hr",
+      "word": "staff",
+      "old": "الموظّفون",
+      "new": "فريق الموظفين"
+    },
+    {
+      "field": "interviews",
+      "word": "introduce",
+      "old": "قدّم",
+      "new": "يُقدّم (نفسه أو شخصًا)"
+    },
+    {
+      "field": "business",
+      "word": "signed",
+      "old": "موقّع",
+      "new": "موقّع رسميًا"
+    },
+    {
+      "field": "it",
+      "word": "access",
+      "old": "المدخل، الوصول",
+      "new": "صلاحية الدخول / الوصول"
+    },
+    {
+      "field": "marketing",
+      "word": "community",
+      "old": "الجالية",
+      "new": "مجتمع الجمهور / الكوميونتي"
+    },
+    {
+      "field": "it",
+      "word": "signal",
+      "old": "الإشارة",
+      "new": "إشارة"
+    },
+    {
+      "field": "business",
+      "word": "success",
+      "old": "النجاح",
+      "new": "النجاح"
+    },
+    {
+      "field": "business",
+      "word": "manage",
+      "old": "أدر",
+      "new": "يُدير"
+    },
+    {
+      "field": "hr",
+      "word": "safety",
+      "old": "السلامة",
+      "new": "السلامة المهنية"
+    },
+    {
+      "field": "customer-service",
+      "word": "returned",
+      "old": "عاد أدراجه",
+      "new": "مُرتجَع / تم إرجاعه"
+    },
+    {
+      "field": "sales",
+      "word": "trade",
+      "old": "التجارة",
+      "new": "التجارة / يتاجر"
+    },
+    {
+      "field": "business",
+      "word": "permission",
+      "old": "الرخصة",
+      "new": "إذن / تصريح"
+    },
+    {
+      "field": "sales",
+      "word": "expensive",
+      "old": "غالي",
+      "new": "غالي الثمن"
+    },
+    {
+      "field": "customer-service",
+      "word": "tickets",
+      "old": "التذاكر",
+      "new": "تذاكر الدعم الفني"
+    },
+    {
+      "field": "business",
+      "word": "legal",
+      "old": "قانوني",
+      "new": "قانوني"
+    },
+    {
+      "field": "business",
+      "word": "owner",
+      "old": "المالك",
+      "new": "مالك / صاحب الشركة"
+    },
+    {
+      "field": "business",
+      "word": "secretary",
+      "old": "السكرتير",
+      "new": "سكرتير / مساعد إداري"
+    },
+    {
+      "field": "it",
+      "word": "connection",
+      "old": "الإتّصال",
+      "new": "الاتصال (بالشبكة أو الخادم)"
+    },
+    {
+      "field": "customer-service",
+      "word": "assistant",
+      "old": "المساعد",
+      "new": "مساعد خدمة عملاء"
+    },
+    {
+      "field": "interviews",
+      "word": "professional",
+      "old": "المحترف",
+      "new": "محترف / مهني"
+    },
+    {
+      "field": "sales",
+      "word": "buying",
+      "old": "الشّراء",
+      "new": "الشراء"
+    },
+    {
+      "field": "business",
+      "word": "planned",
+      "old": "مخطّط",
+      "new": "مخطَّط له"
+    },
+    {
+      "field": "it",
+      "word": "crash",
+      "old": "التحطّم",
+      "new": "تعطّل مفاجئ للنظام أو التطبيق"
+    },
+    {
+      "field": "business",
+      "word": "results",
+      "old": "النتائج",
+      "new": "النتائج"
+    },
+    {
+      "field": "marketing",
+      "word": "event",
+      "old": "الحدث",
+      "new": "فعالية / حدث تسويقي"
+    },
+    {
+      "field": "sales",
+      "word": "cheap",
+      "old": "رخيص",
+      "new": "رخيص / منخفض السعر"
+    },
+    {
+      "field": "hr",
+      "word": "jobs",
+      "old": "الوظائف",
+      "new": "الوظائف"
+    },
+    {
+      "field": "hr",
+      "word": "insurance",
+      "old": "التأمين",
+      "new": "التأمين (الطبي أو الاجتماعي)"
+    },
+    {
+      "field": "marketing",
+      "word": "photos",
+      "old": "الصور",
+      "new": "الصور"
+    },
+    {
+      "field": "interviews",
+      "word": "hired",
+      "old": "مستأجر",
+      "new": "تم تعيينه / مُوظَّف"
+    },
+    {
+      "field": "customer-service",
+      "word": "fixed",
+      "old": "ثابت",
+      "new": "تم إصلاحه"
+    },
+    {
+      "field": "customer-service",
+      "word": "request",
+      "old": "الطلب",
+      "new": "طلب"
+    },
+    {
+      "field": "sales",
+      "word": "pounds",
+      "old": "الباونات",
+      "new": "جنيهات (إسترليني أو مصري)"
+    },
+    {
+      "field": "it",
+      "word": "data",
+      "old": "البيانات",
+      "new": "البيانات"
+    },
+    {
+      "field": "customer-service",
+      "word": "deliver",
+      "old": "سلّم",
+      "new": "يُسلّم الطلب"
+    },
+    {
+      "field": "sales",
+      "word": "offered",
+      "old": "معروض",
+      "new": "معروض للبيع / مُقدَّم"
+    },
+    {
+      "field": "marketing",
+      "word": "television",
+      "old": "التلفزيون",
+      "new": "التلفزيون (إعلانات التلفاز)"
+    },
+    {
+      "field": "marketing",
+      "word": "image",
+      "old": "الصورة",
+      "new": "الصورة الذهنية / صورة"
+    },
+    {
+      "field": "customer-service",
+      "word": "charges",
+      "old": "الأجور",
+      "new": "رسوم / تكاليف إضافية"
+    },
+    {
+      "field": "business",
+      "word": "managed",
+      "old": "مدار",
+      "new": "تحت الإدارة / مُدار"
+    },
+    {
+      "field": "sales",
+      "word": "shopping",
+      "old": "التسوّق",
+      "new": "التسوّق"
+    },
+    {
+      "field": "hr",
+      "word": "vacation",
+      "old": "العطلة",
+      "new": "إجازة سنوية"
+    },
+    {
+      "field": "business",
+      "word": "firm",
+      "old": "الشركة",
+      "new": "شركة / مكتب مهني"
+    },
+    {
+      "field": "interviews",
+      "word": "talent",
+      "old": "الموهبة",
+      "new": "موهبة / كفاءة"
+    },
+    {
+      "field": "business",
+      "word": "license",
+      "old": "الرخصة",
+      "new": "ترخيص رسمي"
+    },
+    {
+      "field": "customer-service",
+      "word": "concern",
+      "old": "القلق",
+      "new": "قلق / استفسار العميل"
+    },
+    {
+      "field": "sales",
+      "word": "value",
+      "old": "القيمة",
+      "new": "القيمة"
+    },
+    {
+      "field": "hr",
+      "word": "union",
+      "old": "الإتحاد",
+      "new": "نقابة عمّالية"
+    },
+    {
+      "field": "marketing",
+      "word": "media",
+      "old": "أجهزة الإعلام",
+      "new": "وسائل الإعلام"
+    },
+    {
+      "field": "customer-service",
+      "word": "grateful",
+      "old": "ممتن",
+      "new": "ممتن / شاكر"
+    },
+    {
+      "field": "business",
+      "word": "result",
+      "old": "النتيجة",
+      "new": "نتيجة"
+    },
+    {
+      "field": "business",
+      "word": "rate",
+      "old": "النسبة",
+      "new": "معدّل / نسبة"
+    },
+    {
+      "field": "hr",
+      "word": "holiday",
+      "old": "العطلة",
+      "new": "إجازة رسمية"
+    },
+    {
+      "field": "customer-service",
+      "word": "issues",
+      "old": "القضايا",
+      "new": "مشكلات / بلاغات"
+    },
+    {
+      "field": "customer-service",
+      "word": "claim",
+      "old": "الإدّعاء",
+      "new": "مطالبة / شكوى رسمية"
+    },
+    {
+      "field": "customer-service",
+      "word": "solve",
+      "old": "حلّ",
+      "new": "يحلّ (المشكلة)"
+    },
+    {
+      "field": "marketing",
+      "word": "popular",
+      "old": "شعبي",
+      "new": "رائج / محبوب لدى الجمهور"
+    },
+    {
+      "field": "it",
+      "word": "internet",
+      "old": "الإنترنت",
+      "new": "الإنترنت"
+    },
+    {
+      "field": "it",
+      "word": "technology",
+      "old": "التقنية",
+      "new": "التكنولوجيا / التقنية"
+    },
+    {
+      "field": "hr",
+      "word": "uniform",
+      "old": "الزيّ الرسمي",
+      "new": "الزيّ الرسمي للشغل"
+    },
+    {
+      "field": "customer-service",
+      "word": "exchange",
+      "old": "التبادل",
+      "new": "استبدال منتج"
+    },
+    {
+      "field": "marketing",
+      "word": "convince",
+      "old": "إقتنع",
+      "new": "يُقنع (العميل)"
+    },
+    {
+      "field": "it",
+      "word": "files",
+      "old": "الملفات",
+      "new": "الملفات"
+    },
+    {
+      "field": "business",
+      "word": "successful",
+      "old": "ناجح",
+      "new": "ناجح"
+    },
+    {
+      "field": "hr",
+      "word": "shift",
+      "old": "التغيير",
+      "new": "نوبة عمل / شيفت"
+    },
+    {
+      "field": "sales",
+      "word": "sale",
+      "old": "البيع",
+      "new": "عملية بيع / تخفيض"
+    },
+    {
+      "field": "customer-service",
+      "word": "solution",
+      "old": "الحلّ",
+      "new": "حل"
+    },
+    {
+      "field": "business",
+      "word": "reports",
+      "old": "التقارير",
+      "new": "التقارير"
+    },
+    {
+      "field": "marketing",
+      "word": "magazine",
+      "old": "المجلة",
+      "new": "مجلة"
+    },
+    {
+      "field": "it",
+      "word": "connected",
+      "old": "مرتبط",
+      "new": "متصل بالشبكة"
+    },
+    {
+      "field": "marketing",
+      "word": "newspaper",
+      "old": "الصحيفة",
+      "new": "صحيفة / جريدة"
+    },
+    {
+      "field": "marketing",
+      "word": "engaged",
+      "old": "مشغول",
+      "new": "متفاعل مع المحتوى"
+    },
+    {
+      "field": "sales",
+      "word": "spending",
+      "old": "الإنفاق",
+      "new": "الإنفاق"
+    },
+    {
+      "field": "it",
+      "word": "screen",
+      "old": "الشاشة",
+      "new": "الشاشة"
+    },
+    {
+      "field": "hr",
+      "word": "workers",
+      "old": "العمّال",
+      "new": "العمّال / الموظفون"
+    },
+    {
+      "field": "customer-service",
+      "word": "understanding",
+      "old": "الفهم",
+      "new": "التفهّم والتعاطف"
+    },
+    {
+      "field": "business",
+      "word": "international",
+      "old": "دولي",
+      "new": "دولي / عالمي"
+    },
+    {
+      "field": "interviews",
+      "word": "hire",
+      "old": "التأجير",
+      "new": "توظيف / تعيين"
+    },
+    {
+      "field": "customer-service",
+      "word": "customers",
+      "old": "الزبائن",
+      "new": "العملاء / الزبائن"
+    },
+    {
+      "field": "it",
+      "word": "device",
+      "old": "الأداة",
+      "new": "جهاز"
+    },
+    {
+      "field": "marketing",
+      "word": "design",
+      "old": "التصميم",
+      "new": "التصميم / يُصمّم"
+    },
+    {
+      "field": "customer-service",
+      "word": "clients",
+      "old": "الزبائن",
+      "new": "العملاء"
+    },
+    {
+      "field": "business",
+      "word": "debt",
+      "old": "الدين",
+      "new": "دَيْن / مديونية"
+    },
+    {
+      "field": "sales",
+      "word": "stock",
+      "old": "السهم",
+      "new": "المخزون المتاح"
+    },
+    {
+      "field": "business",
+      "word": "percent",
+      "old": "بالمائة",
+      "new": "في المائة (%)"
+    },
+    {
+      "field": "business",
+      "word": "agency",
+      "old": "الوكالة",
+      "new": "وكالة"
+    },
+    {
+      "field": "marketing",
+      "word": "reputation",
+      "old": "السمعة",
+      "new": "السمعة (للعلامة التجارية)"
+    },
+    {
+      "field": "interviews",
+      "word": "confidence",
+      "old": "الثقة",
+      "new": "الثقة بالنفس"
+    },
+    {
+      "field": "interviews",
+      "word": "skills",
+      "old": "المهارات",
+      "new": "المهارات"
+    },
+    {
+      "field": "customer-service",
+      "word": "services",
+      "old": "الخدمات",
+      "new": "الخدمات"
+    },
+    {
+      "field": "customer-service",
+      "word": "chat",
+      "old": "الدردشة",
+      "new": "محادثة فورية (شات)"
+    },
+    {
+      "field": "marketing",
+      "word": "events",
+      "old": "الأحداث",
+      "new": "الفعاليات والأحداث"
+    },
+    {
+      "field": "sales",
+      "word": "agreement",
+      "old": "الاتّفاقيّة",
+      "new": "اتفاقية بيع / عقد"
+    },
+    {
+      "field": "hr",
+      "word": "culture",
+      "old": "الثقافة",
+      "new": "ثقافة بيئة العمل"
+    },
+    {
+      "field": "customer-service",
+      "word": "guarantee",
+      "old": "الضمان",
+      "new": "ضمان / كفالة"
+    },
+    {
+      "field": "business",
+      "word": "policy",
+      "old": "السياسة",
+      "new": "سياسة الشركة"
+    },
+    {
+      "field": "it",
+      "word": "online",
+      "old": "على الإنترنت",
+      "new": "متصل بالإنترنت (أونلاين)"
+    },
+    {
+      "field": "marketing",
+      "word": "identity",
+      "old": "الهوية",
+      "new": "الهوية البصرية / هوية العلامة"
+    },
+    {
+      "field": "business",
+      "word": "capital",
+      "old": "الرأسمال",
+      "new": "رأس المال"
+    },
+    {
+      "field": "customer-service",
+      "word": "urgent",
+      "old": "مستعجل",
+      "new": "عاجل / طارئ"
+    },
+    {
+      "field": "customer-service",
+      "word": "explanation",
+      "old": "التفسير",
+      "new": "شرح / توضيح"
+    },
+    {
+      "field": "business",
+      "word": "billion",
+      "old": "بليون",
+      "new": "مليار"
+    },
+    {
+      "field": "customer-service",
+      "word": "agents",
+      "old": "الوكلاء",
+      "new": "موظفو خدمة العملاء"
+    },
+    {
+      "field": "business",
+      "word": "loan",
+      "old": "القرض",
+      "new": "قرض بنكي"
+    },
+    {
+      "field": "marketing",
+      "word": "channel",
+      "old": "القناة",
+      "new": "قناة تسويقية / قناة تواصل"
+    },
+    {
+      "field": "business",
+      "word": "quarter",
+      "old": "الربع",
+      "new": "ربع سنوي (3 شهور)"
+    },
+    {
+      "field": "marketing",
+      "word": "article",
+      "old": "القطعة",
+      "new": "مقالة"
+    },
+    {
+      "field": "business",
+      "word": "guide",
+      "old": "الدليل",
+      "new": "دليل إرشادي"
+    },
+    {
+      "field": "business",
+      "word": "quality",
+      "old": "النوعية",
+      "new": "الجودة"
+    },
+    {
+      "field": "marketing",
+      "word": "clicks",
+      "old": "النقرات",
+      "new": "النقرات (على الإعلان أو الرابط)"
+    },
+    {
+      "field": "sales",
+      "word": "supply",
+      "old": "التجهيز",
+      "new": "التوريد / المعروض"
+    },
+    {
+      "field": "sales",
+      "word": "dollar",
+      "old": "الدولار",
+      "new": "دولار"
+    },
+    {
+      "field": "sales",
+      "word": "demand",
+      "old": "المطلب",
+      "new": "الطلب (في السوق)"
+    },
+    {
+      "field": "business",
+      "word": "laws",
+      "old": "القوانين",
+      "new": "القوانين"
+    },
+    {
+      "field": "customer-service",
+      "word": "package",
+      "old": "الرزمة",
+      "new": "طرد / شحنة"
+    },
+    {
+      "field": "hr",
+      "word": "trained",
+      "old": "متدرب",
+      "new": "مُدرَّب"
+    },
+    {
+      "field": "business",
+      "word": "decisions",
+      "old": "القرارات",
+      "new": "القرارات"
+    },
+    {
+      "field": "it",
+      "word": "mobile",
+      "old": "نقّال",
+      "new": "هاتف محمول / تطبيق موبايل"
+    },
+    {
+      "field": "customer-service",
+      "word": "customer",
+      "old": "الزبون",
+      "new": "عميل / زبون"
+    },
+    {
+      "field": "customer-service",
+      "word": "balance",
+      "old": "التّوازن",
+      "new": "الرصيد المتبقي"
+    },
+    {
+      "field": "sales",
+      "word": "wallet",
+      "old": "المحفظة",
+      "new": "المحفظة (النقدية أو الإلكترونية)"
+    },
+    {
+      "field": "it",
+      "word": "version",
+      "old": "النسخة",
+      "new": "إصدار / نسخة"
+    },
+    {
+      "field": "business",
+      "word": "partners",
+      "old": "الشركاء",
+      "new": "الشركاء"
+    },
+    {
+      "field": "business",
+      "word": "reported",
+      "old": "مخبر عنه",
+      "new": "تم الإبلاغ عنه / مُسجَّل"
+    },
+    {
+      "field": "sales",
+      "word": "costs",
+      "old": "الكلف",
+      "new": "التكاليف"
+    },
+    {
+      "field": "customer-service",
+      "word": "messages",
+      "old": "رسائل",
+      "new": "الرسائل"
+    },
+    {
+      "field": "business",
+      "word": "tax",
+      "old": "الضريبة",
+      "new": "ضريبة"
+    },
+    {
+      "field": "it",
+      "word": "print",
+      "old": "الطبعة",
+      "new": "طباعة / يطبع"
+    },
+    {
+      "field": "customer-service",
+      "word": "bills",
+      "old": "الفواتير",
+      "new": "الفواتير"
+    },
+    {
+      "field": "business",
+      "word": "financial",
+      "old": "مالي",
+      "new": "مالي"
+    },
+    {
+      "field": "business",
+      "word": "industry",
+      "old": "الصناعة",
+      "new": "قطاع / صناعة"
+    },
+    {
+      "field": "it",
+      "word": "script",
+      "old": "المخطوطة",
+      "new": "سكربت / ملف أوامر برمجية"
+    },
+    {
+      "field": "interviews",
+      "word": "degree",
+      "old": "الدرجة",
+      "new": "شهادة جامعية / درجة علمية"
+    },
+    {
+      "field": "marketing",
+      "word": "attractive",
+      "old": "جذّاب",
+      "new": "جذّاب"
+    },
+    {
+      "field": "it",
+      "word": "virus",
+      "old": "الفيروس",
+      "new": "فيروس برمجي"
+    },
+    {
+      "field": "it",
+      "word": "robot",
+      "old": "الإنسان الآلي",
+      "new": "روبوت / برنامج آلي"
+    },
+    {
+      "field": "business",
+      "word": "division",
+      "old": "القسم",
+      "new": "قطاع / قسم رئيسي"
+    },
+    {
+      "field": "business",
+      "word": "standard",
+      "old": "المعيار",
+      "new": "معيار قياسي"
+    },
+    {
+      "field": "customer-service",
+      "word": "status",
+      "old": "المنزلة",
+      "new": "حالة الطلب"
+    },
+    {
+      "field": "customer-service",
+      "word": "charged",
+      "old": "مشحون",
+      "new": "تم خصم المبلغ"
+    },
+    {
+      "field": "customer-service",
+      "word": "delivered",
+      "old": "مسلّم",
+      "new": "تم التسليم"
+    },
+    {
+      "field": "customer-service",
+      "word": "confirmed",
+      "old": "مؤكّد",
+      "new": "مؤكّد"
+    },
+    {
+      "field": "customer-service",
+      "word": "response",
+      "old": "الردّ",
+      "new": "رد / استجابة"
+    },
+    {
+      "field": "it",
+      "word": "link",
+      "old": "الوصلة",
+      "new": "رابط إلكتروني"
+    },
+    {
+      "field": "business",
+      "word": "teams",
+      "old": "الفرق",
+      "new": "فرق العمل"
+    },
+    {
+      "field": "sales",
+      "word": "product",
+      "old": "المنتج",
+      "new": "المنتج"
+    },
+    {
+      "field": "it",
+      "word": "chip",
+      "old": "الرقاقة",
+      "new": "شريحة إلكترونية / معالج"
+    },
+    {
+      "field": "it",
+      "word": "systems",
+      "old": "الأنظمة",
+      "new": "الأنظمة"
+    },
+    {
+      "field": "business",
+      "word": "headquarters",
+      "old": "المقر",
+      "new": "المقر الرئيسي للشركة"
+    },
+    {
+      "field": "it",
+      "word": "bug",
+      "old": "البقّة",
+      "new": "خطأ برمجي (Bug)"
+    },
+    {
+      "field": "customer-service",
+      "word": "patience",
+      "old": "الصبر",
+      "new": "الصبر / سعة الصدر"
+    },
+    {
+      "field": "it",
+      "word": "electric",
+      "old": "كهربائي",
+      "new": "كهربائي"
+    },
+    {
+      "field": "customer-service",
+      "word": "satisfied",
+      "old": "راضي",
+      "new": "راضٍ عن الخدمة"
+    },
+    {
+      "field": "business",
+      "word": "documents",
+      "old": "الوثائق",
+      "new": "مستندات / وثائق"
+    },
+    {
+      "field": "business",
+      "word": "banks",
+      "old": "البنوك",
+      "new": "البنوك"
+    },
+    {
+      "field": "customer-service",
+      "word": "replace",
+      "old": "إستبدل",
+      "new": "يستبدل (بمنتج جديد)"
+    },
+    {
+      "field": "it",
+      "word": "machines",
+      "old": "المكائن",
+      "new": "الأجهزة / الماكينات"
+    },
+    {
+      "field": "hr",
+      "word": "benefit",
+      "old": "الفائدة",
+      "new": "ميزة وظيفية / منفعة"
+    },
+    {
+      "field": "customer-service",
+      "word": "apology",
+      "old": "اعتذار",
+      "new": "اعتذار"
+    },
+    {
+      "field": "marketing",
+      "word": "loyal",
+      "old": "موالي",
+      "new": "مُخلِص للعلامة التجارية"
+    },
+    {
+      "field": "business",
+      "word": "organization",
+      "old": "المنظمة",
+      "new": "منظمة / مؤسسة"
+    },
+    {
+      "field": "marketing",
+      "word": "comment",
+      "old": "التعليق",
+      "new": "تعليق / يُعلّق"
+    },
+    {
+      "field": "business",
+      "word": "chairman",
+      "old": "الرئيس",
+      "new": "رئيس مجلس الإدارة"
+    },
+    {
+      "field": "business",
+      "word": "lawyers",
+      "old": "المحامون",
+      "new": "المحامون"
+    },
+    {
+      "field": "hr",
+      "word": "worker",
+      "old": "العامل",
+      "new": "عامل / موظف"
+    },
+    {
+      "field": "it",
+      "word": "cloud",
+      "old": "الغيمة",
+      "new": "السحابة الإلكترونية (Cloud)"
+    },
+    {
+      "field": "business",
+      "word": "signature",
+      "old": "التوقيع",
+      "new": "التوقيع"
+    },
+    {
+      "field": "customer-service",
+      "word": "complain",
+      "old": "إشتك",
+      "new": "يشتكي"
+    },
+    {
+      "field": "customer-service",
+      "word": "claims",
+      "old": "الإدّعاءات",
+      "new": "مطالبات / شكاوى"
+    },
+    {
+      "field": "business",
+      "word": "companies",
+      "old": "الشركات",
+      "new": "الشركات"
+    },
+    {
+      "field": "sales",
+      "word": "pitch",
+      "old": "الدرجة",
+      "new": "عرض بيعي مقنع"
+    },
+    {
+      "field": "sales",
+      "word": "sales",
+      "old": "المبيعات",
+      "new": "المبيعات"
+    },
+    {
+      "field": "customer-service",
+      "word": "accounts",
+      "old": "التّقارير",
+      "new": "حسابات العملاء"
+    },
+    {
+      "field": "it",
+      "word": "scientific",
+      "old": "علمي",
+      "new": "علمي"
+    },
+    {
+      "field": "it",
+      "word": "chips",
+      "old": "الرقائق",
+      "new": "شرائح إلكترونية / رقائق"
+    },
+    {
+      "field": "customer-service",
+      "word": "respond",
+      "old": "ردّ",
+      "new": "يرد / يستجيب"
+    },
+    {
+      "field": "business",
+      "word": "procedure",
+      "old": "الإجراء",
+      "new": "إجراء رسمي"
+    },
+    {
+      "field": "marketing",
+      "word": "commercial",
+      "old": "الإعلان التجاري",
+      "new": "إعلان تجاري"
+    },
+    {
+      "field": "marketing",
+      "word": "shared",
+      "old": "مشترك",
+      "new": "تمّت مشاركته / مُشترك"
+    },
+    {
+      "field": "it",
+      "word": "engineer",
+      "old": "المهندس",
+      "new": "مهندس"
+    },
+    {
+      "field": "interviews",
+      "word": "experienced",
+      "old": "مجرّب",
+      "new": "صاحب خبرة"
+    },
+    {
+      "field": "marketing",
+      "word": "loyalty",
+      "old": "الولاء",
+      "new": "ولاء العملاء"
+    },
+    {
+      "field": "hr",
+      "word": "remote",
+      "old": "بعيد",
+      "new": "العمل عن بُعد (أونلاين)"
+    },
+    {
+      "field": "customer-service",
+      "word": "helpful",
+      "old": "مساعد",
+      "new": "متعاون / مفيد"
+    },
+    {
+      "field": "it",
+      "word": "sync",
+      "old": "المصاحبة",
+      "new": "مزامنة البيانات"
+    },
+    {
+      "field": "interviews",
+      "word": "talented",
+      "old": "موهوب",
+      "new": "موهوب"
+    },
+    {
+      "field": "it",
+      "word": "development",
+      "old": "التطوير",
+      "new": "التطوير (البرمجي)"
+    },
+    {
+      "field": "marketing",
+      "word": "images",
+      "old": "الصور",
+      "new": "الصور"
+    },
+    {
+      "field": "business",
+      "word": "global",
+      "old": "عالمي",
+      "new": "عالمي"
+    },
+    {
+      "field": "marketing",
+      "word": "sharing",
+      "old": "الإشتراك",
+      "new": "مشاركة المحتوى"
+    },
+    {
+      "field": "customer-service",
+      "word": "tracking",
+      "old": "التتبع",
+      "new": "تتبع الشحنات"
+    },
+    {
+      "field": "it",
+      "word": "connect",
+      "old": "أوصل",
+      "new": "يتصل / يربط"
+    },
+    {
+      "field": "customer-service",
+      "word": "solved",
+      "old": "محلول",
+      "new": "تم حلّها"
+    },
+    {
+      "field": "business",
+      "word": "wealth",
+      "old": "الثروة",
+      "new": "ثروة"
+    },
+    {
+      "field": "hr",
+      "word": "colleague",
+      "old": "الزميل",
+      "new": "زميل عمل"
+    },
+    {
+      "field": "marketing",
+      "word": "appeal",
+      "old": "يستأنف",
+      "new": "جاذبية / يستهوي الجمهور"
+    },
+    {
+      "field": "business",
+      "word": "branch",
+      "old": "الفرع",
+      "new": "فرع"
+    },
+    {
+      "field": "business",
+      "word": "management",
+      "old": "الإدارة",
+      "new": "الإدارة"
+    },
+    {
+      "field": "hr",
+      "word": "employees",
+      "old": "المستخدمون",
+      "new": "الموظفون"
+    },
+    {
+      "field": "business",
+      "word": "leaders",
+      "old": "الزعماء",
+      "new": "القادة"
+    },
+    {
+      "field": "it",
+      "word": "cable",
+      "old": "السلك",
+      "new": "كابل / سلك توصيل"
+    },
+    {
+      "field": "customer-service",
+      "word": "explained",
+      "old": "موضّح",
+      "new": "تم شرحه / موضَّح"
+    },
+    {
+      "field": "sales",
+      "word": "payment",
+      "old": "الدفعة",
+      "new": "الدفعة المالية / السداد"
+    },
+    {
+      "field": "hr",
+      "word": "colleagues",
+      "old": "الزملاء",
+      "new": "زملاء العمل"
+    },
+    {
+      "field": "it",
+      "word": "battery",
+      "old": "البطّاريّة",
+      "new": "البطارية"
+    },
+    {
+      "field": "sales",
+      "word": "pound",
+      "old": "الباون",
+      "new": "جنيه (إسترليني أو مصري)"
+    },
+    {
+      "field": "hr",
+      "word": "labor",
+      "old": "العمل",
+      "new": "القوى العاملة / عمالة"
+    },
+    {
+      "field": "business",
+      "word": "meetings",
+      "old": "اجتماعات",
+      "new": "الاجتماعات"
+    },
+    {
+      "field": "it",
+      "word": "satellite",
+      "old": "القمر الصناعي",
+      "new": "قمر صناعي"
+    },
+    {
+      "field": "hr",
+      "word": "retired",
+      "old": "متقاعد",
+      "new": "متقاعد / على المعاش"
+    },
+    {
+      "field": "it",
+      "word": "patch",
+      "old": "الرقعة",
+      "new": "تحديث أمني / ترقيع برمجي"
+    },
+    {
+      "field": "customer-service",
+      "word": "returns",
+      "old": "يعاود",
+      "new": "المرتجعات"
+    },
+    {
+      "field": "marketing",
+      "word": "creative",
+      "old": "مبدع",
+      "new": "إبداعي / مبدع"
+    },
+    {
+      "field": "sales",
+      "word": "bid",
+      "old": "العرض",
+      "new": "عرض سعر / مزايدة"
+    },
+    {
+      "field": "customer-service",
+      "word": "damaged",
+      "old": "متضرّر",
+      "new": "تالف / متضرّر"
+    },
+    {
+      "field": "business",
+      "word": "fund",
+      "old": "الصندوق",
+      "new": "صندوق تمويل / يموّل"
+    },
+    {
+      "field": "it",
+      "word": "web",
+      "old": "شبكة",
+      "new": "الويب / شبكة الإنترنت"
+    },
+    {
+      "field": "marketing",
+      "word": "editor",
+      "old": "المحرّر",
+      "new": "محرّر محتوى"
+    },
+    {
+      "field": "it",
+      "word": "computers",
+      "old": "الحاسبات",
+      "new": "أجهزة الحاسوب"
+    },
+    {
+      "field": "customer-service",
+      "word": "repair",
+      "old": "التصليح",
+      "new": "إصلاح / صيانة"
+    },
+    {
+      "field": "business",
+      "word": "executive",
+      "old": "المدير التنفيذي",
+      "new": "مدير تنفيذي"
+    },
+    {
+      "field": "business",
+      "word": "operations",
+      "old": "العمليات",
+      "new": "العمليات التشغيلية"
+    },
+    {
+      "field": "marketing",
+      "word": "click",
+      "old": "إنقر",
+      "new": "نقرة / ينقر"
+    },
+    {
+      "field": "it",
+      "word": "bugs",
+      "old": "البقّ",
+      "new": "أخطاء برمجية (Bugs)"
+    },
+    {
+      "field": "it",
+      "word": "boot",
+      "old": "الحذاء",
+      "new": "إقلاع النظام / تشغيل الجهاز"
+    },
+    {
+      "field": "customer-service",
+      "word": "concerns",
+      "old": "المخاوف",
+      "new": "مخاوف / ملاحظات العميل"
+    },
+    {
+      "field": "customer-service",
+      "word": "fee",
+      "old": "الأجر",
+      "new": "رسوم خدمة"
+    },
+    {
+      "field": "hr",
+      "word": "holidays",
+      "old": "العطل",
+      "new": "الإجازات الرسمية"
+    },
+    {
+      "field": "interviews",
+      "word": "candidate",
+      "old": "المرشّح",
+      "new": "مرشّح للوظيفة"
+    },
+    {
+      "field": "interviews",
+      "word": "organized",
+      "old": "منظّم",
+      "new": "منظّم"
+    },
+    {
+      "field": "sales",
+      "word": "cart",
+      "old": "العربة",
+      "new": "عربة التسوّق"
+    },
+    {
+      "field": "it",
+      "word": "scan",
+      "old": "المسح",
+      "new": "فحص (للفيروسات أو الشبكة)"
+    },
+    {
+      "field": "it",
+      "word": "electronic",
+      "old": "إلكتروني",
+      "new": "إلكتروني"
+    },
+    {
+      "field": "business",
+      "word": "economy",
+      "old": "الإقتصاد",
+      "new": "الاقتصاد"
+    },
+    {
+      "field": "business",
+      "word": "document",
+      "old": "الوثيقة",
+      "new": "مستند / وثيقة"
+    },
+    {
+      "field": "sales",
+      "word": "deposit",
+      "old": "الإيداع",
+      "new": "عربون / إيداع"
+    },
+    {
+      "field": "business",
+      "word": "taxes",
+      "old": "الضرائب",
+      "new": "الضرائب"
+    },
+    {
+      "field": "customer-service",
+      "word": "assistance",
+      "old": "المساعدة",
+      "new": "مساعدة"
+    },
+    {
+      "field": "customer-service",
+      "word": "apologies",
+      "old": "الاعتذارات",
+      "new": "اعتذارات"
+    },
+    {
+      "field": "hr",
+      "word": "personnel",
+      "old": "الموظفون",
+      "new": "شؤون الموظفين"
+    },
+    {
+      "field": "marketing",
+      "word": "journalist",
+      "old": "الصحفي",
+      "new": "صحفي"
+    },
+    {
+      "field": "customer-service",
+      "word": "operator",
+      "old": "المشغل",
+      "new": "موظف سنترال / تشغيل"
+    },
+    {
+      "field": "it",
+      "word": "error",
+      "old": "الخطأ",
+      "new": "خطأ تقني"
+    },
+    {
+      "field": "it",
+      "word": "application",
+      "old": "الطّلب",
+      "new": "تطبيق / برنامج"
+    },
+    {
+      "field": "interviews",
+      "word": "profession",
+      "old": "المهنة",
+      "new": "المهنة"
+    },
+    {
+      "field": "it",
+      "word": "crashed",
+      "old": "متحطّم",
+      "new": "تعطّل فجأة / انهار"
+    },
+    {
+      "field": "marketing",
+      "word": "visual",
+      "old": "بصري",
+      "new": "بصري / مرئي"
+    },
+    {
+      "field": "sales",
+      "word": "bargain",
+      "old": "البيعة الرّابحة",
+      "new": "صفقة رابحة / سعر ممتاز"
+    },
+    {
+      "field": "business",
+      "word": "corporate",
+      "old": "الشركة",
+      "new": "خاص بالشركات / مؤسسي"
+    },
+    {
+      "field": "customer-service",
+      "word": "replaced",
+      "old": "إستبدل",
+      "new": "تم استبداله"
+    },
+    {
+      "field": "customer-service",
+      "word": "requested",
+      "old": "مطلوب",
+      "new": "مطلوب / تم طلبه"
+    },
+    {
+      "field": "business",
+      "word": "risks",
+      "old": "الأخطار",
+      "new": "المخاطر"
+    },
+    {
+      "field": "marketing",
+      "word": "relations",
+      "old": "العلاقات",
+      "new": "العلاقات (العامة)"
+    },
+    {
+      "field": "interviews",
+      "word": "certificate",
+      "old": "الشهادة",
+      "new": "شهادة معتمدة"
+    },
+    {
+      "field": "it",
+      "word": "tech",
+      "old": "التقنية",
+      "new": "التقنية / التكنولوجيا"
+    },
+    {
+      "field": "marketing",
+      "word": "designer",
+      "old": "المصمم",
+      "new": "مصمم جرافيك / تصميم"
+    },
+    {
+      "field": "sales",
+      "word": "deals",
+      "old": "الصفقات",
+      "new": "الصفقات"
+    },
+    {
+      "field": "sales",
+      "word": "tender",
+      "old": "العرض",
+      "new": "مناقصة / عطاء رسمي"
+    },
+    {
+      "field": "it",
+      "word": "electrical",
+      "old": "كهربائي",
+      "new": "كهربائي"
+    },
+    {
+      "field": "marketing",
+      "word": "published",
+      "old": "منشور",
+      "new": "منشور (محتوى)"
+    },
+    {
+      "field": "it",
+      "word": "technical",
+      "old": "تقني",
+      "new": "تقني / فني"
+    },
+    {
+      "field": "hr",
+      "word": "retire",
+      "old": "تقاعد",
+      "new": "يتقاعد / يخرج معاش"
+    },
+    {
+      "field": "business",
+      "word": "funds",
+      "old": "الأموال",
+      "new": "الأموال / التمويل"
+    },
+    {
+      "field": "it",
+      "word": "engineering",
+      "old": "الهندسة",
+      "new": "الهندسة"
+    },
+    {
+      "field": "marketing",
+      "word": "broadcast",
+      "old": "البرنامج",
+      "new": "بث إذاعي أو تلفزيوني"
+    },
+    {
+      "field": "it",
+      "word": "protocol",
+      "old": "النظام",
+      "new": "بروتوكول اتصال"
+    },
+    {
+      "field": "sales",
+      "word": "products",
+      "old": "المنتجات",
+      "new": "المنتجات"
+    },
+    {
+      "field": "hr",
+      "word": "discipline",
+      "old": "الإنضباط",
+      "new": "الانضباط الوظيفي"
+    },
+    {
+      "field": "hr",
+      "word": "absence",
+      "old": "الغياب، انعدام",
+      "new": "الغياب عن العمل"
+    },
+    {
+      "field": "sales",
+      "word": "values",
+      "old": "القيم",
+      "new": "القيم"
+    },
+    {
+      "field": "marketing",
+      "word": "celebrity",
+      "old": "المشهور",
+      "new": "شخصية مشهورة / مؤثر"
+    },
+    {
+      "field": "sales",
+      "word": "stores",
+      "old": "المخازن",
+      "new": "المتاجر / المحلات"
+    },
+    {
+      "field": "sales",
+      "word": "bonus",
+      "old": "المكافأة",
+      "new": "مكافأة مالية / بونص"
+    },
+    {
+      "field": "business",
+      "word": "sector",
+      "old": "القطاع",
+      "new": "قطاع اقتصادي"
+    },
+    {
+      "field": "business",
+      "word": "income",
+      "old": "الدخل",
+      "new": "الدخل"
+    },
+    {
+      "field": "business",
+      "word": "shares",
+      "old": "الأسهم",
+      "new": "أسهم الشركة"
+    },
+    {
+      "field": "business",
+      "word": "debts",
+      "old": "الديون",
+      "new": "الديون"
+    },
+    {
+      "field": "it",
+      "word": "laptop",
+      "old": "الحاسوب النقال",
+      "new": "كمبيوتر محمول (لابتوب)"
+    },
+    {
+      "field": "sales",
+      "word": "expenses",
+      "old": "النفقات",
+      "new": "المصروفات / النفقات"
+    },
+    {
+      "field": "hr",
+      "word": "retirement",
+      "old": "التقاعد",
+      "new": "التقاعد / المعاش"
+    },
+    {
+      "field": "it",
+      "word": "platform",
+      "old": "الرصيف",
+      "new": "منصّة برمجية"
+    },
+    {
+      "field": "business",
+      "word": "owners",
+      "old": "المالكون",
+      "new": "الملّاك / أصحاب العمل"
+    },
+    {
+      "field": "business",
+      "word": "enterprise",
+      "old": "المشروع",
+      "new": "مؤسسة / مشروع تجاري"
+    },
+    {
+      "field": "hr",
+      "word": "scheduled",
+      "old": "محدّد",
+      "new": "مُجدوَل / له موعد محدد"
+    },
+    {
+      "field": "interviews",
+      "word": "reference",
+      "old": "الإشارة",
+      "new": "مرجع / جهة تزكية في السيرة الذاتية"
+    },
+    {
+      "field": "sales",
+      "word": "prices",
+      "old": "الأسعار",
+      "new": "الأسعار"
+    },
+    {
+      "field": "it",
+      "word": "password",
+      "old": "كلمة السر",
+      "new": "كلمة المرور"
+    },
+    {
+      "field": "sales",
+      "word": "offers",
+      "old": "العروض",
+      "new": "العروض"
+    },
+    {
+      "field": "business",
+      "word": "approval",
+      "old": "الموافقة",
+      "new": "موافقة / اعتماد رسمي"
+    },
+    {
+      "field": "business",
+      "word": "domestic",
+      "old": "محلي",
+      "new": "محلي / داخلي"
+    },
+    {
+      "field": "it",
+      "word": "hack",
+      "old": "المأجور",
+      "new": "اختراق / حل برمجي سريع"
+    },
+    {
+      "field": "customer-service",
+      "word": "reply",
+      "old": "الإجابة",
+      "new": "رد / يجيب"
+    },
+    {
+      "field": "business",
+      "word": "economic",
+      "old": "إقتصادي",
+      "new": "اقتصادي"
+    },
+    {
+      "field": "it",
+      "word": "email",
+      "old": "البريد الإلكترونيّ",
+      "new": "البريد الإلكتروني (إيميل)"
+    },
+    {
+      "field": "marketing",
+      "word": "publicity",
+      "old": "الدعاية والإعلان",
+      "new": "الدعاية والتغطية الإعلامية"
+    },
+    {
+      "field": "business",
+      "word": "presentation",
+      "old": "التقديم",
+      "new": "عرض تقديمي (برزنتيشن)"
+    },
+    {
+      "field": "interviews",
+      "word": "accomplished",
+      "old": "بارع، مُتمّم",
+      "new": "مُنجِز / صاحب إنجازات بارزة"
+    },
+    {
+      "field": "it",
+      "word": "exception",
+      "old": "الإستثناء",
+      "new": "استثناء برمجي (Exception)"
+    },
+    {
+      "field": "it",
+      "word": "signals",
+      "old": "الإشارات",
+      "new": "الإشارات"
+    },
+    {
+      "field": "business",
+      "word": "standards",
+      "old": "المعايير",
+      "new": "المعايير"
+    },
+    {
+      "field": "business",
+      "word": "targets",
+      "old": "الأهداف",
+      "new": "الأهداف المستهدفة (تارجت)"
+    },
+    {
+      "field": "sales",
+      "word": "sells",
+      "old": "يبيع",
+      "new": "يبيع"
+    },
+    {
+      "field": "marketing",
+      "word": "engage",
+      "old": "إشغل",
+      "new": "يتفاعل / يجذب تفاعل الجمهور"
+    },
+    {
+      "field": "customer-service",
+      "word": "complaints",
+      "old": "الشكاوى",
+      "new": "الشكاوى"
+    },
+    {
+      "field": "interviews",
+      "word": "qualified",
+      "old": "مؤهّل",
+      "new": "مؤهّل للوظيفة"
+    },
+    {
+      "field": "business",
+      "word": "leadership",
+      "old": "القيادة",
+      "new": "القيادة"
+    },
+    {
+      "field": "interviews",
+      "word": "ambition",
+      "old": "الطّموح",
+      "new": "الطّموح"
+    },
+    {
+      "field": "customer-service",
+      "word": "cancelled",
+      "old": "ملغي",
+      "new": "ملغى (الصيغة البريطانية)"
+    },
+    {
+      "field": "customer-service",
+      "word": "canceled",
+      "old": "ملغي",
+      "new": "ملغى (الصيغة الأمريكية)"
+    },
+    {
+      "field": "business",
+      "word": "approved",
+      "old": "وافق",
+      "new": "مُعتمَد / موافَق عليه"
+    },
+    {
+      "field": "business",
+      "word": "annual",
+      "old": "النّبات الحوليّ",
+      "new": "سنوي"
+    },
+    {
+      "field": "interviews",
+      "word": "graduated",
+      "old": "متدرّج",
+      "new": "تخرّج / خريج"
+    },
+    {
+      "field": "sales",
+      "word": "shops",
+      "old": "الدكاكين",
+      "new": "المتاجر / المحلات"
+    },
+    {
+      "field": "hr",
+      "word": "welfare",
+      "old": "الرفاهية",
+      "new": "رعاية الموظفين ورفاهيتهم"
+    },
+    {
+      "field": "marketing",
+      "word": "advertising",
+      "old": "الإعلان",
+      "new": "الإعلانات والترويج"
+    },
+    {
+      "field": "it",
+      "word": "circuit",
+      "old": "الدائرة",
+      "new": "دائرة إلكترونية"
+    },
+    {
+      "field": "business",
+      "word": "industrial",
+      "old": "صناعي",
+      "new": "صناعي"
+    },
+    {
+      "field": "hr",
+      "word": "labour",
+      "old": "العمل",
+      "new": "القوى العاملة (الصيغة البريطانية)"
+    },
+    {
+      "field": "marketing",
+      "word": "videos",
+      "old": "الفيديوات",
+      "new": "مقاطع الفيديو"
+    },
+    {
+      "field": "it",
+      "word": "update",
+      "old": "التجديد",
+      "new": "تحديث / يُحدّث"
+    },
+    {
+      "field": "customer-service",
+      "word": "representative",
+      "old": "الممثل",
+      "new": "ممثل خدمة العملاء"
+    },
+    {
+      "field": "business",
+      "word": "corporation",
+      "old": "الشركة",
+      "new": "شركة كبرى / مؤسسة"
+    },
+    {
+      "field": "sales",
+      "word": "buys",
+      "old": "يشتري",
+      "new": "يشتري"
+    },
+    {
+      "field": "interviews",
+      "word": "graduation",
+      "old": "التخّرج",
+      "new": "التخرّج"
+    },
+    {
+      "field": "it",
+      "word": "software",
+      "old": "البرامج",
+      "new": "البرمجيات (سوفت وير)"
+    },
+    {
+      "field": "business",
+      "word": "projects",
+      "old": "المشاريع",
+      "new": "المشاريع"
+    },
+    {
+      "field": "business",
+      "word": "offices",
+      "old": "المكاتب",
+      "new": "المكاتب"
+    },
+    {
+      "field": "business",
+      "word": "objective",
+      "old": "الهدف",
+      "new": "هدف"
+    },
+    {
+      "field": "marketing",
+      "word": "attract",
+      "old": "اجذب",
+      "new": "يجذب (العملاء)"
+    },
+    {
+      "field": "business",
+      "word": "achieved",
+      "old": "حقّق",
+      "new": "تم تحقيقه / أنجز"
+    },
+    {
+      "field": "hr",
+      "word": "resign",
+      "old": "إستقل",
+      "new": "يستقيل رسميًا"
+    },
+    {
+      "field": "it",
+      "word": "digital",
+      "old": "رقمي",
+      "new": "رقمي"
+    }
+  ]
+}

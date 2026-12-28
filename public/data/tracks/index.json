@@ -18,9 +18,9 @@
       "goal": 800,
       "count": 300,
       "needs_review": 43,
-      "unreviewed_meanings": 97,
+      "unreviewed_meanings": 0,
       "file": "data/tracks/customer-service.json",
-      "bytes": 80023
+      "bytes": 81036
     },
     {
       "id": "sales",
@@ -28,9 +28,9 @@
       "goal": 700,
       "count": 194,
       "needs_review": 45,
-      "unreviewed_meanings": 56,
+      "unreviewed_meanings": 0,
       "file": "data/tracks/sales.json",
-      "bytes": 47319
+      "bytes": 47850
     },
     {
       "id": "marketing",
@@ -38,9 +38,9 @@
       "goal": 700,
       "count": 241,
       "needs_review": 78,
-      "unreviewed_meanings": 55,
+      "unreviewed_meanings": 0,
       "file": "data/tracks/marketing.json",
-      "bytes": 61004
+      "bytes": 61929
     },
     {
       "id": "it",
@@ -48,9 +48,9 @@
       "goal": 1500,
       "count": 342,
       "needs_review": 108,
-      "unreviewed_meanings": 76,
+      "unreviewed_meanings": 0,
       "file": "data/tracks/it.json",
-      "bytes": 82026
+      "bytes": 82940
     },
     {
       "id": "business",
@@ -58,9 +58,9 @@
       "goal": 500,
       "count": 354,
       "needs_review": 55,
-      "unreviewed_meanings": 115,
+      "unreviewed_meanings": 0,
       "file": "data/tracks/business.json",
-      "bytes": 94041
+      "bytes": 94794
     },
     {
       "id": "hr",
@@ -68,9 +68,9 @@
       "goal": 400,
       "count": 194,
       "needs_review": 45,
-      "unreviewed_meanings": 42,
+      "unreviewed_meanings": 0,
       "file": "data/tracks/hr.json",
-      "bytes": 49064
+      "bytes": 49695
     },
     {
       "id": "interviews",
@@ -78,9 +78,9 @@
       "goal": 400,
       "count": 212,
       "needs_review": 28,
-      "unreviewed_meanings": 23,
+      "unreviewed_meanings": 0,
       "file": "data/tracks/interviews.json",
-      "bytes": 60269
+      "bytes": 60541
     },
     {
       "id": "medical",
