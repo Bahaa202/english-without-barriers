@@ -1,0 +1,317 @@
+word,meaning,pos,field
+pull request,طلب دمج تغييرات الكود (PR),noun,it
+code review,مراجعة الكود بين المبرمجين,noun,it
+source code,الكود المصدري للبرنامج,noun,it
+command line,سطر الأوامر (CLI),noun,it
+terminal,الطرفية / نافذة الأوامر,noun,it
+browser,متصفح الإنترنت,noun,it
+bandwidth,سعة نقل البيانات / سرعة القناة,noun,it
+bitrate,معدل نقل البيانات في الثانية,noun,it
+hardware,المكونات المادية للجهاز (هاردوير),noun,it
+motherboard,اللوحة الأم للكمبيوتر,noun,it
+processor,المعالج المركزي (CPU),noun,it
+graphics,الرسوميات / كارت الشاشة,noun,it
+keyboard,لوحة المفاتيح (كيبورد),noun,it
+mouse,الفأرة (ماوس),noun,it
+printer,طابعة,noun,it
+router,جهاز توجيه الشبكة (راوتر),noun,it
+bridge,جسر ربط شبكات,noun,it
+adapter,محوّل / وصلة ربط,noun,it
+port,منفذ اتصال (في الجهاز أو الشبكة),noun,it
+domain,نطاق الموقع الإلكتروني (دومين),noun,it
+hosting,استضافة المواقع على السيرفر,noun,it
+deployment,نشر التطبيق على السيرفر,noun,it
+rollback,التراجع لإصدار سابق مستقر,noun,it
+uptime,مدة تشغيل السيرفر دون انقطاع,noun,it
+bandwidth limit,الحد الأقصى لنقل البيانات,noun,it
+load balancer,موزّع أحمال السيرفر,noun,it
+cache miss,عدم وجود البيانات في الذاكرة المؤقتة,noun,it
+query,استعلام قاعدة بيانات (Query),noun,it
+table,جدول في قاعدة البيانات,noun,it
+column,عمود في جدول قاعدة البيانات,noun,it
+row,صف / سجل في جدول البيانات,noun,it
+record,سجل بيانات,noun,it
+stored procedure,إجراء مخزّن في قاعدة البيانات,noun,it
+foreign key,مفتاح خارجي يربط جدولين,noun,it
+primary key,مفتاح أساسي فريد للسجل,noun,it
+deadlock,توقف متبادل بين عمليتين,noun,it
+race condition,تعارض بسبب ترتيب تنفيذ العمليات,noun,it
+memory leak,تسرب في ذاكرة البرنامج,noun,it
+stack overflow,تجاوز سعة المكدس البرمجي,noun,it
+syntax error,خطأ نحوي في كتابة الكود,noun,it
+runtime error,خطأ يحدث أثناء تشغيل البرنامج,noun,it
+unit test,اختبار وحدة برمجية صغيرة,noun,it
+integration test,اختبار تكامل أجزاء النظام,noun,it
+regression test,اختبار التأكد من عدم تعطل القديم,noun,it
+stress test,اختبار تحمّل الضغط العالي,noun,it
+load test,اختبار أداء النظام تحت الأحمال,noun,it
+edge case,حالة حدّية أو نادرة في الاختبار,noun,it
+user story,قصة مستخدم لوصف ميزة مطلوبة,noun,it
+acceptance criteria,معايير قبول الميزة البرمجية,noun,it
+scrum master,منسّق فريق التطوير بطريقة Scrum,noun,it
+standup,اجتماع يومي سريع للفريق,noun,it
+retrospective,جلسة تقييم بعد نهاية السبرنت,noun,it
+velocity,معدل إنجاز الفريق في السبرنت,noun,it
+roadmap,خارطة طريق تطوير المنتج,noun,it
+milestone,مرحلة رئيسية في المشروع,noun,it
+scope creep,توسّع غير مخطط في نطاق المشروع,noun,it
+technical debt,تراكم اختصارات برمجية تحتاج إصلاحًا,noun,it
+legacy code,كود قديم موروث يصعب صيانته,noun,it
+open source,مفتوح المصدر ومتاح للجميع,adjective,it
+proprietary,مملوك ومحتكر لشركة معينة,adjective,it
+plugin,إضافة برمجية توسّع وظائف البرنامج,noun,it
+extension,امتداد / إضافة للمتصفح أو المحرر,noun,it
+framework,إطار عمل برمجي (Framework),noun,it
+library,مكتبة برمجية جاهزة للاستخدام,noun,it
+package manager,مدير حزم ومكتبات البرمجة,noun,it
+environment,بيئة تشغيل (تطوير أو إنتاج),noun,it
+variable name,اسم المتغير في الكود,noun,it
+parameter,مُعامل يُمرّر إلى دالة,noun,it
+argument,قيمة تُمرّر عند استدعاء دالة,noun,it
+return value,القيمة المرجعة من الدالة,noun,it
+interface,واجهة برمجية أو عقد بين أجزاء,noun,it
+abstract,مجرّد (في البرمجة الكائنية),adjective,it
+module,وحدة برمجية مستقلة,noun,it
+class,صنف / قالب برمجي (Class),noun,it
+method,دالة تابعة لصنف برمجي,noun,it
+constructor,دالة إنشاء الكائن (Constructor),noun,it
+syntax,قواعد كتابة لغة البرمجة,noun,it
+keyword,كلمة محجوزة في لغة البرمجة,noun,it
+operator,عامل رياضي أو منطقي في الكود,noun,it
+expression,تعبير برمجي ينتج قيمة,noun,it
+statement,جملة أمر برمجية,noun,it
+binary,ثنائي (نظام الصفر والواحد),adjective,it
+hexadecimal,ست عشري (نظام ترقيم برمجي),adjective,it
+encryption key,مفتاح التشفير الأمني,noun,it
+two factor,التحقق الثنائي لحماية الحساب,noun,it
+backup plan,خطة النسخ الاحتياطي للطوارئ,noun,it
+disaster recovery,التعافي من أعطال السيرفرات الكبرى,noun,it
+zero day,ثغرة أمنية غير معروفة بعد,noun,it
+malware,برمجيات خبيثة أو ضارة,noun,it
+spyware,برامج تجسس على المستخدم,noun,it
+trojan,فيروس يتخفى كبرنامج مفيد,noun,it
+botnet,شبكة أجهزة مخترَقة,noun,it
+sandbox,بيئة عزل آمنة لتجربة الكود,noun,it
+machine learning,تعلّم الآلة (Machine Learning),noun,it
+neural network,شبكة عصبية اصطناعية,noun,it
+deep learning,التعلّم العميق (Deep Learning),noun,it
+natural language,معالجة اللغة الطبيعية (NLP),noun,it
+model training,تدريب نموذج الذكاء الاصطناعي,noun,it
+chatbot,مساعد محادثة آلي,noun,it
+prompt engineering,هندسة الأوامر للذكاء الاصطناعي,noun,it
+hallucination,هلوسة نموذج الذكاء الاصطناعي بمعلومة خاطئة,noun,it
+fine tuning,الضبط الدقيق لنموذج ذكي,noun,it
+cloud native,مبني للعمل على السحابة الإلكترونية,adjective,it
+cold start,تأخر بداية التشغيل الأول,noun,it
+hot reload,إعادة تحميل فورية أثناء التطوير,noun,it
+dark mode,الوضع الليلي للواجهة,noun,it
+call center,مركز خدمة العملاء (كول سنتر),noun,customer-service
+help desk,مكتب الدعم الفني والمساعدة,noun,customer-service
+live chat,محادثة مباشرة مع الدعم,noun,customer-service
+first contact,حل المشكلة من أول تواصل,noun,customer-service
+hold time,مدة انتظار العميل على الخط,noun,customer-service
+handle time,متوسط مدة إنهاء المكالمة,noun,customer-service
+wrap up,إنهاء وتسجيل تفاصيل المكالمة,noun,customer-service
+after call,أعمال التوثيق بعد المكالمة,noun,customer-service
+call flow,تسلسل خطوات المكالمة مع العميل,noun,customer-service
+call recording,تسجيل المكالمات لمراقبة الجودة,noun,customer-service
+quality assurance,ضمان جودة خدمة العملاء,noun,customer-service
+knowledge base,قاعدة المعرفة الداخلية للإجابات,noun,customer-service
+canned response,رد جاهز محفوظ للمشكلات المتكررة,noun,customer-service
+active listening,الاستماع الفعّال والتركيز مع العميل,noun,customer-service
+tone of voice,نبرة الصوت وأسلوب التعامل,noun,customer-service
+de-escalation,تهدئة غضب العميل بهدوء,noun,customer-service
+root cause,السبب الجذري للمشكلة,noun,customer-service
+ticket queue,قائمة انتظار تذاكر الدعم,noun,customer-service
+shift handover,تسليم المهام بين شيفتين,noun,customer-service
+response time,سرعة الرد الأول على العميل,noun,customer-service
+resolution time,المدة الكلية لحل المشكلة,noun,customer-service
+missed call,مكالمة فائتة لم يُرد عليها,noun,customer-service
+dropped call,مكالمة انقطعت فجأة,noun,customer-service
+dead air,صمت محرج أثناء المكالمة,noun,customer-service
+on hold,العميل في الانتظار مؤقتًا,noun,customer-service
+warm transfer,تحويل العميل لزميل مع شرح الحالة,noun,customer-service
+cold transfer,تحويل العميل مباشرة دون تمهيد,noun,customer-service
+billing cycle,دورة إصدار الفاتورة الشهرية,noun,customer-service
+late fee,غرامة تأخير السداد,noun,customer-service
+double charge,خصم المبلغ مرتين بالخطأ,noun,customer-service
+partial refund,استرداد جزئي للمبلغ,noun,customer-service
+full refund,استرداد كامل للمبلغ,noun,customer-service
+store credit,رصيد تعويضي للشراء من المتجر,noun,customer-service
+gift card,بطاقة هدايا مدفوعة,noun,customer-service
+loyalty program,برنامج ولاء ومكافآت العملاء,noun,customer-service
+tier upgrade,ترقية باقة أو مستوى العميل,noun,customer-service
+free shipping,شحن مجاني للطلب,noun,customer-service
+express shipping,شحن سريع مستعجل,noun,customer-service
+tracking number,رقم تتبع الشحنة,noun,customer-service
+delivery window,الفترة الزمنية المتوقعة للتوصيل,noun,customer-service
+proof of delivery,إثبات استلام الشحنة,noun,customer-service
+lost package,طرد مفقود أثناء الشحن,noun,customer-service
+wrong item,وصول منتج مختلف عن المطلوب,noun,customer-service
+missing item,نقص قطعة داخل الطلب,noun,customer-service
+damaged box,تلف عبوة الشحنة,noun,customer-service
+return label,ملصق إرجاع الشحنة,noun,customer-service
+return window,المهلة المسموحة لإرجاع المنتج,noun,customer-service
+refund policy,سياسة استرداد الأموال,noun,customer-service
+exchange policy,سياسة الاستبدال,noun,customer-service
+warranty claim,طلب إصلاح أو استبدال بالضمان,noun,customer-service
+serial number,الرقم التسلسلي للجهاز,noun,customer-service
+proof of purchase,إثبات الشراء / الفاتورة,noun,customer-service
+account holder,صاحب الحساب المسجّل,noun,customer-service
+security question,سؤال الأمان للتحقق من الهوية,noun,customer-service
+reset link,رابط إعادة تعيين كلمة المرور,noun,customer-service
+verification code,رمز التحقق (OTP),noun,customer-service
+service outage,انقطاع مؤقت في الخدمة,noun,customer-service
+scheduled maintenance,صيانة مجدولة مسبقًا,noun,customer-service
+feature request,طلب إضافة ميزة جديدة من العميل,noun,customer-service
+bug report,بلاغ عن خطأ تقني من العميل,noun,customer-service
+survey link,رابط استبيان قياس رضا العميل,noun,customer-service
+positive feedback,تقييم إيجابي من العميل,noun,customer-service
+negative feedback,تقييم سلبي يحتاج معالجة,noun,customer-service
+service level,مستوى جودة الخدمة المتفق عليه,noun,customer-service
+customer journey,رحلة العميل منذ المعرفة حتى الشراء,noun,customer-service
+customer delight,إسعاد العميل وتجاوز توقعاته,noun,customer-service
+pain relief,إزالة مصدر إزعاج العميل,noun,customer-service
+polite closing,خاتمة مهذبة للمكالمة أو الرسالة,noun,customer-service
+follow up email,إيميل متابعة بعد حل المشكلة,noun,customer-service
+escalation team,فريق التصعيد للمشكلات المعقدة,noun,customer-service
+case study,حالة عميل موثّقة,noun,customer-service
+self service,الخدمة الذاتية للعميل دون وكيل,noun,customer-service
+sales funnel,قمع المبيعات (مراحل تحوّل العميل),noun,sales
+lead generation,جلب عملاء محتملين جدد,noun,sales
+qualified lead,عميل محتمل مؤهّل للشراء,noun,sales
+cold email,إيميل تواصل أولي مع عميل جديد,noun,sales
+cold calling,الاتصال الهاتفي بعملاء جدد,noun,sales
+warm introduction,تعريف من طرف ثالث موثوق,noun,sales
+discovery call,مكالمة استكشاف احتياجات العميل,noun,sales
+product demo,عرض عملي مباشر للمنتج,noun,sales
+sales pitch,خطاب بيعي مختصر ومقنع,noun,sales
+elevator pitch,تعريف سريع ومقنع في 30 ثانية,noun,sales
+value proposition,القيمة المميزة التي نقدمها للعميل,noun,sales
+unique selling point,نقطة التميز الفريدة للمنتج,noun,sales
+buyer journey,رحلة المشتري حتى قرار الشراء,noun,sales
+sales cycle,المدة من أول تواصل حتى إتمام البيع,noun,sales
+deal size,القيمة المالية للصفقة,noun,sales
+average deal,متوسط قيمة الصفقة الواحدة,noun,sales
+annual contract,عقد سنوي متكرر,noun,sales
+monthly recurring,إيراد شهري متكرر (MRR),noun,sales
+annual recurring,إيراد سنوي متكرر (ARR),noun,sales
+gross margin,هامش الربح الإجمالي,noun,sales
+net margin,هامش الربح الصافي,noun,sales
+unit price,سعر الوحدة الواحدة,noun,sales
+bulk discount,خصم الشراء بكميات كبيرة,noun,sales
+early payment,خصم أو شرط الدفع المبكر,noun,sales
+credit limit,الحد الأقصى للبيع بالآجل,noun,sales
+payment terms,شروط ومواعيد السداد,noun,sales
+purchase order,أمر شراء رسمي من العميل (PO),noun,sales
+sales invoice,فاتورة المبيعات الرسمية,noun,sales
+proforma invoice,فاتورة مبدئية قبل الشحن,noun,sales
+sales quota,الهدف البيعي المطلوب (تارجت),noun,sales
+commission rate,نسبة العمولة على المبيعات,noun,sales
+base salary,الراتب الثابت قبل العمولة,noun,sales
+closing deal,إغلاق الصفقة بنجاح,noun,sales
+lost deal,صفقة لم تتم,noun,sales
+follow up call,مكالمة متابعة لإغلاق الصفقة,noun,sales
+price objection,اعتراض العميل على السعر,noun,sales
+timing objection,اعتراض العميل بسبب التوقيت,noun,sales
+competitor quote,عرض سعر من منافس,noun,sales
+free trial,فترة تجربة مجانية للمنتج,noun,sales
+proof of concept,إثبات جدوى تجريبي قبل التعاقد,noun,sales
+service agreement,اتفاقية تقديم الخدمة,noun,sales
+contract renewal,تجديد العقد مع العميل,noun,sales
+account manager,مدير حسابات العملاء,noun,sales
+sales director,مدير إدارة المبيعات,noun,sales
+key account,حساب عميل رئيسي ومهم,noun,sales
+decision path,مسار اتخاذ قرار الشراء,noun,sales
+territory plan,خطة تغطية المنطقة البيعية,noun,sales
+pipeline review,مراجعة الصفقات المفتوحة,noun,sales
+win loss,تحليل أسباب الفوز أو خسارة الصفقات,noun,sales
+customer referral,ترشيح عميل حالي لعميل جديد,noun,sales
+cross sell,بيع منتج مكمل بجانب الأساسي,noun,sales
+up sell,ترقية العميل لباقة أعلى,noun,sales
+down sell,تقديم بديل أقل سعرًا بدل خسارة العميل,noun,sales
+retail price,سعر البيع للمستهلك النهائي,noun,sales
+wholesale price,سعر البيع بالجملة,noun,sales
+market share,الحصة السوقية للشركة,noun,sales
+seasonal sale,تخفيضات موسمية,noun,sales
+clearance sale,تصفية بضاعة بأسعار مخفّضة,noun,sales
+bundle offer,عرض باقة مجمّعة بسعر أفضل,noun,sales
+limited offer,عرض لفترة محدودة,noun,sales
+money back,ضمان استرداد الأموال,noun,sales
+order value,قيمة الطلب الواحد,noun,sales
+lead score,درجة جاهزية العميل المحتمل للشراء,noun,sales
+quota gap,الفارق بين المبيعات والهدف المطلوب,noun,sales
+closing technique,أسلوب إغلاق الصفقة,noun,sales
+active buyer,مشتري جاد جاهز للشراء,noun,sales
+content strategy,استراتيجية صناعة المحتوى,noun,marketing
+brand identity,الهوية الكاملة للعلامة التجارية,noun,marketing
+brand voice,أسلوب وشخصية العلامة في الكتابة,noun,marketing
+brand equity,القيمة المعنوية والسوقية للعلامة,noun,marketing
+target audience,الجمهور المستهدف من الحملة,noun,marketing
+buyer persona,شخصية المشتري الافتراضية,noun,marketing
+customer segment,شريحة محددة من العملاء,noun,marketing
+market research,أبحاث ودراسة السوق,noun,marketing
+competitor analysis,تحليل المنافسين في السوق,noun,marketing
+search engine,محرّك البحث (مثل Google),noun,marketing
+organic traffic,زيارات مجانية من محركات البحث,noun,marketing
+paid traffic,زيارات مدفوعة عبر الإعلانات,noun,marketing
+search ranking,ترتيب الموقع في نتائج البحث,noun,marketing
+meta description,الوصف المختصر لنتيجة البحث,noun,marketing
+anchor text,النص القابل للنقر داخل الرابط,noun,marketing
+internal link,رابط داخلي بين صفحات الموقع,noun,marketing
+domain authority,قوة وموثوقية نطاق الموقع,noun,marketing
+bounce rate,نسبة خروج الزائر سريعًا دون تفاعل,noun,marketing
+page views,عدد مشاهدات الصفحة,noun,marketing
+dwell time,مدة بقاء الزائر داخل الصفحة,noun,marketing
+call to action,دعوة لاتخاذ إجراء (CTA),noun,marketing
+landing page,صفحة هبوط مخصصة للحملة,noun,marketing
+thank you page,صفحة شكر بعد التسجيل أو الشراء,noun,marketing
+lead form,نموذج جمع بيانات العملاء المحتملين,noun,marketing
+email campaign,حملة تسويق عبر البريد الإلكتروني,noun,marketing
+subject line,عنوان رسالة الإيميل,noun,marketing
+open rate,نسبة فتح رسائل الإيميل,noun,marketing
+click through,نسبة النقر من إجمالي المشاهدات (CTR),noun,marketing
+conversion rate,نسبة تحويل الزوار إلى عملاء,noun,marketing
+ab testing,اختبار نسختين لمعرفة الأفضل أداءً,noun,marketing
+ad spend,الميزانية المنفقة على الإعلانات,noun,marketing
+cost per click,تكلفة النقرة الواحدة (CPC),noun,marketing
+cost per lead,تكلفة جلب العميل المحتمل (CPL),noun,marketing
+cost per view,تكلفة المشاهدة الواحدة,noun,marketing
+ad fatigue,ملل الجمهور من تكرار نفس الإعلان,noun,marketing
+social media,منصات التواصل الاجتماعي,noun,marketing
+content calendar,جدول مواعيد نشر المحتوى,noun,marketing
+posting schedule,توقيت نشر المنشورات بانتظام,noun,marketing
+engagement rate,نسبة تفاعل الجمهور مع المحتوى,noun,marketing
+follower growth,معدل نمو المتابعين,noun,marketing
+share of voice,حصة العلامة من حديث السوق,noun,marketing
+brand awareness,الوعي وانتشار اسم العلامة,noun,marketing
+press release,بيان صحفي رسمي للإعلام,noun,marketing
+media kit,ملف تعريفي بالعلامة للإعلاميين,noun,marketing
+public relations,العلاقات العامة (PR),noun,marketing
+word of mouth,التسويق بالكلام وتوصيات الناس,noun,marketing
+influencer brief,ملف توجيهات للمؤثر قبل الحملة,noun,marketing
+product launch,إطلاق منتج جديد في السوق,noun,marketing
+soft launch,إطلاق تجريبي محدود لمنتج,noun,marketing
+beta launch,إطلاق نسخة تجريبية لجمهور مختار,noun,marketing
+go to market,خطة دخول السوق لمنتج جديد,noun,marketing
+price positioning,تحديد موقع السعر مقابل المنافسين,noun,marketing
+visual identity,الهوية البصرية (ألوان وخطوط وشعار),noun,marketing
+color palette,لوحة الألوان المعتمدة للعلامة,noun,marketing
+typography,فن اختيار وتنسيق الخطوط,noun,marketing
+short video,فيديو قصير (Reels / Shorts),noun,marketing
+video hook,الافتتاحية الجاذبة في أول 3 ثواني,noun,marketing
+carousel post,منشور بعدة صور متتالية,noun,marketing
+storytelling,سرد القصص لإيصال الرسالة,noun,marketing
+copy editing,تحرير وتدقيق النصوص الإعلانية,noun,marketing
+proofreading,مراجعة لغوية وإملائية للنص,noun,marketing
+headline copy,صياغة العناوين الجاذبة,noun,marketing
+value message,الرسالة الأساسية التي تشرح الفائدة,noun,marketing
+trust signal,عنصر يبني ثقة العميل بالموقع,noun,marketing
+review rating,تقييم النجوم من العملاء,noun,marketing
+user review,مراجعة وتجربة عميل حقيقي,noun,marketing
+newsletter signup,الاشتراك في النشرة البريدية,noun,marketing
+unsubscribe link,رابط إلغاء الاشتراك في الإيميلات,noun,marketing
+spam filter,فلتر الرسائل المزعجة,noun,marketing
+event marketing,التسويق عبر الفعاليات والمعارض,noun,marketing
+trade show,معرض تجاري للشركات,noun,marketing
+brand loyalty,تمسّك العميل بالعلامة وتكرار الشراء,noun,marketing

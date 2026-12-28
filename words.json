@@ -13238,23 +13238,6 @@
     "auto_classified": false
   },
   {
-    "word": "class",
-    "meaning": "الصنف",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈklæs",
-      "ar": "كلَاس"
-    },
-    "uk": {
-      "ipa": "ˈklɑːs",
-      "ar": "كلَاس"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "officer",
     "meaning": "الضابط",
     "pos": "",
@@ -14325,23 +14308,6 @@
     "uk": {
       "ipa": "ɛnˈtaɪə",
       "ar": "إِنتَايَه"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "table",
-    "meaning": "المنضدة",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈteɪbəl",
-      "ar": "تِيْبَل"
-    },
-    "uk": {
-      "ipa": "ˈteɪbəl",
-      "ar": "تِيْبَل"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -24735,23 +24701,6 @@
     "uk": {
       "ipa": "ˈɡeɪmz",
       "ar": "جِيْمز"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "bridge",
-    "meaning": "الكوبري",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈbrɪdʒ",
-      "ar": "برِدج"
-    },
-    "uk": {
-      "ipa": "ˈbrɪdʒ",
-      "ar": "برِدج"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -37706,20 +37655,6 @@
     "auto_classified": false
   },
   {
-    "word": "row",
-    "meaning": "الصفّ",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈroʊ",
-      "ar": "رُو"
-    },
-    "uk": null,
-    "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "marks",
     "meaning": "علامات",
     "pos": "",
@@ -40740,23 +40675,6 @@
     "uk": {
       "ipa": "ˈbrɑːvəʊ",
       "ar": "برَاڤُو"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "library",
-    "meaning": "المكتبة",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈlaɪbrɛˌri",
-      "ar": "لَايبرِرِي"
-    },
-    "uk": {
-      "ipa": "ˈlaɪbrəri",
-      "ar": "لَايبرَرِي"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -48624,23 +48542,6 @@
     "auto_classified": true
   },
   {
-    "word": "argument",
-    "meaning": "النّقاش",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈɑrɡjəmənt",
-      "ar": "آرجيَمَنت"
-    },
-    "uk": {
-      "ipa": "ˈɑːɡjuːmənt",
-      "ar": "آجيُومَنت"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "principal",
     "meaning": "الرئيس",
     "pos": "",
@@ -49538,23 +49439,6 @@
     "auto_classified": false
   },
   {
-    "word": "port",
-    "meaning": "الميناء",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈpɔrt",
-      "ar": "پُورت"
-    },
-    "uk": {
-      "ipa": "ˈpɔːt",
-      "ar": "پُوت"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "doorbell",
     "meaning": "الجرس",
     "pos": "",
@@ -50281,23 +50165,6 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "environment",
-    "meaning": "البيئة",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ɪnˈvaɪrənmənt",
-      "ar": "إِنڤَايرَنمَنت"
-    },
-    "uk": {
-      "ipa": "ɛnˈvaɪrənmənt",
-      "ar": "إِنڤَايرَنمَنت"
-    },
-    "needs_review": false,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -51758,20 +51625,6 @@
       "ar": "سترِيْندجَز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "mouse",
-    "meaning": "الفأر",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈmaʊs",
-      "ar": "مَاوس"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -60446,23 +60299,6 @@
     "auto_classified": false
   },
   {
-    "word": "expression",
-    "meaning": "التعبير",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ɪksˈprɛʃən",
-      "ar": "إِكسپرِشَن"
-    },
-    "uk": {
-      "ipa": "ɛkˈsprɛʃən",
-      "ar": "إِكسپرِشَن"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
     "word": "currently",
     "meaning": "حاليا",
     "pos": "",
@@ -65286,23 +65122,6 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "method",
-    "meaning": "الطريقة",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈmɛθəd",
-      "ar": "مِثَد"
-    },
-    "uk": {
-      "ipa": "ˈmɛθəd",
-      "ar": "مِثَد"
-    },
-    "needs_review": false,
     "meaning_reviewed": false,
     "auto_classified": false
   },
@@ -82826,23 +82645,6 @@
     "uk": {
       "ipa": "ˈhæts",
       "ar": "هَاتس"
-    },
-    "needs_review": false,
-    "meaning_reviewed": false,
-    "auto_classified": false
-  },
-  {
-    "word": "column",
-    "meaning": "العمود",
-    "pos": "",
-    "field": "general",
-    "us": {
-      "ipa": "ˈkɑləm",
-      "ar": "كَالَم"
-    },
-    "uk": {
-      "ipa": "ˈkɒlʌm",
-      "ar": "كُلَم"
     },
     "needs_review": false,
     "meaning_reviewed": false,
@@ -120592,6 +120394,5004 @@
     "uk": {
       "ipa": "ˈheɪvən",
       "ar": "هِيْڤَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "pull request",
+    "meaning": "طلب دمج تغييرات الكود (PR)",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈpʊl riˈkwɛst",
+      "ar": "پُل رِيكوِست"
+    },
+    "uk": {
+      "ipa": "ˈpʊl rɪˈkwɛst",
+      "ar": "پُل رِكوِست"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "code review",
+    "meaning": "مراجعة الكود بين المبرمجين",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈkoʊd ˌrivˈju",
+      "ar": "كُود رِيڤيُو"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "source code",
+    "meaning": "الكود المصدري للبرنامج",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈsɔrs ˈkoʊd",
+      "ar": "سُورس كُود"
+    },
+    "uk": {
+      "ipa": "ˈsɔːs ˈkəʊd",
+      "ar": "سُوس كُود"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "command line",
+    "meaning": "سطر الأوامر (CLI)",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "kəˈmænd ˈlaɪn",
+      "ar": "كَمَاند لَاين"
+    },
+    "uk": {
+      "ipa": "kəˈmɑːnd ˈlaɪn",
+      "ar": "كَمَاند لَاين"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "terminal",
+    "meaning": "الطرفية / نافذة الأوامر",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈtɝmənəl",
+      "ar": "تِرمَنَل"
+    },
+    "uk": {
+      "ipa": "ˈtɜːmɪnəl",
+      "ar": "تِيمِنَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "browser",
+    "meaning": "متصفح الإنترنت",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈbraʊzɝ",
+      "ar": "برَاوزِر"
+    },
+    "uk": {
+      "ipa": "ˈbraʊzə",
+      "ar": "برَاوزَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "bitrate",
+    "meaning": "معدل نقل البيانات في الثانية",
+    "pos": "noun",
+    "field": "it",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "hardware",
+    "meaning": "المكونات المادية للجهاز (هاردوير)",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈhɑrdˌwɛr",
+      "ar": "هَاردوِر"
+    },
+    "uk": {
+      "ipa": "ˈhɑːdweə",
+      "ar": "هَادوِيَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "motherboard",
+    "meaning": "اللوحة الأم للكمبيوتر",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈməðɝˌbɔrd",
+      "ar": "مَذِربُورد"
+    },
+    "uk": {
+      "ipa": "ˈmʌðəˌbɔːd",
+      "ar": "مَذَبُود"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "processor",
+    "meaning": "المعالج المركزي (CPU)",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈprɑˌsɛsɝ",
+      "ar": "پرَاسِسِر"
+    },
+    "uk": {
+      "ipa": "ˈprəʊsɛsə",
+      "ar": "پرُوسِسَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "graphics",
+    "meaning": "الرسوميات / كارت الشاشة",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈɡræfɪks",
+      "ar": "جرَافِكس"
+    },
+    "uk": {
+      "ipa": "ˈɡræfɪks",
+      "ar": "جرَافِكس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "keyboard",
+    "meaning": "لوحة المفاتيح (كيبورد)",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈkiˌbɔrd",
+      "ar": "كِيبُورد"
+    },
+    "uk": {
+      "ipa": "ˈkiːbɔːd",
+      "ar": "كِيبُود"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "mouse",
+    "meaning": "الفأرة (ماوس)",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈmaʊs",
+      "ar": "مَاوس"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "printer",
+    "meaning": "طابعة",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈprɪnɝ",
+      "ar": "پرِنِر"
+    },
+    "uk": {
+      "ipa": "ˈprɪntə",
+      "ar": "پرِنتَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "router",
+    "meaning": "جهاز توجيه الشبكة (راوتر)",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈraʊtɝ",
+      "ar": "رَاودِر"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "bridge",
+    "meaning": "جسر ربط شبكات",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈbrɪdʒ",
+      "ar": "برِدج"
+    },
+    "uk": {
+      "ipa": "ˈbrɪdʒ",
+      "ar": "برِدج"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "adapter",
+    "meaning": "محوّل / وصلة ربط",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "əˈdæptɝ",
+      "ar": "أَدَاپتِر"
+    },
+    "uk": {
+      "ipa": "əˈdæptə",
+      "ar": "أَدَاپتَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "port",
+    "meaning": "منفذ اتصال (في الجهاز أو الشبكة)",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈpɔrt",
+      "ar": "پُورت"
+    },
+    "uk": {
+      "ipa": "ˈpɔːt",
+      "ar": "پُوت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "domain",
+    "meaning": "نطاق الموقع الإلكتروني (دومين)",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "doʊˈmeɪn",
+      "ar": "دُومِيْن"
+    },
+    "uk": {
+      "ipa": "dəˈmeɪn",
+      "ar": "دَمِيْن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "hosting",
+    "meaning": "استضافة المواقع على السيرفر",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈhoʊstɪŋ",
+      "ar": "هُوستِن"
+    },
+    "uk": {
+      "ipa": "ˈhəʊstɪŋ",
+      "ar": "هُوستِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "bandwidth limit",
+    "meaning": "الحد الأقصى لنقل البيانات",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈbændwɪdθ ˈlɪmət",
+      "ar": "بَاندوِدث لِمَت"
+    },
+    "uk": {
+      "ipa": "ˈbændwɪdθ ˈlɪmɪt",
+      "ar": "بَاندوِدث لِمِت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "load balancer",
+    "meaning": "موزّع أحمال السيرفر",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈloʊd ˈbælənsɝ",
+      "ar": "لُود بَالَنسِر"
+    },
+    "uk": {
+      "ipa": "ˈləʊd ˈbælənsə",
+      "ar": "لُود بَالَنسَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "cache miss",
+    "meaning": "عدم وجود البيانات في الذاكرة المؤقتة",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈkæʃ ˈmɪs",
+      "ar": "كَاش مِس"
+    },
+    "uk": {
+      "ipa": "ˈkæʃ ˈmɪs",
+      "ar": "كَاش مِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "query",
+    "meaning": "استعلام قاعدة بيانات (Query)",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈkwiri",
+      "ar": "كوِيرِي"
+    },
+    "uk": {
+      "ipa": "ˈkwiəri",
+      "ar": "كوِيَرِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "table",
+    "meaning": "جدول في قاعدة البيانات",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈteɪbəl",
+      "ar": "تِيْبَل"
+    },
+    "uk": {
+      "ipa": "ˈteɪbəl",
+      "ar": "تِيْبَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "column",
+    "meaning": "عمود في جدول قاعدة البيانات",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈkɑləm",
+      "ar": "كَالَم"
+    },
+    "uk": {
+      "ipa": "ˈkɒlʌm",
+      "ar": "كُلَم"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "row",
+    "meaning": "صف / سجل في جدول البيانات",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈroʊ",
+      "ar": "رُو"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "record",
+    "meaning": "سجل بيانات",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈrɛkɝd",
+      "ar": "رِكِرد"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "stored procedure",
+    "meaning": "إجراء مخزّن في قاعدة البيانات",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈstɔrd prəˈsidʒɝ",
+      "ar": "ستُورد پرَسِيدجِر"
+    },
+    "uk": {
+      "ipa": "ˈstɔːd prəˈsiːdʒə",
+      "ar": "ستُود پرَسِيدجَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "foreign key",
+    "meaning": "مفتاح خارجي يربط جدولين",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈfɑrən ˈki",
+      "ar": "فَارَن كِي"
+    },
+    "uk": {
+      "ipa": "ˈfɒrən ˈkiː",
+      "ar": "فُرَن كِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "primary key",
+    "meaning": "مفتاح أساسي فريد للسجل",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈpraɪˌmɛri ˈki",
+      "ar": "پرَايمِرِي كِي"
+    },
+    "uk": {
+      "ipa": "ˈpraɪməri ˈkiː",
+      "ar": "پرَايمَرِي كِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "race condition",
+    "meaning": "تعارض بسبب ترتيب تنفيذ العمليات",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈreɪs kənˈdɪʃən",
+      "ar": "رِيْس كَندِشَن"
+    },
+    "uk": {
+      "ipa": "ˈreɪs kənˈdɪʃən",
+      "ar": "رِيْس كَندِشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "memory leak",
+    "meaning": "تسرب في ذاكرة البرنامج",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈmɛmɝi ˈlik",
+      "ar": "مِمِرِي لِيك"
+    },
+    "uk": {
+      "ipa": "ˈmɛməˌri ˈliːk",
+      "ar": "مِمَرِي لِيك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "stack overflow",
+    "meaning": "تجاوز سعة المكدس البرمجي",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈstæk ˈoʊvɝˌfloʊ",
+      "ar": "ستَاك أُوڤِرفلُو"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "syntax error",
+    "meaning": "خطأ نحوي في كتابة الكود",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈsɪnˌtæks ˈɛrɝ",
+      "ar": "سِنتَاكس إِرِر"
+    },
+    "uk": {
+      "ipa": "ˈsɪntæks ˈɛrə",
+      "ar": "سِنتَاكس إِرَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "runtime error",
+    "meaning": "خطأ يحدث أثناء تشغيل البرنامج",
+    "pos": "noun",
+    "field": "it",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "unit test",
+    "meaning": "اختبار وحدة برمجية صغيرة",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈjunət ˈtɛst",
+      "ar": "يُونَت تِست"
+    },
+    "uk": {
+      "ipa": "ˈjuːnɪt ˈtɛst",
+      "ar": "يُونِت تِست"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "integration test",
+    "meaning": "اختبار تكامل أجزاء النظام",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˌɪnəˈɡreɪʃən ˈtɛst",
+      "ar": "إِنَجرِيْشَن تِست"
+    },
+    "uk": {
+      "ipa": "ˌɪntɪˈɡreɪʃən ˈtɛst",
+      "ar": "إِنتِجرِيْشَن تِست"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "regression test",
+    "meaning": "اختبار التأكد من عدم تعطل القديم",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "rəˈɡrɛʃən ˈtɛst",
+      "ar": "رَجرِشَن تِست"
+    },
+    "uk": {
+      "ipa": "rɪˈɡrɛʃən ˈtɛst",
+      "ar": "رِجرِشَن تِست"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "stress test",
+    "meaning": "اختبار تحمّل الضغط العالي",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈstrɛs ˈtɛst",
+      "ar": "سترِس تِست"
+    },
+    "uk": {
+      "ipa": "ˈstrɛs ˈtɛst",
+      "ar": "سترِس تِست"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "load test",
+    "meaning": "اختبار أداء النظام تحت الأحمال",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈloʊd ˈtɛst",
+      "ar": "لُود تِست"
+    },
+    "uk": {
+      "ipa": "ˈləʊd ˈtɛst",
+      "ar": "لُود تِست"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "edge case",
+    "meaning": "حالة حدّية أو نادرة في الاختبار",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈɛdʒ ˈkeɪs",
+      "ar": "إِدج كِيْس"
+    },
+    "uk": {
+      "ipa": "ˈɛdʒ ˈkeɪs",
+      "ar": "إِدج كِيْس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "user story",
+    "meaning": "قصة مستخدم لوصف ميزة مطلوبة",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈjuzɝ ˈstɔri",
+      "ar": "يُوزِر ستُورِي"
+    },
+    "uk": {
+      "ipa": "ˈjuːzə ˈstɔːri",
+      "ar": "يُوزَه ستُورِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "acceptance criteria",
+    "meaning": "معايير قبول الميزة البرمجية",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ækˈsɛptəns kraɪˈtɪriə",
+      "ar": "أَكسِپتَنس كرَايتِرِيَه"
+    },
+    "uk": {
+      "ipa": "əkˈsɛptəns kraɪˈtiərɪə",
+      "ar": "أَكسِپتَنس كرَايتِيَرِيَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "scrum master",
+    "meaning": "منسّق فريق التطوير بطريقة Scrum",
+    "pos": "noun",
+    "field": "it",
+    "us": null,
+    "uk": {
+      "ipa": "ˈskrʌm ˈmɑːstə",
+      "ar": "سكرَم مَاستَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "standup",
+    "meaning": "اجتماع يومي سريع للفريق",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈstænˌdəp",
+      "ar": "ستَاندَپ"
+    },
+    "uk": {
+      "ipa": "ˈstændʌp",
+      "ar": "ستَاندَپ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "retrospective",
+    "meaning": "جلسة تقييم بعد نهاية السبرنت",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˌrɛtrəˈspɛktɪv",
+      "ar": "رِترَسپِكتِڤ"
+    },
+    "uk": {
+      "ipa": "ˌrɛtrəʊˈspɛktɪv",
+      "ar": "رِترُوسپِكتِڤ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "velocity",
+    "meaning": "معدل إنجاز الفريق في السبرنت",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "vəˈlɑsəti",
+      "ar": "ڤَلَاسَتِي"
+    },
+    "uk": {
+      "ipa": "vəˈlɒsɪti",
+      "ar": "ڤَلُسِتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "milestone",
+    "meaning": "مرحلة رئيسية في المشروع",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈmaɪlˌstoʊn",
+      "ar": "مَايلستُون"
+    },
+    "uk": {
+      "ipa": "ˈmaɪlstəʊn",
+      "ar": "مَايلستُون"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "scope creep",
+    "meaning": "توسّع غير مخطط في نطاق المشروع",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈskoʊp ˈkrip",
+      "ar": "سكُوپ كرِيپ"
+    },
+    "uk": {
+      "ipa": "ˈskəʊp ˈkriːp",
+      "ar": "سكُوپ كرِيپ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "technical debt",
+    "meaning": "تراكم اختصارات برمجية تحتاج إصلاحًا",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈtɛknɪkəl ˈdɛt",
+      "ar": "تِكنِكَل دِت"
+    },
+    "uk": {
+      "ipa": "ˈtɛknɪkəl ˈdɛt",
+      "ar": "تِكنِكَل دِت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "legacy code",
+    "meaning": "كود قديم موروث يصعب صيانته",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈlɛɡəsi ˈkoʊd",
+      "ar": "لِجَسِي كُود"
+    },
+    "uk": {
+      "ipa": "ˈlɛɡəsi ˈkəʊd",
+      "ar": "لِجَسِي كُود"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "open source",
+    "meaning": "مفتوح المصدر ومتاح للجميع",
+    "pos": "adjective",
+    "field": "it",
+    "us": {
+      "ipa": "ˈoʊpən ˈsɔrs",
+      "ar": "أُوپَن سُورس"
+    },
+    "uk": {
+      "ipa": "ˈəʊpən ˈsɔːs",
+      "ar": "أُوپَن سُوس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "proprietary",
+    "meaning": "مملوك ومحتكر لشركة معينة",
+    "pos": "adjective",
+    "field": "it",
+    "us": {
+      "ipa": "prəˈpraɪəˌtɛri",
+      "ar": "پرَپرَايَتِرِي"
+    },
+    "uk": {
+      "ipa": "prəˈpraɪətəri",
+      "ar": "پرَپرَايَتَرِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "plugin",
+    "meaning": "إضافة برمجية توسّع وظائف البرنامج",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈpləɡɪn",
+      "ar": "پلَجِن"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "extension",
+    "meaning": "امتداد / إضافة للمتصفح أو المحرر",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ɪkˈstɛnʃən",
+      "ar": "إِكستِنشَن"
+    },
+    "uk": {
+      "ipa": "ɛkˈstɛnʃən",
+      "ar": "إِكستِنشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "framework",
+    "meaning": "إطار عمل برمجي (Framework)",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈfreɪmˌwɝk",
+      "ar": "فرِيْموِرك"
+    },
+    "uk": {
+      "ipa": "ˈfreɪmwɜːk",
+      "ar": "فرِيْموِيك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "library",
+    "meaning": "مكتبة برمجية جاهزة للاستخدام",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈlaɪbrɛˌri",
+      "ar": "لَايبرِرِي"
+    },
+    "uk": {
+      "ipa": "ˈlaɪbrəri",
+      "ar": "لَايبرَرِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "package manager",
+    "meaning": "مدير حزم ومكتبات البرمجة",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈpækədʒ ˈmænədʒɝ",
+      "ar": "پَاكَدج مَانَدجِر"
+    },
+    "uk": {
+      "ipa": "ˈpækɪdʒ ˈmænɪdʒə",
+      "ar": "پَاكِدج مَانِدجَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "environment",
+    "meaning": "بيئة تشغيل (تطوير أو إنتاج)",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ɪnˈvaɪrənmənt",
+      "ar": "إِنڤَايرَنمَنت"
+    },
+    "uk": {
+      "ipa": "ɛnˈvaɪrənmənt",
+      "ar": "إِنڤَايرَنمَنت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "variable name",
+    "meaning": "اسم المتغير في الكود",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈvɛriəbəl ˈneɪm",
+      "ar": "ڤِرِيَبَل نِيْم"
+    },
+    "uk": {
+      "ipa": "ˈveərɪəbəl ˈneɪm",
+      "ar": "ڤِيَرِيَبَل نِيْم"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "parameter",
+    "meaning": "مُعامل يُمرّر إلى دالة",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "pɝˈæmətɝ",
+      "ar": "پِرَامَدِر"
+    },
+    "uk": {
+      "ipa": "pəˈræmɪtə",
+      "ar": "پَرَامِتَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "argument",
+    "meaning": "قيمة تُمرّر عند استدعاء دالة",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈɑrɡjəmənt",
+      "ar": "آرجيَمَنت"
+    },
+    "uk": {
+      "ipa": "ˈɑːɡjuːmənt",
+      "ar": "آجيُومَنت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "return value",
+    "meaning": "القيمة المرجعة من الدالة",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "riˈtɝn ˈvælju",
+      "ar": "رِيتِرن ڤَاليُو"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "abstract",
+    "meaning": "مجرّد (في البرمجة الكائنية)",
+    "pos": "adjective",
+    "field": "it",
+    "us": {
+      "ipa": "ˈæbˌstrækt",
+      "ar": "أَبسترَاكت"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "module",
+    "meaning": "وحدة برمجية مستقلة",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈmɑdʒul",
+      "ar": "مَادجُول"
+    },
+    "uk": {
+      "ipa": "ˈmɒdjuːl",
+      "ar": "مُديُول"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "class",
+    "meaning": "صنف / قالب برمجي (Class)",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈklæs",
+      "ar": "كلَاس"
+    },
+    "uk": {
+      "ipa": "ˈklɑːs",
+      "ar": "كلَاس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "method",
+    "meaning": "دالة تابعة لصنف برمجي",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈmɛθəd",
+      "ar": "مِثَد"
+    },
+    "uk": {
+      "ipa": "ˈmɛθəd",
+      "ar": "مِثَد"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "constructor",
+    "meaning": "دالة إنشاء الكائن (Constructor)",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "kənˈstrəktɝ",
+      "ar": "كَنسترَكتِر"
+    },
+    "uk": {
+      "ipa": "kənˈstrʌktə",
+      "ar": "كَنسترَكتَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "syntax",
+    "meaning": "قواعد كتابة لغة البرمجة",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈsɪnˌtæks",
+      "ar": "سِنتَاكس"
+    },
+    "uk": {
+      "ipa": "ˈsɪntæks",
+      "ar": "سِنتَاكس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "keyword",
+    "meaning": "كلمة محجوزة في لغة البرمجة",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈkiˌwɝd",
+      "ar": "كِيوِرد"
+    },
+    "uk": {
+      "ipa": "ˈkiːwɜːd",
+      "ar": "كِيوِيد"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "operator",
+    "meaning": "عامل رياضي أو منطقي في الكود",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈɑpɝˌeɪtɝ",
+      "ar": "آپِرِيْدِر"
+    },
+    "uk": {
+      "ipa": "ˈɒpəˌreɪtə",
+      "ar": "أُپَرِيْتَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "expression",
+    "meaning": "تعبير برمجي ينتج قيمة",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ɪksˈprɛʃən",
+      "ar": "إِكسپرِشَن"
+    },
+    "uk": {
+      "ipa": "ɛkˈsprɛʃən",
+      "ar": "إِكسپرِشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "statement",
+    "meaning": "جملة أمر برمجية",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈsteɪtmənt",
+      "ar": "ستِيْتمَنت"
+    },
+    "uk": {
+      "ipa": "ˈsteɪtmənt",
+      "ar": "ستِيْتمَنت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "binary",
+    "meaning": "ثنائي (نظام الصفر والواحد)",
+    "pos": "adjective",
+    "field": "it",
+    "us": {
+      "ipa": "ˈbaɪnɝi",
+      "ar": "بَاينِرِي"
+    },
+    "uk": {
+      "ipa": "ˈbaɪnəri",
+      "ar": "بَاينَرِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "hexadecimal",
+    "meaning": "ست عشري (نظام ترقيم برمجي)",
+    "pos": "adjective",
+    "field": "it",
+    "us": null,
+    "uk": {
+      "ipa": "ˈhɛksəˌdɛsɪməl",
+      "ar": "هِكسَدِسِمَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "encryption key",
+    "meaning": "مفتاح التشفير الأمني",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ɛnˈkrɪpʃən ˈki",
+      "ar": "إِنكرِپشَن كِي"
+    },
+    "uk": {
+      "ipa": "ɛnˈkrɪpʃən ˈkiː",
+      "ar": "إِنكرِپشَن كِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "two factor",
+    "meaning": "التحقق الثنائي لحماية الحساب",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈtu ˈfæktɝ",
+      "ar": "تُو فَاكتِر"
+    },
+    "uk": {
+      "ipa": "ˈtuː ˈfæktə",
+      "ar": "تُو فَاكتَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "backup plan",
+    "meaning": "خطة النسخ الاحتياطي للطوارئ",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈbæˌkəp ˈplæn",
+      "ar": "بَاكَپ پلَان"
+    },
+    "uk": {
+      "ipa": "ˈbækʌp ˈplæn",
+      "ar": "بَاكَپ پلَان"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "disaster recovery",
+    "meaning": "التعافي من أعطال السيرفرات الكبرى",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "dɪˈzæstɝ rɪˈkəvɝi",
+      "ar": "دِزَاستِر رِكَڤِرِي"
+    },
+    "uk": {
+      "ipa": "ˌdɪˈsɑːstə rɪˈkʌvəri",
+      "ar": "دِسَاستَه رِكَڤَرِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "zero day",
+    "meaning": "ثغرة أمنية غير معروفة بعد",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈziroʊ ˈdeɪ",
+      "ar": "زِيرُو دِيْ"
+    },
+    "uk": {
+      "ipa": "ˈziərəʊ ˈdeɪ",
+      "ar": "زِيَرُو دِيْ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "malware",
+    "meaning": "برمجيات خبيثة أو ضارة",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈmælˌwɛr",
+      "ar": "مَالوِر"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "spyware",
+    "meaning": "برامج تجسس على المستخدم",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈspaɪˌwɛr",
+      "ar": "سپَايوِر"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "trojan",
+    "meaning": "فيروس يتخفى كبرنامج مفيد",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈtroʊdʒən",
+      "ar": "ترُودجَن"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "botnet",
+    "meaning": "شبكة أجهزة مخترَقة",
+    "pos": "noun",
+    "field": "it",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "machine learning",
+    "meaning": "تعلّم الآلة (Machine Learning)",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "məˈʃin ˈlɝnɪŋ",
+      "ar": "مَشِين لِرنِن"
+    },
+    "uk": {
+      "ipa": "məˈʃiːn ˈlɜːnɪŋ",
+      "ar": "مَشِين لِينِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "neural network",
+    "meaning": "شبكة عصبية اصطناعية",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈnjʊrəl ˈnɛtˌwɝk",
+      "ar": "نيُرَل نِتوِرك"
+    },
+    "uk": {
+      "ipa": "ˈnjuːrəl ˈnɛtwɜːk",
+      "ar": "نيُورَل نِتوِيك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "deep learning",
+    "meaning": "التعلّم العميق (Deep Learning)",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈdip ˈlɝnɪŋ",
+      "ar": "دِيپ لِرنِن"
+    },
+    "uk": {
+      "ipa": "ˈdiːp ˈlɜːnɪŋ",
+      "ar": "دِيپ لِينِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "natural language",
+    "meaning": "معالجة اللغة الطبيعية (NLP)",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈnætʃɝəl ˈlæŋɡwədʒ",
+      "ar": "نَاتشِرَل لَانجوَدج"
+    },
+    "uk": {
+      "ipa": "ˈnætʃərəl ˈlæŋɡwɪdʒ",
+      "ar": "نَاتشَرَل لَانجوِدج"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "model training",
+    "meaning": "تدريب نموذج الذكاء الاصطناعي",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈmɑdəl ˈtreɪnɪŋ",
+      "ar": "مَادَل ترِيْنِن"
+    },
+    "uk": {
+      "ipa": "ˈmɒdəl ˈtreɪnɪŋ",
+      "ar": "مُدَل ترِيْنِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "chatbot",
+    "meaning": "مساعد محادثة آلي",
+    "pos": "noun",
+    "field": "it",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "prompt engineering",
+    "meaning": "هندسة الأوامر للذكاء الاصطناعي",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈprɑmpt ˈɛndʒəˈnɪrɪŋ",
+      "ar": "پرَامپت إِندجَنِرِن"
+    },
+    "uk": {
+      "ipa": "ˈprɒmpt ˌɛndʒɪˈniərɪŋ",
+      "ar": "پرُمپت إِندجِنِيَرِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "hallucination",
+    "meaning": "هلوسة نموذج الذكاء الاصطناعي بمعلومة خاطئة",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "həˌlusəˈneɪʃən",
+      "ar": "هَلُوسَنِيْشَن"
+    },
+    "uk": {
+      "ipa": "həˌluːsɪˈneɪʃən",
+      "ar": "هَلُوسِنِيْشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "fine tuning",
+    "meaning": "الضبط الدقيق لنموذج ذكي",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈfaɪn ˈtunɪŋ",
+      "ar": "فَاين تُونِن"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "cloud native",
+    "meaning": "مبني للعمل على السحابة الإلكترونية",
+    "pos": "adjective",
+    "field": "it",
+    "us": {
+      "ipa": "ˈklaʊd ˈneɪtɪv",
+      "ar": "كلَاود نِيْتِڤ"
+    },
+    "uk": {
+      "ipa": "ˈklaʊd ˈneɪtɪv",
+      "ar": "كلَاود نِيْتِڤ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "cold start",
+    "meaning": "تأخر بداية التشغيل الأول",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈkoʊld ˈstɑrt",
+      "ar": "كُولد ستَارت"
+    },
+    "uk": {
+      "ipa": "ˈkəʊld ˈstɑːt",
+      "ar": "كُولد ستَات"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "hot reload",
+    "meaning": "إعادة تحميل فورية أثناء التطوير",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈhɑt riˈloʊd",
+      "ar": "هَات رِيلُود"
+    },
+    "uk": {
+      "ipa": "ˈhɒt rɪˈləʊd",
+      "ar": "هُت رِلُود"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "dark mode",
+    "meaning": "الوضع الليلي للواجهة",
+    "pos": "noun",
+    "field": "it",
+    "us": {
+      "ipa": "ˈdɑrk ˈmoʊd",
+      "ar": "دَارك مُود"
+    },
+    "uk": {
+      "ipa": "ˈdɑːk ˈməʊd",
+      "ar": "دَاك مُود"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "call center",
+    "meaning": "مركز خدمة العملاء (كول سنتر)",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈkɔl ˈsɛnɝ",
+      "ar": "كُول سِنِر"
+    },
+    "uk": {
+      "ipa": "ˈkɔːl ˈsɛntə",
+      "ar": "كُول سِنتَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "help desk",
+    "meaning": "مكتب الدعم الفني والمساعدة",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈhɛlp ˈdɛsk",
+      "ar": "هِلپ دِسك"
+    },
+    "uk": {
+      "ipa": "ˈhɛlp ˈdɛsk",
+      "ar": "هِلپ دِسك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "live chat",
+    "meaning": "محادثة مباشرة مع الدعم",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈlaɪv ˈtʃæt",
+      "ar": "لَايڤ تشَات"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "first contact",
+    "meaning": "حل المشكلة من أول تواصل",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈfɝst ˈkɑnˌtækt",
+      "ar": "فِرست كَانتَاكت"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "hold time",
+    "meaning": "مدة انتظار العميل على الخط",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈhoʊld ˈtaɪm",
+      "ar": "هُولد تَايم"
+    },
+    "uk": {
+      "ipa": "ˈhəʊld ˈtaɪm",
+      "ar": "هُولد تَايم"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "handle time",
+    "meaning": "متوسط مدة إنهاء المكالمة",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈhændəl ˈtaɪm",
+      "ar": "هَاندَل تَايم"
+    },
+    "uk": {
+      "ipa": "ˈhændəl ˈtaɪm",
+      "ar": "هَاندَل تَايم"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "wrap up",
+    "meaning": "إنهاء وتسجيل تفاصيل المكالمة",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈræp ˈəp",
+      "ar": "رَاپ أَپ"
+    },
+    "uk": {
+      "ipa": "ˈræp ˈʌp",
+      "ar": "رَاپ أَپ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "after call",
+    "meaning": "أعمال التوثيق بعد المكالمة",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈæftɝ ˈkɔl",
+      "ar": "أَفتِر كُول"
+    },
+    "uk": {
+      "ipa": "ˈɑːftə ˈkɔːl",
+      "ar": "آفتَه كُول"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "call flow",
+    "meaning": "تسلسل خطوات المكالمة مع العميل",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈkɔl ˈfloʊ",
+      "ar": "كُول فلُو"
+    },
+    "uk": {
+      "ipa": "ˈkɔːl ˈfləʊ",
+      "ar": "كُول فلُو"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "call recording",
+    "meaning": "تسجيل المكالمات لمراقبة الجودة",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈkɔl rəˈkɔrdɪŋ",
+      "ar": "كُول رَكُوردِن"
+    },
+    "uk": {
+      "ipa": "ˈkɔːl rɪˈkɔːdɪŋ",
+      "ar": "كُول رِكُودِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "quality assurance",
+    "meaning": "ضمان جودة خدمة العملاء",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈkwɑləti əˈʃʊrəns",
+      "ar": "كوَالَتِي أَشُرَنس"
+    },
+    "uk": {
+      "ipa": "ˈkwɒlɪti əʃˈjɔːrəns",
+      "ar": "كوُلِتِي أَشيُورَنس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "knowledge base",
+    "meaning": "قاعدة المعرفة الداخلية للإجابات",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈnɑlədʒ ˈbeɪs",
+      "ar": "نَالَدج بِيْس"
+    },
+    "uk": {
+      "ipa": "ˈnɒlɪdʒ ˈbeɪs",
+      "ar": "نُلِدج بِيْس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "canned response",
+    "meaning": "رد جاهز محفوظ للمشكلات المتكررة",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈkænd riˈspɑns",
+      "ar": "كَاند رِيسپَانس"
+    },
+    "uk": {
+      "ipa": "ˈkænd rɪˈspɒns",
+      "ar": "كَاند رِسپُنس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "active listening",
+    "meaning": "الاستماع الفعّال والتركيز مع العميل",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈæktɪv ˈlɪsənɪŋ",
+      "ar": "أَكتِڤ لِسَنِن"
+    },
+    "uk": {
+      "ipa": "ˈæktɪv ˈlɪsənɪŋ",
+      "ar": "أَكتِڤ لِسَنِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "tone of voice",
+    "meaning": "نبرة الصوت وأسلوب التعامل",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈtoʊn ˈəv ˈvɔɪs",
+      "ar": "تُون أَڤ ڤُويس"
+    },
+    "uk": {
+      "ipa": "ˈtəʊn ˈɒv ˈvɔɪs",
+      "ar": "تُون أُڤ ڤُويس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "de-escalation",
+    "meaning": "تهدئة غضب العميل بهدوء",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈdeɪ ˌɛskəˈleɪʃən",
+      "ar": "دِيْ إِسكَلِيْشَن"
+    },
+    "uk": {
+      "ipa": "ˈdə ˌɛskəˈleɪʃən",
+      "ar": "دَه إِسكَلِيْشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "root cause",
+    "meaning": "السبب الجذري للمشكلة",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈrut ˈkɑz",
+      "ar": "رُوت كَاز"
+    },
+    "uk": {
+      "ipa": "ˈruːt ˈkɔːz",
+      "ar": "رُوت كُوز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "ticket queue",
+    "meaning": "قائمة انتظار تذاكر الدعم",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈtɪkət ˈkju",
+      "ar": "تِكَت كيُو"
+    },
+    "uk": {
+      "ipa": "ˈtɪkɪt ˈkjuː",
+      "ar": "تِكِت كيُو"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "shift handover",
+    "meaning": "تسليم المهام بين شيفتين",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈʃɪft ˈhændoʊvɝ",
+      "ar": "شِفت هَاندُوڤِر"
+    },
+    "uk": {
+      "ipa": "ˈʃɪft ˈhændəʊvə",
+      "ar": "شِفت هَاندُوڤَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "response time",
+    "meaning": "سرعة الرد الأول على العميل",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "riˈspɑns ˈtaɪm",
+      "ar": "رِيسپَانس تَايم"
+    },
+    "uk": {
+      "ipa": "rɪˈspɒns ˈtaɪm",
+      "ar": "رِسپُنس تَايم"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "resolution time",
+    "meaning": "المدة الكلية لحل المشكلة",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˌrɛzəˈluʃən ˈtaɪm",
+      "ar": "رِزَلُوشَن تَايم"
+    },
+    "uk": {
+      "ipa": "ˌrɛzəˈluːʃən ˈtaɪm",
+      "ar": "رِزَلُوشَن تَايم"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "missed call",
+    "meaning": "مكالمة فائتة لم يُرد عليها",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈmɪst ˈkɔl",
+      "ar": "مِست كُول"
+    },
+    "uk": {
+      "ipa": "ˈmɪst ˈkɔːl",
+      "ar": "مِست كُول"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "dropped call",
+    "meaning": "مكالمة انقطعت فجأة",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈdrɑpt ˈkɔl",
+      "ar": "درَاپت كُول"
+    },
+    "uk": {
+      "ipa": "ˈdrɒpt ˈkɔːl",
+      "ar": "درُپت كُول"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "dead air",
+    "meaning": "صمت محرج أثناء المكالمة",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈdɛd ˈɛr",
+      "ar": "دِد إِر"
+    },
+    "uk": {
+      "ipa": "ˈdɛd ˈeə",
+      "ar": "دِد إيَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "on hold",
+    "meaning": "العميل في الانتظار مؤقتًا",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈɑn ˈhoʊld",
+      "ar": "آن هُولد"
+    },
+    "uk": {
+      "ipa": "ˈɒn ˈhəʊld",
+      "ar": "أُن هُولد"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "warm transfer",
+    "meaning": "تحويل العميل لزميل مع شرح الحالة",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈwɔrm ˈtrænsfɝ",
+      "ar": "وُورم ترَانسفِر"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "cold transfer",
+    "meaning": "تحويل العميل مباشرة دون تمهيد",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈkoʊld ˈtrænsfɝ",
+      "ar": "كُولد ترَانسفِر"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "billing cycle",
+    "meaning": "دورة إصدار الفاتورة الشهرية",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈbɪlɪŋ ˈsaɪkəl",
+      "ar": "بِلِن سَايكَل"
+    },
+    "uk": {
+      "ipa": "ˈbɪlɪŋ ˈsaɪkəl",
+      "ar": "بِلِن سَايكَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "late fee",
+    "meaning": "غرامة تأخير السداد",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈleɪt ˈfi",
+      "ar": "لِيْت فِي"
+    },
+    "uk": {
+      "ipa": "ˈleɪt ˈfiː",
+      "ar": "لِيْت فِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "double charge",
+    "meaning": "خصم المبلغ مرتين بالخطأ",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈdəbəl ˈtʃɑrdʒ",
+      "ar": "دَبَل تشَاردج"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "partial refund",
+    "meaning": "استرداد جزئي للمبلغ",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈpɑrʃəl ˈriˌfənd",
+      "ar": "پَارشَل رِيفَند"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "full refund",
+    "meaning": "استرداد كامل للمبلغ",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈfʊl ˈriˌfənd",
+      "ar": "فُل رِيفَند"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "store credit",
+    "meaning": "رصيد تعويضي للشراء من المتجر",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈstɔr ˈkrɛdət",
+      "ar": "ستُور كرِدَت"
+    },
+    "uk": {
+      "ipa": "ˈstɔː ˈkrɛdɪt",
+      "ar": "ستُو كرِدِت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "gift card",
+    "meaning": "بطاقة هدايا مدفوعة",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈɡɪft ˈkɑrd",
+      "ar": "جِفت كَارد"
+    },
+    "uk": {
+      "ipa": "ˈɡɪft ˈkɑːd",
+      "ar": "جِفت كَاد"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "loyalty program",
+    "meaning": "برنامج ولاء ومكافآت العملاء",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈlɔɪəlti ˈproʊˌɡræm",
+      "ar": "لُويَلتِي پرُوجرَام"
+    },
+    "uk": {
+      "ipa": "ˈlɔɪəlti ˈprəʊɡræm",
+      "ar": "لُويَلتِي پرُوجرَام"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "tier upgrade",
+    "meaning": "ترقية باقة أو مستوى العميل",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈtir ˈəpˈɡreɪd",
+      "ar": "تِير أَپجرِيْد"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "free shipping",
+    "meaning": "شحن مجاني للطلب",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈfri ˈʃɪpɪŋ",
+      "ar": "فرِي شِپِن"
+    },
+    "uk": {
+      "ipa": "ˈfriː ˈʃɪpɪŋ",
+      "ar": "فرِي شِپِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "express shipping",
+    "meaning": "شحن سريع مستعجل",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ɪksˈprɛs ˈʃɪpɪŋ",
+      "ar": "إِكسپرِس شِپِن"
+    },
+    "uk": {
+      "ipa": "ɛkˈsprɛs ˈʃɪpɪŋ",
+      "ar": "إِكسپرِس شِپِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "tracking number",
+    "meaning": "رقم تتبع الشحنة",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈtrækɪŋ ˈnəmbɝ",
+      "ar": "ترَاكِن نَمبِر"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "delivery window",
+    "meaning": "الفترة الزمنية المتوقعة للتوصيل",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "dɪˈlɪvɝi ˈwɪndoʊ",
+      "ar": "دِلِڤِرِي وِندُو"
+    },
+    "uk": {
+      "ipa": "dɪˈlɪvəri ˈwɪndəʊ",
+      "ar": "دِلِڤَرِي وِندُو"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "proof of delivery",
+    "meaning": "إثبات استلام الشحنة",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈpruf ˈəv dɪˈlɪvɝi",
+      "ar": "پرُوف أَڤ دِلِڤِرِي"
+    },
+    "uk": {
+      "ipa": "ˈpruːf ˈɒv dɪˈlɪvəri",
+      "ar": "پرُوف أُڤ دِلِڤَرِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "lost package",
+    "meaning": "طرد مفقود أثناء الشحن",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈlɔst ˈpækədʒ",
+      "ar": "لُوست پَاكَدج"
+    },
+    "uk": {
+      "ipa": "ˈlɒst ˈpækɪdʒ",
+      "ar": "لُست پَاكِدج"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "wrong item",
+    "meaning": "وصول منتج مختلف عن المطلوب",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈrɔŋ ˈaɪtəm",
+      "ar": "رُون آيدَم"
+    },
+    "uk": {
+      "ipa": "ˈrɒŋ ˈaɪtəm",
+      "ar": "رُن آيتَم"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "missing item",
+    "meaning": "نقص قطعة داخل الطلب",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈmɪsɪŋ ˈaɪtəm",
+      "ar": "مِسِن آيدَم"
+    },
+    "uk": {
+      "ipa": "ˈmɪsɪŋ ˈaɪtəm",
+      "ar": "مِسِن آيتَم"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "damaged box",
+    "meaning": "تلف عبوة الشحنة",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈdæmədʒd ˈbɑks",
+      "ar": "دَامَدجد بَاكس"
+    },
+    "uk": {
+      "ipa": "ˈdæmɪdʒd ˈbɒks",
+      "ar": "دَامِدجد بُكس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "return label",
+    "meaning": "ملصق إرجاع الشحنة",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "riˈtɝn ˈleɪbəl",
+      "ar": "رِيتِرن لِيْبَل"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "return window",
+    "meaning": "المهلة المسموحة لإرجاع المنتج",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "riˈtɝn ˈwɪndoʊ",
+      "ar": "رِيتِرن وِندُو"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "refund policy",
+    "meaning": "سياسة استرداد الأموال",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈriˌfənd ˈpɑləsi",
+      "ar": "رِيفَند پَالَسِي"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "exchange policy",
+    "meaning": "سياسة الاستبدال",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ɪksˈtʃeɪndʒ ˈpɑləsi",
+      "ar": "إِكستشِيْندج پَالَسِي"
+    },
+    "uk": {
+      "ipa": "ɛksˈtʃeɪndʒ ˈpɒlɪsi",
+      "ar": "إِكستشِيْندج پُلِسِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "warranty claim",
+    "meaning": "طلب إصلاح أو استبدال بالضمان",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈwɔrənti ˈkleɪm",
+      "ar": "وُورَنتِي كلِيْم"
+    },
+    "uk": {
+      "ipa": "ˈwɒrənti ˈkleɪm",
+      "ar": "وُرَنتِي كلِيْم"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "serial number",
+    "meaning": "الرقم التسلسلي للجهاز",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈsɪˌriəl ˈnəmbɝ",
+      "ar": "سِرِيَل نَمبِر"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "proof of purchase",
+    "meaning": "إثبات الشراء / الفاتورة",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈpruf ˈəv ˈpɝtʃəs",
+      "ar": "پرُوف أَڤ پِرتشَس"
+    },
+    "uk": {
+      "ipa": "ˈpruːf ˈɒv ˈpɜːtʃɪs",
+      "ar": "پرُوف أُڤ پِيتشِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "account holder",
+    "meaning": "صاحب الحساب المسجّل",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "əˈkaʊnt ˈhoʊldɝ",
+      "ar": "أَكَاونت هُولدِر"
+    },
+    "uk": {
+      "ipa": "əˈkaʊnt ˈhəʊldə",
+      "ar": "أَكَاونت هُولدَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "security question",
+    "meaning": "سؤال الأمان للتحقق من الهوية",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "sɪkˈjʊrəti ˈkwɛstʃən",
+      "ar": "سِكيُرَتِي كوِستشَن"
+    },
+    "uk": {
+      "ipa": "sɪˈkjɔːrɪti ˈkwɛstʃən",
+      "ar": "سِكيُورِتِي كوِستشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "reset link",
+    "meaning": "رابط إعادة تعيين كلمة المرور",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈrisɛt ˈlɪŋk",
+      "ar": "رِيسِت لِنك"
+    },
+    "uk": {
+      "ipa": "rɪˈsɛt ˈlɪŋk",
+      "ar": "رِسِت لِنك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "verification code",
+    "meaning": "رمز التحقق (OTP)",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˌvɛrəfəˈkeɪʃən ˈkoʊd",
+      "ar": "ڤِرَفَكِيْشَن كُود"
+    },
+    "uk": {
+      "ipa": "ˌvɛrɪfɪˈkeɪʃən ˈkəʊd",
+      "ar": "ڤِرِفِكِيْشَن كُود"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "service outage",
+    "meaning": "انقطاع مؤقت في الخدمة",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈsɝvəs ˈaʊtədʒ",
+      "ar": "سِرڤَس آودَدج"
+    },
+    "uk": {
+      "ipa": "ˈsɜːvɪs ˈaʊtɪdʒ",
+      "ar": "سِيڤِس آوتِدج"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "scheduled maintenance",
+    "meaning": "صيانة مجدولة مسبقًا",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈskɛdʒuld ˈmeɪntənəns",
+      "ar": "سكِدجُولد مِيْنتَنَنس"
+    },
+    "uk": {
+      "ipa": "ˈʃɛdjuːld ˈmeɪntənəns",
+      "ar": "شِديُولد مِيْنتَنَنس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "feature request",
+    "meaning": "طلب إضافة ميزة جديدة من العميل",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈfitʃɝ riˈkwɛst",
+      "ar": "فِيتشِر رِيكوِست"
+    },
+    "uk": {
+      "ipa": "ˈfiːtʃə rɪˈkwɛst",
+      "ar": "فِيتشَه رِكوِست"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "bug report",
+    "meaning": "بلاغ عن خطأ تقني من العميل",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈbəɡ riˈpɔrt",
+      "ar": "بَج رِيپُورت"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "survey link",
+    "meaning": "رابط استبيان قياس رضا العميل",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈsɝˌveɪ ˈlɪŋk",
+      "ar": "سِرڤِيْ لِنك"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "positive feedback",
+    "meaning": "تقييم إيجابي من العميل",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈpɑzətɪv ˈfidˌbæk",
+      "ar": "پَازَتِڤ فِيدبَاك"
+    },
+    "uk": {
+      "ipa": "ˈpɒzɪˌtɪv ˈfiːdbæk",
+      "ar": "پُزِتِڤ فِيدبَاك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "negative feedback",
+    "meaning": "تقييم سلبي يحتاج معالجة",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈnɛɡətɪv ˈfidˌbæk",
+      "ar": "نِجَتِڤ فِيدبَاك"
+    },
+    "uk": {
+      "ipa": "ˈnɛɡəˌtɪv ˈfiːdbæk",
+      "ar": "نِجَتِڤ فِيدبَاك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "service level",
+    "meaning": "مستوى جودة الخدمة المتفق عليه",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈsɝvəs ˈlɛvəl",
+      "ar": "سِرڤَس لِڤَل"
+    },
+    "uk": {
+      "ipa": "ˈsɜːvɪs ˈlɛvəl",
+      "ar": "سِيڤِس لِڤَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "customer journey",
+    "meaning": "رحلة العميل منذ المعرفة حتى الشراء",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈkəstəmɝ ˈdʒɝni",
+      "ar": "كَستَمِر دجِرنِي"
+    },
+    "uk": {
+      "ipa": "ˈkʌstəmə ˈdʒɜːni",
+      "ar": "كَستَمَه دجِينِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "customer delight",
+    "meaning": "إسعاد العميل وتجاوز توقعاته",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈkəstəmɝ dɪˈlaɪt",
+      "ar": "كَستَمِر دِلَايت"
+    },
+    "uk": {
+      "ipa": "ˈkʌstəmə dɪˈlaɪt",
+      "ar": "كَستَمَه دِلَايت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "pain relief",
+    "meaning": "إزالة مصدر إزعاج العميل",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈpeɪn riˈlif",
+      "ar": "پِيْن رِيلِيف"
+    },
+    "uk": {
+      "ipa": "ˈpeɪn rɪˈliːf",
+      "ar": "پِيْن رِلِيف"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "polite closing",
+    "meaning": "خاتمة مهذبة للمكالمة أو الرسالة",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "pəˈlaɪt ˈkloʊzɪŋ",
+      "ar": "پَلَايت كلُوزِن"
+    },
+    "uk": {
+      "ipa": "pəˈlaɪt ˈkləʊzɪŋ",
+      "ar": "پَلَايت كلُوزِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "follow up email",
+    "meaning": "إيميل متابعة بعد حل المشكلة",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈfɑloʊ ˈəp iˈmeɪl",
+      "ar": "فَالُو أَپ إيمِيْل"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "escalation team",
+    "meaning": "فريق التصعيد للمشكلات المعقدة",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˌɛskəˈleɪʃən ˈtim",
+      "ar": "إِسكَلِيْشَن تِيم"
+    },
+    "uk": {
+      "ipa": "ˌɛskəˈleɪʃən ˈtiːm",
+      "ar": "إِسكَلِيْشَن تِيم"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "case study",
+    "meaning": "حالة عميل موثّقة",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈkeɪs ˈstədi",
+      "ar": "كِيْس ستَدِي"
+    },
+    "uk": {
+      "ipa": "ˈkeɪs ˈstʌdi",
+      "ar": "كِيْس ستَدِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "self service",
+    "meaning": "الخدمة الذاتية للعميل دون وكيل",
+    "pos": "noun",
+    "field": "customer-service",
+    "us": {
+      "ipa": "ˈsɛlf ˈsɝvəs",
+      "ar": "سِلف سِرڤَس"
+    },
+    "uk": {
+      "ipa": "ˈsɛlf ˈsɜːvɪs",
+      "ar": "سِلف سِيڤِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "sales funnel",
+    "meaning": "قمع المبيعات (مراحل تحوّل العميل)",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈseɪlz ˈfənəl",
+      "ar": "سِيْلز فَنَل"
+    },
+    "uk": {
+      "ipa": "ˈseɪlz ˈfʌnəl",
+      "ar": "سِيْلز فَنَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "lead generation",
+    "meaning": "جلب عملاء محتملين جدد",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈlɛd ˌdʒɛnɝˈeɪʃən",
+      "ar": "لِد دجِنِرِيْشَن"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "qualified lead",
+    "meaning": "عميل محتمل مؤهّل للشراء",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈkwɑləˌfaɪd ˈlɛd",
+      "ar": "كوَالَفَايد لِد"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "cold email",
+    "meaning": "إيميل تواصل أولي مع عميل جديد",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈkoʊld iˈmeɪl",
+      "ar": "كُولد إيمِيْل"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "cold calling",
+    "meaning": "الاتصال الهاتفي بعملاء جدد",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈkoʊld ˈkɔlɪŋ",
+      "ar": "كُولد كُولِن"
+    },
+    "uk": {
+      "ipa": "ˈkəʊld ˈkɔːlɪŋ",
+      "ar": "كُولد كُولِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "warm introduction",
+    "meaning": "تعريف من طرف ثالث موثوق",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈwɔrm ˌɪntrəˈdəkʃən",
+      "ar": "وُورم إِنترَدَكشَن"
+    },
+    "uk": {
+      "ipa": "ˈwɔːm ˌɪntrəˈdʌkʃən",
+      "ar": "وُوم إِنترَدَكشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "discovery call",
+    "meaning": "مكالمة استكشاف احتياجات العميل",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˌdɪsˈkəvri ˈkɔl",
+      "ar": "دِسكَڤرِي كُول"
+    },
+    "uk": {
+      "ipa": "dɪˈskʌvəri ˈkɔːl",
+      "ar": "دِسكَڤَرِي كُول"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "product demo",
+    "meaning": "عرض عملي مباشر للمنتج",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈprɑdəkt ˈdɛmoʊ",
+      "ar": "پرَادَكت دِمُو"
+    },
+    "uk": {
+      "ipa": "ˈprɒdʌkt ˈdɛməʊ",
+      "ar": "پرُدَكت دِمُو"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "sales pitch",
+    "meaning": "خطاب بيعي مختصر ومقنع",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈseɪlz ˈpɪtʃ",
+      "ar": "سِيْلز پِتش"
+    },
+    "uk": {
+      "ipa": "ˈseɪlz ˈpɪtʃ",
+      "ar": "سِيْلز پِتش"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "elevator pitch",
+    "meaning": "تعريف سريع ومقنع في 30 ثانية",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈɛləˌveɪtɝ ˈpɪtʃ",
+      "ar": "إِلَڤِيْدِر پِتش"
+    },
+    "uk": {
+      "ipa": "ˈɛlɪˌveɪtə ˈpɪtʃ",
+      "ar": "إِلِڤِيْتَه پِتش"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "value proposition",
+    "meaning": "القيمة المميزة التي نقدمها للعميل",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈvælju ˌprɑpəˈzɪʃən",
+      "ar": "ڤَاليُو پرَاپَزِشَن"
+    },
+    "uk": {
+      "ipa": "ˈvæljuː ˌprɒpəˈzɪʃən",
+      "ar": "ڤَاليُو پرُپَزِشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "unique selling point",
+    "meaning": "نقطة التميز الفريدة للمنتج",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "juˈnik ˈsɛlɪŋ ˈpɔɪnt",
+      "ar": "يُونِيك سِلِن پُوينت"
+    },
+    "uk": {
+      "ipa": "juːˈniːk ˈsɛlɪŋ ˈpɔɪnt",
+      "ar": "يُونِيك سِلِن پُوينت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "buyer journey",
+    "meaning": "رحلة المشتري حتى قرار الشراء",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈbaɪɝ ˈdʒɝni",
+      "ar": "بَايِر دجِرنِي"
+    },
+    "uk": {
+      "ipa": "ˈbaɪə ˈdʒɜːni",
+      "ar": "بَايَه دجِينِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "sales cycle",
+    "meaning": "المدة من أول تواصل حتى إتمام البيع",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈseɪlz ˈsaɪkəl",
+      "ar": "سِيْلز سَايكَل"
+    },
+    "uk": {
+      "ipa": "ˈseɪlz ˈsaɪkəl",
+      "ar": "سِيْلز سَايكَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "deal size",
+    "meaning": "القيمة المالية للصفقة",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈdil ˈsaɪz",
+      "ar": "دِيل سَايز"
+    },
+    "uk": {
+      "ipa": "ˈdiːl ˈsaɪz",
+      "ar": "دِيل سَايز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "average deal",
+    "meaning": "متوسط قيمة الصفقة الواحدة",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈævɝɪdʒ ˈdil",
+      "ar": "أَڤِرِدج دِيل"
+    },
+    "uk": {
+      "ipa": "ˈævrɪdʒ ˈdiːl",
+      "ar": "أَڤرِدج دِيل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "annual contract",
+    "meaning": "عقد سنوي متكرر",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈænjuəl ˈkɑnˌtrækt",
+      "ar": "أَنيُوَل كَانترَاكت"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "monthly recurring",
+    "meaning": "إيراد شهري متكرر (MRR)",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈmənθli riˈkɝɪŋ",
+      "ar": "مَنثلِي رِيكِرِن"
+    },
+    "uk": {
+      "ipa": "ˈmʌnθli rɪˈkɜːrɪŋ",
+      "ar": "مَنثلِي رِكِيرِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "annual recurring",
+    "meaning": "إيراد سنوي متكرر (ARR)",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈænjuəl riˈkɝɪŋ",
+      "ar": "أَنيُوَل رِيكِرِن"
+    },
+    "uk": {
+      "ipa": "ˈænjuːəl rɪˈkɜːrɪŋ",
+      "ar": "أَنيُوَل رِكِيرِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "gross margin",
+    "meaning": "هامش الربح الإجمالي",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈɡroʊs ˈmɑrdʒən",
+      "ar": "جرُوس مَاردجَن"
+    },
+    "uk": {
+      "ipa": "ˈɡrəʊs ˈmɑːdʒɪn",
+      "ar": "جرُوس مَادجِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "net margin",
+    "meaning": "هامش الربح الصافي",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈnɛt ˈmɑrdʒən",
+      "ar": "نِت مَاردجَن"
+    },
+    "uk": {
+      "ipa": "ˈnɛt ˈmɑːdʒɪn",
+      "ar": "نِت مَادجِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "unit price",
+    "meaning": "سعر الوحدة الواحدة",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈjunət ˈpraɪs",
+      "ar": "يُونَت پرَايس"
+    },
+    "uk": {
+      "ipa": "ˈjuːnɪt ˈpraɪs",
+      "ar": "يُونِت پرَايس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "bulk discount",
+    "meaning": "خصم الشراء بكميات كبيرة",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈbəlk ˈdɪskaʊnt",
+      "ar": "بَلك دِسكَاونت"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "early payment",
+    "meaning": "خصم أو شرط الدفع المبكر",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈɝli ˈpeɪmənt",
+      "ar": "إِرلِي پِيْمَنت"
+    },
+    "uk": {
+      "ipa": "ˈɜːli ˈpeɪmənt",
+      "ar": "إيلِي پِيْمَنت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "credit limit",
+    "meaning": "الحد الأقصى للبيع بالآجل",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈkrɛdət ˈlɪmət",
+      "ar": "كرِدَت لِمَت"
+    },
+    "uk": {
+      "ipa": "ˈkrɛdɪt ˈlɪmɪt",
+      "ar": "كرِدِت لِمِت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "payment terms",
+    "meaning": "شروط ومواعيد السداد",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈpeɪmənt ˈtɝmz",
+      "ar": "پِيْمَنت تِرمز"
+    },
+    "uk": {
+      "ipa": "ˈpeɪmənt ˈtɜːmz",
+      "ar": "پِيْمَنت تِيمز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "purchase order",
+    "meaning": "أمر شراء رسمي من العميل (PO)",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈpɝtʃəs ˈɔrdɝ",
+      "ar": "پِرتشَس أُوردِر"
+    },
+    "uk": {
+      "ipa": "ˈpɜːtʃɪs ˈɔːdə",
+      "ar": "پِيتشِس أُودَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "sales invoice",
+    "meaning": "فاتورة المبيعات الرسمية",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈseɪlz ˈɪnvɔɪs",
+      "ar": "سِيْلز إِنڤُويس"
+    },
+    "uk": {
+      "ipa": "ˈseɪlz ˈɪnvɔɪs",
+      "ar": "سِيْلز إِنڤُويس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "proforma invoice",
+    "meaning": "فاتورة مبدئية قبل الشحن",
+    "pos": "noun",
+    "field": "sales",
+    "us": null,
+    "uk": {
+      "ipa": "ˈprɒfɔːmə ˈɪnvɔɪs",
+      "ar": "پرُفُومَه إِنڤُويس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "sales quota",
+    "meaning": "الهدف البيعي المطلوب (تارجت)",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈseɪlz ˈkwoʊtə",
+      "ar": "سِيْلز كوُودَه"
+    },
+    "uk": {
+      "ipa": "ˈseɪlz ˈkwəʊtə",
+      "ar": "سِيْلز كوُوتَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "commission rate",
+    "meaning": "نسبة العمولة على المبيعات",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "kəˈmɪʃən ˈreɪt",
+      "ar": "كَمِشَن رِيْت"
+    },
+    "uk": {
+      "ipa": "kəˈmɪʃən ˈreɪt",
+      "ar": "كَمِشَن رِيْت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "base salary",
+    "meaning": "الراتب الثابت قبل العمولة",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈbeɪs ˈsælɝi",
+      "ar": "بِيْس سَالِرِي"
+    },
+    "uk": {
+      "ipa": "ˈbeɪs ˈsæləri",
+      "ar": "بِيْس سَالَرِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "closing deal",
+    "meaning": "إغلاق الصفقة بنجاح",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈkloʊzɪŋ ˈdil",
+      "ar": "كلُوزِن دِيل"
+    },
+    "uk": {
+      "ipa": "ˈkləʊzɪŋ ˈdiːl",
+      "ar": "كلُوزِن دِيل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "lost deal",
+    "meaning": "صفقة لم تتم",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈlɔst ˈdil",
+      "ar": "لُوست دِيل"
+    },
+    "uk": {
+      "ipa": "ˈlɒst ˈdiːl",
+      "ar": "لُست دِيل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "follow up call",
+    "meaning": "مكالمة متابعة لإغلاق الصفقة",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈfɑloʊ ˈəp ˈkɔl",
+      "ar": "فَالُو أَپ كُول"
+    },
+    "uk": {
+      "ipa": "ˈfɒləʊ ˈʌp ˈkɔːl",
+      "ar": "فُلُو أَپ كُول"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "price objection",
+    "meaning": "اعتراض العميل على السعر",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈpraɪs əbˈdʒɛkʃən",
+      "ar": "پرَايس أَبدجِكشَن"
+    },
+    "uk": {
+      "ipa": "ˈpraɪs ɒbˈdʒɛkʃən",
+      "ar": "پرَايس أُبدجِكشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "timing objection",
+    "meaning": "اعتراض العميل بسبب التوقيت",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈtaɪmɪŋ əbˈdʒɛkʃən",
+      "ar": "تَايمِن أَبدجِكشَن"
+    },
+    "uk": {
+      "ipa": "ˈtaɪmɪŋ ɒbˈdʒɛkʃən",
+      "ar": "تَايمِن أُبدجِكشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "competitor quote",
+    "meaning": "عرض سعر من منافس",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "kəmˈpɛtətɝ ˈkwoʊt",
+      "ar": "كَمپِدَدِر كوُوت"
+    },
+    "uk": {
+      "ipa": "kəmˈpɛtɪtə ˈkwəʊt",
+      "ar": "كَمپِتِتَه كوُوت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "free trial",
+    "meaning": "فترة تجربة مجانية للمنتج",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈfri ˈtraɪəl",
+      "ar": "فرِي ترَايَل"
+    },
+    "uk": {
+      "ipa": "ˈfriː ˈtraɪəl",
+      "ar": "فرِي ترَايَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "proof of concept",
+    "meaning": "إثبات جدوى تجريبي قبل التعاقد",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈpruf ˈəv ˈkɑnsɛpt",
+      "ar": "پرُوف أَڤ كَانسِپت"
+    },
+    "uk": {
+      "ipa": "ˈpruːf ˈɒv ˈkɒnsɛpt",
+      "ar": "پرُوف أُڤ كُنسِپت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "service agreement",
+    "meaning": "اتفاقية تقديم الخدمة",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈsɝvəs əˈɡrimənt",
+      "ar": "سِرڤَس أَجرِيمَنت"
+    },
+    "uk": {
+      "ipa": "ˈsɜːvɪs əˈɡriːmənt",
+      "ar": "سِيڤِس أَجرِيمَنت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "contract renewal",
+    "meaning": "تجديد العقد مع العميل",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈkɑnˌtrækt rɪˈnuəl",
+      "ar": "كَانترَاكت رِنُوَل"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "account manager",
+    "meaning": "مدير حسابات العملاء",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "əˈkaʊnt ˈmænədʒɝ",
+      "ar": "أَكَاونت مَانَدجِر"
+    },
+    "uk": {
+      "ipa": "əˈkaʊnt ˈmænɪdʒə",
+      "ar": "أَكَاونت مَانِدجَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "sales director",
+    "meaning": "مدير إدارة المبيعات",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈseɪlz daɪˈrɛktɝ",
+      "ar": "سِيْلز دَايرِكتِر"
+    },
+    "uk": {
+      "ipa": "ˈseɪlz daɪˈrɛktə",
+      "ar": "سِيْلز دَايرِكتَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "key account",
+    "meaning": "حساب عميل رئيسي ومهم",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈki əˈkaʊnt",
+      "ar": "كِي أَكَاونت"
+    },
+    "uk": {
+      "ipa": "ˈkiː əˈkaʊnt",
+      "ar": "كِي أَكَاونت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "decision path",
+    "meaning": "مسار اتخاذ قرار الشراء",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "dɪˈsɪʒən ˈpæθ",
+      "ar": "دِسِچَن پَاث"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "territory plan",
+    "meaning": "خطة تغطية المنطقة البيعية",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈtɛrɪˌtɔri ˈplæn",
+      "ar": "تِرِتُورِي پلَان"
+    },
+    "uk": {
+      "ipa": "ˈtɛrɪtəˌri ˈplæn",
+      "ar": "تِرِتَرِي پلَان"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "pipeline review",
+    "meaning": "مراجعة الصفقات المفتوحة",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈpaɪˌplaɪn ˌrivˈju",
+      "ar": "پَايپلَاين رِيڤيُو"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "win loss",
+    "meaning": "تحليل أسباب الفوز أو خسارة الصفقات",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈwɪn ˈlɔs",
+      "ar": "وِن لُوس"
+    },
+    "uk": {
+      "ipa": "ˈwɪn ˈlɒs",
+      "ar": "وِن لُس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "customer referral",
+    "meaning": "ترشيح عميل حالي لعميل جديد",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈkəstəmɝ rɪˈfɝəl",
+      "ar": "كَستَمِر رِفِرَل"
+    },
+    "uk": {
+      "ipa": "ˈkʌstəmə rɪˈfɜːrəl",
+      "ar": "كَستَمَه رِفِيرَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "cross sell",
+    "meaning": "بيع منتج مكمل بجانب الأساسي",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈkrɔs ˈsɛl",
+      "ar": "كرُوس سِل"
+    },
+    "uk": {
+      "ipa": "ˈkrɒs ˈsɛl",
+      "ar": "كرُس سِل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "up sell",
+    "meaning": "ترقية العميل لباقة أعلى",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈəp ˈsɛl",
+      "ar": "أَپ سِل"
+    },
+    "uk": {
+      "ipa": "ˈʌp ˈsɛl",
+      "ar": "أَپ سِل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "down sell",
+    "meaning": "تقديم بديل أقل سعرًا بدل خسارة العميل",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈdaʊn ˈsɛl",
+      "ar": "دَاون سِل"
+    },
+    "uk": {
+      "ipa": "ˈdaʊn ˈsɛl",
+      "ar": "دَاون سِل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "retail price",
+    "meaning": "سعر البيع للمستهلك النهائي",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈriˌteɪl ˈpraɪs",
+      "ar": "رِيتِيْل پرَايس"
+    },
+    "uk": {
+      "ipa": "ˈriːteɪl ˈpraɪs",
+      "ar": "رِيتِيْل پرَايس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "wholesale price",
+    "meaning": "سعر البيع بالجملة",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈhoʊlˌseɪl ˈpraɪs",
+      "ar": "هُولسِيْل پرَايس"
+    },
+    "uk": {
+      "ipa": "ˈhəʊlseɪl ˈpraɪs",
+      "ar": "هُولسِيْل پرَايس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "market share",
+    "meaning": "الحصة السوقية للشركة",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈmɑrkət ˈʃɛr",
+      "ar": "مَاركَت شِر"
+    },
+    "uk": {
+      "ipa": "ˈmɑːkɪt ˈʃeə",
+      "ar": "مَاكِت شِيَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "seasonal sale",
+    "meaning": "تخفيضات موسمية",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈsizənəl ˈseɪl",
+      "ar": "سِيزَنَل سِيْل"
+    },
+    "uk": {
+      "ipa": "ˈsiːzənəl ˈseɪl",
+      "ar": "سِيزَنَل سِيْل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "clearance sale",
+    "meaning": "تصفية بضاعة بأسعار مخفّضة",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈklɪrəns ˈseɪl",
+      "ar": "كلِرَنس سِيْل"
+    },
+    "uk": {
+      "ipa": "ˈkliərəns ˈseɪl",
+      "ar": "كلِيَرَنس سِيْل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "bundle offer",
+    "meaning": "عرض باقة مجمّعة بسعر أفضل",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈbəndəl ˈɔfɝ",
+      "ar": "بَندَل أُوفِر"
+    },
+    "uk": {
+      "ipa": "ˈbʌndəl ˈɒfə",
+      "ar": "بَندَل أُفَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "limited offer",
+    "meaning": "عرض لفترة محدودة",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈlɪmətəd ˈɔfɝ",
+      "ar": "لِمَدَد أُوفِر"
+    },
+    "uk": {
+      "ipa": "ˈlɪmɪtɪd ˈɒfə",
+      "ar": "لِمِتِد أُفَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "money back",
+    "meaning": "ضمان استرداد الأموال",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈməni ˈbæk",
+      "ar": "مَنِي بَاك"
+    },
+    "uk": {
+      "ipa": "ˈmʌni ˈbæk",
+      "ar": "مَنِي بَاك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "order value",
+    "meaning": "قيمة الطلب الواحد",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈɔrdɝ ˈvælju",
+      "ar": "أُوردِر ڤَاليُو"
+    },
+    "uk": {
+      "ipa": "ˈɔːdə ˈvæljuː",
+      "ar": "أُودَه ڤَاليُو"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "lead score",
+    "meaning": "درجة جاهزية العميل المحتمل للشراء",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈlɛd ˈskɔr",
+      "ar": "لِد سكُور"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "quota gap",
+    "meaning": "الفارق بين المبيعات والهدف المطلوب",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈkwoʊtə ˈɡæp",
+      "ar": "كوُودَه جَاپ"
+    },
+    "uk": {
+      "ipa": "ˈkwəʊtə ˈɡæp",
+      "ar": "كوُوتَه جَاپ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "closing technique",
+    "meaning": "أسلوب إغلاق الصفقة",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈkloʊzɪŋ tɛkˈnik",
+      "ar": "كلُوزِن تِكنِيك"
+    },
+    "uk": {
+      "ipa": "ˈkləʊzɪŋ tɛkˈniːk",
+      "ar": "كلُوزِن تِكنِيك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "active buyer",
+    "meaning": "مشتري جاد جاهز للشراء",
+    "pos": "noun",
+    "field": "sales",
+    "us": {
+      "ipa": "ˈæktɪv ˈbaɪɝ",
+      "ar": "أَكتِڤ بَايِر"
+    },
+    "uk": {
+      "ipa": "ˈæktɪv ˈbaɪə",
+      "ar": "أَكتِڤ بَايَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "content strategy",
+    "meaning": "استراتيجية صناعة المحتوى",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈkɑntɛnt ˈstrætədʒi",
+      "ar": "كَانتِنت سترَادَدجِي"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "brand identity",
+    "meaning": "الهوية الكاملة للعلامة التجارية",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈbrænd aɪˈdɛntɪˌti",
+      "ar": "برَاند آيدِنتِتِي"
+    },
+    "uk": {
+      "ipa": "ˈbrænd aɪˈdɛntɪti",
+      "ar": "برَاند آيدِنتِتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "brand voice",
+    "meaning": "أسلوب وشخصية العلامة في الكتابة",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈbrænd ˈvɔɪs",
+      "ar": "برَاند ڤُويس"
+    },
+    "uk": {
+      "ipa": "ˈbrænd ˈvɔɪs",
+      "ar": "برَاند ڤُويس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "brand equity",
+    "meaning": "القيمة المعنوية والسوقية للعلامة",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈbrænd ˈɛkwəti",
+      "ar": "برَاند إِكوَتِي"
+    },
+    "uk": {
+      "ipa": "ˈbrænd ˈɛkwɪti",
+      "ar": "برَاند إِكوِتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "target audience",
+    "meaning": "الجمهور المستهدف من الحملة",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈtɑrɡət ˈɑdiəns",
+      "ar": "تَارجَت آدِيَنس"
+    },
+    "uk": {
+      "ipa": "ˈtɑːɡɪt ˈɔːdiəns",
+      "ar": "تَاجِت أُودِيَنس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "buyer persona",
+    "meaning": "شخصية المشتري الافتراضية",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈbaɪɝ pɝˈsoʊnə",
+      "ar": "بَايِر پِرسُونَه"
+    },
+    "uk": {
+      "ipa": "ˈbaɪə pɜːˈsəʊnə",
+      "ar": "بَايَه پِيسُونَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "customer segment",
+    "meaning": "شريحة محددة من العملاء",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈkəstəmɝ ˈsɛɡmənt",
+      "ar": "كَستَمِر سِجمَنت"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "market research",
+    "meaning": "أبحاث ودراسة السوق",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈmɑrkət ˈrisɝtʃ",
+      "ar": "مَاركَت رِيسِرتش"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "competitor analysis",
+    "meaning": "تحليل المنافسين في السوق",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "kəmˈpɛtətɝ əˈnæləsəs",
+      "ar": "كَمپِدَدِر أَنَالَسَس"
+    },
+    "uk": {
+      "ipa": "kəmˈpɛtɪtə əˈnæləˌsɪs",
+      "ar": "كَمپِتِتَه أَنَالَسِس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "search engine",
+    "meaning": "محرّك البحث (مثل Google)",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈsɝtʃ ˈɛndʒən",
+      "ar": "سِرتش إِندجَن"
+    },
+    "uk": {
+      "ipa": "ˈsɜːtʃ ˈɛndʒɪn",
+      "ar": "سِيتش إِندجِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "organic traffic",
+    "meaning": "زيارات مجانية من محركات البحث",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ɔrˈɡænɪk ˈtræfɪk",
+      "ar": "أُورجَانِك ترَافِك"
+    },
+    "uk": {
+      "ipa": "ɔːˈɡænɪk ˈtræfɪk",
+      "ar": "أُوجَانِك ترَافِك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "paid traffic",
+    "meaning": "زيارات مدفوعة عبر الإعلانات",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈpeɪd ˈtræfɪk",
+      "ar": "پِيْد ترَافِك"
+    },
+    "uk": {
+      "ipa": "ˈpeɪd ˈtræfɪk",
+      "ar": "پِيْد ترَافِك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "search ranking",
+    "meaning": "ترتيب الموقع في نتائج البحث",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈsɝtʃ ˈræŋkɪŋ",
+      "ar": "سِرتش رَانكِن"
+    },
+    "uk": {
+      "ipa": "ˈsɜːtʃ ˈræŋkɪŋ",
+      "ar": "سِيتش رَانكِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "meta description",
+    "meaning": "الوصف المختصر لنتيجة البحث",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈmitə dɪsˈkrɪpʃən",
+      "ar": "مِيدَه دِسكرِپشَن"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "anchor text",
+    "meaning": "النص القابل للنقر داخل الرابط",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈæŋkɝ ˈtɛkst",
+      "ar": "أَنكِر تِكست"
+    },
+    "uk": {
+      "ipa": "ˈænkə ˈtɛkst",
+      "ar": "أَنكَه تِكست"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "internal link",
+    "meaning": "رابط داخلي بين صفحات الموقع",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˌɪnˈtɝnəl ˈlɪŋk",
+      "ar": "إِنتِرنَل لِنك"
+    },
+    "uk": {
+      "ipa": "ɪnˈtɜːnəl ˈlɪŋk",
+      "ar": "إِنتِينَل لِنك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "domain authority",
+    "meaning": "قوة وموثوقية نطاق الموقع",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "doʊˈmeɪn əˈθɔrəti",
+      "ar": "دُومِيْن أَثُورَتِي"
+    },
+    "uk": {
+      "ipa": "dəˈmeɪn əˈθɒrɪˌti",
+      "ar": "دَمِيْن أَثُرِتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "bounce rate",
+    "meaning": "نسبة خروج الزائر سريعًا دون تفاعل",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈbaʊns ˈreɪt",
+      "ar": "بَاونس رِيْت"
+    },
+    "uk": {
+      "ipa": "ˈbaʊns ˈreɪt",
+      "ar": "بَاونس رِيْت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "page views",
+    "meaning": "عدد مشاهدات الصفحة",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈpeɪdʒ ˈvjuz",
+      "ar": "پِيْدج ڤيُوز"
+    },
+    "uk": {
+      "ipa": "ˈpeɪdʒ ˈvjuːz",
+      "ar": "پِيْدج ڤيُوز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "dwell time",
+    "meaning": "مدة بقاء الزائر داخل الصفحة",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈdwɛl ˈtaɪm",
+      "ar": "دوِل تَايم"
+    },
+    "uk": {
+      "ipa": "ˈdwɛl ˈtaɪm",
+      "ar": "دوِل تَايم"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "call to action",
+    "meaning": "دعوة لاتخاذ إجراء (CTA)",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈkɔl ˈtu ˈækʃən",
+      "ar": "كُول تُو أَكشَن"
+    },
+    "uk": {
+      "ipa": "ˈkɔːl ˈtuː ˈækʃən",
+      "ar": "كُول تُو أَكشَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "landing page",
+    "meaning": "صفحة هبوط مخصصة للحملة",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈlændɪŋ ˈpeɪdʒ",
+      "ar": "لَاندِن پِيْدج"
+    },
+    "uk": {
+      "ipa": "ˈlændɪŋ ˈpeɪdʒ",
+      "ar": "لَاندِن پِيْدج"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "thank you page",
+    "meaning": "صفحة شكر بعد التسجيل أو الشراء",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈθæŋk ˈju ˈpeɪdʒ",
+      "ar": "ثَانك يُو پِيْدج"
+    },
+    "uk": {
+      "ipa": "ˈθæŋk ˈjuː ˈpeɪdʒ",
+      "ar": "ثَانك يُو پِيْدج"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "lead form",
+    "meaning": "نموذج جمع بيانات العملاء المحتملين",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈlɛd ˈfɔrm",
+      "ar": "لِد فُورم"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "email campaign",
+    "meaning": "حملة تسويق عبر البريد الإلكتروني",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "iˈmeɪl kæmˈpeɪn",
+      "ar": "إيمِيْل كَامپِيْن"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "subject line",
+    "meaning": "عنوان رسالة الإيميل",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈsəbdʒɪkt ˈlaɪn",
+      "ar": "سَبدجِكت لَاين"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "open rate",
+    "meaning": "نسبة فتح رسائل الإيميل",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈoʊpən ˈreɪt",
+      "ar": "أُوپَن رِيْت"
+    },
+    "uk": {
+      "ipa": "ˈəʊpən ˈreɪt",
+      "ar": "أُوپَن رِيْت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "click through",
+    "meaning": "نسبة النقر من إجمالي المشاهدات (CTR)",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈklɪk ˈθru",
+      "ar": "كلِك ثرُو"
+    },
+    "uk": {
+      "ipa": "ˈklɪk ˈθruː",
+      "ar": "كلِك ثرُو"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "conversion rate",
+    "meaning": "نسبة تحويل الزوار إلى عملاء",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "kənˈvɝʒən ˈreɪt",
+      "ar": "كَنڤِرچَن رِيْت"
+    },
+    "uk": {
+      "ipa": "kənˈvɜːʃən ˈreɪt",
+      "ar": "كَنڤِيشَن رِيْت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "ab testing",
+    "meaning": "اختبار نسختين لمعرفة الأفضل أداءً",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈæb ˈtɛstɪŋ",
+      "ar": "أَب تِستِن"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "ad spend",
+    "meaning": "الميزانية المنفقة على الإعلانات",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈæd ˈspɛnd",
+      "ar": "أَد سپِند"
+    },
+    "uk": {
+      "ipa": "ˈæd ˈspɛnd",
+      "ar": "أَد سپِند"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "cost per click",
+    "meaning": "تكلفة النقرة الواحدة (CPC)",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈkɑst ˈpɝ ˈklɪk",
+      "ar": "كَاست پِر كلِك"
+    },
+    "uk": {
+      "ipa": "ˈkɒst ˈpɜː ˈklɪk",
+      "ar": "كُست پِي كلِك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "cost per lead",
+    "meaning": "تكلفة جلب العميل المحتمل (CPL)",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈkɑst ˈpɝ ˈlɛd",
+      "ar": "كَاست پِر لِد"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "cost per view",
+    "meaning": "تكلفة المشاهدة الواحدة",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈkɑst ˈpɝ ˈvju",
+      "ar": "كَاست پِر ڤيُو"
+    },
+    "uk": {
+      "ipa": "ˈkɒst ˈpɜː ˈvjuː",
+      "ar": "كُست پِي ڤيُو"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "ad fatigue",
+    "meaning": "ملل الجمهور من تكرار نفس الإعلان",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈæd fəˈtiɡ",
+      "ar": "أَد فَتِيج"
+    },
+    "uk": {
+      "ipa": "ˈæd fəˈtiːɡ",
+      "ar": "أَد فَتِيج"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "social media",
+    "meaning": "منصات التواصل الاجتماعي",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈsoʊʃəl ˈmidiə",
+      "ar": "سُوشَل مِيدِيَه"
+    },
+    "uk": {
+      "ipa": "ˈsəʊʃəl ˈmiːdiːə",
+      "ar": "سُوشَل مِيدِيَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "content calendar",
+    "meaning": "جدول مواعيد نشر المحتوى",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈkɑntɛnt ˈkæləndɝ",
+      "ar": "كَانتِنت كَالَندِر"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "posting schedule",
+    "meaning": "توقيت نشر المنشورات بانتظام",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈpoʊstɪŋ ˈskɛdʒul",
+      "ar": "پُوستِن سكِدجُول"
+    },
+    "uk": {
+      "ipa": "ˈpəʊstɪŋ ˈʃɛdjuːl",
+      "ar": "پُوستِن شِديُول"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "engagement rate",
+    "meaning": "نسبة تفاعل الجمهور مع المحتوى",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ɛnˈɡeɪdʒmənt ˈreɪt",
+      "ar": "إِنجِيْدجمَنت رِيْت"
+    },
+    "uk": {
+      "ipa": "ɛnˈɡeɪdʒmənt ˈreɪt",
+      "ar": "إِنجِيْدجمَنت رِيْت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "follower growth",
+    "meaning": "معدل نمو المتابعين",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈfɑloʊɝ ˈɡroʊθ",
+      "ar": "فَالُوِر جرُوث"
+    },
+    "uk": {
+      "ipa": "ˈfɒləʊə ˈɡrəʊθ",
+      "ar": "فُلُوَه جرُوث"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "share of voice",
+    "meaning": "حصة العلامة من حديث السوق",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈʃɛr ˈəv ˈvɔɪs",
+      "ar": "شِر أَڤ ڤُويس"
+    },
+    "uk": {
+      "ipa": "ˈʃeə ˈɒv ˈvɔɪs",
+      "ar": "شِيَه أُڤ ڤُويس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "brand awareness",
+    "meaning": "الوعي وانتشار اسم العلامة",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈbrænd əˈwɛrnəs",
+      "ar": "برَاند أَوِرنَس"
+    },
+    "uk": {
+      "ipa": "ˈbrænd əˈweənəs",
+      "ar": "برَاند أَوِيَنَس"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "press release",
+    "meaning": "بيان صحفي رسمي للإعلام",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈprɛs riˈlis",
+      "ar": "پرِس رِيلِيس"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "media kit",
+    "meaning": "ملف تعريفي بالعلامة للإعلاميين",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈmidiə ˈkɪt",
+      "ar": "مِيدِيَه كِت"
+    },
+    "uk": {
+      "ipa": "ˈmiːdiːə ˈkɪt",
+      "ar": "مِيدِيَه كِت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "public relations",
+    "meaning": "العلاقات العامة (PR)",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈpəblɪk riˈleɪʃənz",
+      "ar": "پَبلِك رِيلِيْشَنز"
+    },
+    "uk": {
+      "ipa": "ˈpʌblɪk rɪˈleɪʃənz",
+      "ar": "پَبلِك رِلِيْشَنز"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "word of mouth",
+    "meaning": "التسويق بالكلام وتوصيات الناس",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈwɝd ˈəv ˈmaʊθ",
+      "ar": "وِرد أَڤ مَاوث"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "influencer brief",
+    "meaning": "ملف توجيهات للمؤثر قبل الحملة",
+    "pos": "noun",
+    "field": "marketing",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "product launch",
+    "meaning": "إطلاق منتج جديد في السوق",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈprɑdəkt ˈlɔntʃ",
+      "ar": "پرَادَكت لُونتش"
+    },
+    "uk": {
+      "ipa": "ˈprɒdʌkt ˈlɔːntʃ",
+      "ar": "پرُدَكت لُونتش"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "soft launch",
+    "meaning": "إطلاق تجريبي محدود لمنتج",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈsɑft ˈlɔntʃ",
+      "ar": "سَافت لُونتش"
+    },
+    "uk": {
+      "ipa": "ˈsɒft ˈlɔːntʃ",
+      "ar": "سُفت لُونتش"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "beta launch",
+    "meaning": "إطلاق نسخة تجريبية لجمهور مختار",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈbeɪtə ˈlɔntʃ",
+      "ar": "بِيْدَه لُونتش"
+    },
+    "uk": {
+      "ipa": "ˈbiːtə ˈlɔːntʃ",
+      "ar": "بِيتَه لُونتش"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "go to market",
+    "meaning": "خطة دخول السوق لمنتج جديد",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈɡoʊ ˈtu ˈmɑrkət",
+      "ar": "جُو تُو مَاركَت"
+    },
+    "uk": {
+      "ipa": "ˈɡəʊ ˈtuː ˈmɑːkɪt",
+      "ar": "جُو تُو مَاكِت"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "price positioning",
+    "meaning": "تحديد موقع السعر مقابل المنافسين",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈpraɪs pəˈzɪʃənɪŋ",
+      "ar": "پرَايس پَزِشَنِن"
+    },
+    "uk": {
+      "ipa": "ˈpraɪs pəˈzɪʃənɪŋ",
+      "ar": "پرَايس پَزِشَنِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "visual identity",
+    "meaning": "الهوية البصرية (ألوان وخطوط وشعار)",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈvɪʒəwəl aɪˈdɛntɪˌti",
+      "ar": "ڤِچَوَل آيدِنتِتِي"
+    },
+    "uk": {
+      "ipa": "ˈvɪʒuːəl aɪˈdɛntɪti",
+      "ar": "ڤِچُوَل آيدِنتِتِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "color palette",
+    "meaning": "لوحة الألوان المعتمدة للعلامة",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈkəlɝ ˈpælət",
+      "ar": "كَلِر پَالَت"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "short video",
+    "meaning": "فيديو قصير (Reels / Shorts)",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈʃɔrt ˈvɪdioʊ",
+      "ar": "شُورت ڤِدِيُو"
+    },
+    "uk": {
+      "ipa": "ˈʃɔːt ˈvɪdɪəʊ",
+      "ar": "شُوت ڤِدِيَُ"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "video hook",
+    "meaning": "الافتتاحية الجاذبة في أول 3 ثواني",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈvɪdioʊ ˈhʊk",
+      "ar": "ڤِدِيُو هُك"
+    },
+    "uk": {
+      "ipa": "ˈvɪdɪəʊ ˈhʊk",
+      "ar": "ڤِدِيَُ هُك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "carousel post",
+    "meaning": "منشور بعدة صور متتالية",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈkɛrəˌsɛl ˈpoʊst",
+      "ar": "كِرَسِل پُوست"
+    },
+    "uk": {
+      "ipa": "ˌkærəˈsɛl ˈpəʊst",
+      "ar": "كَارَسِل پُوست"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "copy editing",
+    "meaning": "تحرير وتدقيق النصوص الإعلانية",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈkɑpi ˈɛdətɪŋ",
+      "ar": "كَاپِي إِدَتِن"
+    },
+    "uk": {
+      "ipa": "ˈkɒpi ˈɛdɪtɪŋ",
+      "ar": "كُپِي إِدِتِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "proofreading",
+    "meaning": "مراجعة لغوية وإملائية للنص",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈpruˌfridɪŋ",
+      "ar": "پرُوفرِيدِن"
+    },
+    "uk": {
+      "ipa": "ˈpruːfriːdɪŋ",
+      "ar": "پرُوفرِيدِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "headline copy",
+    "meaning": "صياغة العناوين الجاذبة",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈhɛdˌlaɪn ˈkɑpi",
+      "ar": "هِدلَاين كَاپِي"
+    },
+    "uk": {
+      "ipa": "ˈhɛdlaɪn ˈkɒpi",
+      "ar": "هِدلَاين كُپِي"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "value message",
+    "meaning": "الرسالة الأساسية التي تشرح الفائدة",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈvælju ˈmɛsədʒ",
+      "ar": "ڤَاليُو مِسَدج"
+    },
+    "uk": {
+      "ipa": "ˈvæljuː ˈmɛsɪdʒ",
+      "ar": "ڤَاليُو مِسِدج"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "trust signal",
+    "meaning": "عنصر يبني ثقة العميل بالموقع",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈtrəst ˈsɪɡnəl",
+      "ar": "ترَست سِجنَل"
+    },
+    "uk": {
+      "ipa": "ˈtrʌst ˈsɪɡnəl",
+      "ar": "ترَست سِجنَل"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "review rating",
+    "meaning": "تقييم النجوم من العملاء",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˌrivˈju ˈreɪtɪŋ",
+      "ar": "رِيڤيُو رِيْتِن"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "user review",
+    "meaning": "مراجعة وتجربة عميل حقيقي",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈjuzɝ ˌrivˈju",
+      "ar": "يُوزِر رِيڤيُو"
+    },
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "newsletter signup",
+    "meaning": "الاشتراك في النشرة البريدية",
+    "pos": "noun",
+    "field": "marketing",
+    "us": null,
+    "uk": null,
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": true
+  },
+  {
+    "word": "unsubscribe link",
+    "meaning": "رابط إلغاء الاشتراك في الإيميلات",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ənsəbsˈkraɪb ˈlɪŋk",
+      "ar": "أَنسَبسكرَايب لِنك"
+    },
+    "uk": {
+      "ipa": "ʌnsəbˈskraɪb ˈlɪŋk",
+      "ar": "أَنسَبسكرَايب لِنك"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "spam filter",
+    "meaning": "فلتر الرسائل المزعجة",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈspæm ˈfɪltɝ",
+      "ar": "سپَام فِلتِر"
+    },
+    "uk": {
+      "ipa": "ˈspæm ˈfɪltə",
+      "ar": "سپَام فِلتَه"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "event marketing",
+    "meaning": "التسويق عبر الفعاليات والمعارض",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "iˈvɛnt ˈmɑrkətɪŋ",
+      "ar": "إيڤِنت مَاركَتِن"
+    },
+    "uk": {
+      "ipa": "ɪˈvɛnt ˈmɑːkɪtɪŋ",
+      "ar": "إِڤِنت مَاكِتِن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "trade show",
+    "meaning": "معرض تجاري للشركات",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈtreɪd ˈʃoʊ",
+      "ar": "ترِيْد شُو"
+    },
+    "uk": {
+      "ipa": "ˈtreɪd ˈʃəʊ",
+      "ar": "ترِيْد شُو"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
+  },
+  {
+    "word": "brand loyalty",
+    "meaning": "تمسّك العميل بالعلامة وتكرار الشراء",
+    "pos": "noun",
+    "field": "marketing",
+    "us": {
+      "ipa": "ˈbrænd ˈlɔɪəlti",
+      "ar": "برَاند لُويَلتِي"
+    },
+    "uk": {
+      "ipa": "ˈbrænd ˈlɔɪəlti",
+      "ar": "برَاند لُويَلتِي"
     },
     "meaning_reviewed": true,
     "auto_classified": false,

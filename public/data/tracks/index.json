@@ -1,56 +1,56 @@
 {
-  "total_words": 7297,
+  "total_words": 7591,
   "total_goal": 11200,
   "tracks": [
     {
       "id": "general",
       "name": "عام",
       "goal": 5400,
-      "count": 5117,
-      "needs_review": 611,
-      "unreviewed_meanings": 5116,
+      "count": 5105,
+      "needs_review": 609,
+      "unreviewed_meanings": 5104,
       "file": "data/tracks/general.json",
-      "bytes": 1171523
+      "bytes": 1168725
     },
     {
       "id": "customer-service",
       "name": "خدمة العملاء",
       "goal": 800,
-      "count": 300,
-      "needs_review": 43,
+      "count": 372,
+      "needs_review": 59,
       "unreviewed_meanings": 0,
       "file": "data/tracks/customer-service.json",
-      "bytes": 81036
+      "bytes": 104009
     },
     {
       "id": "sales",
       "name": "المبيعات",
       "goal": 700,
-      "count": 194,
-      "needs_review": 45,
+      "count": 260,
+      "needs_review": 55,
       "unreviewed_meanings": 0,
       "file": "data/tracks/sales.json",
-      "bytes": 47850
+      "bytes": 68506
     },
     {
       "id": "marketing",
       "name": "التسويق",
       "goal": 700,
-      "count": 241,
-      "needs_review": 78,
+      "count": 311,
+      "needs_review": 95,
       "unreviewed_meanings": 0,
       "file": "data/tracks/marketing.json",
-      "bytes": 61929
+      "bytes": 84084
     },
     {
       "id": "it",
       "name": "تكنولوجيا المعلومات",
       "goal": 1500,
-      "count": 342,
-      "needs_review": 108,
+      "count": 440,
+      "needs_review": 127,
       "unreviewed_meanings": 0,
       "file": "data/tracks/it.json",
-      "bytes": 82940
+      "bytes": 111059
     },
     {
       "id": "business",
