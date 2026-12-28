@@ -1,0 +1,101 @@
+word,meaning,pos,field
+behavioral,سلوكي (أسئلة المواقف السابقة),adjective,interviews
+situational,افتراضي (ماذا ستفعل لو...),adjective,interviews
+competency,جدارة ومهارة قابلة للقياس,noun,interviews
+scenario,موقف عملي في المقابلة,noun,interviews
+outcome,النتيجة النهائية للموقف,noun,interviews
+impact,الأثر الحقيقي لعملك,noun,interviews
+contribution,إسهامك الشخصي داخل الفريق,noun,interviews
+accomplishment,إنجاز ملموس تفخر به,noun,interviews
+quantifiable,قابل للقياس بالأرقام,adjective,interviews
+measurable,يمكن قياسه وتقييمه,adjective,interviews
+metric,مقياس نجاح أو أداء,noun,interviews
+benchmark,مرجع لمقارنة النجاح,noun,interviews
+milestone,محطة مهمة في مسارك,noun,interviews
+ownership,تبنّي المسؤولية الكاملة,noun,interviews
+accountability,الالتزام بمحاسبة النفس على النتائج,noun,interviews
+autonomy,القدرة على العمل باستقلالية,noun,interviews
+supervision,الإشراف المباشر,noun,interviews
+collaboration,التعاون البناء مع الآخرين,noun,interviews
+crossfunctional,عمل بين أقسام مختلفة,adjective,interviews
+coordination,التنسيق بين أعضاء الفريق,noun,interviews
+facilitation,تيسير الاجتماعات والحوار,noun,interviews
+mediation,التوسط لحل خلاف بالعمل,noun,interviews
+conflict,خلاف مهني وطريقة حله,noun,interviews
+resolution,الوصول لحل عادل ومهني,noun,interviews
+compromise,الوصول لحل وسط محترم,noun,interviews
+consensus,الاتفاق الجماعي بين الفريق,noun,interviews
+persuasion,الإقناع بأسلوب منطقي,noun,interviews
+influence,التأثير الإيجابي بدون سلطة,noun,interviews
+negotiation,التفاوض على الراتب أو الشروط,noun,interviews
+assertive,واثق وحازم بأدب,adjective,interviews
+tactful,لبق في طرح الملاحظات الصعبة,adjective,interviews
+empathetic,يتفهّم وجهة نظر غيره,adjective,interviews
+receptive,متقبّل للنقد والنصيحة,adjective,interviews
+coachable,قابل للتعلّم والتوجيه السريع,adjective,interviews
+curiosity,حب التعلّم والاستكشاف,noun,interviews
+growth,عقلية التطور المستمر,noun,interviews
+selfstarter,يبدأ المبادرة بدون انتظار أمر,noun,interviews
+motivated,متحفّز من داخله للشغل,adjective,interviews
+driven,مدفوع بهدف واضح للنجاح,adjective,interviews
+dedicated,مخلص ومجتهد بعمله,adjective,interviews
+conscientious,دقيق وضميره يقظ بالعمل,adjective,interviews
+thorough,شامل ولا يترك تفاصيل ناقصة,adjective,interviews
+meticulous,شديد الدقة والاهتمام بالجودة,adjective,interviews
+efficient,ينجز بسرعة وجودة عالية,adjective,interviews
+prioritization,ترتيب الأولويات بذكاء,noun,interviews
+delegation,توزيع المهام بالشكل الصحيح,noun,interviews
+multitask,إدارة مهام متعددة بتوازن,verb,interviews
+deadline,موعد تسليم نهائي,noun,interviews
+turnaround,الوقت من الاستلام للتسليم,noun,interviews
+pressure,ضغط العمل والمواعيد,noun,interviews
+composure,الهدوء وضبط النفس وقت الأزمات,noun,interviews
+agility,سرعة التكيّف مع التغييرات,noun,interviews
+ambiguity,العمل بفعالية رغم غموض التفاصيل,noun,interviews
+transition,الانتقال من وظيفة أو مجال لآخر,noun,interviews
+pivot,تغيير المسار المهني بوعي,noun,interviews
+advancement,التدرّج والترقي الوظيفي,noun,interviews
+trajectory,اتجاه ومسار النمو المهني,noun,interviews
+alignment,توافق أهدافك مع الشركة,noun,interviews
+culturefit,ملاءمتك لثقافة بيئة العمل,noun,interviews
+passion,شغف حقيقي بالمجال,noun,interviews
+integrity,الأمانة والمصداقية المهنية,noun,interviews
+reliability,أن تكون شخصًا يُعتمد عليه,noun,interviews
+credibility,المصداقية المهنية,noun,interviews
+transparency,الشفافية عند شرح المشكلات,noun,interviews
+presentation,عرض أفكارك بوضوح وإقناع,noun,interviews
+storytelling,حكي مواقفك السابقة بتسلسل جذّاب,noun,interviews
+articulation,إيصال الفكرة بدقة وبساطة,noun,interviews
+rapport,بناء ألفة سريعة مع المحاور,noun,interviews
+bodylanguage,لغة الجسد الواثقة,noun,interviews
+eyecontact,التواصل البصري الطبيعي,noun,interviews
+posture,جلسة ووقفة واثقة,noun,interviews
+screening,مقابلة فرز أولية سريعة,noun,interviews
+panel,مقابلة أمام لجنة من عدة أشخاص,noun,interviews
+technical,مقابلة تقييم المهارات الفنية,adjective,interviews
+case,مقابلة دراسة حالة عملية,noun,interviews
+assessment,اختبار تقييمي قبل العرض,noun,interviews
+takehome,مهمة عملية تُنجز بالمنزل,noun,interviews
+whiteboard,حل مسألة على السبورة أمام المحاور,noun,interviews
+feedback,ملاحظات المحاور بعد المقابلة,noun,interviews
+followup,رسالة شكر ومتابعة بعد المقابلة,noun,interviews
+compensation,الحزمة المالية الكاملة (راتب ومزايا),noun,interviews
+benefits,المزايا غير النقدية (تأمين/إجازات),noun,interviews
+equity,أسهم أو حصص ضمن العرض,noun,interviews
+stipend,بدل مالي إضافي,noun,interviews
+bonus,مكافأة أداء سنوية,noun,interviews
+remote,عمل عن بُعد بالكامل,adjective,interviews
+hybrid,عمل هجين (من المكتب والمنزل),adjective,interviews
+onsite,عمل حضوري من مقر الشركة,adjective,interviews
+commute,مشوار التنقل للعمل يوميًا,noun,interviews
+relocate,الانتقال للسكن قرب العمل,verb,interviews
+visa,تأشيرة عمل خارجية,noun,interviews
+sponsorship,رعاية الشركة لتأشيرة العمل,noun,interviews
+counteroffer,عرض مضاد بعد التفاوض,noun,interviews
+acceptance,قبول العرض الوظيفي رسميًا,noun,interviews
+rejection,رفض مهذب والتعلّم منه,noun,interviews
+withdrawal,سحب التقديم بلباقة,noun,interviews
+reference,شخص يزكّي خبرتك المهنية,noun,interviews
+endorsement,تزكية أو توصية على LinkedIn,noun,interviews
+networking,بناء علاقات مهنية مفيدة,noun,interviews
+linkedin,منصة التواصل المهني والوظائف,noun,interviews

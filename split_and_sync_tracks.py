@@ -43,12 +43,10 @@ TRACK_META = {
     "medical": ("المجال الطبي", 800),
 }
 
-NEW_CSVS = [
-    "content/05-it.csv",
-    "content/06-customer-service.csv",
-    "content/07-sales-marketing.csv",
-    "content/08-business-hr-interviews.csv",
-]
+NEW_CSVS = sorted(
+    p for p in glob.glob("content/*.csv")
+    if os.path.basename(p) not in {"01.csv", "02.csv", "03.csv", "04-medical.csv", "90-auto.csv"}
+)
 
 def load_ipa(name):
     text = urllib.request.urlopen(BASE + name, timeout=25).read().decode("utf-8")

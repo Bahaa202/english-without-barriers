@@ -1,26 +1,26 @@
 {
-  "total_words": 6438,
+  "total_words": 6745,
   "total_goal": 11200,
   "tracks": [
     {
       "id": "general",
       "name": "عام",
       "goal": 5400,
-      "count": 5345,
-      "needs_review": 728,
-      "unreviewed_meanings": 5345,
+      "count": 5299,
+      "needs_review": 725,
+      "unreviewed_meanings": 5299,
       "file": "data/tracks/general.json",
-      "bytes": 1219659
+      "bytes": 1208816
     },
     {
       "id": "customer-service",
       "name": "خدمة العملاء",
       "goal": 800,
-      "count": 189,
-      "needs_review": 22,
+      "count": 300,
+      "needs_review": 43,
       "unreviewed_meanings": 97,
       "file": "data/tracks/customer-service.json",
-      "bytes": 48718
+      "bytes": 80023
     },
     {
       "id": "sales",
@@ -46,11 +46,11 @@
       "id": "it",
       "name": "تكنولوجيا المعلومات",
       "goal": 1500,
-      "count": 199,
-      "needs_review": 40,
+      "count": 342,
+      "needs_review": 108,
       "unreviewed_meanings": 76,
       "file": "data/tracks/it.json",
-      "bytes": 47861
+      "bytes": 82026
     },
     {
       "id": "business",
@@ -76,11 +76,11 @@
       "id": "interviews",
       "name": "المقابلات",
       "goal": 400,
-      "count": 61,
-      "needs_review": 5,
+      "count": 160,
+      "needs_review": 19,
       "unreviewed_meanings": 23,
       "file": "data/tracks/interviews.json",
-      "bytes": 16583
+      "bytes": 45129
     },
     {
       "id": "medical",

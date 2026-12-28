@@ -1,0 +1,126 @@
+word,meaning,pos,field
+empathy,التعاطف وفهم موقف العميل,noun,customer-service
+sympathy,التضامن مع العميل المنزعج,noun,customer-service
+patience,سعة الصدر مع العميل,noun,customer-service
+tact,اللباقة وحسن اختيار الكلام,noun,customer-service
+diplomacy,الدبلوماسية في حل الخلاف,noun,customer-service
+professionalism,التصرف بمهنية رغم التوتر,noun,customer-service
+transparency,الوضوح والصدق مع العميل,noun,customer-service
+trustworthy,جدير بثقة العميل,adjective,customer-service
+dependable,يعتمد عليه العميل,adjective,customer-service
+responsive,سريع التجاوب,adjective,customer-service
+proactive,يبادر بالمساعدة قبل الشكوى,adjective,customer-service
+courteous,مهذّب ولطيف,adjective,customer-service
+respectful,يحترم العميل دائمًا,adjective,customer-service
+calmness,الهدوء في المواقف الصعبة,noun,customer-service
+reassurance,طمأنة العميل المتوتر,noun,customer-service
+apology,اعتذار مهني واضح,noun,customer-service
+regret,إبداء الأسف للخطأ,noun,customer-service
+sincere,صادق غير مصطنع,adjective,customer-service
+gratitude,الامتنان لشكر العميل,noun,customer-service
+appreciation,تقدير وقت وصبر العميل,noun,customer-service
+greeting,ترحيب بداية التواصل,noun,customer-service
+introduction,تعريف الموظف بنفسه,noun,customer-service
+salutation,عبارة التحية الرسمية,noun,customer-service
+farewell,وداع لطيف بختام المكالمة,noun,customer-service
+followthrough,الالتزام بتنفيذ الوعد للآخر,noun,customer-service
+followup,المتابعة بعد حل المشكلة,noun,customer-service
+outreach,تواصل استباقي مع العميل,noun,customer-service
+checkin,الاطمئنان على رضا العميل,noun,customer-service
+callback,معاودة الاتصال بالعميل,noun,customer-service
+transfer,تحويل المكالمة لقسم آخر,verb,customer-service
+handoff,تسليم الحالة لزميل مع التفاصيل,noun,customer-service
+queue,صف انتظار المكالمات,noun,customer-service
+wait,انتظار العميل للدور,noun,customer-service
+abandonment,ترك العميل للمكالمة قبل الرد,noun,customer-service
+handle,مدة التعامل مع المكالمة,noun,customer-service
+wrapup,توثيق ملخص المكالمة بعدها,noun,customer-service
+scripting,نصوص إرشادية قياسية للردود,noun,customer-service
+template,قالب رد جاهز قابل للتعديل,noun,customer-service
+macro,اختصار رد سريع في التذاكر,noun,customer-service
+knowledgebase,قاعدة مقالات مساعدة للعملاء,noun,customer-service
+faq,الأسئلة الأكثر تكرارًا,noun,customer-service
+tutorial,شرح خطوة بخطوة للمستخدم,noun,customer-service
+onboarding,مساعدة العميل الجديد بالبداية,noun,customer-service
+troubleshooting,استكشاف سبب المشكلة وحلها,noun,customer-service
+diagnostic,فحص مبدئي لتحديد العطل,noun,customer-service
+reproduce,إعادة تكرار الخطأ للتحقق,verb,customer-service
+screenshot,لقطة شاشة لتوضيح المشكلة,noun,customer-service
+attachment,ملف مرفق بالرسالة,noun,customer-service
+hyperlink,رابط قابل للنقر,noun,customer-service
+browser,المتصفح المستخدم,noun,customer-service
+incognito,وضع التصفح الخفي للتجربة,noun,customer-service
+reset,إعادة ضبط الإعدادات أو كلمة المرور,verb,customer-service
+unlock,فك قفل حساب موقوف,verb,customer-service
+activate,تفعيل حساب أو اشتراك,verb,customer-service
+deactivate,إيقاف مؤقت للحساب,verb,customer-service
+terminate,إنهاء الاشتراك نهائيًا,verb,customer-service
+downgrade,خفض الباقة لخطة أقل,verb,customer-service
+prorated,محسوب نسبيًا حسب المدة المتبقية,adjective,customer-service
+credit,رصيد مُضاف لحساب العميل,noun,customer-service
+debit,خصم من رصيد أو بطاقة,noun,customer-service
+statement,كشف حساب بالعمليات,noun,customer-service
+chargeback,استرداد قسري عبر البنك,noun,customer-service
+fraud,عملية احتيال مالي,noun,customer-service
+verification,تأكيد هوية صاحب الحساب,noun,customer-service
+passcode,رمز سري مؤقت للتحقق,noun,customer-service
+privacy,حماية خصوصية بيانات العميل,noun,customer-service
+consent,موافقة العميل الصريحة,noun,customer-service
+dispatch,إرسال الطلب لشركة الشحن,noun,customer-service
+shipment,شحنة مرسلة للعميل,noun,customer-service
+consignment,رسالة أو طرد مشحون,noun,customer-service
+customs,الجمارك للشحن الدولي,noun,customer-service
+duty,رسوم جمركية,noun,customer-service
+freight,شحن بضائع ثقيلة,noun,customer-service
+warehouse,مخزن تخزين المنتجات,noun,customer-service
+fulfillment,تجهيز وتعبئة وشحن الطلب,noun,customer-service
+packaging,تغليف يحمي المنتج,noun,customer-service
+fragile,قابل للكسر,adjective,customer-service
+tampered,مفتوح أو متلاعب به,adjective,customer-service
+missing,مفقود من الشحنة,adjective,customer-service
+mismatch,عدم تطابق الطلب مع المستلم,noun,customer-service
+inspection,فحص المنتج المرتجع,noun,customer-service
+restocking,رسوم إعادة المنتج للمخزن,noun,customer-service
+warranty,ضمان جودة المنتج,noun,customer-service
+extension,تمديد مدة الضمان,noun,customer-service
+coverage,نطاق ما يغطيه الضمان,noun,customer-service
+exclusion,حالة غير مشمولة بالضمان,noun,customer-service
+receipt,إيصال شراء رسمي,noun,customer-service
+barcode,رمز شريطي للتتبع,noun,customer-service
+serial,الرقم التسلسلي للجهاز,noun,customer-service
+voucher,قسيمة شراء أو تعويض,noun,customer-service
+coupon,كود خصم ترويجي,noun,customer-service
+promo,عرض أو خصم خاص,noun,customer-service
+eligibility,استيفاء شروط العرض أو الاسترداد,noun,customer-service
+expiration,انتهاء صلاحية الكود أو الضمان,noun,customer-service
+redemption,استبدال القسيمة أو النقاط,noun,customer-service
+points,نقاط برنامج الولاء,noun,customer-service
+tier,مستوى العميل في برنامج الولاء,noun,customer-service
+satisfaction,درجة رضا العميل,noun,customer-service
+csat,مؤشر رضا العميل عن الرد,noun,customer-service
+nps,مؤشر استعداد العميل للترشيح,noun,customer-service
+scorecard,بطاقة تقييم جودة المكالمات,noun,customer-service
+calibration,توحيد معايير تقييم الجودة,noun,customer-service
+coaching,تدريب الموظف لتحسين الأداء,noun,customer-service
+monitoring,مراقبة جودة المحادثات,noun,customer-service
+complaint,شكوى رسمية من عميل,noun,customer-service
+grievance,تظلّم جاد يحتاج متابعة,noun,customer-service
+resolution,الوصول لحل نهائي مرضٍ,noun,customer-service
+closure,إغلاق التذكرة بعد تأكيد العميل,noun,customer-service
+reopen,إعادة فتح تذكرة مغلقة,verb,customer-service
+sla,الحد الزمني المتفق للرد,noun,customer-service
+backlog,تذاكر متراكمة بانتظار الحل,noun,customer-service
+surge,ارتفاع مفاجئ بعدد الاتصالات,noun,customer-service
+peak,ساعات الذروة في الدعم,noun,customer-service
+bilingual,يتحدث لغتين بطلاقة,adjective,customer-service
+fluency,سلاسة وطلاقة التحدث,noun,customer-service
+clarity,وضوح الصوت والشرح,noun,customer-service
+enunciation,إخراج الحروف بوضوح,noun,customer-service
+pacing,ضبط سرعة الكلام لتناسب العميل,noun,customer-service
+intonation,تنغيم الصوت لإظهار اللطف,noun,customer-service
+multitasking,إنجاز البحث أثناء المكالمة,noun,customer-service
+documentation,توثيق تفاصيل الحالة بدقة,noun,customer-service
+summary,ملخص سريع لما تم الاتفاق عليه,noun,customer-service
+commitment,التزام واضح بموعد الحل,noun,customer-service
+exceed,يتجاوز توقعات العميل,verb,customer-service
+delight,إسعاد العميل بخدمة استثنائية,verb,customer-service

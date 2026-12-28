@@ -1,0 +1,159 @@
+word,meaning,pos,field
+boolean,قيمة منطقية (صح أو خطأ),noun,it
+integer,عدد صحيح برمجي,noun,it
+string,نص برمجي,noun,it
+float,عدد عشري برمجي,noun,it
+character,حرف واحد برمجي,noun,it
+null,قيمة فارغة غير معرّفة,noun,it
+pointer,مؤشر لعنوان في الذاكرة,noun,it
+stack,مكدّس بيانات (آخر داخل أول خارج),noun,it
+heap,مساحة ذاكرة ديناميكية,noun,it
+tree,هيكل بيانات شجري,noun,it
+graph,هيكل بيانات شبكي,noun,it
+hash,تجزئة أو بصمة رقمية,noun,it
+recursion,استدعاء الدالة لنفسها,noun,it
+sorting,ترتيب البيانات,noun,it
+filtering,تصفية النتائج,noun,it
+mapping,تحويل عناصر مصفوفة,noun,it
+parsing,تحليل نص أو صيغة بيانات,noun,it
+rendering,رسم وعرض الواجهة,noun,it
+hydration,تفعيل التفاعل بالواجهة,noun,it
+routing,توجيه المسارات والصفحات,noun,it
+bundle,حزمة ملفات الموقع المضغوطة,noun,it
+minify,تصغير حجم الكود للنشر,verb,it
+transpile,تحويل كود لإصدار أقدم,verb,it
+polyfill,إضافة دعم لميزة قديمة بالمتصفح,noun,it
+linter,أداة فحص أسلوب الكود,noun,it
+formatter,أداة تنسيق الكود تلقائيًا,noun,it
+typescript,جافاسكريبت بأنواع بيانات صارمة,noun,it
+component,مكوّن واجهة قابل لإعادة الاستخدام,noun,it
+state,حالة التطبيق الحالية,noun,it
+props,خصائص تُمرّر للمكوّن,noun,it
+hook,دالة ربط حالة في React,noun,it
+middleware,وسيط معالجة الطلبات,noun,it
+microservice,خدمة مصغّرة مستقلة,noun,it
+monorepo,مستودع واحد لعدة مشاريع,noun,it
+submodule,مستودع فرعي داخل Git,noun,it
+cherrypick,نقل تعديل محدد بين الفروع,verb,it
+rebase,إعادة ترتيب سجل التعديلات,verb,it
+stash,حفظ تعديلات مؤقتة بدون commit,verb,it
+clone,استنساخ مستودع كود,verb,it
+fork,نسخ مستودع لحسابك للتطوير,verb,it
+patch,تحديث صغير لإصلاح عطل,noun,it
+hotfix,إصلاح عاجل لبيئة الإنتاج,noun,it
+canary,إطلاق تدريجي لنسبة صغيرة,noun,it
+bluegreen,استراتيجية نشر بدون توقف,noun,it
+containerize,تعبئة التطبيق داخل حاوية,verb,it
+dockerfile,ملف بناء صورة الحاوية,noun,it
+registry,مخزن صور الحاويات,noun,it
+volume,مساحة تخزين دائمة للحاوية,noun,it
+namespace,نطاق عزل موارد في السحابة,noun,it
+manifest,ملف توصيف وإعدادات النشر,noun,it
+ingress,بوابة استقبال الزيارات الخارجية,noun,it
+egress,خروج البيانات من الشبكة,noun,it
+balancer,موزّع أحمال بين السيرفرات,noun,it
+autoscaling,توسّع تلقائي حسب الضغط,noun,it
+serverless,تشغيل كود بدون إدارة سيرفر,adjective,it
+webhook,رد فعل تلقائي على حدث,noun,it
+polling,فحص دوري للخادم,noun,it
+websocket,اتصال لحظي ثنائي الاتجاه,noun,it
+graphql,لغة استعلام مرنة للـ API,noun,it
+rest,نمط تصميم واجهات الويب,noun,it
+grpc,بروتوكول اتصال سريع بين الخدمات,noun,it
+oauth,بروتوكول تفويض وتسجيل دخول,noun,it
+saml,نظام تسجيل دخول موحّد للشركات,noun,it
+jwt,رمز تحقق موقّع للجلسات,noun,it
+csrf,هجوم تزوير طلبات عبر المواقع,noun,it
+xss,ثغرة حقن سكريبت بالصفحة,noun,it
+sqli,ثغرة حقن أوامر بقاعدة البيانات,noun,it
+bruteforce,تخمين كلمة المرور بالمحاولة,noun,it
+ddos,هجوم إغراق السيرفر بطلبات,noun,it
+sandbox,بيئة معزولة للتجربة الآمنة,noun,it
+honeypot,فخ أمني لرصد المخترقين,noun,it
+patching,تثبيت تحديثات الأمان دوريًا,noun,it
+checksum,رقم للتحقق من سلامة الملف,noun,it
+plaintext,نص عادي غير مشفّر,noun,it
+ciphertext,نص مشفّر غير مقروء,noun,it
+hashing,تشفير باتجاه واحد لكلمات المرور,noun,it
+salt,قيمة عشوائية تقوّي التشفير,noun,it
+keychain,خزنة حفظ المفاتيح السرية,noun,it
+systemd,مدير الخدمات في لينكس,noun,it
+crontab,جدول المهام المجدولة بلينكس,noun,it
+journal,سجل النظام في لينكس,noun,it
+filesystem,نظام تنظيم الملفات بالقرص,noun,it
+mount,ربط قرص بنظام الملفات,verb,it
+partition,تقسيم القرص الصلب,noun,it
+inode,معرّف ملف داخل لينكس,noun,it
+process,عملية شغالة بالنظام,noun,it
+socket,نقطة اتصال شبكية,noun,it
+traceroute,تتبّع مسار البيانات بالشبكة,noun,it
+ping,اختبار استجابة جهاز بالشبكة,verb,it
+dns,نظام تحويل الدومين لعنوان IP,noun,it
+dhcp,توزيع عناوين الشبكة تلقائيًا,noun,it
+vlan,شبكة محلية افتراضية معزولة,noun,it
+vpn,شبكة خاصة افتراضية مشفرة,noun,it
+nat,ترجمة عناوين الشبكة,noun,it
+routing,توجيه الحزم عبر الشبكة,noun,it
+modem,جهاز توصيل الإنترنت,noun,it
+fiber,كابل ألياف ضوئية سريع,noun,it
+packetloss,فقدان حزم بيانات بالاتصال,noun,it
+jitter,تذبذب زمن وصول البيانات,noun,it
+dataset,مجموعة بيانات منظمة,noun,it
+pipeline,خط معالجة بيانات آلي,noun,it
+embedding,تمثيل رقمي للمعاني والذكاء الاصطناعي,noun,it
+inference,تشغيل نموذج الذكاء الاصطناعي للتوقع,noun,it
+training,تدريب نموذج على البيانات,noun,it
+prompt,تعليمة أو نص موجّه للذكاء الاصطناعي,noun,it
+accuracy,دقة نتائج النموذج,noun,it
+precision,دقة التوقعات الإيجابية,noun,it
+recall,نسبة اكتشاف الحالات الصحيحة,noun,it
+overfitting,حفظ النموذج للبيانات بدل الفهم,noun,it
+bias,تحيّز غير عادل في البيانات,noun,it
+telemetry,جمع بيانات أداء النظام,noun,it
+observability,قابلية مراقبة وفهم النظام,noun,it
+tracing,تتبع مسار الطلب بين الخدمات,noun,it
+logging,تسجيل أحداث وأخطاء النظام,noun,it
+metrics,مؤشرات قياس الأداء,noun,it
+alerting,إرسال تنبيهات عند العطل,noun,it
+runbook,دليل خطوات التعامل مع الأعطال,noun,it
+postmortem,تحليل سبب العطل بعد حله,noun,it
+sla,اتفاقية مستوى جودة الخدمة,noun,it
+regression,عودة عطل قديم بعد تعديل,noun,it
+assertion,تأكيد نتيجة متوقعة في الاختبار,noun,it
+mock,بديل وهمي لمكوّن أثناء الاختبار,noun,it
+fixture,بيانات جاهزة ثابتة للاختبارات,noun,it
+coverage,نسبة الكود المغطى بالاختبارات,noun,it
+smoke,اختبار سريع لأساسيات النظام,noun,it
+sanity,اختبار تحقق مبدئي بعد تعديل,noun,it
+endpoint,مسار برمجي يستقبل الطلبات,noun,it
+rate,معدل تكرار الطلبات,noun,it
+quota,حد أقصى للاستخدام,noun,it
+throttle,إبطاء مؤقت لحماية السيرفر,verb,it
+idempotent,عملية آمنة عند التكرار,adjective,it
+webhook,رابط إشعار فوري,noun,it
+schema,مخطط جداول البيانات,noun,it
+constraint,قيد سلامة على البيانات,noun,it
+foreign,مفتاح ربط بين جدولين,adjective,it
+primary,مفتاح أساسي فريد للجدول,adjective,it
+transaction,معاملة تُنفَّذ كلها أو لا شيء,noun,it
+deadlock,توقف متبادل بين عمليات متنافسة,noun,it
+concurrency,تشغيل مهام متعددة بالتوازي,noun,it
+parallelism,تنفيذ فعلي متزامن على أنوية متعددة,noun,it
+throughput,إنتاجية المعالجة في الثانية,noun,it
+virtual,افتراضي غير مادي,adjective,it
+firmware,برنامج تشغيل مدمج بالجهاز,noun,it
+peripheral,جهاز طرفي موصول بالكمبيوتر,noun,it
+driver,برنامج تعريف للجهاز,noun,it
+codec,برنامج ضغط وفك الصوت والفيديو,noun,it
+streaming,بث مباشر دون انتظار التحميل,noun,it
+buffering,تحميل مؤقت قبل التشغيل,noun,it
+responsive,متجاوب مع أحجام الشاشات,adjective,it
+accessibility,دعم ذوي الاحتياجات الخاصة,noun,it
+localization,توطين المحتوى للغة وثقافة محلية,noun,it
+internationalization,تجهيز التطبيق لتعدد اللغات,noun,it
+prototype,نموذج أولي للتجربة,noun,it
+wireframe,رسم تخطيطي مبدئي للواجهة,noun,it
+mockup,تصميم مرئي تفصيلي للشاشة,noun,it
+usability,سهولة استخدام النظام,noun,it
+onboarding,تعريف المستخدم الجديد بالتطبيق,noun,it
+retention,عودة المستخدمين واستمرارهم,noun,it
