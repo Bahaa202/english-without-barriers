@@ -468,6 +468,58 @@ const lessons: Lesson[] = [
   },
 ];
 
+function getYouTubeId(url: string): string | null {
+  try {
+    const u = new URL(url);
+    if (u.hostname.includes("youtu.be")) return u.pathname.slice(1) || null;
+    if (u.hostname.includes("youtube.com")) return u.searchParams.get("v");
+  } catch {}
+  return null;
+}
+
+function VideoEmbed({
+  video,
+  open,
+  onToggle,
+}: {
+  video: { title: string; channel: string; url: string };
+  open: boolean;
+  onToggle: () => void;
+}) {
+  const id = getYouTubeId(video.url);
+  return (
+    <div className="yt-embed-shell">
+      <div className="yt-embed-poster">
+        <div className="yt-embed-meta">
+          <b>🎬 {video.title}</b>
+          <small>{video.channel} • يتشغل جوه الموقع بدون ما تطلع منه</small>
+        </div>
+        <div className="yt-embed-actions">
+          {id && (
+            <button type="button" className="yt-play-btn" onClick={onToggle}>
+              {open ? "إخفاء الفيديو" : "▶ شغّل الفيديو هنا"}
+            </button>
+          )}
+          <a className="btn-ghost" href={video.url} target="_blank" rel="noreferrer" style={{ padding: "0.42rem 0.78rem", borderRadius: "999px", fontSize: "0.82rem", border: "1px solid var(--line)" }}>
+            يوتيوب ↗
+          </a>
+        </div>
+      </div>
+      {open && id && (
+        <div className="yt-embed-frame">
+          <iframe
+            src={`https://www.youtube-nocookie.com/embed/${id}?rel=0&modestbranding=1`}
+            title={video.title}
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowFullScreen
+            loading="lazy"
+          />
+        </div>
+      )}
+    </div>
+  );
+}
+
 export default function Grammar() {
   const [passed, setPassed] = useState(() => Number(localStorage.getItem("grammar") ?? 0));
   const [readDone, setReadDone] = useState<string[]>(() => {
@@ -478,6 +530,7 @@ export default function Grammar() {
   const [picks, setPicks] = useState<Record<number, string>>({});
   const [score, setScore] = useState<number | null>(null);
   const [toastMsg, setToastMsg] = useState<string | null>(null);
+  const [videoOpen, setVideoOpen] = useState(false);
 
   const levels = ["A1", "A2", "B1", "B2", "C1"] as const;
 
@@ -527,7 +580,7 @@ export default function Grammar() {
                       key={l.id}
                       className={`lesson-card ${locked ? "locked" : done ? "done" : "current"}`}
                       disabled={locked}
-                      onClick={() => { setOpen(idx); setPicks({}); setScore(null); }}
+                      onClick={() => { setOpen(idx); setPicks({}); setScore(null); setVideoOpen(false); }}
                     >
                       <div className="lesson-head">
                         <span>{locked ? "🔒 مقفل" : done ? "✅ مجتاز" : "▶ متاح الآن"}</span>
@@ -560,7 +613,7 @@ export default function Grammar() {
     <main>
       <article className="box lesson-reader">
         <div className="lesson-topbar">
-          <button className="btn-ghost" onClick={() => setOpen(null)}>← رجوع للدروس</button>
+          <button className="btn-ghost" onClick={() => { setOpen(null); setVideoOpen(false); }}>← رجوع للدروس</button>
           <span className="pill">{lesson.level}</span>
         </div>
         <h2 dir="ltr">{lesson.title}</h2>
@@ -606,6 +659,11 @@ export default function Grammar() {
               <small>{m.why}</small>
             </div>
           ))}
+        </section>
+
+        <section className="lesson-sec">
+          <h3>شرح بالفيديو (اختياري — جوه الموقع)</h3>
+          <VideoEmbed video={lesson.youtube} open={videoOpen} onToggle={() => setVideoOpen(v => !v)} />
         </section>
 
         <div className="read-check">
@@ -658,7 +716,7 @@ export default function Grammar() {
             <div className="result-box ok">
               <p><b>{score} من 10</b> — ممتاز! الدرس اللي بعده اتفتح لك 🎉</p>
               {open < lessons.length - 1 && (
-                <button type="button" onClick={() => { setOpen(open + 1); setPicks({}); setScore(null); window.scrollTo({ top: 0, behavior: "smooth" }); }}>
+                <button type="button" onClick={() => { setOpen(open + 1); setPicks({}); setScore(null); setVideoOpen(false); window.scrollTo({ top: 0, behavior: "smooth" }); }}>
                   ادخل على الدرس التالي ←
                 </button>
               )}
@@ -667,14 +725,8 @@ export default function Grammar() {
 
           {score !== null && score < 7 && (
             <div className="result-box warn">
-              <p><b>{score} من 10</b> — محتاج 7 عشان تعدّي. راجع الشرح فوق أو اسمع الفيديو ده بالعربي وبعدين جرّب تاني:</p>
-              <a className="yt-card" href={lesson.youtube.url} target="_blank" rel="noreferrer">
-                <div>
-                  <b>▶ {lesson.youtube.title}</b>
-                  <small>{lesson.youtube.channel}</small>
-                </div>
-                <span>افتح على يوتيوب ←</span>
-              </a>
+              <p><b>{score} من 10</b> — محتاج 7 عشان تعدّي. راجع الشرح فوق أو شغّل الفيديو هنا بالعربي وبعدين جرّب تاني:</p>
+              <VideoEmbed video={lesson.youtube} open={videoOpen} onToggle={() => setVideoOpen(v => !v)} />
             </div>
           )}
         </form>
