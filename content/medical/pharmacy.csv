@@ -1,0 +1,56 @@
+word,meaning,pos,field,subspecialty
+pharmacist,صيدلي,noun,medical,pharmacy
+pharmacy,صيدلية,noun,medical,pharmacy
+medication,دواء,noun,medical,pharmacy
+dosage,جرعة دوائية,noun,medical,pharmacy
+dose,جرعة,noun,medical,pharmacy
+capsule,كبسولة,noun,medical,pharmacy
+tablet,قرص دواء,noun,medical,pharmacy
+syrup,شراب دوائي,noun,medical,pharmacy
+ointment,مرهم,noun,medical,pharmacy
+antibiotic,مضاد حيوي,noun,medical,pharmacy
+analgesic,مسكّن للألم,noun,medical,pharmacy
+vaccine,لقاح / تطعيم,noun,medical,pharmacy
+interaction,تفاعل دوائي,noun,medical,pharmacy
+generic,دواء بديل (نفس المادة الفعالة),adjective,medical,pharmacy
+refill,إعادة صرف دواء,noun,medical,pharmacy
+expiry,تاريخ انتهاء الصلاحية,noun,medical,pharmacy
+pharmacology,علم الأدوية,noun,medical,pharmacy
+formulation,تركيبة دوائية,noun,medical,pharmacy
+overdose,جرعة زائدة,noun,medical,pharmacy
+resistance,مقاومة بكتيرية للدواء,noun,medical,pharmacy
+absorption,امتصاص الدواء,noun,medical,pharmacy
+metabolism,التمثيل الغذائي / الأيض,noun,medical,pharmacy
+side effect,أثر جانبي,noun,medical,pharmacy
+oral,عن طريق الفم,adjective,medical,pharmacy
+topical,موضعي (على الجلد),adjective,medical,pharmacy
+bioavailability,التوافر الحيوي للدواء,noun,medical,pharmacy
+pharmacokinetics,حركية الدواء داخل الجسم,noun,medical,pharmacy
+pharmacodynamics,تأثير الدواء على الجسم,noun,medical,pharmacy
+halfLife,عمر النصف للدواء,noun,medical,pharmacy
+contraindication,موانع استخدام الدواء,noun,medical,pharmacy
+adverse,تأثير ضار غير مرغوب,adjective,medical,pharmacy
+teratogenic,مسبب لتشوهات الجنين,adjective,medical,pharmacy
+prophylaxis,علاج وقائي قبل المرض,noun,medical,pharmacy
+antipyretic,خافض للحرارة,noun,medical,pharmacy
+antiemetic,مضاد للغثيان والقيء,noun,medical,pharmacy
+antihistamine,مضاد للحساسية والهيستامين,noun,medical,pharmacy
+antifungal,مضاد للفطريات,noun,medical,pharmacy
+antiviral,مضاد للفيروسات,noun,medical,pharmacy
+anticoagulant,مضاد للتجلط / مميع للدم,noun,medical,pharmacy
+diuretic,مدرّ للبول,noun,medical,pharmacy
+bronchodilator,موسّع للشعب الهوائية,noun,medical,pharmacy
+corticosteroid,كورتيزون / مضاد التهاب ستيرويدي,noun,medical,pharmacy
+excipient,مادة غير فعالة حاملة للدواء,noun,medical,pharmacy
+suspension,معلّق دوائي يحتاج رجّ,noun,medical,pharmacy
+emulsion,مستحلب دوائي,noun,medical,pharmacy
+lozenge,قرص استحلاب للحلق,noun,medical,pharmacy
+suppository,تحميلة / لبوس,noun,medical,pharmacy
+inhaler,بخّاخ استنشاق للصدر,noun,medical,pharmacy
+nebulizer,جهاز جلسات استنشاق,noun,medical,pharmacy
+compounding,تركيب دواء يدويًا بالصيدلية,noun,medical,pharmacy
+dispensing,صرف الدواء للمريض,noun,medical,pharmacy
+titration,تدرّج ضبط الجرعة بدقة,noun,medical,pharmacy
+clearance,تصفية الجسم للدواء,noun,medical,pharmacy
+toxicology,علم السموم,noun,medical,pharmacy
+placebo,علاج وهمي في التجارب,noun,medical,pharmacy

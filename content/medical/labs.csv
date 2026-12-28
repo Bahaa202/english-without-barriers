@@ -1,0 +1,40 @@
+word,meaning,pos,field,subspecialty
+specimen,عينة تحليل,noun,medical,labs
+biopsy,خزعة / عينة نسيج,noun,medical,labs
+pathology,علم الأمراض,noun,medical,labs
+radiology,علم الأشعة,noun,medical,labs
+microscope,ميكروسكوب,noun,medical,labs
+plasma,بلازما الدم,noun,medical,labs
+platelet,صفيحة دموية,noun,medical,labs
+hemoglobin,الهيموجلوبين,noun,medical,labs
+glucose,سكر الدم / جلوكوز,noun,medical,labs
+cholesterol,الكوليسترول,noun,medical,labs
+anemia,أنيميا / فقر الدم,noun,medical,labs
+urine,البول,noun,medical,labs
+serum,مصل الدم,noun,medical,labs
+culture,مزرعة بكتيرية,noun,medical,labs
+swab,مسحة طبية,noun,medical,labs
+screening,فحص مبكر,noun,medical,labs
+scan,فحص بالأشعة,noun,medical,labs
+laboratory,معمل تحاليل,noun,medical,labs
+results,نتائج التحاليل,noun,medical,labs
+leukocyte,كرية دم بيضاء,noun,medical,labs
+erythrocyte,كرية دم حمراء,noun,medical,labs
+thrombocyte,صفيحة دموية علميًا,noun,medical,labs
+hematocrit,نسبة خلايا الدم الحمراء,noun,medical,labs
+bilirubin,مادة البيليروبين (تحاليل الكبد),noun,medical,labs
+creatinine,الكرياتينين (تحاليل الكلى),noun,medical,labs
+urea,اليوريا,noun,medical,labs
+electrolyte,الأملاح المعدنية بالدم,noun,medical,labs
+ferritin,مخزون الحديد بالجسم,noun,medical,labs
+triglyceride,الدهون الثلاثية,noun,medical,labs
+lipid,الدهون بالدم,noun,medical,labs
+reagent,كاشف كيميائي للتحليل,noun,medical,labs
+centrifuge,جهاز طرد مركزي لفصل الدم,noun,medical,labs
+pipette,ماصّة مخبرية دقيقة,noun,medical,labs
+aliquot,جزء مقسوم من العينة,noun,medical,labs
+fluoroscopy,تصوير إشعاعي متحرك,noun,medical,labs
+mammography,أشعة الثدي (ماموجرام),noun,medical,labs
+radiograph,صورة أشعة سينية,noun,medical,labs
+contrast,صبغة تباين للأشعة,noun,medical,labs
+artifact,تشوّه غير حقيقي بصورة الأشعة,noun,medical,labs

@@ -11,6 +11,8 @@ type Word = {
   needs_review?: boolean;
   meaning_reviewed?: boolean;
   auto_classified?: boolean;
+  subspecialty?: string;
+  subspecialty_name?: string;
 };
 
 type TrackMeta = {
@@ -22,12 +24,27 @@ type TrackMeta = {
   unreviewed_meanings: number;
   file: string;
   bytes: number;
+  subtracks_index?: string;
 };
 
 type TracksManifest = {
   total_words: number;
   total_goal: number;
   tracks: TrackMeta[];
+};
+
+type MedSubMeta = {
+  id: string;
+  name: string;
+  count: number;
+  needs_review: number;
+  file: string;
+  bytes: number;
+};
+
+type MedIndex = {
+  total_words: number;
+  specialties: MedSubMeta[];
 };
 
 function speak(text: string, lang: "en-GB" | "en-US", rate: number) {
@@ -54,6 +71,10 @@ export default function App() {
   const [error, setError] = useState(false);
   const [query, setQuery] = useState("");
   const [field, setField] = useState("all-specialist");
+  const [medIndex, setMedIndex] = useState<MedIndex | null>(null);
+  const [medSub, setMedSub] = useState("all");
+  const [loadedMedSubs, setLoadedMedSubs] = useState<Record<string, Word[]>>({});
+  const loadingMedRef = useRef<Set<string>>(new Set());
   const [slow, setSlow] = useState(false);
   const [saved, setSaved] = useState(loadSaved);
   const [limit, setLimit] = useState(60);
@@ -70,6 +91,23 @@ export default function App() {
       setError(true);
     } finally {
       loadingRef.current.delete(track.id);
+    }
+  }
+
+  async function ensureMedSub(sub: MedSubMeta) {
+    if (loadedMedSubs[sub.id] || loadingMedRef.current.has(sub.id)) return;
+    loadingMedRef.current.add(sub.id);
+    setLoadingTrack(true);
+    try {
+      const r = await fetch(`${import.meta.env.BASE_URL}${sub.file}`);
+      if (!r.ok) throw new Error("med sub fetch failed");
+      const data = (await r.json()) as Word[];
+      setLoadedMedSubs(prev => ({ ...prev, [sub.id]: data }));
+    } catch {
+      setError(true);
+    } finally {
+      loadingMedRef.current.delete(sub.id);
+      setLoadingTrack(false);
     }
   }
 
@@ -95,6 +133,29 @@ export default function App() {
     return () => { alive = false; };
   }, []);
 
+  // Load the small medical sub-specialty index when entering the medical track
+  useEffect(() => {
+    if (field !== "medical") {
+      if (medSub !== "all") setMedSub("all");
+      return;
+    }
+    if (medIndex) return;
+    let alive = true;
+    const medTrack = manifest?.tracks.find(t => t.id === "medical");
+    const subUrl = medTrack?.subtracks_index ?? "data/tracks/medical/index.json";
+    (async () => {
+      try {
+        const r = await fetch(`${import.meta.env.BASE_URL}${subUrl}`);
+        if (!r.ok) return;
+        const mi = (await r.json()) as MedIndex;
+        if (alive) setMedIndex(mi);
+      } catch {
+        // Fallback smoothly to combined medical track if sub-index fails
+      }
+    })();
+    return () => { alive = false; };
+  }, [field, manifest, medIndex, medSub]);
+
   // Lazy-load `general.json` when the user explicitly selects General, All Words, or types a search query
   useEffect(() => {
     if (!manifest) return;
@@ -115,10 +176,17 @@ export default function App() {
   const totalWords = manifest?.total_words ?? allLoadedWords.length;
   const totalGoal = manifest?.total_goal ?? 10800;
 
-  const shown = allLoadedWords.filter(w => {
+  const baseWords =
+    field === "medical" && medSub !== "all"
+      ? (loadedMedSubs[medSub] ?? (loadedTracks.medical ?? []).filter(w => w.subspecialty === medSub))
+      : allLoadedWords;
+
+  const shown = baseWords.filter(w => {
     const matchField =
-      field === "all" ||
-      (field === "all-specialist" ? w.field !== "general" : w.field === field);
+      field === "medical" && medSub !== "all"
+        ? true
+        : field === "all" ||
+          (field === "all-specialist" ? w.field !== "general" : w.field === field);
     if (!matchField) return false;
     if (!query.trim()) return true;
     const q = query.toLowerCase();
@@ -172,7 +240,7 @@ export default function App() {
           <button
             key={t.id}
             className={field === t.id ? "active" : ""}
-            onClick={() => { setField(field === t.id ? "all-specialist" : t.id); setLimit(60); }}
+            onClick={() => { setField(field === t.id ? "all-specialist" : t.id); setMedSub("all"); setLimit(60); }}
           >
             <b>{t.name}</b>
             <small dir="ltr">{t.count} / {t.goal}</small>
@@ -184,9 +252,34 @@ export default function App() {
       {field === "medical" && (
         <div className="box" style={{ marginTop: "0.9rem", padding: "0.85rem 1.1rem", borderInlineStart: "4px solid var(--brand)" }}>
           <p style={{ margin: 0, color: "var(--ink)", fontSize: "0.9rem" }}>
-            <strong>المجال الطبي:</strong> يشمل طب بشري، أسنان، صيدلة، بيطري، علاج طبيعي، تمريض، وتحاليل وأشعة.
+            <strong>المجال الطبي:</strong> اختار تخصصك مباشرة من تحت لتصفية الكلمات (كل تخصص في ملف JSON وCSV مستقل).
             {" "}<em>(لأغراض تعليم اللغة الإنجليزية فقط وليس للاستشارة أو التشخيص الطبي.)</em>
           </p>
+          {medIndex && (
+            <nav className="subtrack-chips" aria-label="التخصصات الطبية">
+              <button
+                className={medSub === "all" ? "active" : ""}
+                onClick={() => { setMedSub("all"); setLimit(60); }}
+              >
+                <span>الكل</span>
+                <small dir="ltr">{medIndex.total_words}</small>
+              </button>
+              {medIndex.specialties.map(s => (
+                <button
+                  key={s.id}
+                  className={medSub === s.id ? "active" : ""}
+                  onClick={() => {
+                    setMedSub(s.id);
+                    setLimit(60);
+                    void ensureMedSub(s);
+                  }}
+                >
+                  <span>{s.name}</span>
+                  <small dir="ltr">{s.count}</small>
+                </button>
+              ))}
+            </nav>
+          )}
         </div>
       )}
 
@@ -208,9 +301,12 @@ export default function App() {
 
       <section className="grid">
         {shown.slice(0, limit).map(w => (
-          <article key={`${w.field}-${w.word}`}>
+          <article key={`${w.field}-${w.subspecialty ?? ""}-${w.word}`}>
             <div className="card-head">
               <h2 dir="ltr">{w.word}</h2>
+              {w.subspecialty_name && (
+                <span className="pill med-pill">{w.subspecialty_name}</span>
+              )}
               {w.meaning_reviewed === false && (
                 <span className="pill warn-pill" title="معنى تلقائي من FreeDict لم يُراجع بشريًا بعد">غير مراجَع</span>
               )}

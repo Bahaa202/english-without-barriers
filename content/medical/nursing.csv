@@ -1,0 +1,42 @@
+word,meaning,pos,field,subspecialty
+nurse,ممرض / ممرضة,noun,medical,nursing
+nursing,التمريض,noun,medical,nursing
+vitals,العلامات الحيوية,noun,medical,nursing
+pulse,النبض,noun,medical,nursing
+breathing,التنفس,noun,medical,nursing
+oxygen,الأكسجين,noun,medical,nursing
+bandage,ضمادة,noun,medical,nursing
+dressing,غيار جروح,noun,medical,nursing
+sterile,معقّم,adjective,medical,nursing
+syringe,حقنة / سرنجة,noun,medical,nursing
+injection,حقن,noun,medical,nursing
+catheter,قسطرة,noun,medical,nursing
+triage,فرز الحالات حسب الخطورة,noun,medical,nursing
+discharge,خروج المريض من المستشفى,noun,medical,nursing
+admission,دخول المريض للمستشفى,noun,medical,nursing
+chart,ملف المريض,noun,medical,nursing
+thermometer,مقياس حرارة,noun,medical,nursing
+stethoscope,سمّاعة طبية,noun,medical,nursing
+gloves,قفازات طبية,noun,medical,nursing
+sanitation,تعقيم ونظافة,noun,medical,nursing
+shift,نوبة / شيفت,noun,medical,nursing
+cannula,كانيولا وريدية,noun,medical,nursing
+infusion,تسريب وريدي للسوائل,noun,medical,nursing
+transfusion,نقل دم,noun,medical,nursing
+intubation,إدخال أنبوب تنفسي,noun,medical,nursing
+ventilator,جهاز تنفس صناعي,noun,medical,nursing
+oximeter,جهاز قياس تشبع الأكسجين,noun,medical,nursing
+defibrillator,جهاز صدمات القلب,noun,medical,nursing
+bedsore,قرحة فراش,noun,medical,nursing
+asepsis,التعقيم ومنع التلوث,noun,medical,nursing
+handwashing,غسل اليدين الجراحي/الطبي,noun,medical,nursing
+isolation,عزل المريض المعدي,noun,medical,nursing
+inpatient,مريض محجوز بالمستشفى,noun,medical,nursing
+outpatient,مريض عيادة خارجية,noun,medical,nursing
+hospice,رعاية تلطيفية للحالات الحرجة,noun,medical,nursing
+palliative,رعاية تخفيف الألم,noun,medical,nursing
+handoff,تسليم حالة المريض بين الشيفتات,noun,medical,nursing
+restraint,تقييد طبي مؤقت لحماية المريض,noun,medical,nursing
+bedpan,أداة قضاء حاجة لمريض السرير,noun,medical,nursing
+suction,شفط إفرازات مجرى التنفس,noun,medical,nursing
+nebula,رذاذ طبي للتنفس,noun,medical,nursing

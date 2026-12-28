@@ -1,16 +1,16 @@
 {
-  "total_words": 7296,
+  "total_words": 7297,
   "total_goal": 11200,
   "tracks": [
     {
       "id": "general",
       "name": "عام",
       "goal": 5400,
-      "count": 5116,
+      "count": 5117,
       "needs_review": 611,
       "unreviewed_meanings": 5116,
       "file": "data/tracks/general.json",
-      "bytes": 1171271
+      "bytes": 1171523
     },
     {
       "id": "customer-service",
@@ -90,7 +90,8 @@
       "needs_review": 100,
       "unreviewed_meanings": 0,
       "file": "data/tracks/medical.json",
-      "bytes": 92588
+      "bytes": 108524,
+      "subtracks_index": "data/tracks/medical/index.json"
     }
   ]
 }

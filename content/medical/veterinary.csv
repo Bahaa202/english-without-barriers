@@ -1,0 +1,40 @@
+word,meaning,pos,field,subspecialty
+veterinarian,طبيب بيطري,noun,medical,veterinary
+veterinary,بيطري,adjective,medical,veterinary
+livestock,الماشية / الثروة الحيوانية,noun,medical,veterinary
+cattle,الأبقار,noun,medical,veterinary
+poultry,الدواجن,noun,medical,veterinary
+equine,خاص بالخيول,adjective,medical,veterinary
+feline,خاص بالقطط,adjective,medical,veterinary
+rabies,داء الكلب / السعار,noun,medical,veterinary
+parasite,طفيلي,noun,medical,veterinary
+vaccination,تطعيم حيواني,noun,medical,veterinary
+grooming,عناية بنظافة الحيوان,noun,medical,veterinary
+shelter,مأوى حيوانات,noun,medical,veterinary
+breed,سلالة,noun,medical,veterinary
+dehydration,جفاف,noun,medical,veterinary
+neutering,تعقيم الحيوانات الأليفة,noun,medical,veterinary
+quarantine,حجر صحي,noun,medical,veterinary
+zoonotic,مشترك بين الحيوان والإنسان,adjective,medical,veterinary
+herd,قطيع,noun,medical,veterinary
+hoof,حافر,noun,medical,veterinary
+paw,كف الحيوان,noun,medical,veterinary
+bovine,خاص بالأبقار,adjective,medical,veterinary
+ovine,خاص بالأغنام,adjective,medical,veterinary
+porcine,خاص بالخنازير,adjective,medical,veterinary
+avian,خاص بالطيور,adjective,medical,veterinary
+mastitis,التهاب الضرع في الماشية,noun,medical,veterinary
+bloat,انتفاخ معدة المجترات,noun,medical,veterinary
+lameness,العرج في الحيوان,noun,medical,veterinary
+mange,الجرب الطفيلي بالحيوانات,noun,medical,veterinary
+tick,قرادة خارجية,noun,medical,veterinary
+flea,برغوث,noun,medical,veterinary
+heartworm,دودة القلب بالكلاب,noun,medical,veterinary
+spaying,تعقيم إناث الحيوانات,noun,medical,veterinary
+castration,إخصاء ذكور الحيوانات,noun,medical,veterinary
+euthanasia,الإنهاء الرحيم للمعاناة,noun,medical,veterinary
+muzzle,كمامة للحيوان,noun,medical,veterinary
+kennel,بيت أو مأوى الكلاب,noun,medical,veterinary
+colostrum,لبن السرسوب الأول للمولود,noun,medical,veterinary
+weaning,فطام الصغار,noun,medical,veterinary
+rumination,اجترار الطعام في الماشية,noun,medical,veterinary

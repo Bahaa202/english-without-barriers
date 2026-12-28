@@ -95030,7 +95030,7 @@
   },
   {
     "word": "diagnosis",
-    "meaning": "تشخيص طبي (طب بشري)",
+    "meaning": "تشخيص طبي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95043,11 +95043,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "symptom",
-    "meaning": "عَرَض مرضي (طب بشري)",
+    "meaning": "عَرَض مرضي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95060,11 +95062,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "treatment",
-    "meaning": "علاج (طب بشري)",
+    "meaning": "علاج",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95077,11 +95081,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "prescription",
-    "meaning": "روشتة / وصفة طبية (طب بشري)",
+    "meaning": "روشتة / وصفة طبية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95094,11 +95100,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "patient",
-    "meaning": "مريض (طب بشري)",
+    "meaning": "مريض",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95111,11 +95119,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "physician",
-    "meaning": "طبيب (طب بشري)",
+    "meaning": "طبيب",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95128,11 +95138,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "surgeon",
-    "meaning": "جرّاح (طب بشري)",
+    "meaning": "جرّاح",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95145,11 +95157,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "surgery",
-    "meaning": "عملية جراحية (طب بشري)",
+    "meaning": "عملية جراحية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95162,11 +95176,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "anesthesia",
-    "meaning": "تخدير (طب بشري)",
+    "meaning": "تخدير",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95176,11 +95192,13 @@
     "uk": null,
     "needs_review": true,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "infection",
-    "meaning": "عدوى (طب بشري)",
+    "meaning": "عدوى",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95193,11 +95211,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "inflammation",
-    "meaning": "التهاب (طب بشري)",
+    "meaning": "التهاب",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95210,11 +95230,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "fracture",
-    "meaning": "كسر في العظم (طب بشري)",
+    "meaning": "كسر في العظم",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95227,11 +95249,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "chronic",
-    "meaning": "مزمن (طب بشري)",
+    "meaning": "مزمن",
     "pos": "adjective",
     "field": "medical",
     "us": {
@@ -95244,11 +95268,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "acute",
-    "meaning": "حاد (طب بشري)",
+    "meaning": "حاد",
     "pos": "adjective",
     "field": "medical",
     "us": {
@@ -95261,11 +95287,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "benign",
-    "meaning": "حميد (ورم) (طب بشري)",
+    "meaning": "حميد (ورم)",
     "pos": "adjective",
     "field": "medical",
     "us": {
@@ -95278,11 +95306,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "malignant",
-    "meaning": "خبيث (ورم) (طب بشري)",
+    "meaning": "خبيث (ورم)",
     "pos": "adjective",
     "field": "medical",
     "us": {
@@ -95295,11 +95325,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "allergy",
-    "meaning": "حساسية (طب بشري)",
+    "meaning": "حساسية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95312,11 +95344,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "fatigue",
-    "meaning": "إرهاق شديد (طب بشري)",
+    "meaning": "إرهاق شديد",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95329,11 +95363,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "fever",
-    "meaning": "حمّى / ارتفاع حرارة (طب بشري)",
+    "meaning": "حمّى / ارتفاع حرارة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95346,11 +95382,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "nausea",
-    "meaning": "غثيان (طب بشري)",
+    "meaning": "غثيان",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95363,11 +95401,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "dizziness",
-    "meaning": "دوخة (طب بشري)",
+    "meaning": "دوخة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95380,11 +95420,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "diabetes",
-    "meaning": "مرض السكري (طب بشري)",
+    "meaning": "مرض السكري",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95397,11 +95439,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "hypertension",
-    "meaning": "ارتفاع ضغط الدم (طب بشري)",
+    "meaning": "ارتفاع ضغط الدم",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95414,11 +95458,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "asthma",
-    "meaning": "الربو (طب بشري)",
+    "meaning": "الربو",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95431,11 +95477,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "pneumonia",
-    "meaning": "الالتهاب الرئوي (طب بشري)",
+    "meaning": "الالتهاب الرئوي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95448,11 +95496,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "cardiology",
-    "meaning": "طب القلب (طب بشري)",
+    "meaning": "طب القلب",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95465,11 +95515,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "neurology",
-    "meaning": "طب الأعصاب (طب بشري)",
+    "meaning": "طب الأعصاب",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95482,11 +95534,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "pediatrics",
-    "meaning": "طب الأطفال (طب بشري)",
+    "meaning": "طب الأطفال",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95496,11 +95550,13 @@
     "uk": null,
     "needs_review": true,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "dermatology",
-    "meaning": "طب الجلدية (طب بشري)",
+    "meaning": "طب الجلدية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95513,11 +95569,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "obstetrics",
-    "meaning": "طب التوليد والنساء (طب بشري)",
+    "meaning": "طب التوليد والنساء",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95530,11 +95588,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "emergency",
-    "meaning": "طوارئ (طب بشري)",
+    "meaning": "طوارئ",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95547,11 +95607,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "prognosis",
-    "meaning": "توقّع مسار المرض (طب بشري)",
+    "meaning": "توقّع مسار المرض",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95564,11 +95626,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "recovery",
-    "meaning": "تعافٍ / شفاء (طب بشري)",
+    "meaning": "تعافٍ / شفاء",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95581,11 +95645,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "clinic",
-    "meaning": "عيادة (طب بشري)",
+    "meaning": "عيادة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95598,11 +95664,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "ward",
-    "meaning": "عنبر / قسم بالمستشفى (طب بشري)",
+    "meaning": "عنبر / قسم بالمستشفى",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95615,11 +95683,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "dentist",
-    "meaning": "طبيب أسنان (أسنان)",
+    "meaning": "طبيب أسنان",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95632,11 +95702,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "dental",
-    "meaning": "خاص بالأسنان (أسنان)",
+    "meaning": "خاص بالأسنان",
     "pos": "adjective",
     "field": "medical",
     "us": {
@@ -95649,11 +95721,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "cavity",
-    "meaning": "تسوّس الأسنان (أسنان)",
+    "meaning": "تسوّس الأسنان",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95666,11 +95740,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "enamel",
-    "meaning": "مينا الأسنان (أسنان)",
+    "meaning": "مينا الأسنان",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95683,11 +95759,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "gum",
-    "meaning": "اللثة (أسنان)",
+    "meaning": "اللثة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95700,11 +95778,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "molar",
-    "meaning": "ضرس (أسنان)",
+    "meaning": "ضرس",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95717,11 +95797,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "canine",
-    "meaning": "ناب (أسنان)",
+    "meaning": "ناب",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95734,11 +95816,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "filling",
-    "meaning": "حشوة أسنان (أسنان)",
+    "meaning": "حشوة أسنان",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95751,11 +95835,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "crown",
-    "meaning": "تاج / تلبيسة أسنان (أسنان)",
+    "meaning": "تاج / تلبيسة أسنان",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95768,11 +95854,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "extraction",
-    "meaning": "خلع سن أو ضرس (أسنان)",
+    "meaning": "خلع سن أو ضرس",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95785,11 +95873,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "braces",
-    "meaning": "تقويم الأسنان (أسنان)",
+    "meaning": "تقويم الأسنان",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95802,11 +95892,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "orthodontics",
-    "meaning": "تقويم الأسنان (تخصص) (أسنان)",
+    "meaning": "تقويم الأسنان (تخصص)",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95819,11 +95911,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "implant",
-    "meaning": "زراعة أسنان (أسنان)",
+    "meaning": "زراعة أسنان",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95833,11 +95927,13 @@
     "uk": null,
     "needs_review": true,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "plaque",
-    "meaning": "طبقة البلاك / الجير الأولي (أسنان)",
+    "meaning": "طبقة البلاك / الجير الأولي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95850,11 +95946,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "tartar",
-    "meaning": "الجير المتكلّس (أسنان)",
+    "meaning": "الجير المتكلّس",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95867,11 +95965,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "abscess",
-    "meaning": "خرّاج (أسنان)",
+    "meaning": "خرّاج",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95884,11 +95984,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "gingivitis",
-    "meaning": "التهاب اللثة (أسنان)",
+    "meaning": "التهاب اللثة",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -95898,11 +96000,13 @@
     },
     "needs_review": true,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "denture",
-    "meaning": "طقم أسنان (أسنان)",
+    "meaning": "طقم أسنان",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95915,11 +96019,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "canal",
-    "meaning": "قناة الجذر (أسنان)",
+    "meaning": "قناة الجذر",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95932,11 +96038,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "fluoride",
-    "meaning": "الفلورايد (أسنان)",
+    "meaning": "الفلورايد",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95949,11 +96057,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "whitening",
-    "meaning": "تبييض الأسنان (أسنان)",
+    "meaning": "تبييض الأسنان",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95966,11 +96076,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "hygiene",
-    "meaning": "نظافة الفم والأسنان (أسنان)",
+    "meaning": "نظافة الفم والأسنان",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -95983,11 +96095,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "pharmacist",
-    "meaning": "صيدلي (صيدلة)",
+    "meaning": "صيدلي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96000,11 +96114,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "pharmacy",
-    "meaning": "صيدلية (صيدلة)",
+    "meaning": "صيدلية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96017,11 +96133,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "medication",
-    "meaning": "دواء (صيدلة)",
+    "meaning": "دواء",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96034,11 +96152,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "dosage",
-    "meaning": "جرعة دوائية (صيدلة)",
+    "meaning": "جرعة دوائية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96051,11 +96171,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "dose",
-    "meaning": "جرعة (صيدلة)",
+    "meaning": "جرعة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96068,11 +96190,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "capsule",
-    "meaning": "كبسولة (صيدلة)",
+    "meaning": "كبسولة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96085,11 +96209,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "tablet",
-    "meaning": "قرص دواء (صيدلة)",
+    "meaning": "قرص دواء",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96102,11 +96228,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "syrup",
-    "meaning": "شراب دوائي (صيدلة)",
+    "meaning": "شراب دوائي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96119,11 +96247,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "ointment",
-    "meaning": "مرهم (صيدلة)",
+    "meaning": "مرهم",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96136,11 +96266,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "antibiotic",
-    "meaning": "مضاد حيوي (صيدلة)",
+    "meaning": "مضاد حيوي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96153,11 +96285,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "analgesic",
-    "meaning": "مسكّن للألم (صيدلة)",
+    "meaning": "مسكّن للألم",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96170,11 +96304,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "vaccine",
-    "meaning": "لقاح / تطعيم (صيدلة)",
+    "meaning": "لقاح / تطعيم",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96187,11 +96323,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "interaction",
-    "meaning": "تفاعل دوائي (صيدلة)",
+    "meaning": "تفاعل دوائي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96204,11 +96342,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "generic",
-    "meaning": "دواء بديل (نفس المادة الفعالة) (صيدلة)",
+    "meaning": "دواء بديل (نفس المادة الفعالة)",
     "pos": "adjective",
     "field": "medical",
     "us": {
@@ -96221,11 +96361,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "refill",
-    "meaning": "إعادة صرف دواء (صيدلة)",
+    "meaning": "إعادة صرف دواء",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96235,11 +96377,13 @@
     "uk": null,
     "needs_review": true,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "expiry",
-    "meaning": "تاريخ انتهاء الصلاحية (صيدلة)",
+    "meaning": "تاريخ انتهاء الصلاحية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96252,11 +96396,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "pharmacology",
-    "meaning": "علم الأدوية (صيدلة)",
+    "meaning": "علم الأدوية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96269,11 +96415,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "formulation",
-    "meaning": "تركيبة دوائية (صيدلة)",
+    "meaning": "تركيبة دوائية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96286,11 +96434,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "overdose",
-    "meaning": "جرعة زائدة (صيدلة)",
+    "meaning": "جرعة زائدة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96303,11 +96453,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "resistance",
-    "meaning": "مقاومة بكتيرية للدواء (صيدلة)",
+    "meaning": "مقاومة بكتيرية للدواء",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96320,11 +96472,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "absorption",
-    "meaning": "امتصاص الدواء (صيدلة)",
+    "meaning": "امتصاص الدواء",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96337,11 +96491,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "metabolism",
-    "meaning": "التمثيل الغذائي / الأيض (صيدلة)",
+    "meaning": "التمثيل الغذائي / الأيض",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96354,11 +96510,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "side effect",
-    "meaning": "أثر جانبي (صيدلة)",
+    "meaning": "أثر جانبي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96371,11 +96529,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "oral",
-    "meaning": "عن طريق الفم (صيدلة)",
+    "meaning": "عن طريق الفم",
     "pos": "adjective",
     "field": "medical",
     "us": {
@@ -96388,11 +96548,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "topical",
-    "meaning": "موضعي (على الجلد) (صيدلة)",
+    "meaning": "موضعي (على الجلد)",
     "pos": "adjective",
     "field": "medical",
     "us": {
@@ -96405,11 +96567,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "veterinarian",
-    "meaning": "طبيب بيطري (بيطري)",
+    "meaning": "طبيب بيطري",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96422,11 +96586,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "veterinary",
-    "meaning": "بيطري (بيطري)",
+    "meaning": "بيطري",
     "pos": "adjective",
     "field": "medical",
     "us": {
@@ -96439,11 +96605,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "livestock",
-    "meaning": "الماشية / الثروة الحيوانية (بيطري)",
+    "meaning": "الماشية / الثروة الحيوانية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96456,11 +96624,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "cattle",
-    "meaning": "الأبقار (بيطري)",
+    "meaning": "الأبقار",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96473,11 +96643,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "poultry",
-    "meaning": "الدواجن (بيطري)",
+    "meaning": "الدواجن",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96490,11 +96662,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "equine",
-    "meaning": "خاص بالخيول (بيطري)",
+    "meaning": "خاص بالخيول",
     "pos": "adjective",
     "field": "medical",
     "us": {
@@ -96507,11 +96681,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "feline",
-    "meaning": "خاص بالقطط (بيطري)",
+    "meaning": "خاص بالقطط",
     "pos": "adjective",
     "field": "medical",
     "us": {
@@ -96524,11 +96700,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "rabies",
-    "meaning": "داء الكلب / السعار (بيطري)",
+    "meaning": "داء الكلب / السعار",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96541,11 +96719,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "parasite",
-    "meaning": "طفيلي (بيطري)",
+    "meaning": "طفيلي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96558,11 +96738,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "vaccination",
-    "meaning": "تطعيم حيواني (بيطري)",
+    "meaning": "تطعيم حيواني",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96575,11 +96757,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "grooming",
-    "meaning": "عناية بنظافة الحيوان (بيطري)",
+    "meaning": "عناية بنظافة الحيوان",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96592,11 +96776,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "shelter",
-    "meaning": "مأوى حيوانات (بيطري)",
+    "meaning": "مأوى حيوانات",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96609,11 +96795,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "breed",
-    "meaning": "سلالة (بيطري)",
+    "meaning": "سلالة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96626,11 +96814,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "dehydration",
-    "meaning": "جفاف (بيطري)",
+    "meaning": "جفاف",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96643,11 +96833,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "neutering",
-    "meaning": "تعقيم الحيوانات الأليفة (بيطري)",
+    "meaning": "تعقيم الحيوانات الأليفة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96660,11 +96852,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "quarantine",
-    "meaning": "حجر صحي (بيطري)",
+    "meaning": "حجر صحي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96677,22 +96871,26 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "zoonotic",
-    "meaning": "مشترك بين الحيوان والإنسان (بيطري)",
+    "meaning": "مشترك بين الحيوان والإنسان",
     "pos": "adjective",
     "field": "medical",
     "us": null,
     "uk": null,
     "needs_review": true,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "herd",
-    "meaning": "قطيع (بيطري)",
+    "meaning": "قطيع",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96705,11 +96903,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "hoof",
-    "meaning": "حافر (بيطري)",
+    "meaning": "حافر",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96722,11 +96922,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "paw",
-    "meaning": "كف الحيوان (بيطري)",
+    "meaning": "كف الحيوان",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96739,11 +96941,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "physiotherapy",
-    "meaning": "العلاج الطبيعي (علاج طبيعي)",
+    "meaning": "العلاج الطبيعي",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -96753,11 +96957,13 @@
     },
     "needs_review": true,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "rehabilitation",
-    "meaning": "إعادة التأهيل (علاج طبيعي)",
+    "meaning": "إعادة التأهيل",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96770,11 +96976,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "therapist",
-    "meaning": "أخصائي علاج طبيعي (علاج طبيعي)",
+    "meaning": "أخصائي علاج طبيعي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96787,11 +96995,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "mobility",
-    "meaning": "القدرة على الحركة (علاج طبيعي)",
+    "meaning": "القدرة على الحركة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96804,11 +97014,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "flexibility",
-    "meaning": "المرونة الحركية (علاج طبيعي)",
+    "meaning": "المرونة الحركية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96821,11 +97033,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "posture",
-    "meaning": "قوام / وضعية الجسم (علاج طبيعي)",
+    "meaning": "قوام / وضعية الجسم",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96838,11 +97052,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "joint",
-    "meaning": "مفصل (علاج طبيعي)",
+    "meaning": "مفصل",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96855,11 +97071,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "muscle",
-    "meaning": "عضلة (علاج طبيعي)",
+    "meaning": "عضلة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96872,11 +97090,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "ligament",
-    "meaning": "رباط مفصلي (علاج طبيعي)",
+    "meaning": "رباط مفصلي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96889,11 +97109,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "tendon",
-    "meaning": "وتر عضلي (علاج طبيعي)",
+    "meaning": "وتر عضلي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96906,11 +97128,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "spine",
-    "meaning": "العمود الفقري (علاج طبيعي)",
+    "meaning": "العمود الفقري",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96923,11 +97147,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "sprain",
-    "meaning": "التواء مفصل (علاج طبيعي)",
+    "meaning": "التواء مفصل",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96940,11 +97166,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "strain",
-    "meaning": "شد عضلي (علاج طبيعي)",
+    "meaning": "شد عضلي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96957,11 +97185,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "stiffness",
-    "meaning": "تيبّس المفاصل (علاج طبيعي)",
+    "meaning": "تيبّس المفاصل",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96974,11 +97204,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "stretching",
-    "meaning": "تمارين إطالة (علاج طبيعي)",
+    "meaning": "تمارين إطالة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -96991,11 +97223,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "balance",
-    "meaning": "توازن (علاج طبيعي)",
+    "meaning": "توازن",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97008,11 +97242,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "gait",
-    "meaning": "طريقة المشي (علاج طبيعي)",
+    "meaning": "طريقة المشي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97025,11 +97261,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "crutch",
-    "meaning": "عكاز (علاج طبيعي)",
+    "meaning": "عكاز",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97042,11 +97280,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "splint",
-    "meaning": "جبيرة (علاج طبيعي)",
+    "meaning": "جبيرة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97059,11 +97299,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "ultrasound",
-    "meaning": "موجات فوق صوتية (علاج طبيعي)",
+    "meaning": "موجات فوق صوتية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97076,11 +97318,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "massage",
-    "meaning": "تدليك علاجي (علاج طبيعي)",
+    "meaning": "تدليك علاجي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97093,11 +97337,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "exercise",
-    "meaning": "تمرين علاجي (علاج طبيعي)",
+    "meaning": "تمرين علاجي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97110,11 +97356,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "nurse",
-    "meaning": "ممرض / ممرضة (تمريض)",
+    "meaning": "ممرض / ممرضة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97127,11 +97375,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "nursing",
-    "meaning": "التمريض (تمريض)",
+    "meaning": "التمريض",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97144,11 +97394,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "vitals",
-    "meaning": "العلامات الحيوية (تمريض)",
+    "meaning": "العلامات الحيوية",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -97158,11 +97410,13 @@
     },
     "needs_review": true,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "pulse",
-    "meaning": "النبض (تمريض)",
+    "meaning": "النبض",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97175,11 +97429,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "breathing",
-    "meaning": "التنفس (تمريض)",
+    "meaning": "التنفس",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97192,11 +97448,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "oxygen",
-    "meaning": "الأكسجين (تمريض)",
+    "meaning": "الأكسجين",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97209,11 +97467,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "bandage",
-    "meaning": "ضمادة (تمريض)",
+    "meaning": "ضمادة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97226,11 +97486,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "dressing",
-    "meaning": "غيار جروح (تمريض)",
+    "meaning": "غيار جروح",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97243,11 +97505,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "sterile",
-    "meaning": "معقّم (تمريض)",
+    "meaning": "معقّم",
     "pos": "adjective",
     "field": "medical",
     "us": {
@@ -97260,11 +97524,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "syringe",
-    "meaning": "حقنة / سرنجة (تمريض)",
+    "meaning": "حقنة / سرنجة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97277,11 +97543,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "injection",
-    "meaning": "حقن (تمريض)",
+    "meaning": "حقن",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97294,11 +97562,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "catheter",
-    "meaning": "قسطرة (تمريض)",
+    "meaning": "قسطرة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97311,11 +97581,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "triage",
-    "meaning": "فرز الحالات حسب الخطورة (تمريض)",
+    "meaning": "فرز الحالات حسب الخطورة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97328,11 +97600,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "discharge",
-    "meaning": "خروج المريض من المستشفى (تمريض)",
+    "meaning": "خروج المريض من المستشفى",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97342,11 +97616,13 @@
     "uk": null,
     "needs_review": true,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "admission",
-    "meaning": "دخول المريض للمستشفى (تمريض)",
+    "meaning": "دخول المريض للمستشفى",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97359,11 +97635,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "chart",
-    "meaning": "ملف المريض (تمريض)",
+    "meaning": "ملف المريض",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97376,11 +97654,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "thermometer",
-    "meaning": "مقياس حرارة (تمريض)",
+    "meaning": "مقياس حرارة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97393,11 +97673,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "stethoscope",
-    "meaning": "سمّاعة طبية (تمريض)",
+    "meaning": "سمّاعة طبية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97410,11 +97692,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "gloves",
-    "meaning": "قفازات طبية (تمريض)",
+    "meaning": "قفازات طبية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97427,11 +97711,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "sanitation",
-    "meaning": "تعقيم ونظافة (تمريض)",
+    "meaning": "تعقيم ونظافة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97444,11 +97730,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "shift",
-    "meaning": "نوبة / شيفت (تمريض)",
+    "meaning": "نوبة / شيفت",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97461,11 +97749,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "specimen",
-    "meaning": "عينة تحليل (تحاليل وأشعة)",
+    "meaning": "عينة تحليل",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97478,11 +97768,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "biopsy",
-    "meaning": "خزعة / عينة نسيج (تحاليل وأشعة)",
+    "meaning": "خزعة / عينة نسيج",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97495,11 +97787,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "pathology",
-    "meaning": "علم الأمراض (تحاليل وأشعة)",
+    "meaning": "علم الأمراض",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97512,11 +97806,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "radiology",
-    "meaning": "علم الأشعة (تحاليل وأشعة)",
+    "meaning": "علم الأشعة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97529,11 +97825,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "microscope",
-    "meaning": "ميكروسكوب (تحاليل وأشعة)",
+    "meaning": "ميكروسكوب",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97546,11 +97844,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "plasma",
-    "meaning": "بلازما الدم (تحاليل وأشعة)",
+    "meaning": "بلازما الدم",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97563,11 +97863,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "platelet",
-    "meaning": "صفيحة دموية (تحاليل وأشعة)",
+    "meaning": "صفيحة دموية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97580,11 +97882,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "hemoglobin",
-    "meaning": "الهيموجلوبين (تحاليل وأشعة)",
+    "meaning": "الهيموجلوبين",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97594,11 +97898,13 @@
     "uk": null,
     "needs_review": true,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "glucose",
-    "meaning": "سكر الدم / جلوكوز (تحاليل وأشعة)",
+    "meaning": "سكر الدم / جلوكوز",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97611,11 +97917,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "cholesterol",
-    "meaning": "الكوليسترول (تحاليل وأشعة)",
+    "meaning": "الكوليسترول",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97628,11 +97936,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "anemia",
-    "meaning": "أنيميا / فقر الدم (تحاليل وأشعة)",
+    "meaning": "أنيميا / فقر الدم",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97642,11 +97952,13 @@
     "uk": null,
     "needs_review": true,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "urine",
-    "meaning": "البول (تحاليل وأشعة)",
+    "meaning": "البول",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97659,11 +97971,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "serum",
-    "meaning": "مصل الدم (تحاليل وأشعة)",
+    "meaning": "مصل الدم",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97676,11 +97990,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "culture",
-    "meaning": "مزرعة بكتيرية (تحاليل وأشعة)",
+    "meaning": "مزرعة بكتيرية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97693,11 +98009,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "swab",
-    "meaning": "مسحة طبية (تحاليل وأشعة)",
+    "meaning": "مسحة طبية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97710,11 +98028,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "screening",
-    "meaning": "فحص مبكر (تحاليل وأشعة)",
+    "meaning": "فحص مبكر",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97727,11 +98047,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "scan",
-    "meaning": "فحص بالأشعة (تحاليل وأشعة)",
+    "meaning": "فحص بالأشعة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97744,11 +98066,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "referral",
-    "meaning": "تحويل طبي (طب بشري)",
+    "meaning": "تحويل طبي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97761,11 +98085,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "laboratory",
-    "meaning": "معمل تحاليل (تحاليل وأشعة)",
+    "meaning": "معمل تحاليل",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97778,11 +98104,13 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "results",
-    "meaning": "نتائج التحاليل (تحاليل وأشعة)",
+    "meaning": "نتائج التحاليل",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -97795,7 +98123,9 @@
     },
     "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "frontend",
@@ -113380,18 +113710,20 @@
   },
   {
     "word": "auscultation",
-    "meaning": "الاستماع بأداة السمّاعة (طب بشري)",
+    "meaning": "الاستماع بأداة السمّاعة",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "palpation",
-    "meaning": "الفحص باللمس والجسّ (طب بشري)",
+    "meaning": "الفحص باللمس والجسّ",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -113401,11 +113733,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "percussion",
-    "meaning": "الفحص بالنقر الطبي (طب بشري)",
+    "meaning": "الفحص بالنقر الطبي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113418,11 +113752,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "tachycardia",
-    "meaning": "تسارع ضربات القلب (طب بشري)",
+    "meaning": "تسارع ضربات القلب",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113435,11 +113771,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "bradycardia",
-    "meaning": "بطء ضربات القلب (طب بشري)",
+    "meaning": "بطء ضربات القلب",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113452,11 +113790,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "arrhythmia",
-    "meaning": "عدم انتظام ضربات القلب (طب بشري)",
+    "meaning": "عدم انتظام ضربات القلب",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113469,11 +113809,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "dyspnea",
-    "meaning": "ضيق في التنفس (طب بشري)",
+    "meaning": "ضيق في التنفس",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113483,11 +113825,13 @@
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "cyanosis",
-    "meaning": "ازرقاق الجلد لقلة الأكسجين (طب بشري)",
+    "meaning": "ازرقاق الجلد لقلة الأكسجين",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -113497,11 +113841,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "edema",
-    "meaning": "تورّم بسبب احتباس السوائل (طب بشري)",
+    "meaning": "تورّم بسبب احتباس السوائل",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113511,11 +113857,13 @@
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "jaundice",
-    "meaning": "اليرقان / اصفرار الجلد والعين (طب بشري)",
+    "meaning": "اليرقان / اصفرار الجلد والعين",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113528,11 +113876,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "sepsis",
-    "meaning": "تسمم دموي حاد (طب بشري)",
+    "meaning": "تسمم دموي حاد",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113545,11 +113895,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "embolism",
-    "meaning": "انسداد وعاء دموي بجلطة (طب بشري)",
+    "meaning": "انسداد وعاء دموي بجلطة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113562,11 +113914,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "thrombosis",
-    "meaning": "تجلّط دموي داخل الوريد (طب بشري)",
+    "meaning": "تجلّط دموي داخل الوريد",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113579,11 +113933,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "ischemia",
-    "meaning": "نقص تروية الدم للعضو (طب بشري)",
+    "meaning": "نقص تروية الدم للعضو",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113593,11 +113949,13 @@
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "necrosis",
-    "meaning": "موت الأنسجة (طب بشري)",
+    "meaning": "موت الأنسجة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113610,11 +113968,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "lesion",
-    "meaning": "آفة أو موضع إصابة بنسيج (طب بشري)",
+    "meaning": "آفة أو موضع إصابة بنسيج",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113627,11 +113987,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "tumor",
-    "meaning": "ورم (طب بشري)",
+    "meaning": "ورم",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113641,11 +114003,13 @@
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "hernia",
-    "meaning": "فتق (طب بشري)",
+    "meaning": "فتق",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113658,11 +114022,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "ulcer",
-    "meaning": "قرحة (طب بشري)",
+    "meaning": "قرحة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113675,11 +114041,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "migraine",
-    "meaning": "صداع نصفي (طب بشري)",
+    "meaning": "صداع نصفي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113692,11 +114060,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "vertigo",
-    "meaning": "دوار شديد وإحساس بالدوران (طب بشري)",
+    "meaning": "دوار شديد وإحساس بالدوران",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113709,11 +114079,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "syncope",
-    "meaning": "إغماء مؤقت (طب بشري)",
+    "meaning": "إغماء مؤقت",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113726,11 +114098,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "seizure",
-    "meaning": "نوبة تشنج عصبي (طب بشري)",
+    "meaning": "نوبة تشنج عصبي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113743,11 +114117,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "stroke",
-    "meaning": "سكتة دماغية (طب بشري)",
+    "meaning": "سكتة دماغية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113760,11 +114136,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "concussion",
-    "meaning": "ارتجاج في المخ (طب بشري)",
+    "meaning": "ارتجاج في المخ",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113777,11 +114155,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "dislocation",
-    "meaning": "خلع في المفصل (طب بشري)",
+    "meaning": "خلع في المفصل",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113794,11 +114174,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "suture",
-    "meaning": "غرزة أو خياطة جراحية (طب بشري)",
+    "meaning": "غرزة أو خياطة جراحية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113811,11 +114193,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "incision",
-    "meaning": "شق جراحي (طب بشري)",
+    "meaning": "شق جراحي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113828,11 +114212,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "drainage",
-    "meaning": "تصريف سوائل من جرح (طب بشري)",
+    "meaning": "تصريف سوائل من جرح",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113845,11 +114231,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "orthopedics",
-    "meaning": "جراحة العظام (طب بشري)",
+    "meaning": "جراحة العظام",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -113859,11 +114247,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "ophthalmology",
-    "meaning": "طب العيون (طب بشري)",
+    "meaning": "طب العيون",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113876,11 +114266,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "urology",
-    "meaning": "طب المسالك البولية (طب بشري)",
+    "meaning": "طب المسالك البولية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113893,22 +114285,26 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "nephrology",
-    "meaning": "طب الكلى (طب بشري)",
+    "meaning": "طب الكلى",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "gastroenterology",
-    "meaning": "طب الجهاز الهضمي (طب بشري)",
+    "meaning": "طب الجهاز الهضمي",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -113918,22 +114314,26 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "pulmonology",
-    "meaning": "طب الصدر والرئة (طب بشري)",
+    "meaning": "طب الصدر والرئة",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "endocrinology",
-    "meaning": "طب الغدد الصماء (طب بشري)",
+    "meaning": "طب الغدد الصماء",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113946,11 +114346,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "hematology",
-    "meaning": "طب أمراض الدم (طب بشري)",
+    "meaning": "طب أمراض الدم",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113960,11 +114362,13 @@
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "oncology",
-    "meaning": "طب الأورام (طب بشري)",
+    "meaning": "طب الأورام",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113977,11 +114381,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "psychiatry",
-    "meaning": "الطب النفسي (طب بشري)",
+    "meaning": "الطب النفسي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -113994,11 +114400,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "gynecology",
-    "meaning": "طب النساء (طب بشري)",
+    "meaning": "طب النساء",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114008,22 +114416,26 @@
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "neonatology",
-    "meaning": "طب حديثي الولادة (طب بشري)",
+    "meaning": "طب حديثي الولادة",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "geriatrics",
-    "meaning": "طب المسنين (طب بشري)",
+    "meaning": "طب المسنين",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114036,11 +114448,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "epidemiology",
-    "meaning": "علم الأوبئة (طب بشري)",
+    "meaning": "علم الأوبئة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114053,11 +114467,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "immunology",
-    "meaning": "علم المناعة (طب بشري)",
+    "meaning": "علم المناعة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114070,11 +114486,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "medicine",
+    "subspecialty_name": "طب بشري"
   },
   {
     "word": "caries",
-    "meaning": "تسوّس الأسنان العلمي (أسنان)",
+    "meaning": "تسوّس الأسنان العلمي",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -114084,66 +114502,78 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "pulpitis",
-    "meaning": "التهاب لبّ السن (أسنان)",
+    "meaning": "التهاب لبّ السن",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "periodontitis",
-    "meaning": "التهاب دواعم الأسنان (أسنان)",
+    "meaning": "التهاب دواعم الأسنان",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "malocclusion",
-    "meaning": "سوء إطباق الأسنان (أسنان)",
+    "meaning": "سوء إطباق الأسنان",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "bruxism",
-    "meaning": "صرير الأسنان أثناء النوم (أسنان)",
+    "meaning": "صرير الأسنان أثناء النوم",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "xerostomia",
-    "meaning": "جفاف الفم المزمن (أسنان)",
+    "meaning": "جفاف الفم المزمن",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "halitosis",
-    "meaning": "رائحة الفم الكريهة (أسنان)",
+    "meaning": "رائحة الفم الكريهة",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -114153,44 +114583,52 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "endodontics",
-    "meaning": "علاج جذور الأسنان (أسنان)",
+    "meaning": "علاج جذور الأسنان",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "prosthodontics",
-    "meaning": "التركيبات السنية (أسنان)",
+    "meaning": "التركيبات السنية",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "periodontics",
-    "meaning": "طب أمراض اللثة (أسنان)",
+    "meaning": "طب أمراض اللثة",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "incisor",
-    "meaning": "سن قاطع أمامي (أسنان)",
+    "meaning": "سن قاطع أمامي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114203,11 +114641,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "premolar",
-    "meaning": "ضاحك (قبل الضرس) (أسنان)",
+    "meaning": "ضاحك (قبل الضرس)",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -114217,11 +114657,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "dentin",
-    "meaning": "عاج السن تحت المينا (أسنان)",
+    "meaning": "عاج السن تحت المينا",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114231,11 +114673,13 @@
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "pulp",
-    "meaning": "عصب ولبّ السن (أسنان)",
+    "meaning": "عصب ولبّ السن",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114248,22 +114692,26 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "gingiva",
-    "meaning": "اللثة طبيًا (أسنان)",
+    "meaning": "اللثة طبيًا",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "scaling",
-    "meaning": "تنظيف الجير بالموجات (أسنان)",
+    "meaning": "تنظيف الجير بالموجات",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114276,11 +114724,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "polishing",
-    "meaning": "تلميع الأسنان (أسنان)",
+    "meaning": "تلميع الأسنان",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114293,11 +114743,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "veneer",
-    "meaning": "عدسة تجميلية للأسنان (أسنان)",
+    "meaning": "عدسة تجميلية للأسنان",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114310,11 +114762,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "retainer",
-    "meaning": "مثبّت بعد التقويم (أسنان)",
+    "meaning": "مثبّت بعد التقويم",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114327,11 +114781,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "occlusion",
-    "meaning": "إطباق الفكين (أسنان)",
+    "meaning": "إطباق الفكين",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114344,66 +114800,78 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "dentistry",
+    "subspecialty_name": "أسنان"
   },
   {
     "word": "bioavailability",
-    "meaning": "التوافر الحيوي للدواء (صيدلة)",
+    "meaning": "التوافر الحيوي للدواء",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "pharmacokinetics",
-    "meaning": "حركية الدواء داخل الجسم (صيدلة)",
+    "meaning": "حركية الدواء داخل الجسم",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "pharmacodynamics",
-    "meaning": "تأثير الدواء على الجسم (صيدلة)",
+    "meaning": "تأثير الدواء على الجسم",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "halfLife",
-    "meaning": "عمر النصف للدواء (صيدلة)",
+    "meaning": "عمر النصف للدواء",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "contraindication",
-    "meaning": "موانع استخدام الدواء (صيدلة)",
+    "meaning": "موانع استخدام الدواء",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "adverse",
-    "meaning": "تأثير ضار غير مرغوب (صيدلة)",
+    "meaning": "تأثير ضار غير مرغوب",
     "pos": "adjective",
     "field": "medical",
     "us": {
@@ -114416,22 +114884,26 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "teratogenic",
-    "meaning": "مسبب لتشوهات الجنين (صيدلة)",
+    "meaning": "مسبب لتشوهات الجنين",
     "pos": "adjective",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "prophylaxis",
-    "meaning": "علاج وقائي قبل المرض (صيدلة)",
+    "meaning": "علاج وقائي قبل المرض",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -114441,11 +114913,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "antipyretic",
-    "meaning": "خافض للحرارة (صيدلة)",
+    "meaning": "خافض للحرارة",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -114455,22 +114929,26 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "antiemetic",
-    "meaning": "مضاد للغثيان والقيء (صيدلة)",
+    "meaning": "مضاد للغثيان والقيء",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "antihistamine",
-    "meaning": "مضاد للحساسية والهيستامين (صيدلة)",
+    "meaning": "مضاد للحساسية والهيستامين",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114483,11 +114961,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "antifungal",
-    "meaning": "مضاد للفطريات (صيدلة)",
+    "meaning": "مضاد للفطريات",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114500,11 +114980,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "antiviral",
-    "meaning": "مضاد للفيروسات (صيدلة)",
+    "meaning": "مضاد للفيروسات",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114517,11 +114999,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "anticoagulant",
-    "meaning": "مضاد للتجلط / مميع للدم (صيدلة)",
+    "meaning": "مضاد للتجلط / مميع للدم",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -114531,11 +115015,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "diuretic",
-    "meaning": "مدرّ للبول (صيدلة)",
+    "meaning": "مدرّ للبول",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114548,22 +115034,26 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "bronchodilator",
-    "meaning": "موسّع للشعب الهوائية (صيدلة)",
+    "meaning": "موسّع للشعب الهوائية",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "corticosteroid",
-    "meaning": "كورتيزون / مضاد التهاب ستيرويدي (صيدلة)",
+    "meaning": "كورتيزون / مضاد التهاب ستيرويدي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114573,22 +115063,26 @@
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "excipient",
-    "meaning": "مادة غير فعالة حاملة للدواء (صيدلة)",
+    "meaning": "مادة غير فعالة حاملة للدواء",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "suspension",
-    "meaning": "معلّق دوائي يحتاج رجّ (صيدلة)",
+    "meaning": "معلّق دوائي يحتاج رجّ",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114601,11 +115095,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "emulsion",
-    "meaning": "مستحلب دوائي (صيدلة)",
+    "meaning": "مستحلب دوائي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114618,11 +115114,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "lozenge",
-    "meaning": "قرص استحلاب للحلق (صيدلة)",
+    "meaning": "قرص استحلاب للحلق",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114635,11 +115133,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "suppository",
-    "meaning": "تحميلة / لبوس (صيدلة)",
+    "meaning": "تحميلة / لبوس",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -114649,11 +115149,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "inhaler",
-    "meaning": "بخّاخ استنشاق للصدر (صيدلة)",
+    "meaning": "بخّاخ استنشاق للصدر",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114666,11 +115168,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "nebulizer",
-    "meaning": "جهاز جلسات استنشاق (صيدلة)",
+    "meaning": "جهاز جلسات استنشاق",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114680,11 +115184,13 @@
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "compounding",
-    "meaning": "تركيب دواء يدويًا بالصيدلية (صيدلة)",
+    "meaning": "تركيب دواء يدويًا بالصيدلية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114697,11 +115203,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "dispensing",
-    "meaning": "صرف الدواء للمريض (صيدلة)",
+    "meaning": "صرف الدواء للمريض",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114714,22 +115222,26 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "titration",
-    "meaning": "تدرّج ضبط الجرعة بدقة (صيدلة)",
+    "meaning": "تدرّج ضبط الجرعة بدقة",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "clearance",
-    "meaning": "تصفية الجسم للدواء (صيدلة)",
+    "meaning": "تصفية الجسم للدواء",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114742,11 +115254,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "toxicology",
-    "meaning": "علم السموم (صيدلة)",
+    "meaning": "علم السموم",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114759,11 +115273,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "placebo",
-    "meaning": "علاج وهمي في التجارب (صيدلة)",
+    "meaning": "علاج وهمي في التجارب",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114776,11 +115292,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "pharmacy",
+    "subspecialty_name": "صيدلة"
   },
   {
     "word": "bovine",
-    "meaning": "خاص بالأبقار (بيطري)",
+    "meaning": "خاص بالأبقار",
     "pos": "adjective",
     "field": "medical",
     "us": {
@@ -114793,11 +115311,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "ovine",
-    "meaning": "خاص بالأغنام (بيطري)",
+    "meaning": "خاص بالأغنام",
     "pos": "adjective",
     "field": "medical",
     "us": null,
@@ -114807,11 +115327,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "porcine",
-    "meaning": "خاص بالخنازير (بيطري)",
+    "meaning": "خاص بالخنازير",
     "pos": "adjective",
     "field": "medical",
     "us": null,
@@ -114821,11 +115343,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "avian",
-    "meaning": "خاص بالطيور (بيطري)",
+    "meaning": "خاص بالطيور",
     "pos": "adjective",
     "field": "medical",
     "us": {
@@ -114838,11 +115362,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "mastitis",
-    "meaning": "التهاب الضرع في الماشية (بيطري)",
+    "meaning": "التهاب الضرع في الماشية",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -114852,11 +115378,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "bloat",
-    "meaning": "انتفاخ معدة المجترات (بيطري)",
+    "meaning": "انتفاخ معدة المجترات",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114869,11 +115397,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "lameness",
-    "meaning": "العرج في الحيوان (بيطري)",
+    "meaning": "العرج في الحيوان",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -114883,11 +115413,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "mange",
-    "meaning": "الجرب الطفيلي بالحيوانات (بيطري)",
+    "meaning": "الجرب الطفيلي بالحيوانات",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114900,11 +115432,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "tick",
-    "meaning": "قرادة خارجية (بيطري)",
+    "meaning": "قرادة خارجية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114917,11 +115451,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "flea",
-    "meaning": "برغوث (بيطري)",
+    "meaning": "برغوث",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114934,22 +115470,26 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "heartworm",
-    "meaning": "دودة القلب بالكلاب (بيطري)",
+    "meaning": "دودة القلب بالكلاب",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "spaying",
-    "meaning": "تعقيم إناث الحيوانات (بيطري)",
+    "meaning": "تعقيم إناث الحيوانات",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -114959,11 +115499,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "castration",
-    "meaning": "إخصاء ذكور الحيوانات (بيطري)",
+    "meaning": "إخصاء ذكور الحيوانات",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114976,11 +115518,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "euthanasia",
-    "meaning": "الإنهاء الرحيم للمعاناة (بيطري)",
+    "meaning": "الإنهاء الرحيم للمعاناة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -114993,11 +115537,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "muzzle",
-    "meaning": "كمامة للحيوان (بيطري)",
+    "meaning": "كمامة للحيوان",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115010,11 +115556,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "kennel",
-    "meaning": "بيت أو مأوى الكلاب (بيطري)",
+    "meaning": "بيت أو مأوى الكلاب",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115027,11 +115575,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "colostrum",
-    "meaning": "لبن السرسوب الأول للمولود (بيطري)",
+    "meaning": "لبن السرسوب الأول للمولود",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -115041,11 +115591,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "weaning",
-    "meaning": "فطام الصغار (بيطري)",
+    "meaning": "فطام الصغار",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115058,11 +115610,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "rumination",
-    "meaning": "اجترار الطعام في الماشية (بيطري)",
+    "meaning": "اجترار الطعام في الماشية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115072,11 +115626,13 @@
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "veterinary",
+    "subspecialty_name": "بيطري"
   },
   {
     "word": "biomechanics",
-    "meaning": "الميكانيكا الحيوية للحركة (علاج طبيعي)",
+    "meaning": "الميكانيكا الحيوية للحركة",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -115086,22 +115642,26 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "kinematics",
-    "meaning": "علم حركة الأجزاء (علاج طبيعي)",
+    "meaning": "علم حركة الأجزاء",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "proprioception",
-    "meaning": "الإحساس بوضعية الجسم والمفاصل (علاج طبيعي)",
+    "meaning": "الإحساس بوضعية الجسم والمفاصل",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -115111,11 +115671,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "spasticity",
-    "meaning": "تشنج وشد عضلي عصبي (علاج طبيعي)",
+    "meaning": "تشنج وشد عضلي عصبي",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -115125,11 +115687,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "atrophy",
-    "meaning": "ضمور العضلة من قلة الحركة (علاج طبيعي)",
+    "meaning": "ضمور العضلة من قلة الحركة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115142,11 +115706,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "hypertrophy",
-    "meaning": "تضخم العضلة بالتمرين (علاج طبيعي)",
+    "meaning": "تضخم العضلة بالتمرين",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115159,11 +115725,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "contracture",
-    "meaning": "قصر وتيبس دائم بالوتر أو العضلة (علاج طبيعي)",
+    "meaning": "قصر وتيبس دائم بالوتر أو العضلة",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -115173,11 +115741,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "scoliosis",
-    "meaning": "انحناء جانبي بالعمود الفقري (علاج طبيعي)",
+    "meaning": "انحناء جانبي بالعمود الفقري",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -115187,22 +115757,26 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "kyphosis",
-    "meaning": "تحدّب الظهر العلوي (علاج طبيعي)",
+    "meaning": "تحدّب الظهر العلوي",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "lordosis",
-    "meaning": "تقوّس أسفل الظهر (علاج طبيعي)",
+    "meaning": "تقوّس أسفل الظهر",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -115212,11 +115786,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "sciatica",
-    "meaning": "عرق النسا (التهاب العصب الوركي) (علاج طبيعي)",
+    "meaning": "عرق النسا (التهاب العصب الوركي)",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -115226,11 +115802,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "bursitis",
-    "meaning": "التهاب الكيس الزلالي بالمفصل (علاج طبيعي)",
+    "meaning": "التهاب الكيس الزلالي بالمفصل",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -115240,11 +115818,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "tendinitis",
-    "meaning": "التهاب الأوتار (علاج طبيعي)",
+    "meaning": "التهاب الأوتار",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -115254,11 +115834,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "meniscus",
-    "meaning": "الغضروف الهلالي بالركبة (علاج طبيعي)",
+    "meaning": "الغضروف الهلالي بالركبة",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -115268,11 +115850,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "rotator",
-    "meaning": "عضلات الكتف المدورة (علاج طبيعي)",
+    "meaning": "عضلات الكتف المدورة",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -115282,11 +115866,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "cryotherapy",
-    "meaning": "العلاج بالتبريد والثلج (علاج طبيعي)",
+    "meaning": "العلاج بالتبريد والثلج",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -115296,22 +115882,26 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "thermotherapy",
-    "meaning": "العلاج بالحرارة (علاج طبيعي)",
+    "meaning": "العلاج بالحرارة",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "electrotherapy",
-    "meaning": "العلاج الكهربائي للعضلات (علاج طبيعي)",
+    "meaning": "العلاج الكهربائي للعضلات",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -115321,11 +115911,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "hydrotherapy",
-    "meaning": "العلاج المائي (علاج طبيعي)",
+    "meaning": "العلاج المائي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115338,11 +115930,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "traction",
-    "meaning": "جهاز شد الفقرات (علاج طبيعي)",
+    "meaning": "جهاز شد الفقرات",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115355,22 +115949,26 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "orthosis",
-    "meaning": "دعامة تقويمية خارجية (علاج طبيعي)",
+    "meaning": "دعامة تقويمية خارجية",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "prosthesis",
-    "meaning": "طرف صناعي تعويضي (علاج طبيعي)",
+    "meaning": "طرف صناعي تعويضي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115383,11 +115981,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "walker",
-    "meaning": "مشّاية مساعدة للمشي (علاج طبيعي)",
+    "meaning": "مشّاية مساعدة للمشي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115400,11 +116000,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "wheelchair",
-    "meaning": "كرسي متحرك (علاج طبيعي)",
+    "meaning": "كرسي متحرك",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115417,11 +116019,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "ergonomics",
-    "meaning": "تهيئة وضعية العمل لحماية الجسم (علاج طبيعي)",
+    "meaning": "تهيئة وضعية العمل لحماية الجسم",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115434,11 +116038,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "physiotherapy",
+    "subspecialty_name": "علاج طبيعي"
   },
   {
     "word": "cannula",
-    "meaning": "كانيولا وريدية (تمريض)",
+    "meaning": "كانيولا وريدية",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -115448,11 +116054,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "infusion",
-    "meaning": "تسريب وريدي للسوائل (تمريض)",
+    "meaning": "تسريب وريدي للسوائل",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115465,11 +116073,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "transfusion",
-    "meaning": "نقل دم (تمريض)",
+    "meaning": "نقل دم",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115482,22 +116092,26 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "intubation",
-    "meaning": "إدخال أنبوب تنفسي (تمريض)",
+    "meaning": "إدخال أنبوب تنفسي",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "ventilator",
-    "meaning": "جهاز تنفس صناعي (تمريض)",
+    "meaning": "جهاز تنفس صناعي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115510,22 +116124,26 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "oximeter",
-    "meaning": "جهاز قياس تشبع الأكسجين (تمريض)",
+    "meaning": "جهاز قياس تشبع الأكسجين",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "defibrillator",
-    "meaning": "جهاز صدمات القلب (تمريض)",
+    "meaning": "جهاز صدمات القلب",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115538,22 +116156,26 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "bedsore",
-    "meaning": "قرحة فراش (تمريض)",
+    "meaning": "قرحة فراش",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "asepsis",
-    "meaning": "التعقيم ومنع التلوث (تمريض)",
+    "meaning": "التعقيم ومنع التلوث",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -115563,22 +116185,26 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "handwashing",
-    "meaning": "غسل اليدين الجراحي/الطبي (تمريض)",
+    "meaning": "غسل اليدين الجراحي/الطبي",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "isolation",
-    "meaning": "عزل المريض المعدي (تمريض)",
+    "meaning": "عزل المريض المعدي",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115591,11 +116217,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "inpatient",
-    "meaning": "مريض محجوز بالمستشفى (تمريض)",
+    "meaning": "مريض محجوز بالمستشفى",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115608,11 +116236,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "outpatient",
-    "meaning": "مريض عيادة خارجية (تمريض)",
+    "meaning": "مريض عيادة خارجية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115625,11 +116255,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "hospice",
-    "meaning": "رعاية تلطيفية للحالات الحرجة (تمريض)",
+    "meaning": "رعاية تلطيفية للحالات الحرجة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115642,11 +116274,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "palliative",
-    "meaning": "رعاية تخفيف الألم (تمريض)",
+    "meaning": "رعاية تخفيف الألم",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115659,11 +116293,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "handoff",
-    "meaning": "تسليم حالة المريض بين الشيفتات (تمريض)",
+    "meaning": "تسليم حالة المريض بين الشيفتات",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -115673,11 +116309,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "restraint",
-    "meaning": "تقييد طبي مؤقت لحماية المريض (تمريض)",
+    "meaning": "تقييد طبي مؤقت لحماية المريض",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115690,11 +116328,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "bedpan",
-    "meaning": "أداة قضاء حاجة لمريض السرير (تمريض)",
+    "meaning": "أداة قضاء حاجة لمريض السرير",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115707,11 +116347,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "suction",
-    "meaning": "شفط إفرازات مجرى التنفس (تمريض)",
+    "meaning": "شفط إفرازات مجرى التنفس",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115724,11 +116366,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "nebula",
-    "meaning": "رذاذ طبي للتنفس (تمريض)",
+    "meaning": "رذاذ طبي للتنفس",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115741,11 +116385,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "nursing",
+    "subspecialty_name": "تمريض"
   },
   {
     "word": "leukocyte",
-    "meaning": "كرية دم بيضاء (تحاليل وأشعة)",
+    "meaning": "كرية دم بيضاء",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115755,55 +116401,65 @@
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "erythrocyte",
-    "meaning": "كرية دم حمراء (تحاليل وأشعة)",
+    "meaning": "كرية دم حمراء",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "thrombocyte",
-    "meaning": "صفيحة دموية علميًا (تحاليل وأشعة)",
+    "meaning": "صفيحة دموية علميًا",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "hematocrit",
-    "meaning": "نسبة خلايا الدم الحمراء (تحاليل وأشعة)",
+    "meaning": "نسبة خلايا الدم الحمراء",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "bilirubin",
-    "meaning": "مادة البيليروبين (تحاليل الكبد) (تحاليل وأشعة)",
+    "meaning": "مادة البيليروبين (تحاليل الكبد)",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "creatinine",
-    "meaning": "الكرياتينين (تحاليل الكلى) (تحاليل وأشعة)",
+    "meaning": "الكرياتينين (تحاليل الكلى)",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -115813,11 +116469,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "urea",
-    "meaning": "اليوريا (تحاليل وأشعة)",
+    "meaning": "اليوريا",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115830,11 +116488,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "electrolyte",
-    "meaning": "الأملاح المعدنية بالدم (تحاليل وأشعة)",
+    "meaning": "الأملاح المعدنية بالدم",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115847,11 +116507,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "ferritin",
-    "meaning": "مخزون الحديد بالجسم (تحاليل وأشعة)",
+    "meaning": "مخزون الحديد بالجسم",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -115861,11 +116523,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "triglyceride",
-    "meaning": "الدهون الثلاثية (تحاليل وأشعة)",
+    "meaning": "الدهون الثلاثية",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115875,11 +116539,13 @@
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "lipid",
-    "meaning": "الدهون بالدم (تحاليل وأشعة)",
+    "meaning": "الدهون بالدم",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115892,11 +116558,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "reagent",
-    "meaning": "كاشف كيميائي للتحليل (تحاليل وأشعة)",
+    "meaning": "كاشف كيميائي للتحليل",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115909,11 +116577,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "centrifuge",
-    "meaning": "جهاز طرد مركزي لفصل الدم (تحاليل وأشعة)",
+    "meaning": "جهاز طرد مركزي لفصل الدم",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115926,11 +116596,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "pipette",
-    "meaning": "ماصّة مخبرية دقيقة (تحاليل وأشعة)",
+    "meaning": "ماصّة مخبرية دقيقة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115943,22 +116615,26 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": false
+    "needs_review": false,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "aliquot",
-    "meaning": "جزء مقسوم من العينة (تحاليل وأشعة)",
+    "meaning": "جزء مقسوم من العينة",
     "pos": "noun",
     "field": "medical",
     "us": null,
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "fluoroscopy",
-    "meaning": "تصوير إشعاعي متحرك (تحاليل وأشعة)",
+    "meaning": "تصوير إشعاعي متحرك",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115968,11 +116644,13 @@
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "mammography",
-    "meaning": "أشعة الثدي (ماموجرام) (تحاليل وأشعة)",
+    "meaning": "أشعة الثدي (ماموجرام)",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -115982,11 +116660,13 @@
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "radiograph",
-    "meaning": "صورة أشعة سينية (تحاليل وأشعة)",
+    "meaning": "صورة أشعة سينية",
     "pos": "noun",
     "field": "medical",
     "us": null,
@@ -115996,11 +116676,13 @@
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "contrast",
-    "meaning": "صبغة تباين للأشعة (تحاليل وأشعة)",
+    "meaning": "صبغة تباين للأشعة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -116010,11 +116692,13 @@
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "artifact",
-    "meaning": "تشوّه غير حقيقي بصورة الأشعة (تحاليل وأشعة)",
+    "meaning": "تشوّه غير حقيقي بصورة الأشعة",
     "pos": "noun",
     "field": "medical",
     "us": {
@@ -116024,7 +116708,9 @@
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "subspecialty": "labs",
+    "subspecialty_name": "تحاليل وأشعة"
   },
   {
     "word": "salesperson",
@@ -119893,5 +120579,22 @@
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": true
+  },
+  {
+    "word": "haven",
+    "meaning": "ملجأ / ملاذ آمن",
+    "pos": "noun",
+    "field": "general",
+    "us": {
+      "ipa": "ˈheɪvən",
+      "ar": "هِيْڤَن"
+    },
+    "uk": {
+      "ipa": "ˈheɪvən",
+      "ar": "هِيْڤَن"
+    },
+    "meaning_reviewed": true,
+    "auto_classified": false,
+    "needs_review": false
   }
 ]

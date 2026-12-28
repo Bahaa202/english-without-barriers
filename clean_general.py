@@ -25,9 +25,10 @@ FIRST_NAMES = {
     "jonas", "bernie", "bert", "reese",
 }
 
-# Broken subtitle contraction fragments (e.g. from "won't" -> "won", "aren't" -> "aren")
+# Broken subtitle contraction fragments (e.g. from "aren't" -> "aren").
+# Note: "haven" is intentionally excluded because it is a valid English noun (ملجأ / ملاذ آمن).
 BROKEN_CONTRACTIONS = {
-    "aren", "couldn", "didn", "doesn", "hadn", "hasn", "haven", "isn", "shouldn", "wasn", "weren", "wouldn",
+    "aren", "couldn", "didn", "doesn", "hadn", "hasn", "isn", "shouldn", "wasn", "weren", "wouldn",
 }
 
 # Additional slang/explicit words not suitable for an educational workplace app

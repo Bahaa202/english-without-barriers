@@ -1,0 +1,43 @@
+word,meaning,pos,field,subspecialty
+dentist,طبيب أسنان,noun,medical,dentistry
+dental,خاص بالأسنان,adjective,medical,dentistry
+cavity,تسوّس الأسنان,noun,medical,dentistry
+enamel,مينا الأسنان,noun,medical,dentistry
+gum,اللثة,noun,medical,dentistry
+molar,ضرس,noun,medical,dentistry
+canine,ناب,noun,medical,dentistry
+filling,حشوة أسنان,noun,medical,dentistry
+crown,تاج / تلبيسة أسنان,noun,medical,dentistry
+extraction,خلع سن أو ضرس,noun,medical,dentistry
+braces,تقويم الأسنان,noun,medical,dentistry
+orthodontics,تقويم الأسنان (تخصص),noun,medical,dentistry
+implant,زراعة أسنان,noun,medical,dentistry
+plaque,طبقة البلاك / الجير الأولي,noun,medical,dentistry
+tartar,الجير المتكلّس,noun,medical,dentistry
+abscess,خرّاج,noun,medical,dentistry
+gingivitis,التهاب اللثة,noun,medical,dentistry
+denture,طقم أسنان,noun,medical,dentistry
+canal,قناة الجذر,noun,medical,dentistry
+fluoride,الفلورايد,noun,medical,dentistry
+whitening,تبييض الأسنان,noun,medical,dentistry
+hygiene,نظافة الفم والأسنان,noun,medical,dentistry
+caries,تسوّس الأسنان العلمي,noun,medical,dentistry
+pulpitis,التهاب لبّ السن,noun,medical,dentistry
+periodontitis,التهاب دواعم الأسنان,noun,medical,dentistry
+malocclusion,سوء إطباق الأسنان,noun,medical,dentistry
+bruxism,صرير الأسنان أثناء النوم,noun,medical,dentistry
+xerostomia,جفاف الفم المزمن,noun,medical,dentistry
+halitosis,رائحة الفم الكريهة,noun,medical,dentistry
+endodontics,علاج جذور الأسنان,noun,medical,dentistry
+prosthodontics,التركيبات السنية,noun,medical,dentistry
+periodontics,طب أمراض اللثة,noun,medical,dentistry
+incisor,سن قاطع أمامي,noun,medical,dentistry
+premolar,ضاحك (قبل الضرس),noun,medical,dentistry
+dentin,عاج السن تحت المينا,noun,medical,dentistry
+pulp,عصب ولبّ السن,noun,medical,dentistry
+gingiva,اللثة طبيًا,noun,medical,dentistry
+scaling,تنظيف الجير بالموجات,noun,medical,dentistry
+polishing,تلميع الأسنان,noun,medical,dentistry
+veneer,عدسة تجميلية للأسنان,noun,medical,dentistry
+retainer,مثبّت بعد التقويم,noun,medical,dentistry
+occlusion,إطباق الفكين,noun,medical,dentistry

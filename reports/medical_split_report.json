@@ -1,0 +1,64 @@
+{
+  "haven_restored": true,
+  "total_words": 7297,
+  "general_count": 5117,
+  "medical_total": 343,
+  "specialties": [
+    {
+      "id": "medicine",
+      "name": "طب بشري",
+      "count": 80,
+      "needs_review": 16,
+      "file": "data/tracks/medical/medicine.json",
+      "bytes": 25807
+    },
+    {
+      "id": "dentistry",
+      "name": "أسنان",
+      "count": 42,
+      "needs_review": 15,
+      "file": "data/tracks/medical/dentistry.json",
+      "bytes": 12488
+    },
+    {
+      "id": "pharmacy",
+      "name": "صيدلة",
+      "count": 55,
+      "needs_review": 17,
+      "file": "data/tracks/medical/pharmacy.json",
+      "bytes": 17479
+    },
+    {
+      "id": "veterinary",
+      "name": "بيطري",
+      "count": 39,
+      "needs_review": 9,
+      "file": "data/tracks/medical/veterinary.json",
+      "bytes": 12176
+    },
+    {
+      "id": "physiotherapy",
+      "name": "علاج طبيعي",
+      "count": 47,
+      "needs_review": 18,
+      "file": "data/tracks/medical/physiotherapy.json",
+      "bytes": 15434
+    },
+    {
+      "id": "nursing",
+      "name": "تمريض",
+      "count": 41,
+      "needs_review": 9,
+      "file": "data/tracks/medical/nursing.json",
+      "bytes": 12824
+    },
+    {
+      "id": "labs",
+      "name": "تحاليل وأشعة",
+      "count": 39,
+      "needs_review": 16,
+      "file": "data/tracks/medical/labs.json",
+      "bytes": 12322
+    }
+  ]
+}

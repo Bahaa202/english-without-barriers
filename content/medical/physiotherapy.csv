@@ -1,0 +1,48 @@
+word,meaning,pos,field,subspecialty
+physiotherapy,العلاج الطبيعي,noun,medical,physiotherapy
+rehabilitation,إعادة التأهيل,noun,medical,physiotherapy
+therapist,أخصائي علاج طبيعي,noun,medical,physiotherapy
+mobility,القدرة على الحركة,noun,medical,physiotherapy
+flexibility,المرونة الحركية,noun,medical,physiotherapy
+posture,قوام / وضعية الجسم,noun,medical,physiotherapy
+joint,مفصل,noun,medical,physiotherapy
+muscle,عضلة,noun,medical,physiotherapy
+ligament,رباط مفصلي,noun,medical,physiotherapy
+tendon,وتر عضلي,noun,medical,physiotherapy
+spine,العمود الفقري,noun,medical,physiotherapy
+sprain,التواء مفصل,noun,medical,physiotherapy
+strain,شد عضلي,noun,medical,physiotherapy
+stiffness,تيبّس المفاصل,noun,medical,physiotherapy
+stretching,تمارين إطالة,noun,medical,physiotherapy
+balance,توازن,noun,medical,physiotherapy
+gait,طريقة المشي,noun,medical,physiotherapy
+crutch,عكاز,noun,medical,physiotherapy
+splint,جبيرة,noun,medical,physiotherapy
+ultrasound,موجات فوق صوتية,noun,medical,physiotherapy
+massage,تدليك علاجي,noun,medical,physiotherapy
+exercise,تمرين علاجي,noun,medical,physiotherapy
+biomechanics,الميكانيكا الحيوية للحركة,noun,medical,physiotherapy
+kinematics,علم حركة الأجزاء,noun,medical,physiotherapy
+proprioception,الإحساس بوضعية الجسم والمفاصل,noun,medical,physiotherapy
+spasticity,تشنج وشد عضلي عصبي,noun,medical,physiotherapy
+atrophy,ضمور العضلة من قلة الحركة,noun,medical,physiotherapy
+hypertrophy,تضخم العضلة بالتمرين,noun,medical,physiotherapy
+contracture,قصر وتيبس دائم بالوتر أو العضلة,noun,medical,physiotherapy
+scoliosis,انحناء جانبي بالعمود الفقري,noun,medical,physiotherapy
+kyphosis,تحدّب الظهر العلوي,noun,medical,physiotherapy
+lordosis,تقوّس أسفل الظهر,noun,medical,physiotherapy
+sciatica,عرق النسا (التهاب العصب الوركي),noun,medical,physiotherapy
+bursitis,التهاب الكيس الزلالي بالمفصل,noun,medical,physiotherapy
+tendinitis,التهاب الأوتار,noun,medical,physiotherapy
+meniscus,الغضروف الهلالي بالركبة,noun,medical,physiotherapy
+rotator,عضلات الكتف المدورة,noun,medical,physiotherapy
+cryotherapy,العلاج بالتبريد والثلج,noun,medical,physiotherapy
+thermotherapy,العلاج بالحرارة,noun,medical,physiotherapy
+electrotherapy,العلاج الكهربائي للعضلات,noun,medical,physiotherapy
+hydrotherapy,العلاج المائي,noun,medical,physiotherapy
+traction,جهاز شد الفقرات,noun,medical,physiotherapy
+orthosis,دعامة تقويمية خارجية,noun,medical,physiotherapy
+prosthesis,طرف صناعي تعويضي,noun,medical,physiotherapy
+walker,مشّاية مساعدة للمشي,noun,medical,physiotherapy
+wheelchair,كرسي متحرك,noun,medical,physiotherapy
+ergonomics,تهيئة وضعية العمل لحماية الجسم,noun,medical,physiotherapy

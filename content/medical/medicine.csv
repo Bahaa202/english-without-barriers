@@ -1,0 +1,81 @@
+word,meaning,pos,field,subspecialty
+diagnosis,تشخيص طبي,noun,medical,medicine
+symptom,عَرَض مرضي,noun,medical,medicine
+treatment,علاج,noun,medical,medicine
+prescription,روشتة / وصفة طبية,noun,medical,medicine
+patient,مريض,noun,medical,medicine
+physician,طبيب,noun,medical,medicine
+surgeon,جرّاح,noun,medical,medicine
+surgery,عملية جراحية,noun,medical,medicine
+anesthesia,تخدير,noun,medical,medicine
+infection,عدوى,noun,medical,medicine
+inflammation,التهاب,noun,medical,medicine
+fracture,كسر في العظم,noun,medical,medicine
+chronic,مزمن,adjective,medical,medicine
+acute,حاد,adjective,medical,medicine
+benign,حميد (ورم),adjective,medical,medicine
+malignant,خبيث (ورم),adjective,medical,medicine
+allergy,حساسية,noun,medical,medicine
+fatigue,إرهاق شديد,noun,medical,medicine
+fever,حمّى / ارتفاع حرارة,noun,medical,medicine
+nausea,غثيان,noun,medical,medicine
+dizziness,دوخة,noun,medical,medicine
+diabetes,مرض السكري,noun,medical,medicine
+hypertension,ارتفاع ضغط الدم,noun,medical,medicine
+asthma,الربو,noun,medical,medicine
+pneumonia,الالتهاب الرئوي,noun,medical,medicine
+cardiology,طب القلب,noun,medical,medicine
+neurology,طب الأعصاب,noun,medical,medicine
+pediatrics,طب الأطفال,noun,medical,medicine
+dermatology,طب الجلدية,noun,medical,medicine
+obstetrics,طب التوليد والنساء,noun,medical,medicine
+emergency,طوارئ,noun,medical,medicine
+prognosis,توقّع مسار المرض,noun,medical,medicine
+recovery,تعافٍ / شفاء,noun,medical,medicine
+clinic,عيادة,noun,medical,medicine
+ward,عنبر / قسم بالمستشفى,noun,medical,medicine
+referral,تحويل طبي,noun,medical,medicine
+auscultation,الاستماع بأداة السمّاعة,noun,medical,medicine
+palpation,الفحص باللمس والجسّ,noun,medical,medicine
+percussion,الفحص بالنقر الطبي,noun,medical,medicine
+tachycardia,تسارع ضربات القلب,noun,medical,medicine
+bradycardia,بطء ضربات القلب,noun,medical,medicine
+arrhythmia,عدم انتظام ضربات القلب,noun,medical,medicine
+dyspnea,ضيق في التنفس,noun,medical,medicine
+cyanosis,ازرقاق الجلد لقلة الأكسجين,noun,medical,medicine
+edema,تورّم بسبب احتباس السوائل,noun,medical,medicine
+jaundice,اليرقان / اصفرار الجلد والعين,noun,medical,medicine
+sepsis,تسمم دموي حاد,noun,medical,medicine
+embolism,انسداد وعاء دموي بجلطة,noun,medical,medicine
+thrombosis,تجلّط دموي داخل الوريد,noun,medical,medicine
+ischemia,نقص تروية الدم للعضو,noun,medical,medicine
+necrosis,موت الأنسجة,noun,medical,medicine
+lesion,آفة أو موضع إصابة بنسيج,noun,medical,medicine
+tumor,ورم,noun,medical,medicine
+hernia,فتق,noun,medical,medicine
+ulcer,قرحة,noun,medical,medicine
+migraine,صداع نصفي,noun,medical,medicine
+vertigo,دوار شديد وإحساس بالدوران,noun,medical,medicine
+syncope,إغماء مؤقت,noun,medical,medicine
+seizure,نوبة تشنج عصبي,noun,medical,medicine
+stroke,سكتة دماغية,noun,medical,medicine
+concussion,ارتجاج في المخ,noun,medical,medicine
+dislocation,خلع في المفصل,noun,medical,medicine
+suture,غرزة أو خياطة جراحية,noun,medical,medicine
+incision,شق جراحي,noun,medical,medicine
+drainage,تصريف سوائل من جرح,noun,medical,medicine
+orthopedics,جراحة العظام,noun,medical,medicine
+ophthalmology,طب العيون,noun,medical,medicine
+urology,طب المسالك البولية,noun,medical,medicine
+nephrology,طب الكلى,noun,medical,medicine
+gastroenterology,طب الجهاز الهضمي,noun,medical,medicine
+pulmonology,طب الصدر والرئة,noun,medical,medicine
+endocrinology,طب الغدد الصماء,noun,medical,medicine
+hematology,طب أمراض الدم,noun,medical,medicine
+oncology,طب الأورام,noun,medical,medicine
+psychiatry,الطب النفسي,noun,medical,medicine
+gynecology,طب النساء,noun,medical,medicine
+neonatology,طب حديثي الولادة,noun,medical,medicine
+geriatrics,طب المسنين,noun,medical,medicine
+epidemiology,علم الأوبئة,noun,medical,medicine
+immunology,علم المناعة,noun,medical,medicine

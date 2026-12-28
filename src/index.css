@@ -247,6 +247,38 @@ article:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(30, 43,
 }
 .pill.subtle { background: var(--subtle); color: var(--muted); }
 .warn-pill { background: var(--warn-bg); color: var(--warn-ink); }
+.med-pill { background: var(--brand-soft); color: var(--brand); }
+.subtrack-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.7rem;
+}
+.subtrack-chips button {
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.4rem 0.85rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  transition: border-color 0.15s, background-color 0.15s;
+}
+.subtrack-chips button:hover { border-color: var(--brand); }
+.subtrack-chips button.active {
+  background: var(--brand-soft);
+  color: var(--brand);
+  border-color: var(--brand);
+  font-weight: 700;
+}
+.subtrack-chips button small {
+  font-size: 0.75rem;
+  opacity: 0.82;
+}
 
 .uk { background: var(--uk); color: var(--uk-ink); }
 .us { background: var(--us); color: var(--us-ink); }
