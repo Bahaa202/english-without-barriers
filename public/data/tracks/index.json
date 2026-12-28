@@ -1,16 +1,16 @@
 {
-  "total_words": 6745,
+  "total_words": 7217,
   "total_goal": 11200,
   "tracks": [
     {
       "id": "general",
       "name": "عام",
       "goal": 5400,
-      "count": 5299,
+      "count": 5279,
       "needs_review": 725,
-      "unreviewed_meanings": 5299,
+      "unreviewed_meanings": 5279,
       "file": "data/tracks/general.json",
-      "bytes": 1208816
+      "bytes": 1204162
     },
     {
       "id": "customer-service",
@@ -26,21 +26,21 @@
       "id": "sales",
       "name": "المبيعات",
       "goal": 700,
-      "count": 108,
-      "needs_review": 5,
+      "count": 163,
+      "needs_review": 35,
       "unreviewed_meanings": 56,
       "file": "data/tracks/sales.json",
-      "bytes": 26167
+      "bytes": 39251
     },
     {
       "id": "marketing",
       "name": "التسويق",
       "goal": 700,
-      "count": 113,
-      "needs_review": 10,
+      "count": 208,
+      "needs_review": 62,
       "unreviewed_meanings": 55,
       "file": "data/tracks/marketing.json",
-      "bytes": 29039
+      "bytes": 52337
     },
     {
       "id": "it",
@@ -56,21 +56,21 @@
       "id": "business",
       "name": "البيزنس",
       "goal": 500,
-      "count": 172,
-      "needs_review": 13,
+      "count": 261,
+      "needs_review": 39,
       "unreviewed_meanings": 115,
       "file": "data/tracks/business.json",
-      "bytes": 43143
+      "bytes": 67097
     },
     {
       "id": "hr",
       "name": "الوظيفة والـ HR",
       "goal": 400,
-      "count": 86,
-      "needs_review": 7,
+      "count": 161,
+      "needs_review": 40,
       "unreviewed_meanings": 42,
       "file": "data/tracks/hr.json",
-      "bytes": 21330
+      "bytes": 39925
     },
     {
       "id": "interviews",
@@ -86,11 +86,11 @@
       "id": "medical",
       "name": "المجال الطبي",
       "goal": 800,
-      "count": 165,
-      "needs_review": 11,
+      "count": 343,
+      "needs_review": 100,
       "unreviewed_meanings": 0,
       "file": "data/tracks/medical.json",
-      "bytes": 45237
+      "bytes": 92588
     }
   ]
 }

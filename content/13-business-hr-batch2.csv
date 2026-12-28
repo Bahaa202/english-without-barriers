@@ -1,0 +1,180 @@
+word,meaning,pos,field
+roadmap,خارطة طريق الشركة الاستراتيجية,noun,business
+vision,الرؤية طويلة المدى للمؤسسة,noun,business
+mission,الرسالة الأساسية للشركة,noun,business
+values,القيم الجوهرية للعمل,noun,business
+synergy,تكامل يحقق نتيجة أكبر,noun,business
+pivot,تغيير الاتجاه الاستراتيجي,verb,business
+diversify,تنويع مصادر الدخل والمنتجات,verb,business
+monopoly,احتكار كامل للسوق,noun,business
+oligopoly,سيطرة شركات قليلة على السوق,noun,business
+tariff,تعريفة جمركية على التجارة,noun,business
+embargo,حظر تجاري رسمي,noun,business
+subsidy,دعم مالي حكومي أو مؤسسي,noun,business
+inflation,التضخم وارتفاع الأسعار,noun,business
+recession,الركود الاقتصادي,noun,business
+deflation,انكماش الأسعار,noun,business
+leverage,استغلال التمويل أو الموارد لمضاعفة الأثر,noun,business
+collateral,ضمان مالي مقابل القرض,noun,business
+insolvency,الإعسار المالي وعدم القدرة على السداد,noun,business
+bankruptcy,الإفلاس القانوني,noun,business
+amortization,إطفاء الدين أو الأصل تدريجيًا,noun,business
+depreciation,انخفاض قيمة الأصل بمرور الوقت,noun,business
+appreciation,ارتفاع قيمة الأصل,noun,business
+accrual,تسجيل الإيراد عند الاستحقاق,noun,business
+ledger,دفتر الأستاذ المحاسبي,noun,business
+reconciliation,مطابقة الحسابات والدفاتر,noun,business
+bookkeeping,إمساك الدفاتر المحاسبية,noun,business
+receivables,مستحقات مالية لدى العملاء,noun,business
+payables,التزامات مالية للموردين,noun,business
+solvency,القدرة على الوفاء بالديون طويلة الأجل,noun,business
+breakeven,نقطة التعادل بين التكلفة والإيراد,noun,business
+runway,المدة التي يكفي فيها الرصيد للتشغيل,noun,business
+burnrate,معدل صرف السيولة الشهري,noun,business
+valuation,تقدير القيمة السوقية للشركة,noun,business
+capex,إنفاق رأسمالي على الأصول,noun,business
+opex,مصاريف تشغيلية يومية,noun,business
+ebitda,الأرباح قبل الفوائد والضرائب والإهلاك,noun,business
+divestment,التخارج من نشاط أو أصل,noun,business
+due,مراجعة دقيقة قبل الاستحواذ (due diligence),adjective,business
+escrow,حساب ضمان مؤقت للصفقة,noun,business
+arbitration,تحكيم قانوني لحل نزاع,noun,business
+indemnity,تعويض وتأمين ضد الأضرار,noun,business
+noncompete,بند عدم المنافسة بالعقد,noun,business
+nda,اتفاقية عدم إفشاء الأسرار,noun,business
+ip,ملكية فكرية محمية,noun,business
+copyright,حقوق النشر والتأليف,noun,business
+royalty,عائد مالي لصاحب الحق,noun,business
+jurisdiction,الاختصاص القضائي والقانوني,noun,business
+fiduciary,مسؤولية ائتمانية قانونية,adjective,business
+boardroom,قاعة اجتماعات مجلس الإدارة,noun,business
+quorum,النصاب القانوني لصحة الاجتماع,noun,business
+resolution,قرار رسمي يصدر عن المجلس,noun,business
+bylaws,اللائحة الداخلية للشركة,noun,business
+charter,ميثاق تأسيس المشروع أو الفريق,noun,business
+supplychain,سلسلة الإمداد والتوريد,noun,business
+inventory,المخزون المتاح من البضائع,noun,business
+leadtime,الفترة من الطلب للتسليم,noun,business
+justintime,نظام توريد عند الحاجة لتقليل المخزن,noun,business
+outsourced,مُسنَد لجهة خارجية,adjective,business
+insourcing,إعادة تنفيذ المهمة داخليًا,noun,business
+offshoring,نقل العمليات لدولة أخرى,noun,business
+nearshoring,نقل العمليات لدولة قريبة,noun,business
+vendor,مورد خدمات أو منتجات,noun,business
+contractor,متعاقد مستقل لمدة محددة,noun,business
+consultant,مستشار متخصص خارجي,noun,business
+advisory,مجلس أو خدمة استشارية,noun,business
+incubator,حاضنة أعمال ناشئة,noun,business
+accelerator,مسرّعة نمو للشركات الناشئة,noun,business
+angel,مستثمر فردي في المراحل الأولى,noun,business
+bootstrap,تمويل المشروع ذاتيًا بدون مستثمرين,verb,business
+seed,جولة تمويل أولية للناشئين,noun,business
+equitystake,نسبة ملكية في الشركة,noun,business
+exit,خروج المستثمر ببيع حصته,noun,business
+ipo,الطرح الأولي للأسهم بالبورصة,noun,business
+tender,مناقصة رسمية لتوريد أو تنفيذ,noun,business
+rfp,طلب عروض فنية ومالية,noun,business
+sow,بيان نطاق العمل التفصيلي,noun,business
+sla,اتفاقية مستوى الخدمة,noun,business
+kpi,مؤشر قياس الأداء,noun,business
+workflow,تسلسل خطوات تنفيذ العمل,noun,business
+bottleneck,عنق زجاجة يعطّل الإنتاجية,noun,business
+efficiency,تحقيق أعلى نتيجة بأقل موارد,noun,business
+automation,أتمتة المهام المتكررة,noun,business
+streamline,تبسيط وتنظيم العمليات,verb,business
+synergize,التكامل بين الإدارات,verb,business
+consensus,التوافق الجماعي حول قرار,noun,business
+escalation,رفع المشكلة لصاحب الصلاحية,noun,business
+transparency,الوضوح والإفصاح بالإدارة,noun,business
+governance,نظام الرقابة والتوجيه,noun,business
+ethic,مبدأ أخلاقي مهني,noun,business
+whistleblower,مبلّغ عن مخالفة أو فساد,noun,business
+sustainability,استدامة بيئية واقتصادية,noun,business
+csr,المسؤولية المجتمعية للشركات,noun,business
+philanthropy,العمل الخيري والمجتمعي,noun,business
+grant,منحة مالية غير مستردة,noun,business
+endowment,وقف مالي خيري دائم,noun,business
+requisition,طلب فتح وظيفة جديدة,noun,hr
+sourcing,البحث عن مرشحين مناسبين,noun,hr
+pipeline,قائمة مرشحين قيد التواصل,noun,hr
+ats,نظام تتبع طلبات التوظيف,noun,hr
+resume,سيرة ذاتية مختصرة,noun,hr
+cv,سيرة ذاتية تفصيلية,noun,hr
+coverletter,خطاب تقديم تعريفي,noun,hr
+screening,فرز أولي للسير الذاتية,noun,hr
+assessment,اختبار كفاءة للمتقدمين,noun,hr
+shortlist,قائمة المرشحين النهائيين,noun,hr
+offerletter,خطاب عرض العمل الرسمي,noun,hr
+backgroundcheck,التحقق من الخلفية والخبرات,noun,hr
+orientation,يوم التعريف بالشركة والنظم,noun,hr
+induction,تهيئة الموظف الجديد,noun,hr
+buddy,زميل مرشد للموظف الجديد,noun,hr
+probationary,خاص بفترة الاختبار,adjective,hr
+confirmation,تثبيت الموظف بعد الاختبار,noun,hr
+timesheet,جدول تسجيل ساعات العمل,noun,hr
+biometric,بصمة حضور وانصراف,noun,hr
+flextime,ساعات عمل مرنة الحضور,noun,hr
+compressed,أسبوع عمل مضغوط,adjective,hr
+telecommute,العمل من المنزل عن بُعد,verb,hr
+hybridwork,عمل يجمع المكتب والمنزل,noun,hr
+sabbatical,إجازة طويلة للتعلم أو الراحة,noun,hr
+maternity,إجازة أمومة ورعاية مولود,noun,hr
+paternity,إجازة أبوة عند الولادة,noun,hr
+bereavement,إجازة وفاة أحد الأقارب,noun,hr
+unpaid,إجازة بدون راتب,adjective,hr
+carryover,ترحيل رصيد الإجازات للعام التالي,noun,hr
+encashment,صرف مقابل مادي للإجازات,noun,hr
+benefits,حزمة المزايا الوظيفية,noun,hr
+healthplan,خطة التأمين الصحي,noun,hr
+dentalplan,تغطية تأمين الأسنان,noun,hr
+pension,معاش التقاعد,noun,hr
+provident,صندوق ادخار ومكافأة نهاية الخدمة,noun,hr
+gratuity,مكافأة نهاية الخدمة,noun,hr
+severance,تعويض إنهاء الخدمة,noun,hr
+stipend,بدل مالي دوري,noun,hr
+perdiem,بدل يومي لمهام السفر,noun,hr
+reimbursement,استرداد مصاريف عمل,noun,hr
+payscale,سلم الرواتب والدرجات,noun,hr
+benchmarking,مقارنة الرواتب بالسوق,noun,hr
+increment,زيادة سنوية في الراتب,noun,hr
+bonuspool,مخصص المكافآت الجماعي,noun,hr
+appraisal,تقييم الأداء الدوري,noun,hr
+feedbackloop,آلية مستمرة لتبادل الملاحظات,noun,hr
+pip,خطة تحسين الأداء الفردي,noun,hr
+promotion,ترقية لوظيفة أعلى,noun,hr
+demotion,خفض الدرجة الوظيفية,noun,hr
+lateral,انتقال أفقي بنفس المستوى,adjective,hr
+secondment,إعارة أو انتداب مؤقت,noun,hr
+rotation,تدوير وظيفي بين الأقسام,noun,hr
+upskilling,تطوير مهارات الدور الحالي,noun,hr
+reskilling,إعادة تأهيل لمسار مختلف,noun,hr
+lms,نظام إدارة التدريب الإلكتروني,noun,hr
+workshop,ورشة عمل تطبيقية,noun,hr
+seminar,ندوة معرفية متخصصة,noun,hr
+exitinterview,مقابلة الخروج لمعرفة الأسباب,noun,hr
+noticeperiod,فترة الإشعار قبل الاستقالة,noun,hr
+handover,تسليم العهدة والمهام,noun,hr
+clearance,إخلاء طرف الموظف,noun,hr
+compliance,التزام بقانون العمل واللوائح,noun,hr
+workplace,بيئة العمل داخل المؤسسة,noun,hr
+inclusion,شمول واحتواء الجميع,noun,hr
+equity,تكافؤ فرص وعدالة وظيفية,noun,hr
+ergonomic,مريح وصحي لبيئة الجلوس والعمل,adjective,hr
+wellbeing,السلامة النفسية والجسدية للموظفين,noun,hr
+burnout,الاحتراق الوظيفي,noun,hr
+attrition,تناقص عدد الموظفين الطبيعي,noun,hr
+headcount,إجمالي عدد الموظفين الحاليين,noun,hr
+orgchart,الهيكل التنظيمي للشركة,noun,hr
+jobdesc,الوصف الوظيفي للدور,noun,hr
+policyhandbook,دليل سياسات الموارد البشرية,noun,hr
+codeofconduct,مدونة السلوك المهني,noun,hr
+misconduct,مخالفة سلوكية بالعمل,noun,hr
+warning,إنذار رسمي مكتوب,noun,hr
+suspension,إيقاف مؤقت عن العمل,noun,hr
+dismissal,فصل من الوظيفة,noun,hr
+layoff,تسريح اقتصادي جماعي,noun,hr
+furlough,إجازة إجبارية مؤقتة,noun,hr
+ombudsman,مسؤول محايد للشكاوى,noun,hr
+unionize,تنظيم نقابة عمالية,verb,hr
+collective,تفاوض جماعي باسم العمال,adjective,hr
+arbitrate,التوسط لحل نزاع عمالي,verb,hr

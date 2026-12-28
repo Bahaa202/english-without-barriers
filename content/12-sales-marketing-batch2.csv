@@ -1,0 +1,165 @@
+word,meaning,pos,field
+pipeline,مسار متابعة الصفقات,noun,sales
+prospect,عميل محتمل مستهدف,noun,sales
+discovery,مكالمة فهم احتياجات العميل,noun,sales
+painpoint,مشكلة العميل الأساسية,noun,sales
+rapport,ألفة وثقة مع العميل,noun,sales
+pitching,عرض الفكرة أو المنتج بإقناع,noun,sales
+closingrate,نسبة إغلاق الصفقات,noun,sales
+conversionrate,نسبة تحوّل العملاء,noun,sales
+quotaattainment,نسبة تحقيق المستهدف,noun,sales
+dealbreaker,عامل يُنهي الصفقة فورًا,noun,sales
+ballpark,رقم أو سعر تقريبي مبدئي,noun,sales
+bundling,دمج عدة منتجات بعرض واحد,noun,sales
+crosssell,بيع منتج مكمل للعميل,verb,sales
+upsell,بيع باقة أو نسخة أعلى,verb,sales
+downsell,عرض باقة أقل عند الاعتراض,verb,sales
+churnrate,نسبة العملاء المغادرين,noun,sales
+retentionrate,نسبة الاحتفاظ بالعملاء,noun,sales
+lifetimevalue,القيمة الكلية للعميل,noun,sales
+payback,مدة استرداد تكلفة الاستحواذ,noun,sales
+recurring,إيراد متكرر شهريًا أو سنويًا,adjective,sales
+invoice,فاتورة مبيعات رسمية,noun,sales
+receipt,إيصال استلام مبلغ,noun,sales
+deposit,دفعة أولى أو عربون,noun,sales
+balance,المبلغ المتبقي للسداد,noun,sales
+discounting,تقديم خصم لإغلاق الصفقة,noun,sales
+overpromising,المبالغة في الوعود للعميل,noun,sales
+underdeliver,تقديم أقل من المتفق عليه,verb,sales
+followthrough,الالتزام بالوعد حتى التنفيذ,noun,sales
+gatekeeper,الشخص الوسيط قبل صانع القرار,noun,sales
+champion,داعم الفكرة داخل شركة العميل,noun,sales
+decisionmaker,صاحب القرار النهائي,noun,sales
+buyerpersona,نموذج العميل المثالي,noun,sales
+coldcall,مكالمة بيعية دون سابق تعارف,noun,sales
+warmlead,عميل محتمل أظهر اهتمامًا,noun,sales
+outbound,تواصل بيعي يبدأ من الفريق,noun,sales
+inbound,عملاء يتواصلون معنا بأنفسهم,noun,sales
+objectionhandling,معالجة اعتراضات العميل,noun,sales
+scarcity,عنصر الندرة لتحفيز القرار,noun,sales
+guarantees,ضمانات تقليل مخاطرة الشراء,noun,sales
+terms,شروط وأحكام التعاقد,noun,sales
+exclusivity,حق حصري في منطقة أو منتج,noun,sales
+reseller,موزّع أو بائع معتمد,noun,sales
+commissionable,خاضع لعمولة المبيعات,adjective,sales
+draw,سلفة على عمولة المبيعات,noun,sales
+spiff,حافز مالي سريع قصير المدى,noun,sales
+bant,منهجية تأهيل العميل (ميزانية/سلطة/حاجة/وقت),noun,sales
+meddic,إطار بيعي للصفقات الكبيرة,noun,sales
+handover,تسليم العميل لقسم التشغيل,noun,sales
+account,حساب عميل استراتيجي,noun,sales
+expansion,توسيع التعامل مع عميل حالي,noun,sales
+winrate,نسبة الفوز بالصفقات,noun,sales
+losereason,سبب خسارة الصفقة,noun,sales
+competitorintel,معلومات تحليل المنافسين,noun,sales
+battlecard,ملخص مقارنة مع منافس,noun,sales
+enablement,تمكين فريق المبيعات بأدوات وتدريب,noun,sales
+playbook,دليل خطوات البيع القياسي,noun,sales
+quota,هدف بيعي محدد للموظف,noun,sales
+ramp,فترة تجهيز مندوب مبيعات جديد,noun,sales
+dealdesk,فريق مراجعة الصفقات الخاصة,noun,sales
+redline,تعديل ومراجعة بنود العقد,verb,sales
+storytelling,حكي قصة مقنعة في المحتوى,noun,marketing
+copywriting,كتابة نصوص إعلانية مقنعة,noun,marketing
+tagline,شعار لفظي قصير للبراند,noun,marketing
+jingle,لحن دعائي قصير,noun,marketing
+adcopy,نص الإعلان المنشور,noun,marketing
+brief,ملخص توجيهات الحملة,noun,marketing
+deliverable,مادة إعلانية جاهزة للتسليم,noun,marketing
+collateral,مواد تسويقية داعمة للمبيعات,noun,marketing
+brochure,كتيّب تعريفي مطبوع,noun,marketing
+flyer,منشور دعائي ورقي,noun,marketing
+billboard,لوحة إعلانات خارجية,noun,marketing
+merchandise,منتجات دعائية تحمل الشعار,noun,marketing
+giveaway,مسابقة أو هدية تسويقية,noun,marketing
+sweepstake,سحب عشوائي ترويجي,noun,marketing
+influencer,صانع محتوى مؤثر,noun,marketing
+ambassador,سفير يمثّل العلامة التجارية,noun,marketing
+ugc,محتوى يصنعه المستخدمون,noun,marketing
+socialproof,دليل اجتماعي يعزز الثقة,noun,marketing
+casestudy,دراسة حالة موثّقة لنجاح,noun,marketing
+whitepaper,تقرير تخصصي معمّق,noun,marketing
+ebook,كتاب إلكتروني لجذب العملاء,noun,marketing
+leadmagnet,محتوى مجاني مقابل بيانات التواصل,noun,marketing
+optin,موافقة المستخدم على الاشتراك,noun,marketing
+unsubscribe,إلغاء الاشتراك البريدي,verb,marketing
+deliverability,وصول الإيميل لصندوق الوارد,noun,marketing
+bounceback,رجوع إيميل غير مسلَّم,noun,marketing
+openrate,نسبة فتح الرسائل,noun,marketing
+clickrate,نسبة النقر على الرابط,noun,marketing
+frequency,عدد مرات عرض الإعلان للشخص,noun,marketing
+saturation,تشبّع الجمهور من الإعلان,noun,marketing
+fatigue,ملل الجمهور من تكرار الإعلان,noun,marketing
+roas,العائد من مصروف الإعلانات,noun,marketing
+cac,تكلفة اكتساب العميل الواحد,noun,marketing
+ltv,القيمة المالية للعميل طويلًا,noun,marketing
+cpc,تكلفة النقرة الواحدة,noun,marketing
+cpm,تكلفة الألف ظهور,noun,marketing
+ctr,معدل النقر إلى الظهور,noun,marketing
+serp,صفحة نتائج محرك البحث,noun,marketing
+meta,بيانات وصفية للصفحة بالبحث,noun,marketing
+alttext,وصف بديل للصورة لتحسين البحث,noun,marketing
+crawl,زحف محركات البحث للموقع,verb,marketing
+indexing,فهرسة الصفحات في جوجل,noun,marketing
+canonical,الرابط الأصلي المعتمد للصفحة,noun,marketing
+redirect,تحويل رابط قديم لآخر جديد,noun,marketing
+rebrand,إعادة تصميم هوية العلامة,verb,marketing
+cohesive,متناسق وموحد الهوية,adjective,marketing
+tonality,نبرة الصوت المستخدمة بالخطاب,noun,marketing
+editorial,خاص بخطة النشر والمحتوى,adjective,marketing
+syndication,إعادة نشر المحتوى بمنصات أخرى,noun,marketing
+evergreen,محتوى مفيد صالح طوال الوقت,adjective,marketing
+ephemeral,محتوى مؤقت مثل القصص,adjective,marketing
+carousel,منشور متعدد الشرائح,noun,marketing
+livestream,بث مباشر للتفاعل الفوري,noun,marketing
+premiere,عرض أول مجدول للفيديو,noun,marketing
+community,مجتمع متابعين متفاعل,noun,marketing
+moderation,إدارة التعليقات والمجتمع,noun,marketing
+sentiment,اتجاه انطباع الجمهور,noun,marketing
+listening,متابعة ما يُقال عن البراند,noun,marketing
+advocacy,دفاع العملاء عن البراند وترويجهم له,noun,marketing
+crisis,أزمة إعلامية تحتاج إدارة,noun,marketing
+reputation,سمعة العلامة بالسوق,noun,marketing
+PR,العلاقات العامة والإعلام,noun,marketing
+media,الوسائط الإعلانية والقنوات,noun,marketing
+omni,تجربة موحّدة عبر كل القنوات,adjective,marketing
+attribution,تحديد القناة صاحبة البيعة,noun,marketing
+cohort,شريحة مستخدمين بنفس فترة الانضمام,noun,marketing
+heatmap,خريطة تفاعل الزوار مع الصفحة,noun,marketing
+ux,تجربة المستخدم على الموقع,noun,marketing
+ui,واجهة المستخدم البصرية,noun,marketing
+wireframing,تخطيط مبدئي للصفحة,noun,marketing
+storyboarding,رسم تسلسل مشاهد الفيديو,noun,marketing
+scripting,كتابة نص الفيديو الإعلاني,noun,marketing
+voiceover,تعليق صوتي للفيديو,noun,marketing
+subtitle,ترجمة نصية أسفل الفيديو,noun,marketing
+aspect,أبعاد الفيديو أو التصميم,noun,marketing
+resolution,دقة ووضوح الصورة أو الفيديو,noun,marketing
+typography,اختيار وتنسيق الخطوط,noun,marketing
+kerning,المسافة بين حروف الكلمة,noun,marketing
+hierarchy,تسلسل أهمية العناصر البصرية,noun,marketing
+contrast,تباين الألوان للوضوح,noun,marketing
+whitespace,المساحة البيضاء المريحة للعين,noun,marketing
+conversion,تحوّل الزائر إلى عميل,noun,marketing
+checkout,خطوة إتمام الشراء,noun,marketing
+upsellcopy,نص مقنع للترقية لباقة أعلى,noun,marketing
+popups,نوافذ منبثقة لجذب الانتباه,noun,marketing
+banner,شريط أو صورة إعلانية,noun,marketing
+nativead,إعلان منسجم مع شكل المحتوى,noun,marketing
+affiliate,تسويق بالعمولة,noun,marketing
+marketplace,سوق إلكتروني متعدد البائعين,noun,marketing
+dropshipping,بيع دون تخزين مسبق للمنتج,noun,marketing
+fulfillment,تنفيذ وشحن الطلبات,noun,marketing
+packaging,تجربة فتح علبة المنتج,noun,marketing
+seasonality,مواسم ذروة البيع,noun,marketing
+flashsale,تخفيض سريع لمدة قصيرة,noun,marketing
+bundledeal,عرض تجميعي بسعر مخفّض,noun,marketing
+earlybird,خصم التسجيل أو الشراء المبكر,noun,marketing
+waitlist,قائمة انتظار لإطلاق منتج,noun,marketing
+beta,نسخة تجريبية قبل الإطلاق الكامل,noun,marketing
+survey,استبيان لقياس رأي الجمهور,noun,marketing
+focusgroup,مجموعة نقاش مصغّرة لاختبار فكرة,noun,marketing
+nps,مقياس ولاء وترشيح العملاء,noun,marketing
+kpi,مؤشر أداء رئيسي للنجاح,noun,marketing
+okr,أهداف ونتائج رئيسية ربع سنوية,noun,marketing
+roi,العائد المالي على الاستثمار,noun,marketing
