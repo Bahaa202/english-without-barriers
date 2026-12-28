@@ -17,6 +17,7 @@ const TRACKS: Record<string, [string, number]> = {
   general: ["عام", 5411], "customer-service": ["خدمة العملاء", 800],
   sales: ["المبيعات", 700], marketing: ["التسويق", 700], it: ["تكنولوجيا المعلومات", 1500],
   business: ["البيزنس", 500], hr: ["الوظيفة والـ HR", 400], interviews: ["المقابلات", 400],
+  medical: ["المجال الطبي", 800],
 };
 
 function speak(text: string, lang: "en-GB" | "en-US", rate: number) {
@@ -73,8 +74,8 @@ export default function App() {
       <nav className="tracks">
         <button className={field === "all" ? "active" : ""}
           onClick={() => { setField("all"); setLimit(60); }}>
-          <b>كل الكلمات</b><small dir="ltr">{words.length} / 6000</small>
-          <progress value={words.length} max={6000} />
+          <b>كل الكلمات</b><small dir="ltr">{words.length} / 10800</small>
+          <progress value={words.length} max={10800} />
         </button>
         {Object.entries(TRACKS).map(([id, [name, goal]]) => {
           const n = words.filter(w => w.field === id).length;
@@ -87,6 +88,15 @@ export default function App() {
           );
         })}
       </nav>
+
+      {field === "medical" && (
+        <div className="box" style={{ marginTop: "0.9rem", padding: "0.85rem 1.1rem", borderInlineStart: "4px solid var(--brand)" }}>
+          <p style={{ margin: 0, color: "var(--ink)", fontSize: "0.9rem" }}>
+            <strong>المجال الطبي:</strong> يشمل طب بشري، أسنان، صيدلة، بيطري، علاج طبيعي، تمريض، وتحاليل وأشعة.
+            {" "}<em>(لأغراض تعليم اللغة الإنجليزية فقط وليس للاستشارة أو التشخيص الطبي.)</em>
+          </p>
+        </div>
+      )}
 
       <div className="tools">
         <input value={query} onChange={e => setQuery(e.target.value)}

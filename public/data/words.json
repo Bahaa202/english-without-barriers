@@ -99679,5 +99679,2774 @@
     "needs_review": false,
     "meaning_reviewed": false,
     "auto_classified": false
+  },
+  {
+    "word": "diagnosis",
+    "meaning": "تشخيص طبي (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌdaɪəɡˈnoʊsəs",
+      "ar": "دَايَجنُوسَس"
+    },
+    "uk": {
+      "ipa": "ˌdaɪəɡˈnəʊsɪs",
+      "ar": "دَايَجنُوسِس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "symptom",
+    "meaning": "عَرَض مرضي (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈsɪmptəm",
+      "ar": "سِمپتَم"
+    },
+    "uk": {
+      "ipa": "ˈsɪmptəm",
+      "ar": "سِمپتَم"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "treatment",
+    "meaning": "علاج (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈtritmənt",
+      "ar": "ترِيتمَنت"
+    },
+    "uk": {
+      "ipa": "ˈtriːtmənt",
+      "ar": "ترِيتمَنت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "prescription",
+    "meaning": "روشتة / وصفة طبية (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "prəsˈkrɪpʃən",
+      "ar": "پرَسكرِپشَن"
+    },
+    "uk": {
+      "ipa": "prɪˈskrɪpʃən",
+      "ar": "پرِسكرِپشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "patient",
+    "meaning": "مريض (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈpeɪʃənt",
+      "ar": "پِيْشَنت"
+    },
+    "uk": {
+      "ipa": "ˈpeɪʃənt",
+      "ar": "پِيْشَنت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "physician",
+    "meaning": "طبيب (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "fəˈzɪʃən",
+      "ar": "فَزِشَن"
+    },
+    "uk": {
+      "ipa": "fɪˈzɪʃən",
+      "ar": "فِزِشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "surgeon",
+    "meaning": "جرّاح (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈsɝdʒən",
+      "ar": "سِردجَن"
+    },
+    "uk": {
+      "ipa": "ˈsɜːdʒən",
+      "ar": "سِيدجَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "surgery",
+    "meaning": "عملية جراحية (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈsɝdʒɝi",
+      "ar": "سِردجِرِي"
+    },
+    "uk": {
+      "ipa": "ˈsɜːdʒəri",
+      "ar": "سِيدجَرِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "anesthesia",
+    "meaning": "تخدير (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌænɪsˈθiʒə",
+      "ar": "أَنِسثِيچَه"
+    },
+    "uk": null,
+    "needs_review": true,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "infection",
+    "meaning": "عدوى (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌɪnˈfɛkʃən",
+      "ar": "إِنفِكشَن"
+    },
+    "uk": {
+      "ipa": "ɪnˈfɛkʃən",
+      "ar": "إِنفِكشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "inflammation",
+    "meaning": "التهاب (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌɪnfləˈmeɪʃən",
+      "ar": "إِنفلَمِيْشَن"
+    },
+    "uk": {
+      "ipa": "ɪnflæˈmeɪʃən",
+      "ar": "إِنفلَامِيْشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "fracture",
+    "meaning": "كسر في العظم (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈfrækʃɝ",
+      "ar": "فرَاكشِر"
+    },
+    "uk": {
+      "ipa": "ˈfræktʃə",
+      "ar": "فرَاكتشَه"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "chronic",
+    "meaning": "مزمن (طب بشري)",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkrɑnɪk",
+      "ar": "كرَانِك"
+    },
+    "uk": {
+      "ipa": "ˈkrɒnɪk",
+      "ar": "كرُنِك"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "acute",
+    "meaning": "حاد (طب بشري)",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "əkˈjut",
+      "ar": "أَكيُوت"
+    },
+    "uk": {
+      "ipa": "əˈkjuːt",
+      "ar": "أَكيُوت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "benign",
+    "meaning": "حميد (ورم) (طب بشري)",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "bɪˈnaɪn",
+      "ar": "بِنَاين"
+    },
+    "uk": {
+      "ipa": "bɪˈnaɪn",
+      "ar": "بِنَاين"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "malignant",
+    "meaning": "خبيث (ورم) (طب بشري)",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "məˈlɪɡnənt",
+      "ar": "مَلِجنَنت"
+    },
+    "uk": {
+      "ipa": "məˈlɪɡnənt",
+      "ar": "مَلِجنَنت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "allergy",
+    "meaning": "حساسية (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈælɝdʒi",
+      "ar": "أَلِردجِي"
+    },
+    "uk": {
+      "ipa": "ˈælədʒi",
+      "ar": "أَلَدجِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "fatigue",
+    "meaning": "إرهاق شديد (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "fəˈtiɡ",
+      "ar": "فَتِيج"
+    },
+    "uk": {
+      "ipa": "fəˈtiːɡ",
+      "ar": "فَتِيج"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "fever",
+    "meaning": "حمّى / ارتفاع حرارة (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈfivɝ",
+      "ar": "فِيڤِر"
+    },
+    "uk": {
+      "ipa": "ˈfiːvə",
+      "ar": "فِيڤَه"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "nausea",
+    "meaning": "غثيان (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈnɔziə",
+      "ar": "نُوزِيَه"
+    },
+    "uk": {
+      "ipa": "ˈnɔːsɪə",
+      "ar": "نُوسِيَه"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "dizziness",
+    "meaning": "دوخة (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈdɪzinəs",
+      "ar": "دِزِينَس"
+    },
+    "uk": {
+      "ipa": "ˈdɪzɪnəs",
+      "ar": "دِزِنَس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "diabetes",
+    "meaning": "مرض السكري (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌdaɪəˈbitiz",
+      "ar": "دَايَبِيتِيز"
+    },
+    "uk": {
+      "ipa": "daɪəˈbiːtiːz",
+      "ar": "دَايَبِيتِيز"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "hypertension",
+    "meaning": "ارتفاع ضغط الدم (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌhaɪpɝˈtɛnʃən",
+      "ar": "هَايپِرتِنشَن"
+    },
+    "uk": {
+      "ipa": "ˈhaɪpətənʃən",
+      "ar": "هَايپَتَنشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "asthma",
+    "meaning": "الربو (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈæzmə",
+      "ar": "أَزمَه"
+    },
+    "uk": {
+      "ipa": "ˈæsmə",
+      "ar": "أَسمَه"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "pneumonia",
+    "meaning": "الالتهاب الرئوي (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "nəˈmoʊnjə",
+      "ar": "نَمُونيَه"
+    },
+    "uk": {
+      "ipa": "njuːˈməʊniə",
+      "ar": "نيُومُونِيَه"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "cardiology",
+    "meaning": "طب القلب (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌkɑrdiˈɑlədʒi",
+      "ar": "كَاردِيَالَدجِي"
+    },
+    "uk": {
+      "ipa": "ˌkɑːdɪˈəʊlədʒi",
+      "ar": "كَادِيَُلَدجِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "neurology",
+    "meaning": "طب الأعصاب (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "nʊˈrɑlədʒi",
+      "ar": "نُرَالَدجِي"
+    },
+    "uk": {
+      "ipa": "njuːˈrɒlədʒi",
+      "ar": "نيُورُلَدجِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "pediatrics",
+    "meaning": "طب الأطفال (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌpidiˈætrɪks",
+      "ar": "پِيدِيَاترِكس"
+    },
+    "uk": null,
+    "needs_review": true,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "dermatology",
+    "meaning": "طب الجلدية (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌdɝməˈtɑlədʒi",
+      "ar": "دِرمَتَالَدجِي"
+    },
+    "uk": {
+      "ipa": "ˌdɜːməˈtɒlədʒi",
+      "ar": "دِيمَتُلَدجِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "obstetrics",
+    "meaning": "طب التوليد والنساء (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "əbˈstɛtrɪks",
+      "ar": "أَبستِترِكس"
+    },
+    "uk": {
+      "ipa": "ɒbˈstɛtrɪks",
+      "ar": "أُبستِترِكس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "emergency",
+    "meaning": "طوارئ (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈimɝdʒənsi",
+      "ar": "إيمِردجَنسِي"
+    },
+    "uk": {
+      "ipa": "ɪˈmɜːdʒənsi",
+      "ar": "إِمِيدجَنسِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "prognosis",
+    "meaning": "توقّع مسار المرض (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "prɑɡˈnoʊsəs",
+      "ar": "پرَاجنُوسَس"
+    },
+    "uk": {
+      "ipa": "prɒɡˈnəʊsɪs",
+      "ar": "پرُجنُوسِس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "recovery",
+    "meaning": "تعافٍ / شفاء (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "rɪˈkəvɝi",
+      "ar": "رِكَڤِرِي"
+    },
+    "uk": {
+      "ipa": "rɪˈkʌvəri",
+      "ar": "رِكَڤَرِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "clinic",
+    "meaning": "عيادة (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈklɪnɪk",
+      "ar": "كلِنِك"
+    },
+    "uk": {
+      "ipa": "ˈklɪnɪk",
+      "ar": "كلِنِك"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "ward",
+    "meaning": "عنبر / قسم بالمستشفى (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈwɔrd",
+      "ar": "وُورد"
+    },
+    "uk": {
+      "ipa": "ˈwɔːd",
+      "ar": "وُود"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "dentist",
+    "meaning": "طبيب أسنان (أسنان)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈdɛnɪst",
+      "ar": "دِنِست"
+    },
+    "uk": {
+      "ipa": "ˈdɛntɪst",
+      "ar": "دِنتِست"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "dental",
+    "meaning": "خاص بالأسنان (أسنان)",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈdɛnəl",
+      "ar": "دِنَل"
+    },
+    "uk": {
+      "ipa": "ˈdɛntəl",
+      "ar": "دِنتَل"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "cavity",
+    "meaning": "تسوّس الأسنان (أسنان)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkævəti",
+      "ar": "كَاڤَتِي"
+    },
+    "uk": {
+      "ipa": "ˈkævɪti",
+      "ar": "كَاڤِتِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "enamel",
+    "meaning": "مينا الأسنان (أسنان)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ɪˈnæməl",
+      "ar": "إِنَامَل"
+    },
+    "uk": {
+      "ipa": "ɪˈnæməl",
+      "ar": "إِنَامَل"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "gum",
+    "meaning": "اللثة (أسنان)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɡəm",
+      "ar": "جَم"
+    },
+    "uk": {
+      "ipa": "ˈɡʌm",
+      "ar": "جَم"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "molar",
+    "meaning": "ضرس (أسنان)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈmoʊlər",
+      "ar": "مُولَر"
+    },
+    "uk": {
+      "ipa": "ˈməʊlə",
+      "ar": "مُولَه"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "canine",
+    "meaning": "ناب (أسنان)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkeɪˌnaɪn",
+      "ar": "كِيْنَاين"
+    },
+    "uk": {
+      "ipa": "ˈkeɪnaɪn",
+      "ar": "كِيْنَاين"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "filling",
+    "meaning": "حشوة أسنان (أسنان)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈfɪlɪŋ",
+      "ar": "فِلِن"
+    },
+    "uk": {
+      "ipa": "ˈfɪlɪŋ",
+      "ar": "فِلِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "crown",
+    "meaning": "تاج / تلبيسة أسنان (أسنان)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkraʊn",
+      "ar": "كرَاون"
+    },
+    "uk": {
+      "ipa": "ˈkraʊn",
+      "ar": "كرَاون"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "extraction",
+    "meaning": "خلع سن أو ضرس (أسنان)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ɛkˈstrækʃən",
+      "ar": "إِكسترَاكشَن"
+    },
+    "uk": {
+      "ipa": "ɛkˈstrækʃən",
+      "ar": "إِكسترَاكشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "braces",
+    "meaning": "تقويم الأسنان (أسنان)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈbreɪsəz",
+      "ar": "برِيْسَز"
+    },
+    "uk": {
+      "ipa": "ˈbreɪsɪz",
+      "ar": "برِيْسِز"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "orthodontics",
+    "meaning": "تقويم الأسنان (تخصص) (أسنان)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌɔrθəˈdɑntɪks",
+      "ar": "أُورثَدَانتِكس"
+    },
+    "uk": {
+      "ipa": "ˌɔːθəˈdɒntɪks",
+      "ar": "أُوثَدُنتِكس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "implant",
+    "meaning": "زراعة أسنان (أسنان)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɪmˌplænt",
+      "ar": "إِمپلَانت"
+    },
+    "uk": null,
+    "needs_review": true,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "plaque",
+    "meaning": "طبقة البلاك / الجير الأولي (أسنان)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈplæk",
+      "ar": "پلَاك"
+    },
+    "uk": {
+      "ipa": "ˈplæk",
+      "ar": "پلَاك"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "tartar",
+    "meaning": "الجير المتكلّس (أسنان)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈtɑrtɝ",
+      "ar": "تَارتِر"
+    },
+    "uk": {
+      "ipa": "ˈtɑːtə",
+      "ar": "تَاتَه"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "abscess",
+    "meaning": "خرّاج (أسنان)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈæbˌsɛs",
+      "ar": "أَبسِس"
+    },
+    "uk": {
+      "ipa": "ˈæbsɛs",
+      "ar": "أَبسِس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "gingivitis",
+    "meaning": "التهاب اللثة (أسنان)",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˌdʒɪŋɡɪˈvaɪtɪs",
+      "ar": "دجِنجِڤَايتِس"
+    },
+    "needs_review": true,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "denture",
+    "meaning": "طقم أسنان (أسنان)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈdɛntʃɝ",
+      "ar": "دِنتشِر"
+    },
+    "uk": {
+      "ipa": "ˈdɛntʃə",
+      "ar": "دِنتشَه"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "canal",
+    "meaning": "قناة الجذر (أسنان)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "kəˈnæl",
+      "ar": "كَنَال"
+    },
+    "uk": {
+      "ipa": "kəˈnæl",
+      "ar": "كَنَال"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "fluoride",
+    "meaning": "الفلورايد (أسنان)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈflɔˌraɪd",
+      "ar": "فلُورَايد"
+    },
+    "uk": {
+      "ipa": "ˈflɔːraɪd",
+      "ar": "فلُورَايد"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "whitening",
+    "meaning": "تبييض الأسنان (أسنان)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈhwaɪtɪnɪŋ",
+      "ar": "هوَايتِنِن"
+    },
+    "uk": {
+      "ipa": "ˈwaɪtnɪŋ",
+      "ar": "وَايتنِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "hygiene",
+    "meaning": "نظافة الفم والأسنان (أسنان)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈhaɪˌdʒin",
+      "ar": "هَايدجِين"
+    },
+    "uk": {
+      "ipa": "ˈhaɪdʒiːn",
+      "ar": "هَايدجِين"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "pharmacist",
+    "meaning": "صيدلي (صيدلة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈfɑrməsɪst",
+      "ar": "فَارمَسِست"
+    },
+    "uk": {
+      "ipa": "ˈfɑːməˌsɪst",
+      "ar": "فَامَسِست"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "pharmacy",
+    "meaning": "صيدلية (صيدلة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈfɑrməsi",
+      "ar": "فَارمَسِي"
+    },
+    "uk": {
+      "ipa": "ˈfɑːməsi",
+      "ar": "فَامَسِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "medication",
+    "meaning": "دواء (صيدلة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌmɛdəˈkeɪʃən",
+      "ar": "مِدَكِيْشَن"
+    },
+    "uk": {
+      "ipa": "ˌmɛdɪˈkeɪʃən",
+      "ar": "مِدِكِيْشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "dosage",
+    "meaning": "جرعة دوائية (صيدلة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈdoʊsədʒ",
+      "ar": "دُوسَدج"
+    },
+    "uk": {
+      "ipa": "ˈdəʊsɪdʒ",
+      "ar": "دُوسِدج"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "dose",
+    "meaning": "جرعة (صيدلة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈdoʊs",
+      "ar": "دُوس"
+    },
+    "uk": {
+      "ipa": "ˈdəʊs",
+      "ar": "دُوس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "capsule",
+    "meaning": "كبسولة (صيدلة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkæpsəl",
+      "ar": "كَاپسَل"
+    },
+    "uk": {
+      "ipa": "ˈkæpsjuːl",
+      "ar": "كَاپسيُول"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "tablet",
+    "meaning": "قرص دواء (صيدلة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈtæblət",
+      "ar": "تَابلَت"
+    },
+    "uk": {
+      "ipa": "ˈtæblət",
+      "ar": "تَابلَت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "syrup",
+    "meaning": "شراب دوائي (صيدلة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈsɝəp",
+      "ar": "سِرَپ"
+    },
+    "uk": {
+      "ipa": "ˈsɪrʌp",
+      "ar": "سِرَپ"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "ointment",
+    "meaning": "مرهم (صيدلة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɔɪntmənt",
+      "ar": "أُوينتمَنت"
+    },
+    "uk": {
+      "ipa": "ˈɔɪntmənt",
+      "ar": "أُوينتمَنت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "antibiotic",
+    "meaning": "مضاد حيوي (صيدلة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌæntaɪbaɪˈɑtɪk",
+      "ar": "أَنتَايبَايَاتِك"
+    },
+    "uk": {
+      "ipa": "ˌæntɪbaɪˈɒtɪk",
+      "ar": "أَنتِبَايُتِك"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "analgesic",
+    "meaning": "مسكّن للألم (صيدلة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌænəlˈdʒisɪk",
+      "ar": "أَنَلدجِيسِك"
+    },
+    "uk": {
+      "ipa": "ˌænəlˈdʒiːzɪk",
+      "ar": "أَنَلدجِيزِك"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "vaccine",
+    "meaning": "لقاح / تطعيم (صيدلة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌvækˈsin",
+      "ar": "ڤَاكسِين"
+    },
+    "uk": {
+      "ipa": "vækˈsiːn",
+      "ar": "ڤَاكسِين"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "interaction",
+    "meaning": "تفاعل دوائي (صيدلة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌɪnɝˈækʃən",
+      "ar": "إِنِرَاكشَن"
+    },
+    "uk": {
+      "ipa": "ˌɪntəˈrækʃən",
+      "ar": "إِنتَرَاكشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "generic",
+    "meaning": "دواء بديل (نفس المادة الفعالة) (صيدلة)",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "dʒəˈnɛrɪk",
+      "ar": "دجَنِرِك"
+    },
+    "uk": {
+      "ipa": "dʒəˈnɛrɪk",
+      "ar": "دجَنِرِك"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "refill",
+    "meaning": "إعادة صرف دواء (صيدلة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈrifɪl",
+      "ar": "رِيفِل"
+    },
+    "uk": null,
+    "needs_review": true,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "expiry",
+    "meaning": "تاريخ انتهاء الصلاحية (صيدلة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌɛkˈspaɪri",
+      "ar": "إِكسپَايرِي"
+    },
+    "uk": {
+      "ipa": "ɛkˈspaɪəri",
+      "ar": "إِكسپَايَرِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "pharmacology",
+    "meaning": "علم الأدوية (صيدلة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌfɑrməˈkɑlədʒi",
+      "ar": "فَارمَكَالَدجِي"
+    },
+    "uk": {
+      "ipa": "ˌfɑːməˈkɒlədʒi",
+      "ar": "فَامَكُلَدجِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "formulation",
+    "meaning": "تركيبة دوائية (صيدلة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌfɔrmjəˈleɪʃən",
+      "ar": "فُورميَلِيْشَن"
+    },
+    "uk": {
+      "ipa": "ˌfɔːmjʊˈleɪʃən",
+      "ar": "فُوميُلِيْشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "overdose",
+    "meaning": "جرعة زائدة (صيدلة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈoʊvɝˌdoʊs",
+      "ar": "أُوڤِردُوس"
+    },
+    "uk": {
+      "ipa": "ˈəʊvəˌdəʊz",
+      "ar": "أُوڤَدُوز"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "resistance",
+    "meaning": "مقاومة بكتيرية للدواء (صيدلة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "riˈzɪstəns",
+      "ar": "رِيزِستَنس"
+    },
+    "uk": {
+      "ipa": "rɪˈsɪstəns",
+      "ar": "رِسِستَنس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "absorption",
+    "meaning": "امتصاص الدواء (صيدلة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "əbˈsɔrpʃən",
+      "ar": "أَبسُورپشَن"
+    },
+    "uk": {
+      "ipa": "əbˈsɔːpʃən",
+      "ar": "أَبسُوپشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "metabolism",
+    "meaning": "التمثيل الغذائي / الأيض (صيدلة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "məˈtæbəˌlɪzəm",
+      "ar": "مَتَابَلِزَم"
+    },
+    "uk": {
+      "ipa": "məˈtæbəˌlɪzəm",
+      "ar": "مَتَابَلِزَم"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "side effect",
+    "meaning": "أثر جانبي (صيدلة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈsaɪd ˈifɛkt",
+      "ar": "سَايد إيفِكت"
+    },
+    "uk": {
+      "ipa": "ˈsaɪd ɪˈfɛkt",
+      "ar": "سَايد إِفِكت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "oral",
+    "meaning": "عن طريق الفم (صيدلة)",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɔrəl",
+      "ar": "أُورَل"
+    },
+    "uk": {
+      "ipa": "ˈɔːrəl",
+      "ar": "أُورَل"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "topical",
+    "meaning": "موضعي (على الجلد) (صيدلة)",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈtɑpəkəl",
+      "ar": "تَاپَكَل"
+    },
+    "uk": {
+      "ipa": "ˈtɒpɪkəl",
+      "ar": "تُپِكَل"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "veterinarian",
+    "meaning": "طبيب بيطري (بيطري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌvɛtɝəˈnɛriən",
+      "ar": "ڤِدِرَنِرِيَن"
+    },
+    "uk": {
+      "ipa": "ˌvɛtərɪˈneəriən",
+      "ar": "ڤِتَرِنِيَرِيَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "veterinary",
+    "meaning": "بيطري (بيطري)",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈvɛtrəˌnɛri",
+      "ar": "ڤِترَنِرِي"
+    },
+    "uk": {
+      "ipa": "ˈvɛtəˌrɪnəri",
+      "ar": "ڤِتَرِنَرِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "livestock",
+    "meaning": "الماشية / الثروة الحيوانية (بيطري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈlaɪvˌstɑk",
+      "ar": "لَايڤستَاك"
+    },
+    "uk": {
+      "ipa": "ˈlaɪvstɒk",
+      "ar": "لَايڤستُك"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "cattle",
+    "meaning": "الأبقار (بيطري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkætəl",
+      "ar": "كَادَل"
+    },
+    "uk": {
+      "ipa": "ˈkætəl",
+      "ar": "كَاتَل"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "poultry",
+    "meaning": "الدواجن (بيطري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈpoʊltri",
+      "ar": "پُولترِي"
+    },
+    "uk": {
+      "ipa": "ˈpəʊltri",
+      "ar": "پُولترِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "equine",
+    "meaning": "خاص بالخيول (بيطري)",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈiˌkwaɪn",
+      "ar": "إيكوَاين"
+    },
+    "uk": {
+      "ipa": "ˈɛkwaɪn",
+      "ar": "إِكوَاين"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "feline",
+    "meaning": "خاص بالقطط (بيطري)",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈfiˌlaɪn",
+      "ar": "فِيلَاين"
+    },
+    "uk": {
+      "ipa": "ˈfiːlaɪn",
+      "ar": "فِيلَاين"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "rabies",
+    "meaning": "داء الكلب / السعار (بيطري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈreɪbiz",
+      "ar": "رِيْبِيز"
+    },
+    "uk": {
+      "ipa": "ˈreɪbɪz",
+      "ar": "رِيْبِز"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "parasite",
+    "meaning": "طفيلي (بيطري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈpɛrəˌsaɪt",
+      "ar": "پِرَسَايت"
+    },
+    "uk": {
+      "ipa": "ˈpærəˌsaɪt",
+      "ar": "پَارَسَايت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "vaccination",
+    "meaning": "تطعيم حيواني (بيطري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "væksəˈneɪʃən",
+      "ar": "ڤَاكسَنِيْشَن"
+    },
+    "uk": {
+      "ipa": "ˌvæksɪˈneɪʃən",
+      "ar": "ڤَاكسِنِيْشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "grooming",
+    "meaning": "عناية بنظافة الحيوان (بيطري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɡrumɪŋ",
+      "ar": "جرُومِن"
+    },
+    "uk": {
+      "ipa": "ˈɡruːmɪŋ",
+      "ar": "جرُومِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "shelter",
+    "meaning": "مأوى حيوانات (بيطري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈʃɛltɝ",
+      "ar": "شِلتِر"
+    },
+    "uk": {
+      "ipa": "ˈʃɛltə",
+      "ar": "شِلتَه"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "breed",
+    "meaning": "سلالة (بيطري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈbrid",
+      "ar": "برِيد"
+    },
+    "uk": {
+      "ipa": "ˈbriːd",
+      "ar": "برِيد"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "dehydration",
+    "meaning": "جفاف (بيطري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌdihaɪˈdreɪʃən",
+      "ar": "دِيهَايدرِيْشَن"
+    },
+    "uk": {
+      "ipa": "ˌdiːhaɪˈdreɪʃən",
+      "ar": "دِيهَايدرِيْشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "neutering",
+    "meaning": "تعقيم الحيوانات الأليفة (بيطري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈnutɝɪŋ",
+      "ar": "نُودِرِن"
+    },
+    "uk": {
+      "ipa": "ˈnjuːtərɪŋ",
+      "ar": "نيُوتَرِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "quarantine",
+    "meaning": "حجر صحي (بيطري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkwɔrənˌtin",
+      "ar": "كوُورَنتِين"
+    },
+    "uk": {
+      "ipa": "ˈkwɒrɑːnˌtiːn",
+      "ar": "كوُرَانتِين"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "zoonotic",
+    "meaning": "مشترك بين الحيوان والإنسان (بيطري)",
+    "pos": "adjective",
+    "field": "medical",
+    "us": null,
+    "uk": null,
+    "needs_review": true,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "herd",
+    "meaning": "قطيع (بيطري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈhɝd",
+      "ar": "هِرد"
+    },
+    "uk": {
+      "ipa": "ˈhɜːd",
+      "ar": "هِيد"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "hoof",
+    "meaning": "حافر (بيطري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈhuf",
+      "ar": "هُوف"
+    },
+    "uk": {
+      "ipa": "ˈhuːf",
+      "ar": "هُوف"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "paw",
+    "meaning": "كف الحيوان (بيطري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈpɔ",
+      "ar": "پُو"
+    },
+    "uk": {
+      "ipa": "ˈpɔː",
+      "ar": "پُو"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "physiotherapy",
+    "meaning": "العلاج الطبيعي (علاج طبيعي)",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˈfɪzɪˌəʊθɪrəpi",
+      "ar": "فِزِيَُثِرَپِي"
+    },
+    "needs_review": true,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "rehabilitation",
+    "meaning": "إعادة التأهيل (علاج طبيعي)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌriəˌbɪləˈteɪʃən",
+      "ar": "رِيَبِلَتِيْشَن"
+    },
+    "uk": {
+      "ipa": "rɪhəˌbɪlɪˈteɪʃən",
+      "ar": "رِهَبِلِتِيْشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "therapist",
+    "meaning": "أخصائي علاج طبيعي (علاج طبيعي)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈθɛrəpəst",
+      "ar": "ثِرَپَست"
+    },
+    "uk": {
+      "ipa": "ˈθɛrəˌpɪst",
+      "ar": "ثِرَپِست"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "mobility",
+    "meaning": "القدرة على الحركة (علاج طبيعي)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "moʊˈbɪləti",
+      "ar": "مُوبِلَتِي"
+    },
+    "uk": {
+      "ipa": "məʊˈbɪlɪti",
+      "ar": "مُوبِلِتِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "flexibility",
+    "meaning": "المرونة الحركية (علاج طبيعي)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌflɛksəˈbɪləti",
+      "ar": "فلِكسَبِلَتِي"
+    },
+    "uk": {
+      "ipa": "ˌflɛksɪˈbɪlɪti",
+      "ar": "فلِكسِبِلِتِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "posture",
+    "meaning": "قوام / وضعية الجسم (علاج طبيعي)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈpɑstʃɝ",
+      "ar": "پَاستشِر"
+    },
+    "uk": {
+      "ipa": "ˈpɒstʃə",
+      "ar": "پُستشَه"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "joint",
+    "meaning": "مفصل (علاج طبيعي)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈdʒɔɪnt",
+      "ar": "دجُوينت"
+    },
+    "uk": {
+      "ipa": "ˈdʒɔɪnt",
+      "ar": "دجُوينت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "muscle",
+    "meaning": "عضلة (علاج طبيعي)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈməsəl",
+      "ar": "مَسَل"
+    },
+    "uk": {
+      "ipa": "ˈmʌsəl",
+      "ar": "مَسَل"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "ligament",
+    "meaning": "رباط مفصلي (علاج طبيعي)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈlɪɡəmənt",
+      "ar": "لِجَمَنت"
+    },
+    "uk": {
+      "ipa": "ˈlɪɡəmənt",
+      "ar": "لِجَمَنت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "tendon",
+    "meaning": "وتر عضلي (علاج طبيعي)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈtɛndən",
+      "ar": "تِندَن"
+    },
+    "uk": {
+      "ipa": "ˈtɛndən",
+      "ar": "تِندَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "spine",
+    "meaning": "العمود الفقري (علاج طبيعي)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈspaɪn",
+      "ar": "سپَاين"
+    },
+    "uk": {
+      "ipa": "ˈspaɪn",
+      "ar": "سپَاين"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "sprain",
+    "meaning": "التواء مفصل (علاج طبيعي)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈspreɪn",
+      "ar": "سپرِيْن"
+    },
+    "uk": {
+      "ipa": "ˈspreɪn",
+      "ar": "سپرِيْن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "strain",
+    "meaning": "شد عضلي (علاج طبيعي)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈstreɪn",
+      "ar": "سترِيْن"
+    },
+    "uk": {
+      "ipa": "ˈstreɪn",
+      "ar": "سترِيْن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "stiffness",
+    "meaning": "تيبّس المفاصل (علاج طبيعي)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈstɪfnəs",
+      "ar": "ستِفنَس"
+    },
+    "uk": {
+      "ipa": "ˈstɪfnəs",
+      "ar": "ستِفنَس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "stretching",
+    "meaning": "تمارين إطالة (علاج طبيعي)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈstrɛtʃɪŋ",
+      "ar": "سترِتشِن"
+    },
+    "uk": {
+      "ipa": "ˈstrɛtʃɪŋ",
+      "ar": "سترِتشِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "balance",
+    "meaning": "توازن (علاج طبيعي)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈbæləns",
+      "ar": "بَالَنس"
+    },
+    "uk": {
+      "ipa": "ˈbæləns",
+      "ar": "بَالَنس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "gait",
+    "meaning": "طريقة المشي (علاج طبيعي)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɡeɪt",
+      "ar": "جِيْت"
+    },
+    "uk": {
+      "ipa": "ˈɡeɪt",
+      "ar": "جِيْت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "crutch",
+    "meaning": "عكاز (علاج طبيعي)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkrətʃ",
+      "ar": "كرَتش"
+    },
+    "uk": {
+      "ipa": "ˈkrʌtʃ",
+      "ar": "كرَتش"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "splint",
+    "meaning": "جبيرة (علاج طبيعي)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈsplɪnt",
+      "ar": "سپلِنت"
+    },
+    "uk": {
+      "ipa": "ˈsplɪnt",
+      "ar": "سپلِنت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "ultrasound",
+    "meaning": "موجات فوق صوتية (علاج طبيعي)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌəltrəˈsaʊnd",
+      "ar": "أَلترَسَاوند"
+    },
+    "uk": {
+      "ipa": "ˌʊltrəˈsaʊnd",
+      "ar": "أُلترَسَاوند"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "massage",
+    "meaning": "تدليك علاجي (علاج طبيعي)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "məˈsɑʒ",
+      "ar": "مَسَاچ"
+    },
+    "uk": {
+      "ipa": "ˈmæsɑːʒ",
+      "ar": "مَاسَاچ"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "exercise",
+    "meaning": "تمرين علاجي (علاج طبيعي)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɛksɝˌsaɪz",
+      "ar": "إِكسِرسَايز"
+    },
+    "uk": {
+      "ipa": "ˈɛksəˌsaɪz",
+      "ar": "إِكسَسَايز"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "nurse",
+    "meaning": "ممرض / ممرضة (تمريض)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈnɝs",
+      "ar": "نِرس"
+    },
+    "uk": {
+      "ipa": "ˈnɜːs",
+      "ar": "نِيس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "nursing",
+    "meaning": "التمريض (تمريض)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈnɝsɪŋ",
+      "ar": "نِرسِن"
+    },
+    "uk": {
+      "ipa": "ˈnɜːsɪŋ",
+      "ar": "نِيسِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "vitals",
+    "meaning": "العلامات الحيوية (تمريض)",
+    "pos": "noun",
+    "field": "medical",
+    "us": null,
+    "uk": {
+      "ipa": "ˈvaɪtəlz",
+      "ar": "ڤَايتَلز"
+    },
+    "needs_review": true,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "pulse",
+    "meaning": "النبض (تمريض)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈpəls",
+      "ar": "پَلس"
+    },
+    "uk": {
+      "ipa": "ˈpʌls",
+      "ar": "پَلس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "breathing",
+    "meaning": "التنفس (تمريض)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈbriðɪŋ",
+      "ar": "برِيذِن"
+    },
+    "uk": {
+      "ipa": "ˈbriːðɪŋ",
+      "ar": "برِيذِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "oxygen",
+    "meaning": "الأكسجين (تمريض)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɑksədʒən",
+      "ar": "آكسَدجَن"
+    },
+    "uk": {
+      "ipa": "ˈɒksɪdʒən",
+      "ar": "أُكسِدجَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "bandage",
+    "meaning": "ضمادة (تمريض)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈbændɪdʒ",
+      "ar": "بَاندِدج"
+    },
+    "uk": {
+      "ipa": "ˈbændɪdʒ",
+      "ar": "بَاندِدج"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "dressing",
+    "meaning": "غيار جروح (تمريض)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈdrɛsɪŋ",
+      "ar": "درِسِن"
+    },
+    "uk": {
+      "ipa": "ˈdrɛsɪŋ",
+      "ar": "درِسِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "sterile",
+    "meaning": "معقّم (تمريض)",
+    "pos": "adjective",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈstɛrəl",
+      "ar": "ستِرَل"
+    },
+    "uk": {
+      "ipa": "ˈstɛraɪl",
+      "ar": "ستِرَايل"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "syringe",
+    "meaning": "حقنة / سرنجة (تمريض)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈsɪrɪndʒ",
+      "ar": "سِرِندج"
+    },
+    "uk": {
+      "ipa": "sɪˈrɪndʒ",
+      "ar": "سِرِندج"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "injection",
+    "meaning": "حقن (تمريض)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌɪnˈdʒɛkʃən",
+      "ar": "إِندجِكشَن"
+    },
+    "uk": {
+      "ipa": "ɪnˈdʒɛkʃən",
+      "ar": "إِندجِكشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "catheter",
+    "meaning": "قسطرة (تمريض)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkæθətɝ",
+      "ar": "كَاثَدِر"
+    },
+    "uk": {
+      "ipa": "ˈkæθɛtə",
+      "ar": "كَاثِتَه"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "triage",
+    "meaning": "فرز الحالات حسب الخطورة (تمريض)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈtraɪɪdʒ",
+      "ar": "ترَايِدج"
+    },
+    "uk": {
+      "ipa": "ˈtriːɑːʒ",
+      "ar": "ترِيَاچ"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "discharge",
+    "meaning": "خروج المريض من المستشفى (تمريض)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈdɪsˌtʃɑrdʒ",
+      "ar": "دِستشَاردج"
+    },
+    "uk": null,
+    "needs_review": true,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "admission",
+    "meaning": "دخول المريض للمستشفى (تمريض)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ædˈmɪʃən",
+      "ar": "أَدمِشَن"
+    },
+    "uk": {
+      "ipa": "ədˈmɪʃən",
+      "ar": "أَدمِشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "chart",
+    "meaning": "ملف المريض (تمريض)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈtʃɑrt",
+      "ar": "تشَارت"
+    },
+    "uk": {
+      "ipa": "ˈtʃɑːt",
+      "ar": "تشَات"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "thermometer",
+    "meaning": "مقياس حرارة (تمريض)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "θɝˈmɑmətɝ",
+      "ar": "ثِرمَامَدِر"
+    },
+    "uk": {
+      "ipa": "θɜːˈmɒmɪtə",
+      "ar": "ثِيمُمِتَه"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "stethoscope",
+    "meaning": "سمّاعة طبية (تمريض)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈstɛθəˌskoʊp",
+      "ar": "ستِثَسكُوپ"
+    },
+    "uk": {
+      "ipa": "ˈstɛθəˌskəʊp",
+      "ar": "ستِثَسكُوپ"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "gloves",
+    "meaning": "قفازات طبية (تمريض)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɡləvz",
+      "ar": "جلَڤز"
+    },
+    "uk": {
+      "ipa": "ˈɡlʌvz",
+      "ar": "جلَڤز"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "sanitation",
+    "meaning": "تعقيم ونظافة (تمريض)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌsænəˈteɪʃən",
+      "ar": "سَانَتِيْشَن"
+    },
+    "uk": {
+      "ipa": "ˌsænɪˈteɪʃən",
+      "ar": "سَانِتِيْشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "shift",
+    "meaning": "نوبة / شيفت (تمريض)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈʃɪft",
+      "ar": "شِفت"
+    },
+    "uk": {
+      "ipa": "ˈʃɪft",
+      "ar": "شِفت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "specimen",
+    "meaning": "عينة تحليل (تحاليل وأشعة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈspɛsəmən",
+      "ar": "سپِسَمَن"
+    },
+    "uk": {
+      "ipa": "ˈspɛsɪmən",
+      "ar": "سپِسِمَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "biopsy",
+    "meaning": "خزعة / عينة نسيج (تحاليل وأشعة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈbaɪɑpsi",
+      "ar": "بَايَاپسِي"
+    },
+    "uk": {
+      "ipa": "baɪˈɒpsi",
+      "ar": "بَايُپسِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "pathology",
+    "meaning": "علم الأمراض (تحاليل وأشعة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "pəˈθɑlədʒi",
+      "ar": "پَثَالَدجِي"
+    },
+    "uk": {
+      "ipa": "pæˈθɒlədʒi",
+      "ar": "پَاثُلَدجِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "radiology",
+    "meaning": "علم الأشعة (تحاليل وأشعة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌreɪdiˈɑlədʒi",
+      "ar": "رِيْدِيَالَدجِي"
+    },
+    "uk": {
+      "ipa": "ˌreɪdɪˈɒlədʒi",
+      "ar": "رِيْدُِلَدجِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "microscope",
+    "meaning": "ميكروسكوب (تحاليل وأشعة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈmaɪkrəˌskoʊp",
+      "ar": "مَايكرَسكُوپ"
+    },
+    "uk": {
+      "ipa": "ˈmaɪkrəˌskəʊp",
+      "ar": "مَايكرَسكُوپ"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "plasma",
+    "meaning": "بلازما الدم (تحاليل وأشعة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈplæzmə",
+      "ar": "پلَازمَه"
+    },
+    "uk": {
+      "ipa": "ˈplæzmə",
+      "ar": "پلَازمَه"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "platelet",
+    "meaning": "صفيحة دموية (تحاليل وأشعة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈpleɪtlət",
+      "ar": "پلِيْتلَت"
+    },
+    "uk": {
+      "ipa": "ˈpleɪtlət",
+      "ar": "پلِيْتلَت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "hemoglobin",
+    "meaning": "الهيموجلوبين (تحاليل وأشعة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˌhiməˈɡloʊbən",
+      "ar": "هِيمَجلُوبَن"
+    },
+    "uk": null,
+    "needs_review": true,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "glucose",
+    "meaning": "سكر الدم / جلوكوز (تحاليل وأشعة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈɡluˌkoʊs",
+      "ar": "جلُوكُوس"
+    },
+    "uk": {
+      "ipa": "ˈɡluːkəʊs",
+      "ar": "جلُوكُوس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "cholesterol",
+    "meaning": "الكوليسترول (تحاليل وأشعة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "kəˈlɛstɝˌɔl",
+      "ar": "كَلِستِرُول"
+    },
+    "uk": {
+      "ipa": "kəˈlɛstəˌrɒl",
+      "ar": "كَلِستَرُل"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "anemia",
+    "meaning": "أنيميا / فقر الدم (تحاليل وأشعة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "əˈnimiə",
+      "ar": "أَنِيمِيَه"
+    },
+    "uk": null,
+    "needs_review": true,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "urine",
+    "meaning": "البول (تحاليل وأشعة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈjɝən",
+      "ar": "يِرَن"
+    },
+    "uk": {
+      "ipa": "ˈjɔːrɪn",
+      "ar": "يُورِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "serum",
+    "meaning": "مصل الدم (تحاليل وأشعة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈsɪrəm",
+      "ar": "سِرَم"
+    },
+    "uk": {
+      "ipa": "ˈsɛrəm",
+      "ar": "سِرَم"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "culture",
+    "meaning": "مزرعة بكتيرية (تحاليل وأشعة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈkəltʃɝ",
+      "ar": "كَلتشِر"
+    },
+    "uk": {
+      "ipa": "ˈkʌltʃə",
+      "ar": "كَلتشَه"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "swab",
+    "meaning": "مسحة طبية (تحاليل وأشعة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈswɑb",
+      "ar": "سوَاب"
+    },
+    "uk": {
+      "ipa": "ˈswɒb",
+      "ar": "سوُب"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "screening",
+    "meaning": "فحص مبكر (تحاليل وأشعة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈskrinɪŋ",
+      "ar": "سكرِينِن"
+    },
+    "uk": {
+      "ipa": "ˈskriːnɪŋ",
+      "ar": "سكرِينِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "scan",
+    "meaning": "فحص بالأشعة (تحاليل وأشعة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈskæn",
+      "ar": "سكَان"
+    },
+    "uk": {
+      "ipa": "ˈskæn",
+      "ar": "سكَان"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "referral",
+    "meaning": "تحويل طبي (طب بشري)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "rɪˈfɝəl",
+      "ar": "رِفِرَل"
+    },
+    "uk": {
+      "ipa": "rɪˈfɜːrəl",
+      "ar": "رِفِيرَل"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "laboratory",
+    "meaning": "معمل تحاليل (تحاليل وأشعة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "ˈlæbrəˌtɔri",
+      "ar": "لَابرَتُورِي"
+    },
+    "uk": {
+      "ipa": "ləˈbɒrəˌtri",
+      "ar": "لَبُرَترِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
+  },
+  {
+    "word": "results",
+    "meaning": "نتائج التحاليل (تحاليل وأشعة)",
+    "pos": "noun",
+    "field": "medical",
+    "us": {
+      "ipa": "riˈzəlts",
+      "ar": "رِيزَلتس"
+    },
+    "uk": {
+      "ipa": "rɪˈzʌlts",
+      "ar": "رِزَلتس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true,
+    "auto_classified": false
   }
 ]

@@ -1,0 +1,166 @@
+word,meaning,pos,field
+diagnosis,تشخيص طبي (طب بشري),noun,medical
+symptom,عَرَض مرضي (طب بشري),noun,medical
+treatment,علاج (طب بشري),noun,medical
+prescription,روشتة / وصفة طبية (طب بشري),noun,medical
+patient,مريض (طب بشري),noun,medical
+physician,طبيب (طب بشري),noun,medical
+surgeon,جرّاح (طب بشري),noun,medical
+surgery,عملية جراحية (طب بشري),noun,medical
+anesthesia,تخدير (طب بشري),noun,medical
+infection,عدوى (طب بشري),noun,medical
+inflammation,التهاب (طب بشري),noun,medical
+fracture,كسر في العظم (طب بشري),noun,medical
+chronic,مزمن (طب بشري),adjective,medical
+acute,حاد (طب بشري),adjective,medical
+benign,حميد (ورم) (طب بشري),adjective,medical
+malignant,خبيث (ورم) (طب بشري),adjective,medical
+allergy,حساسية (طب بشري),noun,medical
+fatigue,إرهاق شديد (طب بشري),noun,medical
+fever,حمّى / ارتفاع حرارة (طب بشري),noun,medical
+nausea,غثيان (طب بشري),noun,medical
+dizziness,دوخة (طب بشري),noun,medical
+diabetes,مرض السكري (طب بشري),noun,medical
+hypertension,ارتفاع ضغط الدم (طب بشري),noun,medical
+asthma,الربو (طب بشري),noun,medical
+pneumonia,الالتهاب الرئوي (طب بشري),noun,medical
+cardiology,طب القلب (طب بشري),noun,medical
+neurology,طب الأعصاب (طب بشري),noun,medical
+pediatrics,طب الأطفال (طب بشري),noun,medical
+dermatology,طب الجلدية (طب بشري),noun,medical
+obstetrics,طب التوليد والنساء (طب بشري),noun,medical
+emergency,طوارئ (طب بشري),noun,medical
+prognosis,توقّع مسار المرض (طب بشري),noun,medical
+recovery,تعافٍ / شفاء (طب بشري),noun,medical
+clinic,عيادة (طب بشري),noun,medical
+ward,عنبر / قسم بالمستشفى (طب بشري),noun,medical
+dentist,طبيب أسنان (أسنان),noun,medical
+dental,خاص بالأسنان (أسنان),adjective,medical
+cavity,تسوّس الأسنان (أسنان),noun,medical
+enamel,مينا الأسنان (أسنان),noun,medical
+gum,اللثة (أسنان),noun,medical
+molar,ضرس (أسنان),noun,medical
+canine,ناب (أسنان),noun,medical
+filling,حشوة أسنان (أسنان),noun,medical
+crown,تاج / تلبيسة أسنان (أسنان),noun,medical
+extraction,خلع سن أو ضرس (أسنان),noun,medical
+braces,تقويم الأسنان (أسنان),noun,medical
+orthodontics,تقويم الأسنان (تخصص) (أسنان),noun,medical
+implant,زراعة أسنان (أسنان),noun,medical
+plaque,طبقة البلاك / الجير الأولي (أسنان),noun,medical
+tartar,الجير المتكلّس (أسنان),noun,medical
+abscess,خرّاج (أسنان),noun,medical
+gingivitis,التهاب اللثة (أسنان),noun,medical
+denture,طقم أسنان (أسنان),noun,medical
+canal,قناة الجذر (أسنان),noun,medical
+fluoride,الفلورايد (أسنان),noun,medical
+whitening,تبييض الأسنان (أسنان),noun,medical
+hygiene,نظافة الفم والأسنان (أسنان),noun,medical
+pharmacist,صيدلي (صيدلة),noun,medical
+pharmacy,صيدلية (صيدلة),noun,medical
+medication,دواء (صيدلة),noun,medical
+dosage,جرعة دوائية (صيدلة),noun,medical
+dose,جرعة (صيدلة),noun,medical
+capsule,كبسولة (صيدلة),noun,medical
+tablet,قرص دواء (صيدلة),noun,medical
+syrup,شراب دوائي (صيدلة),noun,medical
+ointment,مرهم (صيدلة),noun,medical
+antibiotic,مضاد حيوي (صيدلة),noun,medical
+analgesic,مسكّن للألم (صيدلة),noun,medical
+vaccine,لقاح / تطعيم (صيدلة),noun,medical
+interaction,تفاعل دوائي (صيدلة),noun,medical
+generic,دواء بديل (نفس المادة الفعالة) (صيدلة),adjective,medical
+refill,إعادة صرف دواء (صيدلة),noun,medical
+expiry,تاريخ انتهاء الصلاحية (صيدلة),noun,medical
+pharmacology,علم الأدوية (صيدلة),noun,medical
+formulation,تركيبة دوائية (صيدلة),noun,medical
+overdose,جرعة زائدة (صيدلة),noun,medical
+resistance,مقاومة بكتيرية للدواء (صيدلة),noun,medical
+absorption,امتصاص الدواء (صيدلة),noun,medical
+metabolism,التمثيل الغذائي / الأيض (صيدلة),noun,medical
+side effect,أثر جانبي (صيدلة),noun,medical
+oral,عن طريق الفم (صيدلة),adjective,medical
+topical,موضعي (على الجلد) (صيدلة),adjective,medical
+veterinarian,طبيب بيطري (بيطري),noun,medical
+veterinary,بيطري (بيطري),adjective,medical
+livestock,الماشية / الثروة الحيوانية (بيطري),noun,medical
+cattle,الأبقار (بيطري),noun,medical
+poultry,الدواجن (بيطري),noun,medical
+equine,خاص بالخيول (بيطري),adjective,medical
+feline,خاص بالقطط (بيطري),adjective,medical
+rabies,داء الكلب / السعار (بيطري),noun,medical
+parasite,طفيلي (بيطري),noun,medical
+vaccination,تطعيم حيواني (بيطري),noun,medical
+grooming,عناية بنظافة الحيوان (بيطري),noun,medical
+shelter,مأوى حيوانات (بيطري),noun,medical
+breed,سلالة (بيطري),noun,medical
+dehydration,جفاف (بيطري),noun,medical
+neutering,تعقيم الحيوانات الأليفة (بيطري),noun,medical
+quarantine,حجر صحي (بيطري),noun,medical
+zoonotic,مشترك بين الحيوان والإنسان (بيطري),adjective,medical
+herd,قطيع (بيطري),noun,medical
+hoof,حافر (بيطري),noun,medical
+paw,كف الحيوان (بيطري),noun,medical
+physiotherapy,العلاج الطبيعي (علاج طبيعي),noun,medical
+rehabilitation,إعادة التأهيل (علاج طبيعي),noun,medical
+therapist,أخصائي علاج طبيعي (علاج طبيعي),noun,medical
+mobility,القدرة على الحركة (علاج طبيعي),noun,medical
+flexibility,المرونة الحركية (علاج طبيعي),noun,medical
+posture,قوام / وضعية الجسم (علاج طبيعي),noun,medical
+joint,مفصل (علاج طبيعي),noun,medical
+muscle,عضلة (علاج طبيعي),noun,medical
+ligament,رباط مفصلي (علاج طبيعي),noun,medical
+tendon,وتر عضلي (علاج طبيعي),noun,medical
+spine,العمود الفقري (علاج طبيعي),noun,medical
+sprain,التواء مفصل (علاج طبيعي),noun,medical
+strain,شد عضلي (علاج طبيعي),noun,medical
+stiffness,تيبّس المفاصل (علاج طبيعي),noun,medical
+stretching,تمارين إطالة (علاج طبيعي),noun,medical
+balance,توازن (علاج طبيعي),noun,medical
+gait,طريقة المشي (علاج طبيعي),noun,medical
+crutch,عكاز (علاج طبيعي),noun,medical
+splint,جبيرة (علاج طبيعي),noun,medical
+ultrasound,موجات فوق صوتية (علاج طبيعي),noun,medical
+massage,تدليك علاجي (علاج طبيعي),noun,medical
+exercise,تمرين علاجي (علاج طبيعي),noun,medical
+nurse,ممرض / ممرضة (تمريض),noun,medical
+nursing,التمريض (تمريض),noun,medical
+vitals,العلامات الحيوية (تمريض),noun,medical
+pulse,النبض (تمريض),noun,medical
+breathing,التنفس (تمريض),noun,medical
+oxygen,الأكسجين (تمريض),noun,medical
+bandage,ضمادة (تمريض),noun,medical
+dressing,غيار جروح (تمريض),noun,medical
+sterile,معقّم (تمريض),adjective,medical
+syringe,حقنة / سرنجة (تمريض),noun,medical
+injection,حقن (تمريض),noun,medical
+catheter,قسطرة (تمريض),noun,medical
+triage,فرز الحالات حسب الخطورة (تمريض),noun,medical
+discharge,خروج المريض من المستشفى (تمريض),noun,medical
+admission,دخول المريض للمستشفى (تمريض),noun,medical
+chart,ملف المريض (تمريض),noun,medical
+thermometer,مقياس حرارة (تمريض),noun,medical
+stethoscope,سمّاعة طبية (تمريض),noun,medical
+gloves,قفازات طبية (تمريض),noun,medical
+sanitation,تعقيم ونظافة (تمريض),noun,medical
+shift,نوبة / شيفت (تمريض),noun,medical
+specimen,عينة تحليل (تحاليل وأشعة),noun,medical
+biopsy,خزعة / عينة نسيج (تحاليل وأشعة),noun,medical
+pathology,علم الأمراض (تحاليل وأشعة),noun,medical
+radiology,علم الأشعة (تحاليل وأشعة),noun,medical
+microscope,ميكروسكوب (تحاليل وأشعة),noun,medical
+plasma,بلازما الدم (تحاليل وأشعة),noun,medical
+platelet,صفيحة دموية (تحاليل وأشعة),noun,medical
+hemoglobin,الهيموجلوبين (تحاليل وأشعة),noun,medical
+glucose,سكر الدم / جلوكوز (تحاليل وأشعة),noun,medical
+cholesterol,الكوليسترول (تحاليل وأشعة),noun,medical
+anemia,أنيميا / فقر الدم (تحاليل وأشعة),noun,medical
+urine,البول (تحاليل وأشعة),noun,medical
+serum,مصل الدم (تحاليل وأشعة),noun,medical
+culture,مزرعة بكتيرية (تحاليل وأشعة),noun,medical
+swab,مسحة طبية (تحاليل وأشعة),noun,medical
+screening,فحص مبكر (تحاليل وأشعة),noun,medical
+scan,فحص بالأشعة (تحاليل وأشعة),noun,medical
+referral,تحويل طبي (طب بشري),noun,medical
+laboratory,معمل تحاليل (تحاليل وأشعة),noun,medical
+results,نتائج التحاليل (تحاليل وأشعة),noun,medical

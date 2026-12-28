@@ -38,6 +38,7 @@ const SENTENCE_TRACKS = [
   ["it", "الـ IT"],
   ["hr", "الـ HR"],
   ["business", "بيئة العمل"],
+  ["medical", "المجال الطبي"],
 ];
 
 function SentencesTab() {
