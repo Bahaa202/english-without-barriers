@@ -1,11 +1,50 @@
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
+import { VitePWA } from 'vite-plugin-pwa'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/english-without-barriers/',
   devtools: {
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
   },
-  plugins: [react()],
+  plugins: [
+    react(),
+    VitePWA({
+      registerType: 'autoUpdate',
+      includeAssets: ['favicon.svg', 'icon-192.png', 'icon-512.png'],
+      manifest: {
+        name: 'إتقان أكاديمي — English Without Barriers',
+        short_name: 'إتقان أكاديمي',
+        description: 'منصة مجانية لتعلّم الإنجليزية للعمل والنطق البريطاني والأمريكي والقواعد من A1 حتى C1.',
+        lang: 'ar',
+        dir: 'rtl',
+        start_url: '/english-without-barriers/',
+        scope: '/english-without-barriers/',
+        display: 'standalone',
+        background_color: '#f4f5f1',
+        theme_color: '#3f6f64',
+        icons: [
+          {
+            src: 'icon-192.png',
+            sizes: '192x192',
+            type: 'image/png',
+            purpose: 'any maskable',
+          },
+          {
+            src: 'icon-512.png',
+            sizes: '512x512',
+            type: 'image/png',
+            purpose: 'any maskable',
+          },
+        ],
+      },
+      workbox: {
+        globPatterns: ['**/*.{js,css,html,svg,png,json,webmanifest}'],
+        maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
+        navigateFallback: '/english-without-barriers/index.html',
+      },
+    }),
+  ],
 })
