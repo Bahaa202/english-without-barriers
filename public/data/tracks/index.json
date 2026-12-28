@@ -1,0 +1,96 @@
+{
+  "total_words": 6438,
+  "total_goal": 11200,
+  "tracks": [
+    {
+      "id": "general",
+      "name": "عام",
+      "goal": 5400,
+      "count": 5345,
+      "needs_review": 728,
+      "unreviewed_meanings": 5345,
+      "file": "data/tracks/general.json",
+      "bytes": 1219659
+    },
+    {
+      "id": "customer-service",
+      "name": "خدمة العملاء",
+      "goal": 800,
+      "count": 189,
+      "needs_review": 22,
+      "unreviewed_meanings": 97,
+      "file": "data/tracks/customer-service.json",
+      "bytes": 48718
+    },
+    {
+      "id": "sales",
+      "name": "المبيعات",
+      "goal": 700,
+      "count": 108,
+      "needs_review": 5,
+      "unreviewed_meanings": 56,
+      "file": "data/tracks/sales.json",
+      "bytes": 26167
+    },
+    {
+      "id": "marketing",
+      "name": "التسويق",
+      "goal": 700,
+      "count": 113,
+      "needs_review": 10,
+      "unreviewed_meanings": 55,
+      "file": "data/tracks/marketing.json",
+      "bytes": 29039
+    },
+    {
+      "id": "it",
+      "name": "تكنولوجيا المعلومات",
+      "goal": 1500,
+      "count": 199,
+      "needs_review": 40,
+      "unreviewed_meanings": 76,
+      "file": "data/tracks/it.json",
+      "bytes": 47861
+    },
+    {
+      "id": "business",
+      "name": "البيزنس",
+      "goal": 500,
+      "count": 172,
+      "needs_review": 13,
+      "unreviewed_meanings": 115,
+      "file": "data/tracks/business.json",
+      "bytes": 43143
+    },
+    {
+      "id": "hr",
+      "name": "الوظيفة والـ HR",
+      "goal": 400,
+      "count": 86,
+      "needs_review": 7,
+      "unreviewed_meanings": 42,
+      "file": "data/tracks/hr.json",
+      "bytes": 21330
+    },
+    {
+      "id": "interviews",
+      "name": "المقابلات",
+      "goal": 400,
+      "count": 61,
+      "needs_review": 5,
+      "unreviewed_meanings": 23,
+      "file": "data/tracks/interviews.json",
+      "bytes": 16583
+    },
+    {
+      "id": "medical",
+      "name": "المجال الطبي",
+      "goal": 800,
+      "count": 165,
+      "needs_review": 11,
+      "unreviewed_meanings": 0,
+      "file": "data/tracks/medical.json",
+      "bytes": 45237
+    }
+  ]
+}

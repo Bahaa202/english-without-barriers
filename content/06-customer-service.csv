@@ -1,0 +1,76 @@
+word,meaning,pos,field
+empathy,تفهّم مشاعر العميل,noun,customer-service
+courtesy,لطف ولياقة في التعامل,noun,customer-service
+etiquette,آداب التواصل المهني,noun,customer-service
+assurance,تأكيد وطمأنة للعميل,noun,customer-service
+acknowledgment,اعتراف وتأكيد استلام,noun,customer-service
+escalation,تصعيد الشكوى لمستوى أعلى,noun,customer-service
+ownership,تحمّل مسؤولية حل المشكلة,noun,customer-service
+rapport,بناء علاقة ودّية مع العميل,noun,customer-service
+deescalate,تهدئة عميل غاضب,verb,customer-service
+reassure,يطمئن العميل,verb,customer-service
+accommodate,يلبّي طلب العميل بمرونة,verb,customer-service
+expedite,يسرّع تنفيذ الطلب,verb,customer-service
+prioritize,يعطي أولوية لحالة عاجلة,verb,customer-service
+waive,يعفي من رسوم أو غرامة,verb,customer-service
+reimburse,يعوّض العميل ماليًا,verb,customer-service
+deduct,يخصم مبلغًا من الحساب,verb,customer-service
+overcharge,يحاسب العميل بمبلغ زائد,verb,customer-service
+dispute,اعتراض على معاملة أو فاتورة,noun,customer-service
+duplicate,مكرر (عملية أو طلب),adjective,customer-service
+pending,قيد الانتظار أو المعالجة,adjective,customer-service
+processing,جارٍ التنفيذ,noun,customer-service
+shipped,تم شحنه,adjective,customer-service
+transit,في طريق التوصيل,noun,customer-service
+backorder,طلب مؤجل لنفاد المخزون,noun,customer-service
+restock,إعادة توفير بالـ مخزون,verb,customer-service
+defective,به عيب صناعة,adjective,customer-service
+expired,منتهي الصلاحية,adjective,customer-service
+unauthorized,غير مصرّح به,adjective,customer-service
+suspended,موقوف مؤقتًا (حساب),adjective,customer-service
+reactivate,إعادة تفعيل الحساب,verb,customer-service
+eligibility,أهلية الحصول على خدمة أو استرداد,noun,customer-service
+timeframe,الإطار الزمني المتوقع,noun,customer-service
+turnaround,مدة إنجاز الطلب,noun,customer-service
+hold,وضع المكالمة على الانتظار,noun,customer-service
+mute,كتم صوت المايك,verb,customer-service
+voicemail,بريد صوتي,noun,customer-service
+extension,رقم داخلي بالتحويلة,noun,customer-service
+transcript,نص مكتوب للمحادثة,noun,customer-service
+survey,استبيان رضا العملاء,noun,customer-service
+resolution,حل نهائي للمشكلة,noun,customer-service
+courteous,مهذّب ومحترم,adjective,customer-service
+prompt,سريع وفوري في الرد,adjective,customer-service
+thorough,شامل ودقيق,adjective,customer-service
+attentive,منتبه ومركز مع العميل,adjective,customer-service
+inconvenience,إزعاج أو تعطيل,noun,customer-service
+sincerely,بكل صدق وإخلاص,adverb,customer-service
+appreciate,يقدّر ويشكر,verb,customer-service
+clarification,توضيح إضافي,noun,customer-service
+paraphrase,إعادة صياغة للتأكد من الفهم,verb,customer-service
+confirm,يؤكد البيانات أو الموعد,verb,customer-service
+follow,يتابع الحالة بعد الحل,verb,customer-service
+uninterrupted,بدون انقطاع,adjective,customer-service
+outage,انقطاع بالخدمة,noun,customer-service
+workaround,حل بديل مؤقت,noun,customer-service
+step,خطوة إرشادية,noun,customer-service
+manual,دليل استخدام,noun,customer-service
+policy,سياسة الشركة,noun,customer-service
+guideline,إرشاد تنظيمي,noun,customer-service
+refundability,قابلية الاسترداد,noun,customer-service
+delivery,توصيل الطلب,noun,customer-service
+courier,شركة أو مندوب الشحن,noun,customer-service
+pickup,استلام من الفرع أو المكان,noun,customer-service
+dropoff,تسليم الطرد لنقطة الشحن,noun,customer-service
+address,عنوان التوصيل,noun,customer-service
+recipient,المستلم,noun,customer-service
+sender,المرسل,noun,customer-service
+signature,توقيع الاستلام,noun,customer-service
+note,ملاحظة على ملف العميل,noun,customer-service
+loyalty,ولاء العميل,noun,customer-service
+retention,الاحتفاظ بالعملاء,noun,customer-service
+churn,معدل فقدان العملاء,noun,customer-service
+onboarding,مساعدة العميل الجديد بالبداية,noun,customer-service
+greeting,تحية بداية المكالمة,noun,customer-service
+closing,ختام المكالمة بلطف,noun,customer-service
+feedback,تقييم وملاحظات العميل,noun,customer-service

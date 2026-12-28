@@ -1,0 +1,113 @@
+word,meaning,pos,field
+frontend,واجهة المستخدم الأمامية,noun,it
+backend,النظام الخلفي والسيرفر,noun,it
+fullstack,تطوير متكامل (أمامي وخلفي),adjective,it
+repository,مستودع كود,noun,it
+commit,حفظ تعديلات في Git,verb,it
+branch,فرع برمجي,noun,it
+merge,دمج فروع الكود,verb,it
+conflict,تعارض في دمج الكود,noun,it
+container,حاوية برمجية,noun,it
+kubernetes,منظومة إدارة الحاويات,noun,it
+microservice,خدمة برمجية مصغّرة,noun,it
+monolith,نظام برمجي موحّد,noun,it
+endpoint,نقطة اتصال API,noun,it
+webhook,إشعار تلقائي بين الأنظمة,noun,it
+payload,حزمة البيانات المرسلة,noun,it
+middleware,طبقة برمجية وسيطة,noun,it
+authentication,التحقق من الهوية,noun,it
+authorization,إدارة الصلاحيات,noun,it
+token,رمز دخول أو تحقق,noun,it
+session,جلسة مستخدم,noun,it
+cookie,ملف تعريف ارتباط,noun,it
+vulnerability,ثغرة أمنية,noun,it
+exploit,استغلال ثغرة أمنية,verb,it
+phishing,تصيّد إلكتروني,noun,it
+ransomware,برمجية فدية خبيثة,noun,it
+penetration,اختبار اختراق,noun,it
+certificate,شهادة أمان رقمية,noun,it
+subnet,شبكة فرعية,noun,it
+gateway,بوابة شبكة,noun,it
+proxy,خادم وسيط,noun,it
+switch,موزّع شبكة,noun,it
+packet,حزمة بيانات بالشبكة,noun,it
+latency,زمن التأخير بالشبكة,noun,it
+throughput,معدل نقل البيانات,noun,it
+uptime,مدة استقرار الخدمة,noun,it
+downtime,وقت توقف الخدمة,noun,it
+outage,انقطاع مفاجئ للخدمة,noun,it
+incident,حادث تقني,noun,it
+monitoring,مراقبة الأنظمة,noun,it
+alert,تنبيه تقني,noun,it
+dashboard,لوحة تحكم ومؤشرات,noun,it
+migration,ترحيل بيانات أو نظام,noun,it
+rollback,التراجع لإصدار سابق,noun,it
+staging,بيئة تجريبية قبل الإطلاق,noun,it
+production,بيئة التشغيل الفعلية,noun,it
+runtime,بيئة تشغيل البرنامج,noun,it
+compiler,مُترجِم كود برمجي,noun,it
+debugger,أداة تتبع الأخطاء,noun,it
+refactor,إعادة تنظيم وتحسين الكود,verb,it
+deprecated,مهجور / سيتم إيقافه,adjective,it
+dependency,مكتبة أو اعتمادية برمجية,noun,it
+thread,خيط تنفيذ برمجي,noun,it
+queue,طابور معالجة مهام,noun,it
+webhook,رابط استقبال أحداث,noun,it
+schema,هيكل قاعدة البيانات,noun,it
+index,فهرس قاعدة بيانات,noun,it
+replication,نسخ متزامن للبيانات,noun,it
+sharding,تجزئة قاعدة البيانات,noun,it
+snapshot,لقطة احتياطية فورية,noun,it
+virtualization,المحاكاة الافتراضية,noun,it
+hypervisor,مشغّل الأنظمة الافتراضية,noun,it
+automation,أتمتة العمليات,noun,it
+provisioning,تجهيز الموارد السحابية,noun,it
+orchestration,تنسيق الخدمات تلقائيًا,noun,it
+scalability,قابلية التوسّع,noun,it
+redundancy,وجود بديل احتياطي,noun,it
+failover,تحويل تلقائي للاحتياطي,noun,it
+load,حِمل وضغط على السيرفر,noun,it
+cluster,عنقود خوادم مترابطة,noun,it
+node,عقدة أو خادم داخل الشبكة,noun,it
+daemon,خدمة تعمل بالخلفية,noun,it
+kernel,نواة نظام التشغيل,noun,it
+shell,مفسّر الأوامر,noun,it
+permission,صلاحية وصول,noun,it
+symlink,رابط رمزي لملف,noun,it
+cron,جدولة مهام تلقائية,noun,it
+archive,أرشفة وضغط ملفات,verb,it
+socket,مقبس اتصال شبكي,noun,it
+localhost,الجهاز المحلي,noun,it
+hostname,اسم الجهاز على الشبكة,noun,it
+regex,تعبير نمطي للبحث,noun,it
+variable,متغير برمجي,noun,it
+constant,ثابت برمجي,noun,it
+function,دالة برمجية,noun,it
+loop,حلقة تكرار,noun,it
+array,مصفوفة بيانات,noun,it
+object,كائن برمجي,noun,it
+inheritance,وراثة الخصائص البرمجية,noun,it
+encapsulation,تغليف البيانات البرمجي,noun,it
+interface,واجهة ربط برمجية,noun,it
+async,غير متزامن,adjective,it
+callback,دالة استدعاء بعد التنفيذ,noun,it
+timeout,انتهاء مهلة الاتصال,noun,it
+serialization,تحويل البيانات لتنسيق نقل,noun,it
+pagination,تقسيم النتائج لصفحات,noun,it
+benchmark,اختبار قياس أداء,noun,it
+analytics,تحليلات بيانات,noun,it
+iteration,دورة تطوير متكررة,noun,it
+sprint,فترة عمل سريعة (أجايل),noun,it
+backlog,قائمة المهام المنتظرة,noun,it
+roadmap,خارطة طريق المنتج,noun,it
+specification,مواصفات تقنية,noun,it
+documentation,توثيق فني,noun,it
+onboarding,تهيئة المستخدم أو المطور,noun,it
+accessibility,سهولة الوصول للجميع,noun,it
+responsive,متجاوب مع كل الشاشات,adjective,it
+cache,ذاكرة تخزين مؤقت,noun,it
+bandwidth,سعة نقل الإنترنت,noun,it
+ethernet,كابل شبكة سلكي,noun,it
+firmware,برنامج ثابت للجهاز,noun,it
+bios,نظام الإدخال والإخراج الأساسي,noun,it
+troubleshoot,تشخيص وحل الأعطال,verb,it

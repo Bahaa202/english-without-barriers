@@ -1,0 +1,101 @@
+word,meaning,pos,field
+stakeholder,صاحب مصلحة في المشروع,noun,business
+executive,مسؤول تنفيذي,noun,business
+governance,حوكمة وإشراف إداري,noun,business
+compliance,الالتزام باللوائح والقوانين,noun,business
+regulation,لائحة أو قانون منظم,noun,business
+audit,تدقيق مالي أو إداري,noun,business
+budgeting,إعداد الميزانية,noun,business
+liquidity,السيولة المالية,noun,business
+valuation,تقييم قيمة الشركة,noun,business
+equity,حصة ملكية,noun,business
+dividend,توزيع أرباح للمساهمين,noun,business
+liability,التزام مالي أو مديونية,noun,business
+overhead,مصروفات تشغيلية ثابتة,noun,business
+cashflow,تدفق نقدي,noun,business
+projection,توقع مالي مستقبلي,noun,business
+merger,اندماج شركتين,noun,business
+acquisition,استحواذ على شركة,noun,business
+subsidiary,شركة تابعة,noun,business
+headquarters,المقر الرئيسي,noun,business
+franchise,امتياز تجاري,noun,business
+outsourcing,إسناد مهام لجهة خارجية,noun,business
+logistics,إدارة سلاسل الإمداد والشحن,noun,business
+benchmark,معيار أداء قياسي,noun,business
+deliverable,مخرج نهائي مطلوب تسليمه,noun,business
+milestone,محطة رئيسية بالمشروع,noun,business
+scope,نطاق عمل المشروع,noun,business
+blocker,عائق يوقف التقدم,noun,business
+alignment,توافق الأهداف بين الفرق,noun,business
+delegation,تفويض المهام,noun,business
+accountability,المساءلة وتحمل المسؤولية,noun,business
+transparency,الشفافية,noun,business
+integrity,النزاهة المهنية,noun,business
+productivity,الإنتاجية,noun,business
+efficiency,الكفاءة,noun,business
+profitability,الربحية,noun,business
+scalability,قابلية نمو المشروع,noun,business
+sustainability,الاستدامة,noun,business
+agenda,جدول أعمال الاجتماع,noun,business
+minutes,محضر الاجتماع المكتوب,noun,business
+consensus,إجماع واتفاق جماعي,noun,business
+amendment,تعديل على عقد أو سياسة,noun,business
+confidentiality,السرية وحفظ المعلومات,noun,business
+clause,بند داخل العقد,noun,business
+endorsement,تأييد أو اعتماد رسمي,noun,business
+memo,مذكرة داخلية رسمية,noun,business
+recruitment,استقطاب وتعيين الموظفين,noun,hr
+headhunting,صيد الكفاءات النادرة,noun,hr
+shortlisting,انتقاء القائمة القصيرة,noun,hr
+onboarding,إدماج الموظف الجديد,noun,hr
+offboarding,إجراءات مغادرة الموظف,noun,hr
+appraisal,تقييم الأداء السنوي,noun,hr
+retention,الاحتفاظ بالموظفين,noun,hr
+turnover,معدل ترك العمل,noun,hr
+absenteeism,الغياب المتكرر,noun,hr
+payroll,كشف صرف الرواتب,noun,hr
+stipend,بدل مالي شهري,noun,hr
+allowance,بدل إضافي (سفر/مواصلات),noun,hr
+deduction,استقطاع من الراتب,noun,hr
+overtime,ساعات عمل إضافية,noun,hr
+sabbatical,إجازة طويلة للتطوير,noun,hr
+probation,فترة اختبار الوظيفة,noun,hr
+grievance,شكوى أو تظلّم وظيفي,noun,hr
+mediation,وساطة لحل خلاف,noun,hr
+harassment,تحرش أو مضايقة (محظور),noun,hr
+diversity,تنوع ثقافي ووظيفي,noun,hr
+inclusion,دمج واحتواء الجميع,noun,hr
+ergonomics,ملاءمة بيئة العمل للصحة,noun,hr
+burnout,إرهاق نفسي من ضغط العمل,noun,hr
+engagement,اندماج الموظف وحماسه,noun,hr
+morale,الروح المعنوية للفريق,noun,hr
+competency,جدارة وكفاءة مهنية,noun,hr
+certification,شهادة مهنية معتمدة,noun,hr
+mentorship,توجيه وإرشاد مهني,noun,hr
+succession,تخطيط التعاقب القيادي,noun,hr
+compliance,التزام بقوانين العمل,noun,hr
+introduction,تعريف بالنفس في المقابلة,noun,interviews
+articulate,فصيح وواضح في التعبير,adjective,interviews
+concise,موجز ومركز بالإجابة,adjective,interviews
+composed,متماسك وهادئ تحت الضغط,adjective,interviews
+proactive,مبادر قبل ظهور المشكلة,adjective,interviews
+resourceful,يبتكر حلولًا بإمكانات قليلة,adjective,interviews
+detail,يهتم بالتفاصيل الدقيقة,noun,interviews
+versatile,مرن ومتعدد المهارات,adjective,interviews
+dependable,يُعتمد عليه,adjective,interviews
+collaborative,متعاون مع الفريق,adjective,interviews
+leadership,روح القيادة,noun,interviews
+initiative,مبادرة شخصية,noun,interviews
+adaptability,القدرة على التكيّف,noun,interviews
+resilience,المرونة النفسية بعد الإخفاق,noun,interviews
+punctuality,الالتزام الدقيق بالمواعيد,noun,interviews
+professionalism,الاحترافية في التعامل,noun,interviews
+negotiable,قابل للتفاوض,adjective,interviews
+availability,مواعيد التفرغ والبدء,noun,interviews
+relocation,الانتقال لمدينة أو دولة أخرى,noun,interviews
+portfolio,ملف أعمال ومشاريع سابقة,noun,interviews
+achievement,إنجاز عملي قابل للقياس,noun,interviews
+challenge,تحدٍ مهني تم تجاوزه,noun,interviews
+strength,نقطة قوة بارزة,noun,interviews
+weakness,نقطة تحتاج تطوير,noun,interviews
+motivation,الدافع للانضمام للشركة,noun,interviews

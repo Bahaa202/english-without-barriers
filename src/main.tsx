@@ -102,8 +102,13 @@ function Root() {
   async function open(id: string) {
     setTab(id);
     if (id === "quiz") {
-      const r = await fetch(`${import.meta.env.BASE_URL}data/words.json`);
-      setQuiz(makeQuiz(await r.json()));
+      const mRes = await fetch(`${import.meta.env.BASE_URL}data/tracks/index.json`);
+      const m = (await mRes.json()) as { tracks: { id: string; file: string }[] };
+      const chosen = m.tracks.filter(t => t.id !== "general");
+      const lists = await Promise.all(
+        chosen.map(t => fetch(`${import.meta.env.BASE_URL}${t.file}`).then(r => r.json() as Promise<W[]>))
+      );
+      setQuiz(makeQuiz(lists.flat()));
     }
   }
 

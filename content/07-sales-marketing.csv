@@ -1,0 +1,91 @@
+word,meaning,pos,field
+quota,مستهدف مبيعات دوري,noun,sales
+pipeline,خط سير الصفقات,noun,sales
+prospecting,البحث عن عملاء محتملين,noun,sales
+cold,تواصل بارد أول مرة,adjective,sales
+outreach,التواصل مع عملاء جدد,noun,sales
+qualification,تأهيل العميل المحتمل,noun,sales
+objection,اعتراض العميل على العرض,noun,sales
+closing,إغلاق الصفقة,noun,sales
+upselling,الترقية لباقة أعلى,noun,sales
+cross,بيع منتج مكمل,adjective,sales
+proposal,عرض فني ومالي,noun,sales
+quotation,عرض سعر رسمي,noun,sales
+margin,هامش الربح,noun,sales
+markup,نسبة الزيادة فوق التكلفة,noun,sales
+commission,عمولة المبيعات,noun,sales
+incentive,حافز بيعي,noun,sales
+territory,منطقة بيعية,noun,sales
+forecast,توقع المبيعات المستقبلية,noun,sales
+referral,توصية من عميل حالي,noun,sales
+testimonial,شهادة عميل راضٍ,noun,sales
+renewal,تجديد الاشتراك أو العقد,noun,sales
+cancellation,إلغاء الصفقة أو الاشتراك,noun,sales
+procurement,قسم المشتريات,noun,sales
+wholesale,بيع بالجملة,noun,sales
+retail,بيع بالتجزئة,noun,sales
+concession,تنازل تفاوضي,noun,sales
+leverage,نقطة قوة في التفاوض,noun,sales
+compromise,حل وسط يرضي الطرفين,noun,sales
+deadline,موعد إغلاق العرض,noun,sales
+urgency,إحساس بالأهمية والاستعجال,noun,sales
+value,القيمة المضافة للعميل,noun,sales
+benefit,فائدة عملية للعميل,noun,sales
+feature,ميزة تقنية بالمنتج,noun,sales
+demonstration,عرض عملي للمنتج,noun,sales
+trial,فترة تجربة مجانية,noun,sales
+premium,باقة متميزة أو أعلى,adjective,sales
+starter,باقة مبدئية,adjective,sales
+enterprise,باقة شركات كبرى,noun,sales
+installment,قسط شهري,noun,sales
+rebate,خصم مسترد بعد الشراء,noun,sales
+persona,شخصية العميل المستهدف,noun,marketing
+positioning,التموضع الذهني للعلامة,noun,marketing
+differentiation,التمايز عن المنافسين,noun,marketing
+awareness,الوعي بالعلامة التجارية,noun,marketing
+consideration,مرحلة دراسة المنتج,noun,marketing
+funnel,قمع المبيعات والتسويق,noun,marketing
+impression,عدد مرات ظهور الإعلان,noun,marketing
+reach,عدد الأشخاص الذين وصلهم المحتوى,noun,marketing
+engagement,معدل التفاعل مع المنشور,noun,marketing
+organic,وصول مجاني غير مدفوع,adjective,marketing
+paid,إعلان ممول مدفوع,adjective,marketing
+targeting,استهداف الجمهور بدقة,noun,marketing
+retargeting,إعادة استهداف الزوار,noun,marketing
+optimization,تحسين الأداء والنتائج,noun,marketing
+headline,عنوان إعلاني جاذب,noun,marketing
+caption,نص مرافق للمنشور,noun,marketing
+copywriter,كاتب محتوى إعلاني,noun,marketing
+storytelling,سرد القصص التسويقي,noun,marketing
+viral,منتشر بسرعة كبيرة,adjective,marketing
+trending,رائج حاليًا,adjective,marketing
+hashtag,وسم تصنيف المحتوى,noun,marketing
+thumbnail,صورة مصغرة للفيديو,noun,marketing
+webinar,ندوة تعليمية أونلاين,noun,marketing
+podcast,محتوى صوتي متسلسل,noun,marketing
+newsletter,نشرة بريدية دورية,noun,marketing
+subscription,اشتراك متابعين,noun,marketing
+segmentation,تقسيم الجمهور لشرائح,noun,marketing
+demographic,بيانات ديموغرافية,noun,marketing
+attribution,نسبة المبيعات لمصدر الإعلان,noun,marketing
+bounce,خروج سريع من الصفحة,noun,marketing
+landing,صفحة هبوط مخصصة,noun,marketing
+keyword,كلمة مفتاحية للبحث,noun,marketing
+backlink,رابط خارجي يعزز الموقع,noun,marketing
+ranking,ترتيب الموقع في البحث,noun,marketing
+branding,بناء الهوية التجارية,noun,marketing
+guideline,دليل الهوية البصرية,noun,marketing
+typography,فن تنسيق الخطوط,noun,marketing
+palette,لوحة الألوان الرسمية,noun,marketing
+launch,إطلاق حملة أو منتج,noun,marketing
+seasonality,الموسمية في الطلب,noun,marketing
+sponsorship,رعاية فعاليات,noun,marketing
+publicity,انتشار إعلامي,noun,marketing
+press,صحافة وبيانات إعلامية,noun,marketing
+survey,استطلاع سوق,noun,marketing
+insight,رؤية تحليلية للسوق,noun,marketing
+competitor,منافس في السوق,noun,marketing
+benchmark,معيار مقارنة الأداء,noun,marketing
+retention,الاحتفاظ بالمتابع والعميل,noun,marketing
+acquisition,اكتساب عميل جديد,noun,marketing
+monetization,تحويل المحتوى لعائد,noun,marketing
