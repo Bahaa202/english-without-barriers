@@ -1,6 +1,7 @@
 import Grammar from "./Grammar";
 import Pronunciation from "./Pronunciation";
 import VoiceRecorder from "./VoiceRecorder";
+import InterviewSim from "./InterviewSim";
 import { Component, StrictMode, useState, type ReactNode } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
@@ -181,6 +182,7 @@ function Root() {
               ["sentences", "الجمل"],
               ["pronunciation", "النطق"],
               ["grammar", "القواعد"],
+              ["interview", "إنترفيو"],
               ["quiz", "كويز"],
             ].map(([id, label]) => (
               <button key={id} className={tab === id ? "active" : ""} onClick={() => open(id)}>
@@ -198,7 +200,7 @@ function Root() {
             {theme === "dark" ? (
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <circle cx="12" cy="12" r="4" />
-                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l1.41 1.41" />
               </svg>
             ) : (
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -221,6 +223,8 @@ function Root() {
       {tab === "pronunciation" && <Pronunciation />}
 
       {tab === "grammar" && <Grammar />}
+
+      {tab === "interview" && <InterviewSim />}
 
       {tab === "quiz" && <main>{quiz.length > 0 && <Quiz questions={quiz} />}</main>}
     </div>

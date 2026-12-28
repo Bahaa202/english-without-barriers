@@ -133,6 +133,7 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
       ewb_streak: Number(localStorage.getItem("ewb_streak") ?? 0),
       ewb_last_day: localStorage.getItem("ewb_last_day") ?? "",
       ewb_seen_cups: JSON.parse(localStorage.getItem("ewb_seen_cups") ?? "[]"),
+      ewb_interview_done: JSON.parse(localStorage.getItem("ewb_interview_done") ?? "[]"),
     };
     const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
     const url = URL.createObjectURL(blob);
@@ -162,6 +163,7 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
       if (typeof parsed.ewb_streak === "number") localStorage.setItem("ewb_streak", String(parsed.ewb_streak));
       if (typeof parsed.ewb_last_day === "string" && parsed.ewb_last_day) localStorage.setItem("ewb_last_day", parsed.ewb_last_day);
       if (Array.isArray(parsed.ewb_seen_cups)) localStorage.setItem("ewb_seen_cups", JSON.stringify(parsed.ewb_seen_cups));
+      if (Array.isArray(parsed.ewb_interview_done)) localStorage.setItem("ewb_interview_done", JSON.stringify(parsed.ewb_interview_done));
       window.location.reload();
     } catch {
       setPopup("حصل خطأ أثناء قراءة الملف. اتأكد إنه ملف JSON سليم.");
