@@ -2,10 +2,19 @@ import Coach from "./Coach";
 import { useEffect, useState } from "react";
 
 type Accent = { ipa: string; ar: string } | null;
-type Word = { word: string; meaning: string; field: string; uk: Accent; us: Accent };
+type Word = {
+  word: string;
+  meaning: string;
+  field: string;
+  uk: Accent;
+  us: Accent;
+  needs_review?: boolean;
+  meaning_reviewed?: boolean;
+  auto_classified?: boolean;
+};
 
 const TRACKS: Record<string, [string, number]> = {
-  general: ["عام", 5877], "customer-service": ["خدمة العملاء", 800],
+  general: ["عام", 5411], "customer-service": ["خدمة العملاء", 800],
   sales: ["المبيعات", 700], marketing: ["التسويق", 700], it: ["تكنولوجيا المعلومات", 1500],
   business: ["البيزنس", 500], hr: ["الوظيفة والـ HR", 400], interviews: ["المقابلات", 400],
 };
@@ -53,16 +62,18 @@ export default function App() {
 
   return (
     <main dir="rtl">
-      <header>
-        <h1>English Without Barriers</h1>
-        <p>اتكلم بوضوح، واشتغل بثقة. حفظت {saved.length} من {words.length}</p>
+      <header className="hero">
+        <div className="hero-badge">مشروع خيري مجاني 100% للشباب</div>
+        <h1>إتقان أكاديمي</h1>
+        <p className="hero-en" dir="ltr">English Without Barriers — Learn. Speak. Work. Succeed.</p>
+        <p className="hero-sub">اتكلم بوضوح بلهجة بريطانية أو أمريكية، واشتغل بثقة. حفظت <strong>{saved.length}</strong> من <strong>{words.length}</strong> كلمة</p>
       </header>
       <Coach saved={saved} total={words.length} />
 
       <nav className="tracks">
         <button className={field === "all" ? "active" : ""}
           onClick={() => { setField("all"); setLimit(60); }}>
-          <b>كل الكلمات</b><small>{words.length} / 6000</small>
+          <b>كل الكلمات</b><small dir="ltr">{words.length} / 6000</small>
           <progress value={words.length} max={6000} />
         </button>
         {Object.entries(TRACKS).map(([id, [name, goal]]) => {
@@ -70,7 +81,7 @@ export default function App() {
           return (
             <button key={id} className={field === id ? "active" : ""}
               onClick={() => { setField(field === id ? "all" : id); setLimit(60); }}>
-              <b>{name}</b><small>{n} / {goal}</small>
+              <b>{name}</b><small dir="ltr">{n} / {goal}</small>
               <progress value={n} max={goal} />
             </button>
           );
@@ -79,20 +90,25 @@ export default function App() {
 
       <div className="tools">
         <input value={query} onChange={e => setQuery(e.target.value)}
-          placeholder="دوّر بالعربي أو الإنجليزي" aria-label="بحث" />
-        <label>
+          placeholder="دوّر بالعربي أو الإنجليزي..." aria-label="بحث" />
+        <label className="slow-toggle">
           <input type="checkbox" checked={slow} onChange={e => setSlow(e.target.checked)} />
           نطق بطيء
         </label>
       </div>
 
-      {error && <p>الكلمات ما اتحملتش. اتأكد من public/data/words.json</p>}
+      {error && <p className="err">الكلمات ما اتحملتش. اتأكد من public/data/words.json</p>}
 
       <section className="grid">
         {shown.slice(0, limit).map(w => (
           <article key={`${w.field}-${w.word}`}>
-            <h2 dir="ltr">{w.word}</h2>
-            <p>{w.meaning}</p>
+            <div className="card-head">
+              <h2 dir="ltr">{w.word}</h2>
+              {w.meaning_reviewed === false && (
+                <span className="pill warn-pill" title="معنى تلقائي من FreeDict لم يُراجع بشريًا بعد">غير مراجَع</span>
+              )}
+            </div>
+            <p className="meaning">{w.meaning}</p>
             {(["uk", "us"] as const).map(a => (
               <button key={a} className={a}
                 onClick={() => speak(w.word, a === "uk" ? "en-GB" : "en-US", slow ? 0.6 : 0.95)}>
