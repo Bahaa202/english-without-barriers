@@ -6,11 +6,11 @@
       "id": "general",
       "name": "عام",
       "goal": 5400,
-      "count": 5477,
-      "needs_review": 639,
+      "count": 5461,
+      "needs_review": 638,
       "unreviewed_meanings": 0,
       "file": "data/tracks/general.json",
-      "bytes": 1395460
+      "bytes": 1391278
     },
     {
       "id": "customer-service",

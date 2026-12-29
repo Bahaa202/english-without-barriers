@@ -39430,23 +39430,6 @@
     "auto_classified": false
   },
   {
-    "word": "sucks",
-    "meaning": "سيّئ جدًا / مؤسف (عامية)",
-    "pos": "verb",
-    "field": "general",
-    "us": {
-      "ipa": "ˈsəks",
-      "ar": "سَكس"
-    },
-    "uk": {
-      "ipa": "ˈsʌks",
-      "ar": "سَكس"
-    },
-    "needs_review": false,
-    "meaning_reviewed": true,
-    "auto_classified": false
-  },
-  {
     "word": "negative",
     "meaning": "سلبي / نتيجة سلبية",
     "pos": "adjective",
@@ -58262,23 +58245,6 @@
     "auto_classified": true
   },
   {
-    "word": "prick",
-    "meaning": "وخز / يشكّ بإبرة (وقد تُستخدم شتيمة عامية)",
-    "pos": "noun",
-    "field": "general",
-    "us": {
-      "ipa": "ˈprɪk",
-      "ar": "پرِك"
-    },
-    "uk": {
-      "ipa": "ˈprɪk",
-      "ar": "پرِك"
-    },
-    "needs_review": false,
-    "meaning_reviewed": true,
-    "auto_classified": false
-  },
-  {
     "word": "global",
     "meaning": "عالمي",
     "pos": "",
@@ -63494,23 +63460,6 @@
     "auto_classified": false
   },
   {
-    "word": "dope",
-    "meaning": "مخدّرات (عامية) / رائع (عامية أمريكية)",
-    "pos": "noun",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdoʊp",
-      "ar": "دُوپ"
-    },
-    "uk": {
-      "ipa": "ˈdəʊp",
-      "ar": "دُوپ"
-    },
-    "needs_review": false,
-    "meaning_reviewed": true,
-    "auto_classified": false
-  },
-  {
     "word": "nest",
     "meaning": "عشّ (طائر) / يعشّش",
     "pos": "noun",
@@ -63590,23 +63539,6 @@
     "uk": {
       "ipa": "ˈɡrævɪti",
       "ar": "جرَاڤِتِي"
-    },
-    "needs_review": false,
-    "meaning_reviewed": true,
-    "auto_classified": false
-  },
-  {
-    "word": "booze",
-    "meaning": "مشروبات كحولية / خمور (عامية)",
-    "pos": "noun",
-    "field": "general",
-    "us": {
-      "ipa": "ˈbuz",
-      "ar": "بُوز"
-    },
-    "uk": {
-      "ipa": "ˈbuːz",
-      "ar": "بُوز"
     },
     "needs_review": false,
     "meaning_reviewed": true,
@@ -63720,23 +63652,6 @@
     "uk": {
       "ipa": "ˈiːts",
       "ar": "إيتس"
-    },
-    "needs_review": false,
-    "meaning_reviewed": true,
-    "auto_classified": false
-  },
-  {
-    "word": "vodka",
-    "meaning": "فودكا (مشروب كحولي)",
-    "pos": "noun",
-    "field": "general",
-    "us": {
-      "ipa": "ˈvɑdkə",
-      "ar": "ڤَادكَه"
-    },
-    "uk": {
-      "ipa": "ˈvɒdkə",
-      "ar": "ڤُدكَه"
     },
     "needs_review": false,
     "meaning_reviewed": true,
@@ -65850,23 +65765,6 @@
     "uk": {
       "ipa": "ˈtʃɑːntɪŋ",
       "ar": "تشَانتِن"
-    },
-    "needs_review": false,
-    "meaning_reviewed": true,
-    "auto_classified": false
-  },
-  {
-    "word": "dammit",
-    "meaning": "اللعنة! (تعبير غضب عامي غير رسمي)",
-    "pos": "interjection",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdæmɪt",
-      "ar": "دَامِت"
-    },
-    "uk": {
-      "ipa": "ˈdæmɪt",
-      "ar": "دَامِت"
     },
     "needs_review": false,
     "meaning_reviewed": true,
@@ -73579,23 +73477,6 @@
     "auto_classified": false
   },
   {
-    "word": "arse",
-    "meaning": "مؤخرة (لفظ عامي بريطاني فظ)",
-    "pos": "noun",
-    "field": "general",
-    "us": {
-      "ipa": "ˈɑrs",
-      "ar": "آرس"
-    },
-    "uk": {
-      "ipa": "ˈɑːs",
-      "ar": "آس"
-    },
-    "needs_review": false,
-    "meaning_reviewed": true,
-    "auto_classified": false
-  },
-  {
     "word": "ally",
     "meaning": "حليف / يتحالف مع",
     "pos": "noun",
@@ -76176,23 +76057,6 @@
     "auto_classified": false
   },
   {
-    "word": "screwing",
-    "meaning": "يشدّ برغيًا / يفسد (screw up عامية)",
-    "pos": "verb",
-    "field": "general",
-    "us": {
-      "ipa": "ˈskruɪŋ",
-      "ar": "سكرُوِن"
-    },
-    "uk": {
-      "ipa": "ˈskruːɪŋ",
-      "ar": "سكرُوِن"
-    },
-    "needs_review": false,
-    "meaning_reviewed": true,
-    "auto_classified": false
-  },
-  {
     "word": "kennedy",
     "meaning": "كينيدي (لقب عائلة Kennedy)",
     "pos": "noun",
@@ -76252,23 +76116,6 @@
     "uk": {
       "ipa": "ˈstrɪktli",
       "ar": "سترِكتلِي"
-    },
-    "needs_review": false,
-    "meaning_reviewed": true,
-    "auto_classified": false
-  },
-  {
-    "word": "sucked",
-    "meaning": "كان سيئًا جدًا (عامية) / امتصّ",
-    "pos": "verb",
-    "field": "general",
-    "us": {
-      "ipa": "ˈsəkt",
-      "ar": "سَكت"
-    },
-    "uk": {
-      "ipa": "ˈsʌkt",
-      "ar": "سَكت"
     },
     "needs_review": false,
     "meaning_reviewed": true,
@@ -77092,23 +76939,6 @@
     "auto_classified": false
   },
   {
-    "word": "brandy",
-    "meaning": "براندي (مشروب كحولي)",
-    "pos": "noun",
-    "field": "general",
-    "us": {
-      "ipa": "ˈbrændi",
-      "ar": "برَاندِي"
-    },
-    "uk": {
-      "ipa": "ˈbrændi",
-      "ar": "برَاندِي"
-    },
-    "needs_review": false,
-    "meaning_reviewed": true,
-    "auto_classified": false
-  },
-  {
     "word": "sweater",
     "meaning": "سترة صوفية / بلوفر",
     "pos": "noun",
@@ -77139,20 +76969,6 @@
       "ar": "لُوكِيْت"
     },
     "needs_review": false,
-    "meaning_reviewed": true,
-    "auto_classified": false
-  },
-  {
-    "word": "nazi",
-    "meaning": "نازي",
-    "pos": "noun",
-    "field": "general",
-    "us": {
-      "ipa": "ˈnɑtsi",
-      "ar": "نَاتسِي"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": true,
     "auto_classified": false
   },
@@ -79283,23 +79099,6 @@
     "auto_classified": false
   },
   {
-    "word": "beers",
-    "meaning": "زجاجات أو أكواب بيرة",
-    "pos": "noun",
-    "field": "general",
-    "us": {
-      "ipa": "ˈbɪrz",
-      "ar": "بِرز"
-    },
-    "uk": {
-      "ipa": "ˈbiəz",
-      "ar": "بِيَز"
-    },
-    "needs_review": false,
-    "meaning_reviewed": true,
-    "auto_classified": false
-  },
-  {
     "word": "boxing",
     "meaning": "ملاكمة / وضع في صناديق",
     "pos": "noun",
@@ -80315,23 +80114,6 @@
     "uk": {
       "ipa": "rɪˈmeɪnd",
       "ar": "رِمِيْند"
-    },
-    "needs_review": false,
-    "meaning_reviewed": true,
-    "auto_classified": false
-  },
-  {
-    "word": "prostitute",
-    "meaning": "مومس / بائعة هوى (لفظ رسمي غير مهذّب)",
-    "pos": "noun",
-    "field": "general",
-    "us": {
-      "ipa": "ˈprɑstəˌtut",
-      "ar": "پرَاستَتُوت"
-    },
-    "uk": {
-      "ipa": "ˈprɒstɪˌtjuːt",
-      "ar": "پرُستِتيُوت"
     },
     "needs_review": false,
     "meaning_reviewed": true,
@@ -82381,23 +82163,6 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": true,
-    "auto_classified": false
-  },
-  {
-    "word": "gin",
-    "meaning": "جين (مشروب كحولي)",
-    "pos": "noun",
-    "field": "general",
-    "us": {
-      "ipa": "ˈdʒɪn",
-      "ar": "دجِن"
-    },
-    "uk": {
-      "ipa": "ˈdʒɪn",
-      "ar": "دجِن"
-    },
-    "needs_review": false,
     "meaning_reviewed": true,
     "auto_classified": false
   },
@@ -88710,23 +88475,6 @@
     "auto_classified": false
   },
   {
-    "word": "fart",
-    "meaning": "إخراج ريح (عامية غير مهذبة)",
-    "pos": "noun",
-    "field": "general",
-    "us": {
-      "ipa": "ˈfɑrt",
-      "ar": "فَارت"
-    },
-    "uk": {
-      "ipa": "ˈfɑːt",
-      "ar": "فَات"
-    },
-    "needs_review": false,
-    "meaning_reviewed": true,
-    "auto_classified": false
-  },
-  {
     "word": "stamp",
     "meaning": "طابع بريد / ختم / يختم",
     "pos": "noun",
@@ -93827,23 +93575,6 @@
     "needs_review": false,
     "meaning_reviewed": true,
     "auto_classified": true
-  },
-  {
-    "word": "sucking",
-    "meaning": "يمصّ / سيئ جدًا (عامية)",
-    "pos": "verb",
-    "field": "general",
-    "us": {
-      "ipa": "ˈsəkɪŋ",
-      "ar": "سَكِن"
-    },
-    "uk": {
-      "ipa": "ˈsʌkɪŋ",
-      "ar": "سَكِن"
-    },
-    "needs_review": false,
-    "meaning_reviewed": true,
-    "auto_classified": false
   },
   {
     "word": "encourage",
