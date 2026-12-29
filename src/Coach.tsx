@@ -258,19 +258,19 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
 
       <div className="coach-kpis" aria-label="ملخّص التقدّم">
         <div className="kpi-item">
-          <b dir="ltr">{grammarPassed}/{GRAMMAR_TOTAL}</b>
+          <b dir="ltr" style={{ unicodeBidi: "isolate" }}>{grammarPassed} / {GRAMMAR_TOTAL}</b>
           <span>دروس قواعد مجتازة</span>
         </div>
         <div className="kpi-item">
-          <b dir="ltr">{n}</b>
+          <b dir="ltr" style={{ unicodeBidi: "isolate" }}>{n}</b>
           <span>كلمة محفوظة (من {total})</span>
         </div>
         <div className="kpi-item">
-          <b dir="ltr">{testsCount > 0 ? `${avgScore}%` : "—"}</b>
+          <b dir="ltr" style={{ unicodeBidi: "isolate" }}>{testsCount > 0 ? `${avgScore}%` : "—"}</b>
           <span>متوسط الاختبارات ({testsCount})</span>
         </div>
         <div className="kpi-item">
-          <b dir="ltr">{overallPct}%</b>
+          <b dir="ltr" style={{ unicodeBidi: "isolate" }}>{overallPct}%</b>
           <span>التقدّم العام</span>
         </div>
       </div>
@@ -314,14 +314,14 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
               <h4>المستوى والدروس</h4>
               <p>مستواك التقديري: <strong>{cefr.level} ({cefr.label})</strong></p>
               <ul>
-                <li>القواعد المكتملة: <b dir="ltr">{grammarPassed} / {GRAMMAR_TOTAL}</b> (المتبقي: <b dir="ltr">{grammarRemaining}</b>)</li>
-                <li>دروس النطق: <b dir="ltr">{pronDone} / {PRON_TOTAL}</b></li>
-                <li>أسئلة الإنترفيو المتدرَّب عليها: <b dir="ltr">{interviewDone} / {INTERVIEW_TOTAL}</b></li>
-                <li>الهدف التالي في الكلمات: <b dir="ltr">{n} / {nextMilestone}</b></li>
+                <li>القواعد المكتملة: <b>{grammarPassed} من {GRAMMAR_TOTAL}</b> (المتبقي: <b>{grammarRemaining}</b>)</li>
+                <li>دروس النطق: <b>{pronDone} من {PRON_TOTAL}</b></li>
+                <li>أسئلة الإنترفيو المتدرَّب عليها: <b>{interviewDone} من {INTERVIEW_TOTAL}</b></li>
+                <li>الهدف التالي في الكلمات: <b>{n} من {nextMilestone}</b></li>
               </ul>
             </div>
             <div className="dash-card">
-              <h4>نتائج الاختبارات (<span dir="ltr">85%+</span>)</h4>
+              <h4>نتائج الاختبارات (<span dir="ltr" style={{ display: "inline-block", unicodeBidi: "isolate" }}>85%+</span>)</h4>
               {testsCount === 0 ? (
                 <p className="dash-muted">لسه ما خضتش أي اختبار في تبويب «اختبارات». ابدأ باختبار سريع 10 أسئلة عشان تظهرلك تحليلاتك!</p>
               ) : (
