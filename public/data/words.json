@@ -1341,10 +1341,14 @@
       "ipa": "ˌænəˈlɪtɪks",
       "ar": "أَنَلِتِكس"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "ˌæn.əˈlɪt.ɪks",
+      "ar": "أَنَلِتِكس"
+    },
+    "needs_review": false,
     "auto_classified": false,
-    "meaning_reviewed": true
+    "meaning_reviewed": true,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "awareness",
@@ -43401,10 +43405,14 @@
       "ipa": "ˈstæn",
       "ar": "ستَان"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "stæn",
+      "ar": "ستَان"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "teaching",
@@ -44591,10 +44599,14 @@
       "ipa": "ˈloʊs",
       "ar": "لُوس"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "lɒs",
+      "ar": "لُس"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "clicks",
@@ -53525,10 +53537,14 @@
       "ipa": "ˈjeɪ",
       "ar": "يِيْ"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "jeɪ",
+      "ar": "يِيْ"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "mistaken",
@@ -60860,10 +60876,14 @@
       "ipa": "ˈhæn",
       "ar": "هَان"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "hæn",
+      "ar": "هَان"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "von",
@@ -66894,10 +66914,14 @@
       "ipa": "ˈmɪtʃ",
       "ar": "مِتش"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "mɪtʃ",
+      "ar": "مِتش"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "mexican",
@@ -70365,10 +70389,14 @@
       "ipa": "ˈtɑrə",
       "ar": "تَارَه"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "tæˈrɑː",
+      "ar": "تَارَا"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "christopher",
@@ -70724,10 +70752,14 @@
       "ipa": "ˈrɛks",
       "ar": "رِكس"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "ˈrɛks",
+      "ar": "رِكس"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "barney",
@@ -73155,10 +73187,14 @@
       "ipa": "ˈdɛl",
       "ar": "دِل"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "dɛl",
+      "ar": "دِل"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "rap",
@@ -73435,14 +73471,18 @@
     "meaning": "إحِم (صوت تنبّه أو إحراج للتنحنح)",
     "pos": "interjection",
     "field": "general",
-    "us": null,
+    "us": {
+      "ipa": "əˈhɛm",
+      "ar": "أَهِم"
+    },
     "uk": {
       "ipa": "əˈhəm",
       "ar": "أَهَم"
     },
-    "needs_review": true,
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "symptoms",
@@ -77123,10 +77163,14 @@
       "ipa": "ˈnɛd",
       "ar": "نِد"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "nɛd",
+      "ar": "نِد"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "judging",
@@ -77797,10 +77841,14 @@
       "ipa": "ˈstɛlə",
       "ar": "ستِلَه"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "ˈstɛl.ə",
+      "ar": "ستِلَه"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "rod",
@@ -78464,10 +78512,14 @@
       "ipa": "ˈmɪn",
       "ar": "مِن"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "mɪn",
+      "ar": "مِن"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "bare",
@@ -80966,10 +81018,14 @@
       "ipa": "ˈwæŋ",
       "ar": "وَان"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "ˈwæŋ",
+      "ar": "وَان"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "harrison",
@@ -81066,10 +81122,14 @@
       "ipa": "ˈɛˈleɪˈɛs",
       "ar": "إِلِيِْس"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "lɑːz",
+      "ar": "لَاز"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "winston",
@@ -82991,10 +83051,14 @@
       "ipa": "ˈlɪn",
       "ar": "لِن"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "lɪn",
+      "ar": "لِن"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "fellows",
@@ -85203,10 +85267,14 @@
       "ipa": "ˈkæl",
       "ar": "كَال"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "kæl",
+      "ar": "كَال"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "tremendous",
@@ -86579,10 +86647,14 @@
       "ipa": "ˈmaʊðz",
       "ar": "مَاوذز"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "maʊðz",
+      "ar": "مَاوذز"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "bees",
@@ -87225,10 +87297,14 @@
       "ipa": "ˈkju",
       "ar": "كيُو"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "ˈkjuː",
+      "ar": "كيُو"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "withdraw",
@@ -88865,10 +88941,14 @@
       "ipa": "ˈbæm",
       "ar": "بَام"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "bæm",
+      "ar": "بَام"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "ankle",
@@ -90275,10 +90355,14 @@
       "ipa": "ˈlɛks",
       "ar": "لِكس"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "lɛks",
+      "ar": "لِكس"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "depth",
@@ -90547,10 +90631,14 @@
       "ipa": "fʊlˈfɪl",
       "ar": "فُلفِل"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "fʊlˈfɪl",
+      "ar": "فُلفِل"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "bon",
@@ -91786,10 +91874,14 @@
       "ipa": "ˈmɪŋ",
       "ar": "مِن"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "mɪŋ",
+      "ar": "مِن"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "rupees",
@@ -92928,10 +93020,14 @@
       "ipa": "ˈwɔŋ",
       "ar": "وُون"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "wɒŋ",
+      "ar": "وُن"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "pouring",
@@ -93079,10 +93175,14 @@
       "ipa": "ˈnil",
       "ar": "نِيل"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "niːl",
+      "ar": "نِيل"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "howdy",
@@ -97414,12 +97514,16 @@
       "ipa": "ˈɪmˌplænt",
       "ar": "إِمپلَانت"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "ɪmˈplɑːnt",
+      "ar": "إِمپلَانت"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
     "auto_classified": false,
     "subspecialty": "dentistry",
-    "subspecialty_name": "أسنان"
+    "subspecialty_name": "أسنان",
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "plaque",
@@ -97483,16 +97587,20 @@
     "meaning": "التهاب اللثة",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˌdʒɪndʒɪˈvaɪtəs",
+      "ar": "دجِندجِڤَايدَس"
+    },
     "uk": {
       "ipa": "ˌdʒɪŋɡɪˈvaɪtɪs",
       "ar": "دجِنجِڤَايتِس"
     },
-    "needs_review": true,
+    "needs_review": false,
     "meaning_reviewed": true,
     "auto_classified": false,
     "subspecialty": "dentistry",
-    "subspecialty_name": "أسنان"
+    "subspecialty_name": "أسنان",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "denture",
@@ -98374,13 +98482,21 @@
     "meaning": "مشترك بين الحيوان والإنسان",
     "pos": "adjective",
     "field": "medical",
-    "us": null,
-    "uk": null,
-    "needs_review": true,
+    "us": {
+      "ipa": "ˌzoʊ.əˈnɑ.tɪk",
+      "ar": "زُوَنَاتِك"
+    },
+    "uk": {
+      "ipa": "ˌzəʊ.əˈnɒ.tɪk",
+      "ar": "زُوَنُتِك"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
     "auto_classified": false,
     "subspecialty": "veterinary",
-    "subspecialty_name": "بيطري"
+    "subspecialty_name": "بيطري",
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "herd",
@@ -98897,16 +99013,20 @@
     "meaning": "العلامات الحيوية",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˈvaɪtəlz",
+      "ar": "ڤَايدَلز"
+    },
     "uk": {
       "ipa": "ˈvaɪtəlz",
       "ar": "ڤَايتَلز"
     },
-    "needs_review": true,
+    "needs_review": false,
     "meaning_reviewed": true,
     "auto_classified": false,
     "subspecialty": "nursing",
-    "subspecialty_name": "تمريض"
+    "subspecialty_name": "تمريض",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "pulse",
@@ -99451,12 +99571,16 @@
       "ipa": "əˈnimiə",
       "ar": "أَنِيمِيَه"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "əˈniː.mi.ə",
+      "ar": "أَنِيمِيَه"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
     "auto_classified": false,
     "subspecialty": "labs",
-    "subspecialty_name": "تحاليل وأشعة"
+    "subspecialty_name": "تحاليل وأشعة",
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "urine",
@@ -99795,11 +99919,19 @@
     "meaning": "إشعار تلقائي بين الأنظمة",
     "pos": "noun",
     "field": "it",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˈwɛb.hʊk",
+      "ar": "وِبهُك"
+    },
+    "uk": {
+      "ipa": "ˈwɛb.hʊk",
+      "ar": "وِبهُك"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "payload",
@@ -99955,11 +100087,19 @@
     "meaning": "برمجية فدية خبيثة",
     "pos": "noun",
     "field": "it",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˈrænsəmˌwɛər",
+      "ar": "رَانسَموَِر"
+    },
+    "uk": {
+      "ipa": "ˈrænsəmˌwɛə",
+      "ar": "رَانسَموَِه"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "penetration",
@@ -100290,10 +100430,14 @@
     "pos": "noun",
     "field": "it",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "diːˈbʌɡə",
+      "ar": "دِيبَجَه"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "refactor",
@@ -100759,11 +100903,19 @@
     "meaning": "تعبير نمطي للبحث",
     "pos": "noun",
     "field": "it",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˈrɛˌɡɛks",
+      "ar": "رِجِكس"
+    },
+    "uk": {
+      "ipa": "ˈrɛˌɡɛks",
+      "ar": "رِجِكس"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "variable",
@@ -101019,10 +101171,14 @@
       "ipa": "ˌænəˈlɪtɪks",
       "ar": "أَنَلِتِكس"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˌæn.əˈlɪt.ɪks",
+      "ar": "أَنَلِتِكس"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "iteration",
@@ -102117,10 +102273,14 @@
       "ipa": "ˈwɝkɝˈaʊnd",
       "ar": "وِركِرَاوند"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˈwɜːk.əraʊnd",
+      "ar": "وِيكَرَاوند"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "step",
@@ -103348,10 +103508,14 @@
       "ipa": "ˈwɛbɪnɝ",
       "ar": "وِبِنِر"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˈwɛb.əˌnɑː",
+      "ar": "وِبَنَا"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "podcast",
@@ -103693,10 +103857,14 @@
     "pos": "noun",
     "field": "marketing",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "ˌmʌnətaɪˈzeɪʃən",
+      "ar": "مَنَتَايزِيْشَن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "governance",
@@ -105396,10 +105564,14 @@
     "pos": "noun",
     "field": "it",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "rɪˈkɜːʒən",
+      "ar": "رِكِيچَن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "sorting",
@@ -105461,10 +105633,14 @@
       "ipa": "ˈpɑrsɪŋ",
       "ar": "پَارسِن"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˈpɑː.zɪŋ",
+      "ar": "پَازِن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "rendering",
@@ -105598,14 +105774,18 @@
     "meaning": "جافاسكريبت بأنواع بيانات صارمة",
     "pos": "noun",
     "field": "it",
-    "us": null,
+    "us": {
+      "ipa": "ˈtaɪpskrɪpt",
+      "ar": "تَايپسكرِپت"
+    },
     "uk": {
       "ipa": "ˈtaɪpskrɪpt",
       "ar": "تَايپسكرِپت"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "component",
@@ -105775,11 +105955,19 @@
     "meaning": "إصلاح عاجل لبيئة الإنتاج",
     "pos": "noun",
     "field": "it",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˈhɑːt.fɪks",
+      "ar": "هَاتفِكس"
+    },
+    "uk": {
+      "ipa": "ˈhɒt.fɪks",
+      "ar": "هُتفِكس"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "canary",
@@ -105873,11 +106061,19 @@
     "meaning": "نطاق عزل موارد في السحابة",
     "pos": "noun",
     "field": "it",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˈneɪmspeɪs",
+      "ar": "نِيْمسپِيْس"
+    },
+    "uk": {
+      "ipa": "ˈneɪmspeɪs",
+      "ar": "نِيْمسپِيْس"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "manifest",
@@ -105919,10 +106115,14 @@
       "ipa": "ɪˈɡrɛs",
       "ar": "إِجرِس"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˈiːɡrɛs",
+      "ar": "إيجرِس"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "balancer",
@@ -106182,22 +106382,38 @@
     "meaning": "نص عادي غير مشفّر",
     "pos": "noun",
     "field": "it",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˈpleɪnˌtɛkst",
+      "ar": "پلِيْنتِكست"
+    },
+    "uk": {
+      "ipa": "ˈpleɪnˌtɛkst",
+      "ar": "پلِيْنتِكست"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "ciphertext",
     "meaning": "نص مشفّر غير مقروء",
     "pos": "noun",
     "field": "it",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˈsaɪfɚˌtɛkst",
+      "ar": "سَايفَرتِكست"
+    },
+    "uk": {
+      "ipa": "ˈsaɪfəˌtɛkst",
+      "ar": "سَايفَتِكست"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "hashing",
@@ -106238,11 +106454,19 @@
     "meaning": "خزنة حفظ المفاتيح السرية",
     "pos": "noun",
     "field": "it",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˈkiːˌtʃeɪn",
+      "ar": "كِيتشِيْن"
+    },
+    "uk": {
+      "ipa": "ˈkiːˌtʃeɪn",
+      "ar": "كِيتشِيْن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "systemd",
@@ -106501,14 +106725,18 @@
     "meaning": "تذبذب زمن وصول البيانات",
     "pos": "noun",
     "field": "it",
-    "us": null,
+    "us": {
+      "ipa": "ˈdʒɪtɚ",
+      "ar": "دجِدَر"
+    },
     "uk": {
       "ipa": "ˈdʒɪtə",
       "ar": "دجِتَه"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "dataset",
@@ -106982,11 +107210,15 @@
     "meaning": "عملية آمنة عند التكرار",
     "pos": "adjective",
     "field": "it",
-    "us": null,
+    "us": {
+      "ipa": "ˌaɪ.dəmˈpoʊ.tənt",
+      "ar": "آيدَمپُوتَنت"
+    },
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "constraint",
@@ -107078,11 +107310,19 @@
     "meaning": "تشغيل مهام متعددة بالتوازي",
     "pos": "noun",
     "field": "it",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "kəŋˈkʌrənsi",
+      "ar": "كَنكَرَنسِي"
+    },
+    "uk": {
+      "ipa": "kəŋˈkʌrənsi",
+      "ar": "كَنكَرَنسِي"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "parallelism",
@@ -107277,14 +107517,18 @@
     "meaning": "سهولة استخدام النظام",
     "pos": "noun",
     "field": "it",
-    "us": null,
+    "us": {
+      "ipa": "ˌjuːzəˈbɪlɪti",
+      "ar": "يُوزَبِلِتِي"
+    },
     "uk": {
       "ipa": "ˌjuːzəˈbɪlɪti",
       "ar": "يُوزَبِلِتِي"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "retention",
@@ -107597,14 +107841,18 @@
     "meaning": "عبارة التحية الرسمية",
     "pos": "noun",
     "field": "customer-service",
-    "us": null,
+    "us": {
+      "ipa": "ˌsæljəˈteɪʃən",
+      "ar": "سَاليَتِيْشَن"
+    },
     "uk": {
       "ipa": "ˌsæluːˈteɪʃən",
       "ar": "سَالُوتِيْشَن"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "farewell",
@@ -107816,14 +108064,18 @@
     "meaning": "نصوص إرشادية قياسية للردود",
     "pos": "noun",
     "field": "customer-service",
-    "us": null,
+    "us": {
+      "ipa": "ˈskrɪptɪŋ",
+      "ar": "سكرِپتِن"
+    },
     "uk": {
       "ipa": "ˈskrɪptɪŋ",
       "ar": "سكرِپتِن"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "template",
@@ -108573,11 +108825,19 @@
     "meaning": "رمز شريطي للتتبع",
     "pos": "noun",
     "field": "customer-service",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˈbɑr.koʊd",
+      "ar": "بَاركُود"
+    },
+    "uk": {
+      "ipa": "ˈbɑː.kəʊd",
+      "ar": "بَاكُود"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "serial",
@@ -108975,14 +109235,18 @@
     "meaning": "إخراج الحروف بوضوح",
     "pos": "noun",
     "field": "customer-service",
-    "us": null,
+    "us": {
+      "ipa": "ɪˌnʌn.siˈeɪ.ʃən",
+      "ar": "إِنَنسِيِيْشَن"
+    },
     "uk": {
       "ipa": "ɪˌnʌnsɪˈeɪʃən",
       "ar": "إِنَنسِِيْشَن"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "pacing",
@@ -110392,14 +110656,18 @@
     "meaning": "حل مسألة على السبورة أمام المحاور",
     "pos": "noun",
     "field": "interviews",
-    "us": null,
+    "us": {
+      "ipa": "ˈwaɪtbɔrd",
+      "ar": "وَايتبُورد"
+    },
     "uk": {
       "ipa": "ˈwaɪtbɔːd",
       "ar": "وَايتبُود"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "feedback",
@@ -111116,10 +111384,14 @@
       "ipa": "dɪˈsɪʒənˌmeɪkɝ",
       "ar": "دِسِچَنمِيْكِر"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "dɪˈsɪʒənˌmeɪkə",
+      "ar": "دِسِچَنمِيْكَه"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "buyerpersona",
@@ -111317,14 +111589,18 @@
     "meaning": "حافز مالي سريع قصير المدى",
     "pos": "noun",
     "field": "sales",
-    "us": null,
+    "us": {
+      "ipa": "spɪf",
+      "ar": "سپِف"
+    },
     "uk": {
       "ipa": "ˈspɪf",
       "ar": "سپِف"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "bant",
@@ -111451,11 +111727,19 @@
     "meaning": "تمكين فريق المبيعات بأدوات وتدريب",
     "pos": "noun",
     "field": "sales",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ɛˈneɪ.bəl.mənt",
+      "ar": "إِنِيْبَلمَنت"
+    },
+    "uk": {
+      "ipa": "ɛˈneɪ.bəl.mənt",
+      "ar": "إِنِيْبَلمَنت"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "playbook",
@@ -111507,14 +111791,18 @@
     "meaning": "تعديل ومراجعة بنود العقد",
     "pos": "verb",
     "field": "sales",
-    "us": null,
+    "us": {
+      "ipa": "ˈrɛd.laɪn",
+      "ar": "رِدلَاين"
+    },
     "uk": {
       "ipa": "ˈrɛdlaɪn",
       "ar": "رِدلَاين"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "copywriting",
@@ -111730,11 +112018,19 @@
     "meaning": "صانع محتوى مؤثر",
     "pos": "noun",
     "field": "marketing",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˈɪnflu.ənsər",
+      "ar": "إِنفلُوَنسَر"
+    },
+    "uk": {
+      "ipa": "ˈɪnflu.ənsə",
+      "ar": "إِنفلُوَنسَه"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "ambassador",
@@ -111853,21 +112149,33 @@
     "pos": "noun",
     "field": "marketing",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "dɪˌlɪvrəˈbɪlɪti",
+      "ar": "دِلِڤرَبِلِتِي"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "bounceback",
     "meaning": "رجوع إيميل غير مسلَّم",
     "pos": "noun",
     "field": "marketing",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˈbaʊnsˌbæk",
+      "ar": "بَاونسبَاك"
+    },
+    "uk": {
+      "ipa": "ˈbaʊnsˌbæk",
+      "ar": "بَاونسبَاك"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "openrate",
@@ -111962,10 +112270,14 @@
       "ipa": "ˈkæk",
       "ar": "كَاك"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "kæk",
+      "ar": "كَاك"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "ltv",
@@ -112254,11 +112566,15 @@
     "meaning": "بث مباشر للتفاعل الفوري",
     "pos": "noun",
     "field": "marketing",
-    "us": null,
+    "us": {
+      "ipa": "ˈlaɪvˌstrim",
+      "ar": "لَايڤسترِيم"
+    },
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "premiere",
@@ -112470,14 +112786,18 @@
     "meaning": "كتابة نص الفيديو الإعلاني",
     "pos": "noun",
     "field": "marketing",
-    "us": null,
+    "us": {
+      "ipa": "ˈskrɪptɪŋ",
+      "ar": "سكرِپتِن"
+    },
     "uk": {
       "ipa": "ˈskrɪptɪŋ",
       "ar": "سكرِپتِن"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "voiceover",
@@ -112552,11 +112872,19 @@
     "meaning": "المسافة بين حروف الكلمة",
     "pos": "noun",
     "field": "marketing",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˈkɝnɪŋ",
+      "ar": "كِرنِن"
+    },
+    "uk": {
+      "ipa": "ˈkɜːnɪŋ",
+      "ar": "كِينِن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "hierarchy",
@@ -112786,11 +113114,19 @@
     "meaning": "قائمة انتظار لإطلاق منتج",
     "pos": "noun",
     "field": "marketing",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˈweɪtˌlɪst",
+      "ar": "وِيْتلِست"
+    },
+    "uk": {
+      "ipa": "ˈweɪtˌlɪst",
+      "ar": "وِيْتلِست"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "beta",
@@ -113196,10 +113532,14 @@
       "ipa": "ˌæmɝtɪˈzeɪʃən",
       "ar": "أَمِرتِزِيْشَن"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "əˌmɔːtəˈzeɪʃən",
+      "ar": "أَمُوتَزِيْشَن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "depreciation",
@@ -114810,14 +115150,18 @@
     "meaning": "مقارنة الرواتب بالسوق",
     "pos": "noun",
     "field": "hr",
-    "us": null,
+    "us": {
+      "ipa": "ˈbɛntʃmɑrkɪŋ",
+      "ar": "بِنتشمَاركِن"
+    },
     "uk": {
       "ipa": "ˈbɛntʃmɑːkɪŋ",
       "ar": "بِنتشمَاكِن"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "increment",
@@ -115215,10 +115559,14 @@
       "ipa": "mɪˈskɑndəkt",
       "ar": "مِسكَاندَكت"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "mɪsˈkɒndʌkt",
+      "ar": "مِسكُندَكت"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "warning",
@@ -115380,12 +115728,16 @@
     "pos": "noun",
     "field": "medical",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "ˌɔːskəlˈteɪʃən",
+      "ar": "أُوسكَلتِيْشَن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": true,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "palpation",
@@ -115488,28 +115840,36 @@
       "ipa": "ˌdɪspˈniə",
       "ar": "دِسپنِيَه"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "dɪspˈniː.ə",
+      "ar": "دِسپنِيَه"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "cyanosis",
     "meaning": "ازرقاق الجلد لقلة الأكسجين",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˌsaɪəˈnoʊsɪs",
+      "ar": "سَايَنُوسِس"
+    },
     "uk": {
       "ipa": "ˌsaɪəˈnəʊsɪs",
       "ar": "سَايَنُوسِس"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "edema",
@@ -115616,12 +115976,16 @@
       "ipa": "ˌɪsˈkɛˌmiə",
       "ar": "إِسكِمِيَه"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ɪˈskiː.mi.ə",
+      "ar": "إِسكِيمِيَه"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "necrosis",
@@ -115914,16 +116278,20 @@
     "meaning": "جراحة العظام",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˌɔrθəˈpidɪks",
+      "ar": "أُورثَپِيدِكس"
+    },
     "uk": {
       "ipa": "ˌɔːθəʊˈpiːdɪks",
       "ar": "أُوثُوپِيدِكس"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "ophthalmology",
@@ -115969,28 +116337,36 @@
     "pos": "noun",
     "field": "medical",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "nəˈfrɒlədʒi",
+      "ar": "نَفرُلَدجِي"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": true,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "gastroenterology",
     "meaning": "طب الجهاز الهضمي",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˌɡæstrɔ.entəˈrɑlədʒi",
+      "ar": "جَاسترُوِنتَرَالَدجِي"
+    },
     "uk": {
       "ipa": "ˌɡæstrəʊntəˈrɒlədʒi",
       "ar": "جَاسترُونتَرُلَدجِي"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "pulmonology",
@@ -115998,12 +116374,16 @@
     "pos": "noun",
     "field": "medical",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "ˌpʊlməˈnɒlədʒi",
+      "ar": "پُلمَنُلَدجِي"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": true,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "endocrinology",
@@ -116108,12 +116488,16 @@
     "pos": "noun",
     "field": "medical",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "ˌniːəʊnəˈtɒlədʒi",
+      "ar": "نِيُونَتُلَدجِي"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": true,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "geriatrics",
@@ -116177,16 +116561,20 @@
     "meaning": "تسوّس الأسنان العلمي",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˈkɛ.riz",
+      "ar": "كِرِيز"
+    },
     "uk": {
       "ipa": "ˈkeəriz",
       "ar": "كِيَرِيز"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "dentistry",
-    "subspecialty_name": "أسنان"
+    "subspecialty_name": "أسنان",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "pulpitis",
@@ -116219,26 +116607,38 @@
     "meaning": "سوء إطباق الأسنان",
     "pos": "noun",
     "field": "medical",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˌmæləˈkluːʒən",
+      "ar": "مَالَكلُوچَن"
+    },
+    "uk": {
+      "ipa": "ˌmæləˈkluːʒən",
+      "ar": "مَالَكلُوچَن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "dentistry",
-    "subspecialty_name": "أسنان"
+    "subspecialty_name": "أسنان",
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "bruxism",
     "meaning": "صرير الأسنان أثناء النوم",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˈbrʌksɪzəm",
+      "ar": "برَكسِزَم"
+    },
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": true,
     "subspecialty": "dentistry",
-    "subspecialty_name": "أسنان"
+    "subspecialty_name": "أسنان",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "xerostomia",
@@ -116258,16 +116658,20 @@
     "meaning": "رائحة الفم الكريهة",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "hæl.ɪˈtoʊ.sɪs",
+      "ar": "هَالِتُوسِس"
+    },
     "uk": {
       "ipa": "ˌhælɪˈtəʊsɪs",
       "ar": "هَالِتُوسِس"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "dentistry",
-    "subspecialty_name": "أسنان"
+    "subspecialty_name": "أسنان",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "endodontics",
@@ -116275,25 +116679,33 @@
     "pos": "noun",
     "field": "medical",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "ˌɛndəʊˈdɒntɪks",
+      "ar": "إِندُودُنتِكس"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": true,
     "subspecialty": "dentistry",
-    "subspecialty_name": "أسنان"
+    "subspecialty_name": "أسنان",
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "prosthodontics",
     "meaning": "التركيبات السنية",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˌprɑs.θəˈdɑn.tɪks",
+      "ar": "پرَاسثَدَانتِكس"
+    },
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": true,
     "subspecialty": "dentistry",
-    "subspecialty_name": "أسنان"
+    "subspecialty_name": "أسنان",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "periodontics",
@@ -116332,16 +116744,20 @@
     "meaning": "ضاحك (قبل الضرس)",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˈpriːmoʊlɚ",
+      "ar": "پرِيمُولَر"
+    },
     "uk": {
       "ipa": "priːˈməʊlə",
       "ar": "پرِيمُولَه"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "dentistry",
-    "subspecialty_name": "أسنان"
+    "subspecialty_name": "أسنان",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "dentin",
@@ -116383,13 +116799,21 @@
     "meaning": "اللثة طبيًا",
     "pos": "noun",
     "field": "medical",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˈdʒɪndʒɪvə",
+      "ar": "دجِندجِڤَه"
+    },
+    "uk": {
+      "ipa": "ˈdʒɪndʒɪvə",
+      "ar": "دجِندجِڤَه"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "dentistry",
-    "subspecialty_name": "أسنان"
+    "subspecialty_name": "أسنان",
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "scaling",
@@ -116505,12 +116929,16 @@
     "pos": "noun",
     "field": "medical",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "ˌfɑːməkəʊkɪˈnɛtɪks",
+      "ar": "فَامَكُوكِنِتِكس"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": true,
     "subspecialty": "pharmacy",
-    "subspecialty_name": "صيدلة"
+    "subspecialty_name": "صيدلة",
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "pharmacodynamics",
@@ -116551,12 +116979,16 @@
     "pos": "noun",
     "field": "medical",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "ˌkɒntrə.ɪndɪˈkeɪʃən",
+      "ar": "كُنترَِندِكِيْشَن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": true,
     "subspecialty": "pharmacy",
-    "subspecialty_name": "صيدلة"
+    "subspecialty_name": "صيدلة",
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "adverse",
@@ -116595,45 +117027,61 @@
     "meaning": "علاج وقائي قبل المرض",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "prɔfɪˈlæksɪs",
+      "ar": "پرُوفِلَاكسِس"
+    },
     "uk": {
       "ipa": "ˌprɒfɪˈlæksɪs",
       "ar": "پرُفِلَاكسِس"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "pharmacy",
-    "subspecialty_name": "صيدلة"
+    "subspecialty_name": "صيدلة",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "antipyretic",
     "meaning": "خافض للحرارة",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˌæntɪpaɪˈrɛtɪk",
+      "ar": "أَنتِپَايرِتِك"
+    },
     "uk": {
       "ipa": "ˌæntɪpaɪˈrɛtɪk",
       "ar": "أَنتِپَايرِتِك"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "pharmacy",
-    "subspecialty_name": "صيدلة"
+    "subspecialty_name": "صيدلة",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "antiemetic",
     "meaning": "مضاد للغثيان والقيء",
     "pos": "noun",
     "field": "medical",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˌænti.əˈmɛtɪk",
+      "ar": "أَنتِيَمِتِك"
+    },
+    "uk": {
+      "ipa": "ˌænti.əˈmɛtɪk",
+      "ar": "أَنتِيَمِتِك"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "pharmacy",
-    "subspecialty_name": "صيدلة"
+    "subspecialty_name": "صيدلة",
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "antihistamine",
@@ -116762,12 +117210,16 @@
     "pos": "noun",
     "field": "medical",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "ɪkˈsɪpɪənt",
+      "ar": "إِكسِپِيَنت"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": true,
     "subspecialty": "pharmacy",
-    "subspecialty_name": "صيدلة"
+    "subspecialty_name": "صيدلة",
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "suspension",
@@ -116831,16 +117283,20 @@
     "meaning": "تحميلة / لبوس",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "səˈpɑzɪˌtɔri",
+      "ar": "سَپَازِتُورِي"
+    },
     "uk": {
       "ipa": "ˈsʌpəˌsɪtəˌri",
       "ar": "سَپَسِتَرِي"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "pharmacy",
-    "subspecialty_name": "صيدلة"
+    "subspecialty_name": "صيدلة",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "inhaler",
@@ -116870,12 +117326,16 @@
       "ipa": "ˈnɛbjəˌlaɪzɝ",
       "ar": "نِبيَلَايزِر"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˈnɛb.ju.laɪ.zə",
+      "ar": "نِبيُولَايزَه"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "pharmacy",
-    "subspecialty_name": "صيدلة"
+    "subspecialty_name": "صيدلة",
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "compounding",
@@ -116920,13 +117380,17 @@
     "meaning": "تدرّج ضبط الجرعة بدقة",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "taɪˈtreɪʃən",
+      "ar": "تَايترِيْشَن"
+    },
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": true,
     "subspecialty": "pharmacy",
-    "subspecialty_name": "صيدلة"
+    "subspecialty_name": "صيدلة",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "clearance",
@@ -117009,32 +117473,40 @@
     "meaning": "خاص بالأغنام",
     "pos": "adjective",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˈoʊˌvaɪn",
+      "ar": "أُوڤَاين"
+    },
     "uk": {
       "ipa": "ˈəʊvaɪn",
       "ar": "أُوڤَاين"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "veterinary",
-    "subspecialty_name": "بيطري"
+    "subspecialty_name": "بيطري",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "porcine",
     "meaning": "خاص بالخنازير",
     "pos": "adjective",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˈpoʊr.saɪn",
+      "ar": "پُورسَاين"
+    },
     "uk": {
       "ipa": "ˈpɔːsiːn",
       "ar": "پُوسِين"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "veterinary",
-    "subspecialty_name": "بيطري"
+    "subspecialty_name": "بيطري",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "avian",
@@ -117060,16 +117532,20 @@
     "meaning": "التهاب الضرع في الماشية",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "mæsˈtaɪtɪs",
+      "ar": "مَاستَايتِس"
+    },
     "uk": {
       "ipa": "mɑːˈstaɪtɪs",
       "ar": "مَاستَايتِس"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "veterinary",
-    "subspecialty_name": "بيطري"
+    "subspecialty_name": "بيطري",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "bloat",
@@ -117273,16 +117749,20 @@
     "meaning": "لبن السرسوب الأول للمولود",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "kəˈlɑstrəm",
+      "ar": "كَلَاسترَم"
+    },
     "uk": {
       "ipa": "ˈkɒlɒstrəm",
       "ar": "كُلُسترَم"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "veterinary",
-    "subspecialty_name": "بيطري"
+    "subspecialty_name": "بيطري",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "weaning",
@@ -117312,12 +117792,16 @@
       "ipa": "ˌrumɪˈneɪʃən",
       "ar": "رُومِنِيْشَن"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˌruːmɪˈneɪʃən",
+      "ar": "رُومِنِيْشَن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "veterinary",
-    "subspecialty_name": "بيطري"
+    "subspecialty_name": "بيطري",
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "biomechanics",
@@ -117340,29 +117824,37 @@
     "meaning": "علم حركة الأجزاء",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˌkɪnəˈmætɪks",
+      "ar": "كِنَمَاتِكس"
+    },
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": true,
     "subspecialty": "physiotherapy",
-    "subspecialty_name": "علاج طبيعي"
+    "subspecialty_name": "علاج طبيعي",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "proprioception",
     "meaning": "الإحساس بوضعية الجسم والمفاصل",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˌproʊ.pri.oʊˈsɛp.ʃən",
+      "ar": "پرُوپرِيُوسِپشَن"
+    },
     "uk": {
       "ipa": "ˌprɒprɪˈəʊspʃən",
       "ar": "پرُپرِيَُسپشَن"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "physiotherapy",
-    "subspecialty_name": "علاج طبيعي"
+    "subspecialty_name": "علاج طبيعي",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "spasticity",
@@ -117439,29 +117931,37 @@
     "meaning": "انحناء جانبي بالعمود الفقري",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˌskoʊ.liˈoʊ.sɪs",
+      "ar": "سكُولِيُوسِس"
+    },
     "uk": {
       "ipa": "ˈskəʊlɪˈəʊsɪs",
       "ar": "سكُولِيَُسِس"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "physiotherapy",
-    "subspecialty_name": "علاج طبيعي"
+    "subspecialty_name": "علاج طبيعي",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "kyphosis",
     "meaning": "تحدّب الظهر العلوي",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "kaɪˈfoʊ.sɪs",
+      "ar": "كَايفُوسِس"
+    },
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": true,
     "subspecialty": "physiotherapy",
-    "subspecialty_name": "علاج طبيعي"
+    "subspecialty_name": "علاج طبيعي",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "lordosis",
@@ -117484,64 +117984,80 @@
     "meaning": "عرق النسا (التهاب العصب الوركي)",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "saɪˈætɪkə",
+      "ar": "سَايَاتِكَه"
+    },
     "uk": {
       "ipa": "saɪˈætɪkə",
       "ar": "سَايَاتِكَه"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "physiotherapy",
-    "subspecialty_name": "علاج طبيعي"
+    "subspecialty_name": "علاج طبيعي",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "bursitis",
     "meaning": "التهاب الكيس الزلالي بالمفصل",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "bɝˈsaɪ.tɪs",
+      "ar": "بِرسَايتِس"
+    },
     "uk": {
       "ipa": "bɜːˈsaɪtɪs",
       "ar": "بِيسَايتِس"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "physiotherapy",
-    "subspecialty_name": "علاج طبيعي"
+    "subspecialty_name": "علاج طبيعي",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "tendinitis",
     "meaning": "التهاب الأوتار",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˌtɛndəˈnaɪtɪs",
+      "ar": "تِندَنَايتِس"
+    },
     "uk": {
       "ipa": "ˌtɛndɪˈnaɪtɪs",
       "ar": "تِندِنَايتِس"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "physiotherapy",
-    "subspecialty_name": "علاج طبيعي"
+    "subspecialty_name": "علاج طبيعي",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "meniscus",
     "meaning": "الغضروف الهلالي بالركبة",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "məˈnɪs.kəs",
+      "ar": "مَنِسكَس"
+    },
     "uk": {
       "ipa": "ˈmɛnɪskəs",
       "ar": "مِنِسكَس"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "physiotherapy",
-    "subspecialty_name": "علاج طبيعي"
+    "subspecialty_name": "علاج طبيعي",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "rotator",
@@ -117736,16 +118252,20 @@
     "meaning": "كانيولا وريدية",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˈkænjələ",
+      "ar": "كَانيَلَه"
+    },
     "uk": {
       "ipa": "kəˈnjʊlæ",
       "ar": "كَنيُلَا"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "nursing",
-    "subspecialty_name": "تمريض"
+    "subspecialty_name": "تمريض",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "infusion",
@@ -117822,13 +118342,21 @@
     "meaning": "جهاز قياس تشبع الأكسجين",
     "pos": "noun",
     "field": "medical",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ɑkˈsɪmətɚ",
+      "ar": "آكسِمَدَر"
+    },
+    "uk": {
+      "ipa": "ɒkˈsɪmɪtə",
+      "ar": "أُكسِمِتَه"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "nursing",
-    "subspecialty_name": "تمريض"
+    "subspecialty_name": "تمريض",
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "defibrillator",
@@ -118099,13 +118627,21 @@
     "meaning": "كرية دم حمراء",
     "pos": "noun",
     "field": "medical",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "əˈrɪθrəˌsaɪt",
+      "ar": "أَرِثرَسَايت"
+    },
+    "uk": {
+      "ipa": "əˈrɪθrəˌsaɪt",
+      "ar": "أَرِثرَسَايت"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "labs",
-    "subspecialty_name": "تحاليل وأشعة"
+    "subspecialty_name": "تحاليل وأشعة",
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "thrombocyte",
@@ -118125,42 +118661,62 @@
     "meaning": "نسبة خلايا الدم الحمراء",
     "pos": "noun",
     "field": "medical",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "hɪˈmæt.ək.rɪt",
+      "ar": "هِمَاتَكرِت"
+    },
+    "uk": {
+      "ipa": "hɪˈmæt.ək.rɪt",
+      "ar": "هِمَاتَكرِت"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "labs",
-    "subspecialty_name": "تحاليل وأشعة"
+    "subspecialty_name": "تحاليل وأشعة",
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "bilirubin",
     "meaning": "مادة البيليروبين (تحاليل الكبد)",
     "pos": "noun",
     "field": "medical",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "bɪlɪˈruːbɪn",
+      "ar": "بِلِرُوبِن"
+    },
+    "uk": {
+      "ipa": "bɪlɪˈruːbɪn",
+      "ar": "بِلِرُوبِن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "labs",
-    "subspecialty_name": "تحاليل وأشعة"
+    "subspecialty_name": "تحاليل وأشعة",
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "creatinine",
     "meaning": "الكرياتينين (تحاليل الكلى)",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "kriˈæ.təˌnin",
+      "ar": "كرِيَاتَنِين"
+    },
     "uk": {
       "ipa": "kriːˈeɪtɪˌnaɪn",
       "ar": "كرِيِيْتِنَاين"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "labs",
-    "subspecialty_name": "تحاليل وأشعة"
+    "subspecialty_name": "تحاليل وأشعة",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "urea",
@@ -118225,12 +118781,16 @@
       "ipa": "traɪˈɡlɪsɝˌaɪd",
       "ar": "ترَايجلِسِرَايد"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "traɪˈɡlɪsəraɪd",
+      "ar": "ترَايجلِسَرَايد"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "labs",
-    "subspecialty_name": "تحاليل وأشعة"
+    "subspecialty_name": "تحاليل وأشعة",
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "lipid",
@@ -118313,13 +118873,21 @@
     "meaning": "جزء مقسوم من العينة",
     "pos": "noun",
     "field": "medical",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˈæl.ɪ.kwɑt",
+      "ar": "أَلِكوَات"
+    },
+    "uk": {
+      "ipa": "ˈæl.ɪ.kwɒt",
+      "ar": "أَلِكوُت"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "labs",
-    "subspecialty_name": "تحاليل وأشعة"
+    "subspecialty_name": "تحاليل وأشعة",
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "fluoroscopy",
@@ -118479,11 +119047,19 @@
     "meaning": "قابل للفوترة والتحصيل",
     "pos": "adjective",
     "field": "sales",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˈɪnvɔɪsəbl",
+      "ar": "إِنڤُويسَبل"
+    },
+    "uk": {
+      "ipa": "ˈɪnvɔɪsəbl",
+      "ar": "إِنڤُويسَبل"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "prepayment",
@@ -118815,11 +119391,19 @@
     "meaning": "نموذج مجاني مع ميزات مدفوعة",
     "pos": "noun",
     "field": "sales",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˈfriː.miː.əm",
+      "ar": "فرِيمِيَم"
+    },
+    "uk": {
+      "ipa": "ˈfriː.miː.əm",
+      "ar": "فرِيمِيَم"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "subscription",
@@ -119068,15 +119652,19 @@
     "meaning": "بيانات وصفية لتحسين البحث",
     "pos": "noun",
     "field": "marketing",
-    "us": null,
+    "us": {
+      "ipa": "ˈmɛt.əˌdeɪ.tə",
+      "ar": "مِتَدِيْتَه"
+    },
     "uk": {
       "ipa": "ˈmɛtəˌdeɪtə",
       "ar": "مِتَدِيْتَه"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
-    "uk_source": "britfone-mit"
+    "needs_review": false,
+    "uk_source": "britfone-mit",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "sitemap",
@@ -119334,14 +119922,18 @@
     "meaning": "الميزة التي تميّزك عن غيرك",
     "pos": "noun",
     "field": "marketing",
-    "us": null,
+    "us": {
+      "ipa": "ˌdɪf.əˈrɛn.ʃi.eɪ.tɚ",
+      "ar": "دِفَرِنشِيِيْتَر"
+    },
     "uk": {
       "ipa": "ˈdɪfəˌrɛnʃɪˌeɪtə",
       "ar": "دِفَرِنشِِيْتَه"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "slogan",
@@ -119369,10 +119961,14 @@
       "ipa": "ˈdʒɑrɡən",
       "ar": "دجَارجَن"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˈdʒɑː.ɡən",
+      "ar": "دجَاجَن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "tone",
@@ -119720,10 +120316,14 @@
       "ipa": "ˌoʊvɝˈwɝk",
       "ar": "أُوڤِروِرك"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˌəʊvəˈwɜːk",
+      "ar": "أُوڤَوِيك"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "worklife",
@@ -119871,14 +120471,18 @@
     "meaning": "موظف مغترب يعمل بالخارج",
     "pos": "noun",
     "field": "hr",
-    "us": null,
+    "us": {
+      "ipa": "ˈɛksˌpæt",
+      "ar": "إِكسپَات"
+    },
     "uk": {
       "ipa": "ɛkˈspæt",
       "ar": "إِكسپَات"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "remuneration",
@@ -120295,10 +120899,14 @@
     "pos": "noun",
     "field": "interviews",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "mɛnˈtiː",
+      "ar": "مِنتِي"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "aspiration",
@@ -120339,11 +120947,19 @@
     "meaning": "مرونة في تقبّل التوجيه",
     "pos": "noun",
     "field": "interviews",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "koʊtʃəˈbɪlɪti",
+      "ar": "كُوتشَبِلِتِي"
+    },
+    "uk": {
+      "ipa": "kəʊtʃəˈbɪlɪti",
+      "ar": "كُوتشَبِلِتِي"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "humility",
@@ -120801,14 +121417,18 @@
     "meaning": "مقارنة أدائك بمتوسط السوق",
     "pos": "noun",
     "field": "business",
-    "us": null,
+    "us": {
+      "ipa": "ˈbɛntʃmɑrkɪŋ",
+      "ar": "بِنتشمَاركِن"
+    },
     "uk": {
       "ipa": "ˈbɛntʃmɑːkɪŋ",
       "ar": "بِنتشمَاكِن"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "turnaround",
@@ -121302,10 +121922,14 @@
       "ipa": "ˌɪnˌdɛmnəfɪˈkeɪʃən",
       "ar": "إِندِمنَفِكِيْشَن"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ɪnˌdɛmnɪfɪˈkeɪʃən",
+      "ar": "إِندِمنِفِكِيْشَن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "insurance",
@@ -121384,10 +122008,14 @@
       "ipa": "ˈæmɝˌtaɪz",
       "ar": "أَمِرتَايز"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "əˈmɔːtaɪz",
+      "ar": "أَمُوتَايز"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "depreciate",
@@ -122458,11 +123086,15 @@
     "meaning": "معدل نقل البيانات في الثانية",
     "pos": "noun",
     "field": "it",
-    "us": null,
+    "us": {
+      "ipa": "ˈbɪtˌreɪt",
+      "ar": "بِترِيْت"
+    },
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "hardware",
@@ -123264,10 +123896,14 @@
       "ipa": "ˈpləɡɪn",
       "ar": "پلَجِن"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˈplʌɡ.ɪn",
+      "ar": "پلَجِن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "extension",
@@ -123616,14 +124252,18 @@
     "meaning": "ست عشري (نظام ترقيم برمجي)",
     "pos": "adjective",
     "field": "it",
-    "us": null,
+    "us": {
+      "ipa": "ˌhɛksəˈdɛsɪməl",
+      "ar": "هِكسَدِسِمَل"
+    },
     "uk": {
       "ipa": "ˈhɛksəˌdɛsɪməl",
       "ar": "هِكسَدِسِمَل"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "encryption key",
@@ -123719,10 +124359,14 @@
       "ipa": "ˈmælˌwɛr",
       "ar": "مَالوِر"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˈmæl.wɛː",
+      "ar": "مَالوِ"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "spyware",
@@ -123751,10 +124395,14 @@
       "ipa": "ˈtroʊdʒən",
       "ar": "ترُودجَن"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˈtrəʊdʒən",
+      "ar": "ترُودجَن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "botnet",
@@ -123762,10 +124410,14 @@
     "pos": "noun",
     "field": "it",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "ˈbɒtnɛt",
+      "ar": "بُتنِت"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "machine learning",
@@ -123857,11 +124509,19 @@
     "meaning": "مساعد محادثة آلي",
     "pos": "noun",
     "field": "it",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˈtʃætbɑt",
+      "ar": "تشَاتبَات"
+    },
+    "uk": {
+      "ipa": "ˈtʃætbɑt",
+      "ar": "تشَاتبَات"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "prompt engineering",
@@ -127659,13 +128319,21 @@
     "meaning": "حساسية القمح المزمنة",
     "pos": "noun",
     "field": "medical",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˈsiːli.æk",
+      "ar": "سِيلِيَاك"
+    },
+    "uk": {
+      "ipa": "ˈsiːli.æk",
+      "ar": "سِيلِيَاك"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "cirrhosis",
@@ -127691,32 +128359,40 @@
     "meaning": "التهاب القولون",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "kəˈlaɪtɪs",
+      "ar": "كَلَايتِس"
+    },
     "uk": {
       "ipa": "kəˈlaɪtɪs",
       "ar": "كَلَايتِس"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "conjunctivitis",
     "meaning": "التهاب ملتحمة العين",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "kənˌdʒʌŋktɪˈvaɪtɪs",
+      "ar": "كَندجَنكتِڤَايتِس"
+    },
     "uk": {
       "ipa": "kənˌdʒʌŋktɪˈvaɪtɪs",
       "ar": "كَندجَنكتِڤَايتِس"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "constipation",
@@ -127781,16 +128457,20 @@
     "meaning": "جلطة متحركة في الدم",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˈɛmbələs",
+      "ar": "إِمبَلَس"
+    },
     "uk": {
       "ipa": "ɛmˈbɒləs",
       "ar": "إِمبُلَس"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "epilepsy",
@@ -128115,29 +128795,37 @@
     "meaning": "التهاب الأذن",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "oʊˈtaɪ.tɪs",
+      "ar": "أُوتَايتِس"
+    },
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": true,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "pancreatitis",
     "meaning": "التهاب البنكرياس",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˌpæŋ.kri.əˈtaɪ.tɪs",
+      "ar": "پَانكرِيَتَايتِس"
+    },
     "uk": {
       "ipa": "ˌpænkriːˈeɪˈtaɪtɪs",
       "ar": "پَانكرِيِيْتَايتِس"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "paralysis",
@@ -128515,13 +129203,17 @@
     "meaning": "قالب تقويم شفاف",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "əˈlaɪnɚ",
+      "ar": "أَلَاينَر"
+    },
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": true,
     "subspecialty": "dentistry",
-    "subspecialty_name": "أسنان"
+    "subspecialty_name": "أسنان",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "archwire",
@@ -128760,13 +129452,21 @@
     "meaning": "تجريف وتنظيف جيوب اللثة",
     "pos": "noun",
     "field": "medical",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˌkjʊərɪˈtɑːʒ",
+      "ar": "كيُوَرِتَاچ"
+    },
+    "uk": {
+      "ipa": "ˌkjʊərɪˈtɑːʒ",
+      "ar": "كيُوَرِتَاچ"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "dentistry",
-    "subspecialty_name": "أسنان"
+    "subspecialty_name": "أسنان",
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "debonding",
@@ -128786,13 +129486,21 @@
     "meaning": "فاقد للأسنان",
     "pos": "adjective",
     "field": "medical",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "iˈdɛnt.jʊ.ləs",
+      "ar": "إيدِنتيُلَس"
+    },
+    "uk": {
+      "ipa": "iːˈdɛnt.jʊ.ləs",
+      "ar": "إيدِنتيُلَس"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "dentistry",
-    "subspecialty_name": "أسنان"
+    "subspecialty_name": "أسنان",
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "erosion",
@@ -129052,16 +129760,20 @@
     "meaning": "تقدّم الفك السفلي على العلوي",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˈʌndɚˌbaɪt",
+      "ar": "أَندَربَايت"
+    },
     "uk": {
       "ipa": "ˌʌndəˈbaɪt",
       "ar": "أَندَبَايت"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "dentistry",
-    "subspecialty_name": "أسنان"
+    "subspecialty_name": "أسنان",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "agonist",
@@ -129072,12 +129784,16 @@
       "ipa": "ˈæɡənɪst",
       "ar": "أَجَنِست"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˈæɡəˌnɪst",
+      "ar": "أَجَنِست"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "pharmacy",
-    "subspecialty_name": "صيدلة"
+    "subspecialty_name": "صيدلة",
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "antagonist",
@@ -129186,29 +129902,41 @@
     "meaning": "مهدّئ / مضاد للقلق",
     "pos": "noun",
     "field": "medical",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˌeɪŋziəˈlɪtɪk",
+      "ar": "إيْنزِيَلِتِك"
+    },
+    "uk": {
+      "ipa": "ˌæŋksiəˈlɪtɪk",
+      "ar": "أَنكسِيَلِتِك"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "pharmacy",
-    "subspecialty_name": "صيدلة"
+    "subspecialty_name": "صيدلة",
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "ampoule",
     "meaning": "أمبول زجاجي للحقن",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˈæm.puːl",
+      "ar": "أَمپُول"
+    },
     "uk": {
       "ipa": "ˈæmpuːl",
       "ar": "أَمپُول"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "pharmacy",
-    "subspecialty_name": "صيدلة"
+    "subspecialty_name": "صيدلة",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "vial",
@@ -129377,16 +130105,20 @@
     "meaning": "قطرة للأذن",
     "pos": "adjective",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˈoʊ.tɪk",
+      "ar": "أُوتِك"
+    },
     "uk": {
       "ipa": "ˈɒtɪk",
       "ar": "أُتِك"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "pharmacy",
-    "subspecialty_name": "صيدلة"
+    "subspecialty_name": "صيدلة",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "nasal spray",
@@ -129871,16 +130603,20 @@
     "meaning": "الفطريات الجلدية (السعفة)",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˈrɪŋˌwɝm",
+      "ar": "رِنوِرم"
+    },
     "uk": {
       "ipa": "ˈrɪŋwɜːm",
       "ar": "رِنوِيم"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "veterinary",
-    "subspecialty_name": "بيطري"
+    "subspecialty_name": "بيطري",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "brucellosis",
@@ -129974,16 +130710,20 @@
     "meaning": "الجرب الجلدي الطفيلي",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˈskeɪ.biz",
+      "ar": "سكِيْبِيز"
+    },
     "uk": {
       "ipa": "ˈskeɪbɪz",
       "ar": "سكِيْبِز"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "veterinary",
-    "subspecialty_name": "بيطري"
+    "subspecialty_name": "بيطري",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "coccidiosis",
@@ -130062,25 +130802,37 @@
     "pos": "noun",
     "field": "medical",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "ˌpɑːtjʊˈrɪʃən",
+      "ar": "پَاتيُرِشَن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": true,
     "subspecialty": "veterinary",
-    "subspecialty_name": "بيطري"
+    "subspecialty_name": "بيطري",
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "dystocia",
     "meaning": "عسر ولادة في الحيوانات",
     "pos": "noun",
     "field": "medical",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "dɪsˈtoʊʃə",
+      "ar": "دِستُوشَه"
+    },
+    "uk": {
+      "ipa": "dɪsˈtəʊʃə",
+      "ar": "دِستُوشَه"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "veterinary",
-    "subspecialty_name": "بيطري"
+    "subspecialty_name": "بيطري",
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "rumen",
@@ -130106,32 +130858,40 @@
     "meaning": "الطعام المُجتر للمضغ",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "kʌd",
+      "ar": "كَد"
+    },
     "uk": {
       "ipa": "ˈkʌd",
       "ar": "كَد"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "veterinary",
-    "subspecialty_name": "بيطري"
+    "subspecialty_name": "بيطري",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "udder",
     "meaning": "ضرع الأبقار والأغنام",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˈʌdɚ",
+      "ar": "أَدَر"
+    },
     "uk": {
       "ipa": "ˈʌdə",
       "ar": "أَدَه"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "veterinary",
-    "subspecialty_name": "بيطري"
+    "subspecialty_name": "بيطري",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "teat",
@@ -130252,16 +131012,20 @@
     "meaning": "علف مخمّر محفوظ (سيلاج)",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˈsaɪlɪdʒ",
+      "ar": "سَايلِدج"
+    },
     "uk": {
       "ipa": "ˈsaɪlɪdʒ",
       "ar": "سَايلِدج"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "veterinary",
-    "subspecialty_name": "بيطري"
+    "subspecialty_name": "بيطري",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "biosecurity",
@@ -130586,16 +131350,20 @@
     "meaning": "تمرين ثبات عضلي بدون حركة",
     "pos": "adjective",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˌaɪ.soʊˈmɛt.rɪk",
+      "ar": "آيسُومِترِك"
+    },
     "uk": {
       "ipa": "ˌaɪsəʊˈmɛtrɪk",
       "ar": "آيسُومِترِك"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "physiotherapy",
-    "subspecialty_name": "علاج طبيعي"
+    "subspecialty_name": "علاج طبيعي",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "isotonic",
@@ -130754,16 +131522,20 @@
     "meaning": "الحجامة العلاجية الجافة",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˈkʌpɪŋ",
+      "ar": "كَپِن"
+    },
     "uk": {
       "ipa": "ˈkʌpɪŋ",
       "ar": "كَپِن"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "physiotherapy",
-    "subspecialty_name": "علاج طبيعي"
+    "subspecialty_name": "علاج طبيعي",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "taping",
@@ -130808,16 +131580,20 @@
     "meaning": "الغلاف الليفي المحيط بالعضلات",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˈfæʃə",
+      "ar": "فَاشَه"
+    },
     "uk": {
       "ipa": "ˈfeɪʃiə",
       "ar": "فِيْشِيَه"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "physiotherapy",
-    "subspecialty_name": "علاج طبيعي"
+    "subspecialty_name": "علاج طبيعي",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "myofascial",
@@ -131046,25 +131822,37 @@
       "ipa": "ˌpɛrəˈplidʒiə",
       "ar": "پِرَپلِيدجِيَه"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "pærəˈplidʒə",
+      "ar": "پَارَپلِيدجَه"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "physiotherapy",
-    "subspecialty_name": "علاج طبيعي"
+    "subspecialty_name": "علاج طبيعي",
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "quadriplegia",
     "meaning": "شلل رباعي بالأطراف الأربعة",
     "pos": "noun",
     "field": "medical",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˌkwɑdrɪˈplidʒə",
+      "ar": "كوَادرِپلِيدجَه"
+    },
+    "uk": {
+      "ipa": "ˌkwɒdrɪˈpliːdʒə",
+      "ar": "كوُدرِپلِيدجَه"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "physiotherapy",
-    "subspecialty_name": "علاج طبيعي"
+    "subspecialty_name": "علاج طبيعي",
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "cerebral palsy",
@@ -133555,10 +134343,14 @@
     "pos": "noun",
     "field": "it",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "ˈtʃeɪndʒˌlɒɡ",
+      "ar": "تشِيْندجلُج"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "merge conflict",
@@ -153164,29 +153956,41 @@
     "meaning": "استسقاء وتجمع سوائل بالبطن",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "əˈsaɪtiːz",
+      "ar": "أَسَايتِيز"
+    },
     "uk": {
       "ipa": "əsˈsaɪts",
       "ar": "أَسسَايتس"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "atelectasis",
     "meaning": "انكماش جزء من الرئة",
     "pos": "noun",
     "field": "medical",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "æ.tɪˈlɛk.tə.sɪs",
+      "ar": "أَتِلِكتَسِس"
+    },
+    "uk": {
+      "ipa": "æ.tɪˈlɛk.tə.sɪs",
+      "ar": "أَتِلِكتَسِس"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "cardiomegaly",
@@ -153209,16 +154013,20 @@
     "meaning": "التهاب المرارة الحاد",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˌkoʊ.lə.sɪˈstaɪ.tɪs",
+      "ar": "كُولَسِستَايتِس"
+    },
     "uk": {
       "ipa": "ˌkəʊlsɪˈstaɪtɪs",
       "ar": "كُولسِستَايتِس"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "clubbing",
@@ -153283,12 +154091,16 @@
     "pos": "noun",
     "field": "medical",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "dɪpˈləʊpiə",
+      "ar": "دِپلُوپِيَه"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": true,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "dysphagia",
@@ -153321,42 +154133,62 @@
     "meaning": "كدمة واسعة تحت الجلد",
     "pos": "noun",
     "field": "medical",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˌɛk.ɪˈmoʊ.sɪs",
+      "ar": "إِكِمُوسِس"
+    },
+    "uk": {
+      "ipa": "ˌɛk.ɪˈməʊ.sɪs",
+      "ar": "إِكِمُوسِس"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "epistaxis",
     "meaning": "نزيف الأنف (الرعاف)",
     "pos": "noun",
     "field": "medical",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˌɛpɪˈstæksɪs",
+      "ar": "إِپِستَاكسِس"
+    },
+    "uk": {
+      "ipa": "ˌɛpɪˈstæksɪs",
+      "ar": "إِپِستَاكسِس"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "erythema",
     "meaning": "احمرار الجلد بسبب التهاب",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˌɛrɪˈθimə",
+      "ar": "إِرِثِيمَه"
+    },
     "uk": {
       "ipa": "ˈɜːrɪθəmə",
       "ar": "إيرِثَمَه"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "hematemesis",
@@ -153432,13 +154264,21 @@
     "meaning": "براز داكن لوجود دم مهضوم",
     "pos": "noun",
     "field": "medical",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "mɪˈliːnə",
+      "ar": "مِلِينَه"
+    },
+    "uk": {
+      "ipa": "mɪˈliːnə",
+      "ar": "مِلِينَه"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "orthopnea",
@@ -153613,12 +154453,16 @@
     "pos": "noun",
     "field": "medical",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "daɪəˈstiːmə",
+      "ar": "دَايَستِيمَه"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": true,
     "subspecialty": "dentistry",
-    "subspecialty_name": "أسنان"
+    "subspecialty_name": "أسنان",
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "dry socket",
@@ -153737,16 +154581,20 @@
     "meaning": "السطح الداخلي جهة اللسان",
     "pos": "adjective",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˈlɪŋ.ɡwəl",
+      "ar": "لِنجوَل"
+    },
     "uk": {
       "ipa": "ˈlɪŋɡwəl",
       "ar": "لِنجوَل"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "dentistry",
-    "subspecialty_name": "أسنان"
+    "subspecialty_name": "أسنان",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "matrix band",
@@ -153817,29 +154665,41 @@
     "meaning": "نسيج لثة يغطي ضرس عقل بازغ",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "oʊˈpɝ.kjə.ləm",
+      "ar": "أُوپِركيَلَم"
+    },
     "uk": {
       "ipa": "ˈɒpəˌkjʊləm",
       "ar": "أُپَكيُلَم"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "dentistry",
-    "subspecialty_name": "أسنان"
+    "subspecialty_name": "أسنان",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "palatal",
     "meaning": "السطح المجاور لسقف الحلق",
     "pos": "adjective",
     "field": "medical",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˈpælətl",
+      "ar": "پَالَتل"
+    },
+    "uk": {
+      "ipa": "ˈpælətl",
+      "ar": "پَالَتل"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "dentistry",
-    "subspecialty_name": "أسنان"
+    "subspecialty_name": "أسنان",
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "periapical",
@@ -153975,13 +154835,21 @@
     "meaning": "علاج لإزالة المعادن الثقيلة السامة",
     "pos": "noun",
     "field": "medical",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "kiːˈleɪʃən",
+      "ar": "كِيلِيْشَن"
+    },
+    "uk": {
+      "ipa": "kiːˈleɪʃən",
+      "ar": "كِيلِيْشَن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "pharmacy",
-    "subspecialty_name": "صيدلة"
+    "subspecialty_name": "صيدلة",
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "drug delivery",
@@ -154166,16 +155034,20 @@
     "meaning": "مسكن ألم قوي يحتاج رقابة",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˈoʊpiɔɪd",
+      "ar": "أُوپِيُويد"
+    },
     "uk": {
       "ipa": "ˈəʊpɪˌɔɪd",
       "ar": "أُوپُِويد"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "pharmacy",
-    "subspecialty_name": "صيدلة"
+    "subspecialty_name": "صيدلة",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "parenteral",
@@ -154240,12 +155112,16 @@
       "ipa": "ˈsteɪtɪn",
       "ar": "ستِيْتِن"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˈstætɪn",
+      "ar": "ستَاتِن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "pharmacy",
-    "subspecialty_name": "صيدلة"
+    "subspecialty_name": "صيدلة",
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "sustained release",
@@ -154326,13 +155202,17 @@
     "meaning": "المعدة الرابعة الحقيقية بالمجترات",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˌæb.oʊˈmeɪ.səm",
+      "ar": "أَبُومِيْسَم"
+    },
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": true,
     "subspecialty": "veterinary",
-    "subspecialty_name": "بيطري"
+    "subspecialty_name": "بيطري",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "anthrax vaccine",
@@ -154654,12 +155534,16 @@
     "pos": "noun",
     "field": "medical",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "kiːˈtəʊsɪs",
+      "ar": "كِيتُوسِس"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": true,
     "subspecialty": "veterinary",
-    "subspecialty_name": "بيطري"
+    "subspecialty_name": "بيطري",
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "lambing",
@@ -154717,13 +155601,17 @@
     "meaning": "المعدة الثالثة بالمجترات",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "oʊˈmeɪsəm",
+      "ar": "أُومِيْسَم"
+    },
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": true,
     "subspecialty": "veterinary",
-    "subspecialty_name": "بيطري"
+    "subspecialty_name": "بيطري",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "reticulum",
@@ -154784,13 +155672,21 @@
     "meaning": "تقريب الطرف نحو وسط الجسم",
     "pos": "noun",
     "field": "medical",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "əˈdʌk.ʃn",
+      "ar": "أَدَكشن"
+    },
+    "uk": {
+      "ipa": "əˈdʌk.ʃn",
+      "ar": "أَدَكشن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "physiotherapy",
-    "subspecialty_name": "علاج طبيعي"
+    "subspecialty_name": "علاج طبيعي",
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "ankle sprain",
@@ -155448,13 +156344,21 @@
     "meaning": "ارتداء الروب الطبي الواقي",
     "pos": "noun",
     "field": "medical",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˈɡaʊnɪŋ",
+      "ar": "جَاونِن"
+    },
+    "uk": {
+      "ipa": "ˈɡaʊnɪŋ",
+      "ar": "جَاونِن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "nursing",
-    "subspecialty_name": "تمريض"
+    "subspecialty_name": "تمريض",
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "heat therapy",
@@ -155686,16 +156590,20 @@
     "meaning": "تصوير الأوعية الدموية بالصبغة",
     "pos": "noun",
     "field": "medical",
-    "us": null,
+    "us": {
+      "ipa": "ˌæn.dʒiˈɑ.ɡrə.fi",
+      "ar": "أَندجِيَاجرَفِي"
+    },
     "uk": {
       "ipa": "ˌæŋɡɪˈɒɡrəfi",
       "ar": "أَنجُِجرَفِي"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "labs",
-    "subspecialty_name": "تحاليل وأشعة"
+    "subspecialty_name": "تحاليل وأشعة",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "barium swallow",
@@ -155833,12 +156741,16 @@
       "ipa": "ˌɪˌlɛktroʊfɔˈrɪsɪs",
       "ar": "إِلِكترُوفُورِسِس"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ɪˌlɛk.trəʊ.fəˈriː.sɪs",
+      "ar": "إِلِكترُوفَرِيسِس"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "labs",
-    "subspecialty_name": "تحاليل وأشعة"
+    "subspecialty_name": "تحاليل وأشعة",
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "esr test",
@@ -167627,11 +168539,15 @@
     "meaning": "تخزين نتيجة حساب لتجنب إعادته",
     "pos": "noun",
     "field": "it",
-    "us": null,
+    "us": {
+      "ipa": "ˌmɛmoʊaɪˈzeɪʃən",
+      "ar": "مِمُوَايزِيْشَن"
+    },
     "uk": null,
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "lazy loading",
@@ -167946,10 +168862,14 @@
     "pos": "noun",
     "field": "it",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "diːˈbaʊns",
+      "ar": "دِيبَاونس"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "throttle limit",
@@ -176337,14 +177257,18 @@
     "meaning": "دمج وتنظيف السجلات القديمة لتوفير المساحة وتسريع القراءة",
     "pos": "noun",
     "field": "it",
-    "us": null,
+    "us": {
+      "ipa": "kəmˈpækʃən",
+      "ar": "كَمپَاكشَن"
+    },
     "uk": {
       "ipa": "kəmˈpækʃən",
       "ar": "كَمپَاكشَن"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "write-ahead log",
@@ -178057,14 +178981,18 @@
     "meaning": "ملء بيانات الحقول الجديدة في السجلات القديمة تدريجيًا",
     "pos": "noun",
     "field": "it",
-    "us": null,
+    "us": {
+      "ipa": "ˈbækfɪl",
+      "ar": "بَاكفِل"
+    },
     "uk": {
       "ipa": "ˈbækfɪl",
       "ar": "بَاكفِل"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "vacuuming",
@@ -180236,10 +181164,14 @@
       "ipa": "riˈpeɪnt",
       "ar": "رِيپِيْنت"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "riːˈpeɪnt",
+      "ar": "رِيپِيْنت"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "optimistic update",
@@ -180471,11 +181403,19 @@
     "meaning": "فتح اتصال مبكر بخادم خارجي لتسريع أول طلب إليه",
     "pos": "noun",
     "field": "it",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˌpriː.kəˈnɛkt",
+      "ar": "پرِيكَنِكت"
+    },
+    "uk": {
+      "ipa": "ˌpriː.kəˈnɛkt",
+      "ar": "پرِيكَنِكت"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "native app",
@@ -181626,10 +182566,14 @@
     "pos": "noun",
     "field": "it",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "ˈmjuːtɛks",
+      "ar": "ميُوتِكس"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "livelock",
@@ -183063,14 +184007,18 @@
     "meaning": "قياس أداء الكود مقارنة بنسخة سابقة أو بديل آخر بدقة",
     "pos": "noun",
     "field": "it",
-    "us": null,
+    "us": {
+      "ipa": "ˈbɛntʃmɑrkɪŋ",
+      "ar": "بِنتشمَاركِن"
+    },
     "uk": {
       "ipa": "ˈbɛntʃmɑːkɪŋ",
       "ar": "بِنتشمَاكِن"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "non-blocking io",
@@ -183679,14 +184627,18 @@
     "meaning": "إثبات رقمي يوثق كيف ومن أين تم بناء حزمة البرنامج",
     "pos": "noun",
     "field": "it",
-    "us": null,
+    "us": {
+      "ipa": "ˌæt.ɛˈsteɪ.ʃən",
+      "ar": "أَتِستِيْشَن"
+    },
     "uk": {
       "ipa": "ətɪˈsteɪʃən",
       "ar": "أَتِستِيْشَن"
     },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "image signing",
@@ -184063,11 +185015,19 @@
     "meaning": "جدار حماية لتطبيقات الويب يصد هجمات الحقن والشائعة",
     "pos": "noun",
     "field": "it",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "wæf",
+      "ar": "وَاف"
+    },
+    "uk": {
+      "ipa": "wæf",
+      "ar": "وَاف"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0",
+    "us_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "ddos mitigation",
@@ -184744,10 +185704,14 @@
     "pos": "noun",
     "field": "it",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "dɪˌlɪvrəˈbɪlɪti",
+      "ar": "دِلِڤرَبِلِتِي"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "bounce handling",
@@ -190218,10 +191182,14 @@
       "ipa": "kənˈsɑlɪˌdeɪt",
       "ar": "كَنسَالِدِيْت"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "kənˈsɒl.ɪ.deɪt",
+      "ar": "كَنسُلِدِيْت"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "conspicuous",
@@ -194009,10 +194977,14 @@
       "ipa": "ˈskɛptəkəl",
       "ar": "سكِپتَكَل"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˈskɛptɪkəl",
+      "ar": "سكِپتِكَل"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "wiktionary-cc-by-sa-4.0"
   },
   {
     "word": "smoothly",

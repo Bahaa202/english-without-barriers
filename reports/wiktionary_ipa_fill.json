@@ -1,0 +1,2142 @@
+{
+  "source": "English Wiktionary (https://en.wiktionary.org/, CC BY-SA 4.0)",
+  "queried_unique_words": 741,
+  "filled_uk_entries": 121,
+  "filled_us_entries": 125,
+  "updated_entries": 200,
+  "remaining_uk_null": 932,
+  "remaining_us_null": 785,
+  "remaining_needs_review": 1080,
+  "sample": [
+    {
+      "word": "analytics",
+      "field": "marketing",
+      "uk_added": {
+        "ipa": "ˌæn.əˈlɪt.ɪks",
+        "ar": "أَنَلِتِكس"
+      }
+    },
+    {
+      "word": "stan",
+      "field": "general",
+      "uk_added": {
+        "ipa": "stæn",
+        "ar": "ستَان"
+      }
+    },
+    {
+      "word": "los",
+      "field": "general",
+      "uk_added": {
+        "ipa": "lɒs",
+        "ar": "لُس"
+      }
+    },
+    {
+      "word": "yay",
+      "field": "general",
+      "uk_added": {
+        "ipa": "jeɪ",
+        "ar": "يِيْ"
+      }
+    },
+    {
+      "word": "han",
+      "field": "general",
+      "uk_added": {
+        "ipa": "hæn",
+        "ar": "هَان"
+      }
+    },
+    {
+      "word": "mitch",
+      "field": "general",
+      "uk_added": {
+        "ipa": "mɪtʃ",
+        "ar": "مِتش"
+      }
+    },
+    {
+      "word": "gina",
+      "field": "general",
+      "uk_added": {
+        "ipa": "ˈdʒaɪnə",
+        "ar": "دجَاينَه"
+      }
+    },
+    {
+      "word": "tara",
+      "field": "general",
+      "uk_added": {
+        "ipa": "tæˈrɑː",
+        "ar": "تَارَا"
+      }
+    },
+    {
+      "word": "rex",
+      "field": "general",
+      "uk_added": {
+        "ipa": "ˈrɛks",
+        "ar": "رِكس"
+      }
+    },
+    {
+      "word": "del",
+      "field": "general",
+      "uk_added": {
+        "ipa": "dɛl",
+        "ar": "دِل"
+      }
+    },
+    {
+      "word": "ahem",
+      "field": "general",
+      "us_added": {
+        "ipa": "əˈhɛm",
+        "ar": "أَهِم"
+      }
+    },
+    {
+      "word": "ned",
+      "field": "general",
+      "uk_added": {
+        "ipa": "nɛd",
+        "ar": "نِد"
+      }
+    },
+    {
+      "word": "stella",
+      "field": "general",
+      "uk_added": {
+        "ipa": "ˈstɛl.ə",
+        "ar": "ستِلَه"
+      }
+    },
+    {
+      "word": "min",
+      "field": "general",
+      "uk_added": {
+        "ipa": "mɪn",
+        "ar": "مِن"
+      }
+    },
+    {
+      "word": "wang",
+      "field": "general",
+      "uk_added": {
+        "ipa": "ˈwæŋ",
+        "ar": "وَان"
+      }
+    },
+    {
+      "word": "las",
+      "field": "general",
+      "uk_added": {
+        "ipa": "lɑːz",
+        "ar": "لَاز"
+      }
+    },
+    {
+      "word": "lin",
+      "field": "general",
+      "uk_added": {
+        "ipa": "lɪn",
+        "ar": "لِن"
+      }
+    },
+    {
+      "word": "cal",
+      "field": "general",
+      "uk_added": {
+        "ipa": "kæl",
+        "ar": "كَال"
+      }
+    },
+    {
+      "word": "mouths",
+      "field": "general",
+      "uk_added": {
+        "ipa": "maʊðz",
+        "ar": "مَاوذز"
+      }
+    },
+    {
+      "word": "que",
+      "field": "general",
+      "uk_added": {
+        "ipa": "ˈkjuː",
+        "ar": "كيُو"
+      }
+    },
+    {
+      "word": "bam",
+      "field": "general",
+      "uk_added": {
+        "ipa": "bæm",
+        "ar": "بَام"
+      }
+    },
+    {
+      "word": "lex",
+      "field": "general",
+      "uk_added": {
+        "ipa": "lɛks",
+        "ar": "لِكس"
+      }
+    },
+    {
+      "word": "fulfill",
+      "field": "general",
+      "uk_added": {
+        "ipa": "fʊlˈfɪl",
+        "ar": "فُلفِل"
+      }
+    },
+    {
+      "word": "ming",
+      "field": "general",
+      "uk_added": {
+        "ipa": "mɪŋ",
+        "ar": "مِن"
+      }
+    },
+    {
+      "word": "wong",
+      "field": "general",
+      "uk_added": {
+        "ipa": "wɒŋ",
+        "ar": "وُن"
+      }
+    },
+    {
+      "word": "neal",
+      "field": "general",
+      "uk_added": {
+        "ipa": "niːl",
+        "ar": "نِيل"
+      }
+    },
+    {
+      "word": "implant",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ɪmˈplɑːnt",
+        "ar": "إِمپلَانت"
+      }
+    },
+    {
+      "word": "gingivitis",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˌdʒɪndʒɪˈvaɪtəs",
+        "ar": "دجِندجِڤَايدَس"
+      }
+    },
+    {
+      "word": "zoonotic",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˌzəʊ.əˈnɒ.tɪk",
+        "ar": "زُوَنُتِك"
+      },
+      "us_added": {
+        "ipa": "ˌzoʊ.əˈnɑ.tɪk",
+        "ar": "زُوَنَاتِك"
+      }
+    },
+    {
+      "word": "vitals",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˈvaɪtəlz",
+        "ar": "ڤَايدَلز"
+      }
+    },
+    {
+      "word": "anemia",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "əˈniː.mi.ə",
+        "ar": "أَنِيمِيَه"
+      }
+    },
+    {
+      "word": "webhook",
+      "field": "it",
+      "uk_added": {
+        "ipa": "ˈwɛb.hʊk",
+        "ar": "وِبهُك"
+      },
+      "us_added": {
+        "ipa": "ˈwɛb.hʊk",
+        "ar": "وِبهُك"
+      }
+    },
+    {
+      "word": "ransomware",
+      "field": "it",
+      "uk_added": {
+        "ipa": "ˈrænsəmˌwɛə",
+        "ar": "رَانسَموَِه"
+      },
+      "us_added": {
+        "ipa": "ˈrænsəmˌwɛər",
+        "ar": "رَانسَموَِر"
+      }
+    },
+    {
+      "word": "debugger",
+      "field": "it",
+      "uk_added": {
+        "ipa": "diːˈbʌɡə",
+        "ar": "دِيبَجَه"
+      },
+      "us_added": {
+        "ipa": "diːˈbʊɡə",
+        "ar": "دِيبُجَه"
+      }
+    },
+    {
+      "word": "regex",
+      "field": "it",
+      "uk_added": {
+        "ipa": "ˈrɛˌɡɛks",
+        "ar": "رِجِكس"
+      },
+      "us_added": {
+        "ipa": "ˈrɛˌɡɛks",
+        "ar": "رِجِكس"
+      }
+    },
+    {
+      "word": "analytics",
+      "field": "it",
+      "uk_added": {
+        "ipa": "ˌæn.əˈlɪt.ɪks",
+        "ar": "أَنَلِتِكس"
+      }
+    },
+    {
+      "word": "workaround",
+      "field": "customer-service",
+      "uk_added": {
+        "ipa": "ˈwɜːk.əraʊnd",
+        "ar": "وِيكَرَاوند"
+      }
+    },
+    {
+      "word": "webinar",
+      "field": "marketing",
+      "uk_added": {
+        "ipa": "ˈwɛb.əˌnɑː",
+        "ar": "وِبَنَا"
+      }
+    },
+    {
+      "word": "monetization",
+      "field": "marketing",
+      "uk_added": {
+        "ipa": "ˌmʌnətaɪˈzeɪʃən",
+        "ar": "مَنَتَايزِيْشَن"
+      },
+      "us_added": {
+        "ipa": "ˌmɒnətaɪˈzeɪʃən",
+        "ar": "مُنَتَايزِيْشَن"
+      }
+    },
+    {
+      "word": "recursion",
+      "field": "it",
+      "uk_added": {
+        "ipa": "rɪˈkɜːʒən",
+        "ar": "رِكِيچَن"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "word": "analytics",
+      "field": "marketing",
+      "uk_added": {
+        "ipa": "ˌæn.əˈlɪt.ɪks",
+        "ar": "أَنَلِتِكس"
+      }
+    },
+    {
+      "word": "stan",
+      "field": "general",
+      "uk_added": {
+        "ipa": "stæn",
+        "ar": "ستَان"
+      }
+    },
+    {
+      "word": "los",
+      "field": "general",
+      "uk_added": {
+        "ipa": "lɒs",
+        "ar": "لُس"
+      }
+    },
+    {
+      "word": "yay",
+      "field": "general",
+      "uk_added": {
+        "ipa": "jeɪ",
+        "ar": "يِيْ"
+      }
+    },
+    {
+      "word": "han",
+      "field": "general",
+      "uk_added": {
+        "ipa": "hæn",
+        "ar": "هَان"
+      }
+    },
+    {
+      "word": "mitch",
+      "field": "general",
+      "uk_added": {
+        "ipa": "mɪtʃ",
+        "ar": "مِتش"
+      }
+    },
+    {
+      "word": "gina",
+      "field": "general",
+      "uk_added": {
+        "ipa": "ˈdʒaɪnə",
+        "ar": "دجَاينَه"
+      }
+    },
+    {
+      "word": "tara",
+      "field": "general",
+      "uk_added": {
+        "ipa": "tæˈrɑː",
+        "ar": "تَارَا"
+      }
+    },
+    {
+      "word": "rex",
+      "field": "general",
+      "uk_added": {
+        "ipa": "ˈrɛks",
+        "ar": "رِكس"
+      }
+    },
+    {
+      "word": "del",
+      "field": "general",
+      "uk_added": {
+        "ipa": "dɛl",
+        "ar": "دِل"
+      }
+    },
+    {
+      "word": "ahem",
+      "field": "general",
+      "us_added": {
+        "ipa": "əˈhɛm",
+        "ar": "أَهِم"
+      }
+    },
+    {
+      "word": "ned",
+      "field": "general",
+      "uk_added": {
+        "ipa": "nɛd",
+        "ar": "نِد"
+      }
+    },
+    {
+      "word": "stella",
+      "field": "general",
+      "uk_added": {
+        "ipa": "ˈstɛl.ə",
+        "ar": "ستِلَه"
+      }
+    },
+    {
+      "word": "min",
+      "field": "general",
+      "uk_added": {
+        "ipa": "mɪn",
+        "ar": "مِن"
+      }
+    },
+    {
+      "word": "wang",
+      "field": "general",
+      "uk_added": {
+        "ipa": "ˈwæŋ",
+        "ar": "وَان"
+      }
+    },
+    {
+      "word": "las",
+      "field": "general",
+      "uk_added": {
+        "ipa": "lɑːz",
+        "ar": "لَاز"
+      }
+    },
+    {
+      "word": "lin",
+      "field": "general",
+      "uk_added": {
+        "ipa": "lɪn",
+        "ar": "لِن"
+      }
+    },
+    {
+      "word": "cal",
+      "field": "general",
+      "uk_added": {
+        "ipa": "kæl",
+        "ar": "كَال"
+      }
+    },
+    {
+      "word": "mouths",
+      "field": "general",
+      "uk_added": {
+        "ipa": "maʊðz",
+        "ar": "مَاوذز"
+      }
+    },
+    {
+      "word": "que",
+      "field": "general",
+      "uk_added": {
+        "ipa": "ˈkjuː",
+        "ar": "كيُو"
+      }
+    },
+    {
+      "word": "bam",
+      "field": "general",
+      "uk_added": {
+        "ipa": "bæm",
+        "ar": "بَام"
+      }
+    },
+    {
+      "word": "lex",
+      "field": "general",
+      "uk_added": {
+        "ipa": "lɛks",
+        "ar": "لِكس"
+      }
+    },
+    {
+      "word": "fulfill",
+      "field": "general",
+      "uk_added": {
+        "ipa": "fʊlˈfɪl",
+        "ar": "فُلفِل"
+      }
+    },
+    {
+      "word": "ming",
+      "field": "general",
+      "uk_added": {
+        "ipa": "mɪŋ",
+        "ar": "مِن"
+      }
+    },
+    {
+      "word": "wong",
+      "field": "general",
+      "uk_added": {
+        "ipa": "wɒŋ",
+        "ar": "وُن"
+      }
+    },
+    {
+      "word": "neal",
+      "field": "general",
+      "uk_added": {
+        "ipa": "niːl",
+        "ar": "نِيل"
+      }
+    },
+    {
+      "word": "implant",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ɪmˈplɑːnt",
+        "ar": "إِمپلَانت"
+      }
+    },
+    {
+      "word": "gingivitis",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˌdʒɪndʒɪˈvaɪtəs",
+        "ar": "دجِندجِڤَايدَس"
+      }
+    },
+    {
+      "word": "zoonotic",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˌzəʊ.əˈnɒ.tɪk",
+        "ar": "زُوَنُتِك"
+      },
+      "us_added": {
+        "ipa": "ˌzoʊ.əˈnɑ.tɪk",
+        "ar": "زُوَنَاتِك"
+      }
+    },
+    {
+      "word": "vitals",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˈvaɪtəlz",
+        "ar": "ڤَايدَلز"
+      }
+    },
+    {
+      "word": "anemia",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "əˈniː.mi.ə",
+        "ar": "أَنِيمِيَه"
+      }
+    },
+    {
+      "word": "webhook",
+      "field": "it",
+      "uk_added": {
+        "ipa": "ˈwɛb.hʊk",
+        "ar": "وِبهُك"
+      },
+      "us_added": {
+        "ipa": "ˈwɛb.hʊk",
+        "ar": "وِبهُك"
+      }
+    },
+    {
+      "word": "ransomware",
+      "field": "it",
+      "uk_added": {
+        "ipa": "ˈrænsəmˌwɛə",
+        "ar": "رَانسَموَِه"
+      },
+      "us_added": {
+        "ipa": "ˈrænsəmˌwɛər",
+        "ar": "رَانسَموَِر"
+      }
+    },
+    {
+      "word": "debugger",
+      "field": "it",
+      "uk_added": {
+        "ipa": "diːˈbʌɡə",
+        "ar": "دِيبَجَه"
+      },
+      "us_added": {
+        "ipa": "diːˈbʊɡə",
+        "ar": "دِيبُجَه"
+      }
+    },
+    {
+      "word": "regex",
+      "field": "it",
+      "uk_added": {
+        "ipa": "ˈrɛˌɡɛks",
+        "ar": "رِجِكس"
+      },
+      "us_added": {
+        "ipa": "ˈrɛˌɡɛks",
+        "ar": "رِجِكس"
+      }
+    },
+    {
+      "word": "analytics",
+      "field": "it",
+      "uk_added": {
+        "ipa": "ˌæn.əˈlɪt.ɪks",
+        "ar": "أَنَلِتِكس"
+      }
+    },
+    {
+      "word": "workaround",
+      "field": "customer-service",
+      "uk_added": {
+        "ipa": "ˈwɜːk.əraʊnd",
+        "ar": "وِيكَرَاوند"
+      }
+    },
+    {
+      "word": "webinar",
+      "field": "marketing",
+      "uk_added": {
+        "ipa": "ˈwɛb.əˌnɑː",
+        "ar": "وِبَنَا"
+      }
+    },
+    {
+      "word": "monetization",
+      "field": "marketing",
+      "uk_added": {
+        "ipa": "ˌmʌnətaɪˈzeɪʃən",
+        "ar": "مَنَتَايزِيْشَن"
+      },
+      "us_added": {
+        "ipa": "ˌmɒnətaɪˈzeɪʃən",
+        "ar": "مُنَتَايزِيْشَن"
+      }
+    },
+    {
+      "word": "recursion",
+      "field": "it",
+      "uk_added": {
+        "ipa": "rɪˈkɜːʒən",
+        "ar": "رِكِيچَن"
+      }
+    },
+    {
+      "word": "parsing",
+      "field": "it",
+      "uk_added": {
+        "ipa": "ˈpɑː.zɪŋ",
+        "ar": "پَازِن"
+      }
+    },
+    {
+      "word": "typescript",
+      "field": "it",
+      "us_added": {
+        "ipa": "ˈtaɪpskrɪpt",
+        "ar": "تَايپسكرِپت"
+      }
+    },
+    {
+      "word": "hotfix",
+      "field": "it",
+      "uk_added": {
+        "ipa": "ˈhɒt.fɪks",
+        "ar": "هُتفِكس"
+      },
+      "us_added": {
+        "ipa": "ˈhɑːt.fɪks",
+        "ar": "هَاتفِكس"
+      }
+    },
+    {
+      "word": "namespace",
+      "field": "it",
+      "uk_added": {
+        "ipa": "ˈneɪmspeɪs",
+        "ar": "نِيْمسپِيْس"
+      },
+      "us_added": {
+        "ipa": "ˈneɪmspeɪs",
+        "ar": "نِيْمسپِيْس"
+      }
+    },
+    {
+      "word": "egress",
+      "field": "it",
+      "uk_added": {
+        "ipa": "ˈiːɡrɛs",
+        "ar": "إيجرِس"
+      }
+    },
+    {
+      "word": "plaintext",
+      "field": "it",
+      "uk_added": {
+        "ipa": "ˈpleɪnˌtɛkst",
+        "ar": "پلِيْنتِكست"
+      },
+      "us_added": {
+        "ipa": "ˈpleɪnˌtɛkst",
+        "ar": "پلِيْنتِكست"
+      }
+    },
+    {
+      "word": "ciphertext",
+      "field": "it",
+      "uk_added": {
+        "ipa": "ˈsaɪfəˌtɛkst",
+        "ar": "سَايفَتِكست"
+      },
+      "us_added": {
+        "ipa": "ˈsaɪfɚˌtɛkst",
+        "ar": "سَايفَرتِكست"
+      }
+    },
+    {
+      "word": "keychain",
+      "field": "it",
+      "uk_added": {
+        "ipa": "ˈkiːˌtʃeɪn",
+        "ar": "كِيتشِيْن"
+      },
+      "us_added": {
+        "ipa": "ˈkiːˌtʃeɪn",
+        "ar": "كِيتشِيْن"
+      }
+    },
+    {
+      "word": "jitter",
+      "field": "it",
+      "us_added": {
+        "ipa": "ˈdʒɪtɚ",
+        "ar": "دجِدَر"
+      }
+    },
+    {
+      "word": "idempotent",
+      "field": "it",
+      "us_added": {
+        "ipa": "ˌaɪ.dəmˈpoʊ.tənt",
+        "ar": "آيدَمپُوتَنت"
+      }
+    },
+    {
+      "word": "concurrency",
+      "field": "it",
+      "uk_added": {
+        "ipa": "kəŋˈkʌrənsi",
+        "ar": "كَنكَرَنسِي"
+      },
+      "us_added": {
+        "ipa": "kəŋˈkʌrənsi",
+        "ar": "كَنكَرَنسِي"
+      }
+    },
+    {
+      "word": "usability",
+      "field": "it",
+      "us_added": {
+        "ipa": "ˌjuːzəˈbɪlɪti",
+        "ar": "يُوزَبِلِتِي"
+      }
+    },
+    {
+      "word": "salutation",
+      "field": "customer-service",
+      "us_added": {
+        "ipa": "ˌsæljəˈteɪʃən",
+        "ar": "سَاليَتِيْشَن"
+      }
+    },
+    {
+      "word": "scripting",
+      "field": "customer-service",
+      "us_added": {
+        "ipa": "ˈskrɪptɪŋ",
+        "ar": "سكرِپتِن"
+      }
+    },
+    {
+      "word": "barcode",
+      "field": "customer-service",
+      "uk_added": {
+        "ipa": "ˈbɑː.kəʊd",
+        "ar": "بَاكُود"
+      },
+      "us_added": {
+        "ipa": "ˈbɑr.koʊd",
+        "ar": "بَاركُود"
+      }
+    },
+    {
+      "word": "enunciation",
+      "field": "customer-service",
+      "us_added": {
+        "ipa": "ɪˌnʌn.siˈeɪ.ʃən",
+        "ar": "إِنَنسِيِيْشَن"
+      }
+    },
+    {
+      "word": "whiteboard",
+      "field": "interviews",
+      "us_added": {
+        "ipa": "ˈwaɪtbɔrd",
+        "ar": "وَايتبُورد"
+      }
+    },
+    {
+      "word": "decisionmaker",
+      "field": "sales",
+      "uk_added": {
+        "ipa": "dɪˈsɪʒənˌmeɪkə",
+        "ar": "دِسِچَنمِيْكَه"
+      }
+    },
+    {
+      "word": "spiff",
+      "field": "sales",
+      "us_added": {
+        "ipa": "spɪf",
+        "ar": "سپِف"
+      }
+    },
+    {
+      "word": "enablement",
+      "field": "sales",
+      "uk_added": {
+        "ipa": "ɛˈneɪ.bəl.mənt",
+        "ar": "إِنِيْبَلمَنت"
+      },
+      "us_added": {
+        "ipa": "ɛˈneɪ.bəl.mənt",
+        "ar": "إِنِيْبَلمَنت"
+      }
+    },
+    {
+      "word": "redline",
+      "field": "sales",
+      "us_added": {
+        "ipa": "ˈrɛd.laɪn",
+        "ar": "رِدلَاين"
+      }
+    },
+    {
+      "word": "influencer",
+      "field": "marketing",
+      "uk_added": {
+        "ipa": "ˈɪnflu.ənsə",
+        "ar": "إِنفلُوَنسَه"
+      },
+      "us_added": {
+        "ipa": "ˈɪnflu.ənsər",
+        "ar": "إِنفلُوَنسَر"
+      }
+    },
+    {
+      "word": "deliverability",
+      "field": "marketing",
+      "uk_added": {
+        "ipa": "dɪˌlɪvrəˈbɪlɪti",
+        "ar": "دِلِڤرَبِلِتِي"
+      }
+    },
+    {
+      "word": "bounceback",
+      "field": "marketing",
+      "uk_added": {
+        "ipa": "ˈbaʊnsˌbæk",
+        "ar": "بَاونسبَاك"
+      },
+      "us_added": {
+        "ipa": "ˈbaʊnsˌbæk",
+        "ar": "بَاونسبَاك"
+      }
+    },
+    {
+      "word": "cac",
+      "field": "marketing",
+      "uk_added": {
+        "ipa": "kæk",
+        "ar": "كَاك"
+      }
+    },
+    {
+      "word": "livestream",
+      "field": "marketing",
+      "us_added": {
+        "ipa": "ˈlaɪvˌstrim",
+        "ar": "لَايڤسترِيم"
+      }
+    },
+    {
+      "word": "scripting",
+      "field": "marketing",
+      "us_added": {
+        "ipa": "ˈskrɪptɪŋ",
+        "ar": "سكرِپتِن"
+      }
+    },
+    {
+      "word": "kerning",
+      "field": "marketing",
+      "uk_added": {
+        "ipa": "ˈkɜːnɪŋ",
+        "ar": "كِينِن"
+      },
+      "us_added": {
+        "ipa": "ˈkɝnɪŋ",
+        "ar": "كِرنِن"
+      }
+    },
+    {
+      "word": "waitlist",
+      "field": "marketing",
+      "uk_added": {
+        "ipa": "ˈweɪtˌlɪst",
+        "ar": "وِيْتلِست"
+      },
+      "us_added": {
+        "ipa": "ˈweɪtˌlɪst",
+        "ar": "وِيْتلِست"
+      }
+    },
+    {
+      "word": "amortization",
+      "field": "business",
+      "uk_added": {
+        "ipa": "əˌmɔːtəˈzeɪʃən",
+        "ar": "أَمُوتَزِيْشَن"
+      }
+    },
+    {
+      "word": "benchmarking",
+      "field": "hr",
+      "us_added": {
+        "ipa": "ˈbɛntʃmɑrkɪŋ",
+        "ar": "بِنتشمَاركِن"
+      }
+    },
+    {
+      "word": "misconduct",
+      "field": "hr",
+      "uk_added": {
+        "ipa": "mɪsˈkɒndʌkt",
+        "ar": "مِسكُندَكت"
+      }
+    },
+    {
+      "word": "auscultation",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˌɔːskəlˈteɪʃən",
+        "ar": "أُوسكَلتِيْشَن"
+      }
+    },
+    {
+      "word": "dyspnea",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "dɪspˈniː.ə",
+        "ar": "دِسپنِيَه"
+      }
+    },
+    {
+      "word": "cyanosis",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˌsaɪəˈnoʊsɪs",
+        "ar": "سَايَنُوسِس"
+      }
+    },
+    {
+      "word": "ischemia",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ɪˈskiː.mi.ə",
+        "ar": "إِسكِيمِيَه"
+      }
+    },
+    {
+      "word": "orthopedics",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˌɔrθəˈpidɪks",
+        "ar": "أُورثَپِيدِكس"
+      }
+    },
+    {
+      "word": "nephrology",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "nəˈfrɒlədʒi",
+        "ar": "نَفرُلَدجِي"
+      }
+    },
+    {
+      "word": "gastroenterology",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˌɡæstrɔ.entəˈrɑlədʒi",
+        "ar": "جَاسترُوِنتَرَالَدجِي"
+      }
+    },
+    {
+      "word": "pulmonology",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˌpʊlməˈnɒlədʒi",
+        "ar": "پُلمَنُلَدجِي"
+      }
+    },
+    {
+      "word": "neonatology",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˌniːəʊnəˈtɒlədʒi",
+        "ar": "نِيُونَتُلَدجِي"
+      }
+    },
+    {
+      "word": "caries",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˈkɛ.riz",
+        "ar": "كِرِيز"
+      }
+    },
+    {
+      "word": "malocclusion",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˌmæləˈkluːʒən",
+        "ar": "مَالَكلُوچَن"
+      },
+      "us_added": {
+        "ipa": "ˌmæləˈkluːʒən",
+        "ar": "مَالَكلُوچَن"
+      }
+    },
+    {
+      "word": "bruxism",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˈbrʌksɪzəm",
+        "ar": "برَكسِزَم"
+      }
+    },
+    {
+      "word": "halitosis",
+      "field": "medical",
+      "us_added": {
+        "ipa": "hæl.ɪˈtoʊ.sɪs",
+        "ar": "هَالِتُوسِس"
+      }
+    },
+    {
+      "word": "endodontics",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˌɛndəʊˈdɒntɪks",
+        "ar": "إِندُودُنتِكس"
+      }
+    },
+    {
+      "word": "prosthodontics",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˌprɑs.θəˈdɑn.tɪks",
+        "ar": "پرَاسثَدَانتِكس"
+      }
+    },
+    {
+      "word": "premolar",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˈpriːmoʊlɚ",
+        "ar": "پرِيمُولَر"
+      }
+    },
+    {
+      "word": "gingiva",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˈdʒɪndʒɪvə",
+        "ar": "دجِندجِڤَه"
+      },
+      "us_added": {
+        "ipa": "ˈdʒɪndʒɪvə",
+        "ar": "دجِندجِڤَه"
+      }
+    },
+    {
+      "word": "pharmacokinetics",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˌfɑːməkəʊkɪˈnɛtɪks",
+        "ar": "فَامَكُوكِنِتِكس"
+      }
+    },
+    {
+      "word": "contraindication",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˌkɒntrə.ɪndɪˈkeɪʃən",
+        "ar": "كُنترَِندِكِيْشَن"
+      }
+    },
+    {
+      "word": "prophylaxis",
+      "field": "medical",
+      "us_added": {
+        "ipa": "prɔfɪˈlæksɪs",
+        "ar": "پرُوفِلَاكسِس"
+      }
+    },
+    {
+      "word": "antipyretic",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˌæntɪpaɪˈrɛtɪk",
+        "ar": "أَنتِپَايرِتِك"
+      }
+    },
+    {
+      "word": "antiemetic",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˌænti.əˈmɛtɪk",
+        "ar": "أَنتِيَمِتِك"
+      },
+      "us_added": {
+        "ipa": "ˌænti.əˈmɛtɪk",
+        "ar": "أَنتِيَمِتِك"
+      }
+    },
+    {
+      "word": "excipient",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ɪkˈsɪpɪənt",
+        "ar": "إِكسِپِيَنت"
+      }
+    },
+    {
+      "word": "suppository",
+      "field": "medical",
+      "us_added": {
+        "ipa": "səˈpɑzɪˌtɔri",
+        "ar": "سَپَازِتُورِي"
+      }
+    },
+    {
+      "word": "nebulizer",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˈnɛb.ju.laɪ.zə",
+        "ar": "نِبيُولَايزَه"
+      }
+    },
+    {
+      "word": "titration",
+      "field": "medical",
+      "us_added": {
+        "ipa": "taɪˈtreɪʃən",
+        "ar": "تَايترِيْشَن"
+      }
+    },
+    {
+      "word": "ovine",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˈoʊˌvaɪn",
+        "ar": "أُوڤَاين"
+      }
+    },
+    {
+      "word": "porcine",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˈpoʊr.saɪn",
+        "ar": "پُورسَاين"
+      }
+    },
+    {
+      "word": "mastitis",
+      "field": "medical",
+      "us_added": {
+        "ipa": "mæsˈtaɪtɪs",
+        "ar": "مَاستَايتِس"
+      }
+    },
+    {
+      "word": "colostrum",
+      "field": "medical",
+      "us_added": {
+        "ipa": "kəˈlɑstrəm",
+        "ar": "كَلَاسترَم"
+      }
+    },
+    {
+      "word": "rumination",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˌruːmɪˈneɪʃən",
+        "ar": "رُومِنِيْشَن"
+      }
+    },
+    {
+      "word": "kinematics",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˌkɪnəˈmætɪks",
+        "ar": "كِنَمَاتِكس"
+      }
+    },
+    {
+      "word": "proprioception",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˌproʊ.pri.oʊˈsɛp.ʃən",
+        "ar": "پرُوپرِيُوسِپشَن"
+      }
+    },
+    {
+      "word": "scoliosis",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˌskoʊ.liˈoʊ.sɪs",
+        "ar": "سكُولِيُوسِس"
+      }
+    },
+    {
+      "word": "kyphosis",
+      "field": "medical",
+      "us_added": {
+        "ipa": "kaɪˈfoʊ.sɪs",
+        "ar": "كَايفُوسِس"
+      }
+    },
+    {
+      "word": "sciatica",
+      "field": "medical",
+      "us_added": {
+        "ipa": "saɪˈætɪkə",
+        "ar": "سَايَاتِكَه"
+      }
+    },
+    {
+      "word": "bursitis",
+      "field": "medical",
+      "us_added": {
+        "ipa": "bɝˈsaɪ.tɪs",
+        "ar": "بِرسَايتِس"
+      }
+    },
+    {
+      "word": "tendinitis",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˌtɛndəˈnaɪtɪs",
+        "ar": "تِندَنَايتِس"
+      }
+    },
+    {
+      "word": "meniscus",
+      "field": "medical",
+      "us_added": {
+        "ipa": "məˈnɪs.kəs",
+        "ar": "مَنِسكَس"
+      }
+    },
+    {
+      "word": "cannula",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˈkænjələ",
+        "ar": "كَانيَلَه"
+      }
+    },
+    {
+      "word": "oximeter",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ɒkˈsɪmɪtə",
+        "ar": "أُكسِمِتَه"
+      },
+      "us_added": {
+        "ipa": "ɑkˈsɪmətɚ",
+        "ar": "آكسِمَدَر"
+      }
+    },
+    {
+      "word": "erythrocyte",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "əˈrɪθrəˌsaɪt",
+        "ar": "أَرِثرَسَايت"
+      },
+      "us_added": {
+        "ipa": "əˈrɪθrəˌsaɪt",
+        "ar": "أَرِثرَسَايت"
+      }
+    },
+    {
+      "word": "hematocrit",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "hɪˈmæt.ək.rɪt",
+        "ar": "هِمَاتَكرِت"
+      },
+      "us_added": {
+        "ipa": "hɪˈmæt.ək.rɪt",
+        "ar": "هِمَاتَكرِت"
+      }
+    },
+    {
+      "word": "bilirubin",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "bɪlɪˈruːbɪn",
+        "ar": "بِلِرُوبِن"
+      },
+      "us_added": {
+        "ipa": "bɪlɪˈruːbɪn",
+        "ar": "بِلِرُوبِن"
+      }
+    },
+    {
+      "word": "creatinine",
+      "field": "medical",
+      "us_added": {
+        "ipa": "kriˈæ.təˌnin",
+        "ar": "كرِيَاتَنِين"
+      }
+    },
+    {
+      "word": "triglyceride",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "traɪˈɡlɪsəraɪd",
+        "ar": "ترَايجلِسَرَايد"
+      }
+    },
+    {
+      "word": "aliquot",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˈæl.ɪ.kwɒt",
+        "ar": "أَلِكوُت"
+      },
+      "us_added": {
+        "ipa": "ˈæl.ɪ.kwɑt",
+        "ar": "أَلِكوَات"
+      }
+    },
+    {
+      "word": "invoiceable",
+      "field": "sales",
+      "uk_added": {
+        "ipa": "ˈɪnvɔɪsəbl",
+        "ar": "إِنڤُويسَبل"
+      },
+      "us_added": {
+        "ipa": "ˈɪnvɔɪsəbl",
+        "ar": "إِنڤُويسَبل"
+      }
+    },
+    {
+      "word": "freemium",
+      "field": "sales",
+      "uk_added": {
+        "ipa": "ˈfriː.miː.əm",
+        "ar": "فرِيمِيَم"
+      },
+      "us_added": {
+        "ipa": "ˈfriː.miː.əm",
+        "ar": "فرِيمِيَم"
+      }
+    },
+    {
+      "word": "metadata",
+      "field": "marketing",
+      "us_added": {
+        "ipa": "ˈmɛt.əˌdeɪ.tə",
+        "ar": "مِتَدِيْتَه"
+      }
+    },
+    {
+      "word": "differentiator",
+      "field": "marketing",
+      "us_added": {
+        "ipa": "ˌdɪf.əˈrɛn.ʃi.eɪ.tɚ",
+        "ar": "دِفَرِنشِيِيْتَر"
+      }
+    },
+    {
+      "word": "jargon",
+      "field": "marketing",
+      "uk_added": {
+        "ipa": "ˈdʒɑː.ɡən",
+        "ar": "دجَاجَن"
+      }
+    },
+    {
+      "word": "overwork",
+      "field": "hr",
+      "uk_added": {
+        "ipa": "ˌəʊvəˈwɜːk",
+        "ar": "أُوڤَوِيك"
+      }
+    },
+    {
+      "word": "expat",
+      "field": "hr",
+      "us_added": {
+        "ipa": "ˈɛksˌpæt",
+        "ar": "إِكسپَات"
+      }
+    },
+    {
+      "word": "mentee",
+      "field": "interviews",
+      "uk_added": {
+        "ipa": "mɛnˈtiː",
+        "ar": "مِنتِي"
+      }
+    },
+    {
+      "word": "coachability",
+      "field": "interviews",
+      "uk_added": {
+        "ipa": "kəʊtʃəˈbɪlɪti",
+        "ar": "كُوتشَبِلِتِي"
+      },
+      "us_added": {
+        "ipa": "koʊtʃəˈbɪlɪti",
+        "ar": "كُوتشَبِلِتِي"
+      }
+    },
+    {
+      "word": "benchmarking",
+      "field": "business",
+      "us_added": {
+        "ipa": "ˈbɛntʃmɑrkɪŋ",
+        "ar": "بِنتشمَاركِن"
+      }
+    },
+    {
+      "word": "indemnification",
+      "field": "business",
+      "uk_added": {
+        "ipa": "ɪnˌdɛmnɪfɪˈkeɪʃən",
+        "ar": "إِندِمنِفِكِيْشَن"
+      }
+    },
+    {
+      "word": "amortize",
+      "field": "business",
+      "uk_added": {
+        "ipa": "əˈmɔːtaɪz",
+        "ar": "أَمُوتَايز"
+      }
+    },
+    {
+      "word": "bitrate",
+      "field": "it",
+      "us_added": {
+        "ipa": "ˈbɪtˌreɪt",
+        "ar": "بِترِيْت"
+      }
+    },
+    {
+      "word": "plugin",
+      "field": "it",
+      "uk_added": {
+        "ipa": "ˈplʌɡ.ɪn",
+        "ar": "پلَجِن"
+      }
+    },
+    {
+      "word": "hexadecimal",
+      "field": "it",
+      "us_added": {
+        "ipa": "ˌhɛksəˈdɛsɪməl",
+        "ar": "هِكسَدِسِمَل"
+      }
+    },
+    {
+      "word": "malware",
+      "field": "it",
+      "uk_added": {
+        "ipa": "ˈmæl.wɛː",
+        "ar": "مَالوِ"
+      }
+    },
+    {
+      "word": "trojan",
+      "field": "it",
+      "uk_added": {
+        "ipa": "ˈtrəʊdʒən",
+        "ar": "ترُودجَن"
+      }
+    },
+    {
+      "word": "botnet",
+      "field": "it",
+      "uk_added": {
+        "ipa": "ˈbɒtnɛt",
+        "ar": "بُتنِت"
+      }
+    },
+    {
+      "word": "chatbot",
+      "field": "it",
+      "uk_added": {
+        "ipa": "ˈtʃætbɑt",
+        "ar": "تشَاتبَات"
+      },
+      "us_added": {
+        "ipa": "ˈtʃætbɑt",
+        "ar": "تشَاتبَات"
+      }
+    },
+    {
+      "word": "celiac",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˈsiːli.æk",
+        "ar": "سِيلِيَاك"
+      },
+      "us_added": {
+        "ipa": "ˈsiːli.æk",
+        "ar": "سِيلِيَاك"
+      }
+    },
+    {
+      "word": "colitis",
+      "field": "medical",
+      "us_added": {
+        "ipa": "kəˈlaɪtɪs",
+        "ar": "كَلَايتِس"
+      }
+    },
+    {
+      "word": "conjunctivitis",
+      "field": "medical",
+      "us_added": {
+        "ipa": "kənˌdʒʌŋktɪˈvaɪtɪs",
+        "ar": "كَندجَنكتِڤَايتِس"
+      }
+    },
+    {
+      "word": "embolus",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˈɛmbələs",
+        "ar": "إِمبَلَس"
+      }
+    },
+    {
+      "word": "otitis",
+      "field": "medical",
+      "us_added": {
+        "ipa": "oʊˈtaɪ.tɪs",
+        "ar": "أُوتَايتِس"
+      }
+    },
+    {
+      "word": "pancreatitis",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˌpæŋ.kri.əˈtaɪ.tɪs",
+        "ar": "پَانكرِيَتَايتِس"
+      }
+    },
+    {
+      "word": "aligner",
+      "field": "medical",
+      "us_added": {
+        "ipa": "əˈlaɪnɚ",
+        "ar": "أَلَاينَر"
+      }
+    },
+    {
+      "word": "curettage",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˌkjʊərɪˈtɑːʒ",
+        "ar": "كيُوَرِتَاچ"
+      },
+      "us_added": {
+        "ipa": "ˌkjʊərɪˈtɑːʒ",
+        "ar": "كيُوَرِتَاچ"
+      }
+    },
+    {
+      "word": "edentulous",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "iːˈdɛnt.jʊ.ləs",
+        "ar": "إيدِنتيُلَس"
+      },
+      "us_added": {
+        "ipa": "iˈdɛnt.jʊ.ləs",
+        "ar": "إيدِنتيُلَس"
+      }
+    },
+    {
+      "word": "underbite",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˈʌndɚˌbaɪt",
+        "ar": "أَندَربَايت"
+      }
+    },
+    {
+      "word": "agonist",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˈæɡəˌnɪst",
+        "ar": "أَجَنِست"
+      }
+    },
+    {
+      "word": "anxiolytic",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˌæŋksiəˈlɪtɪk",
+        "ar": "أَنكسِيَلِتِك"
+      },
+      "us_added": {
+        "ipa": "ˌeɪŋziəˈlɪtɪk",
+        "ar": "إيْنزِيَلِتِك"
+      }
+    },
+    {
+      "word": "ampoule",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˈæm.puːl",
+        "ar": "أَمپُول"
+      }
+    },
+    {
+      "word": "otic",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˈoʊ.tɪk",
+        "ar": "أُوتِك"
+      }
+    },
+    {
+      "word": "ringworm",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˈrɪŋˌwɝm",
+        "ar": "رِنوِرم"
+      }
+    },
+    {
+      "word": "scabies",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˈskeɪ.biz",
+        "ar": "سكِيْبِيز"
+      }
+    },
+    {
+      "word": "parturition",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˌpɑːtjʊˈrɪʃən",
+        "ar": "پَاتيُرِشَن"
+      }
+    },
+    {
+      "word": "dystocia",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "dɪsˈtəʊʃə",
+        "ar": "دِستُوشَه"
+      },
+      "us_added": {
+        "ipa": "dɪsˈtoʊʃə",
+        "ar": "دِستُوشَه"
+      }
+    },
+    {
+      "word": "cud",
+      "field": "medical",
+      "us_added": {
+        "ipa": "kʌd",
+        "ar": "كَد"
+      }
+    },
+    {
+      "word": "udder",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˈʌdɚ",
+        "ar": "أَدَر"
+      }
+    },
+    {
+      "word": "silage",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˈsaɪlɪdʒ",
+        "ar": "سَايلِدج"
+      }
+    },
+    {
+      "word": "isometric",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˌaɪ.soʊˈmɛt.rɪk",
+        "ar": "آيسُومِترِك"
+      }
+    },
+    {
+      "word": "cupping",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˈkʌpɪŋ",
+        "ar": "كَپِن"
+      }
+    },
+    {
+      "word": "fascia",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˈfæʃə",
+        "ar": "فَاشَه"
+      }
+    },
+    {
+      "word": "paraplegia",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "pærəˈplidʒə",
+        "ar": "پَارَپلِيدجَه"
+      }
+    },
+    {
+      "word": "quadriplegia",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˌkwɒdrɪˈpliːdʒə",
+        "ar": "كوُدرِپلِيدجَه"
+      },
+      "us_added": {
+        "ipa": "ˌkwɑdrɪˈplidʒə",
+        "ar": "كوَادرِپلِيدجَه"
+      }
+    },
+    {
+      "word": "changelog",
+      "field": "it",
+      "uk_added": {
+        "ipa": "ˈtʃeɪndʒˌlɒɡ",
+        "ar": "تشِيْندجلُج"
+      }
+    },
+    {
+      "word": "ascites",
+      "field": "medical",
+      "us_added": {
+        "ipa": "əˈsaɪtiːz",
+        "ar": "أَسَايتِيز"
+      }
+    },
+    {
+      "word": "atelectasis",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "æ.tɪˈlɛk.tə.sɪs",
+        "ar": "أَتِلِكتَسِس"
+      },
+      "us_added": {
+        "ipa": "æ.tɪˈlɛk.tə.sɪs",
+        "ar": "أَتِلِكتَسِس"
+      }
+    },
+    {
+      "word": "cholecystitis",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˌkoʊ.lə.sɪˈstaɪ.tɪs",
+        "ar": "كُولَسِستَايتِس"
+      }
+    },
+    {
+      "word": "diplopia",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "dɪpˈləʊpiə",
+        "ar": "دِپلُوپِيَه"
+      }
+    },
+    {
+      "word": "ecchymosis",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˌɛk.ɪˈməʊ.sɪs",
+        "ar": "إِكِمُوسِس"
+      },
+      "us_added": {
+        "ipa": "ˌɛk.ɪˈmoʊ.sɪs",
+        "ar": "إِكِمُوسِس"
+      }
+    },
+    {
+      "word": "epistaxis",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˌɛpɪˈstæksɪs",
+        "ar": "إِپِستَاكسِس"
+      },
+      "us_added": {
+        "ipa": "ˌɛpɪˈstæksɪs",
+        "ar": "إِپِستَاكسِس"
+      }
+    },
+    {
+      "word": "erythema",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˌɛrɪˈθimə",
+        "ar": "إِرِثِيمَه"
+      }
+    },
+    {
+      "word": "melena",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "mɪˈliːnə",
+        "ar": "مِلِينَه"
+      },
+      "us_added": {
+        "ipa": "mɪˈliːnə",
+        "ar": "مِلِينَه"
+      }
+    },
+    {
+      "word": "diastema",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "daɪəˈstiːmə",
+        "ar": "دَايَستِيمَه"
+      }
+    },
+    {
+      "word": "lingual",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˈlɪŋ.ɡwəl",
+        "ar": "لِنجوَل"
+      }
+    },
+    {
+      "word": "operculum",
+      "field": "medical",
+      "us_added": {
+        "ipa": "oʊˈpɝ.kjə.ləm",
+        "ar": "أُوپِركيَلَم"
+      }
+    },
+    {
+      "word": "palatal",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˈpælətl",
+        "ar": "پَالَتل"
+      },
+      "us_added": {
+        "ipa": "ˈpælətl",
+        "ar": "پَالَتل"
+      }
+    },
+    {
+      "word": "chelation",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "kiːˈleɪʃən",
+        "ar": "كِيلِيْشَن"
+      },
+      "us_added": {
+        "ipa": "kiːˈleɪʃən",
+        "ar": "كِيلِيْشَن"
+      }
+    },
+    {
+      "word": "opioid",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˈoʊpiɔɪd",
+        "ar": "أُوپِيُويد"
+      }
+    },
+    {
+      "word": "statin",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˈstætɪn",
+        "ar": "ستَاتِن"
+      }
+    },
+    {
+      "word": "abomasum",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˌæb.oʊˈmeɪ.səm",
+        "ar": "أَبُومِيْسَم"
+      }
+    },
+    {
+      "word": "ketosis",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "kiːˈtəʊsɪs",
+        "ar": "كِيتُوسِس"
+      }
+    },
+    {
+      "word": "omasum",
+      "field": "medical",
+      "us_added": {
+        "ipa": "oʊˈmeɪsəm",
+        "ar": "أُومِيْسَم"
+      }
+    },
+    {
+      "word": "adduction",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "əˈdʌk.ʃn",
+        "ar": "أَدَكشن"
+      },
+      "us_added": {
+        "ipa": "əˈdʌk.ʃn",
+        "ar": "أَدَكشن"
+      }
+    },
+    {
+      "word": "gowning",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ˈɡaʊnɪŋ",
+        "ar": "جَاونِن"
+      },
+      "us_added": {
+        "ipa": "ˈɡaʊnɪŋ",
+        "ar": "جَاونِن"
+      }
+    },
+    {
+      "word": "angiography",
+      "field": "medical",
+      "us_added": {
+        "ipa": "ˌæn.dʒiˈɑ.ɡrə.fi",
+        "ar": "أَندجِيَاجرَفِي"
+      }
+    },
+    {
+      "word": "electrophoresis",
+      "field": "medical",
+      "uk_added": {
+        "ipa": "ɪˌlɛk.trəʊ.fəˈriː.sɪs",
+        "ar": "إِلِكترُوفَرِيسِس"
+      }
+    },
+    {
+      "word": "memoization",
+      "field": "it",
+      "us_added": {
+        "ipa": "ˌmɛmoʊaɪˈzeɪʃən",
+        "ar": "مِمُوَايزِيْشَن"
+      }
+    },
+    {
+      "word": "debounce",
+      "field": "it",
+      "uk_added": {
+        "ipa": "diːˈbaʊns",
+        "ar": "دِيبَاونس"
+      }
+    },
+    {
+      "word": "compaction",
+      "field": "it",
+      "us_added": {
+        "ipa": "kəmˈpækʃən",
+        "ar": "كَمپَاكشَن"
+      }
+    },
+    {
+      "word": "backfill",
+      "field": "it",
+      "us_added": {
+        "ipa": "ˈbækfɪl",
+        "ar": "بَاكفِل"
+      }
+    },
+    {
+      "word": "repaint",
+      "field": "it",
+      "uk_added": {
+        "ipa": "riːˈpeɪnt",
+        "ar": "رِيپِيْنت"
+      }
+    },
+    {
+      "word": "preconnect",
+      "field": "it",
+      "uk_added": {
+        "ipa": "ˌpriː.kəˈnɛkt",
+        "ar": "پرِيكَنِكت"
+      },
+      "us_added": {
+        "ipa": "ˌpriː.kəˈnɛkt",
+        "ar": "پرِيكَنِكت"
+      }
+    },
+    {
+      "word": "mutex",
+      "field": "it",
+      "uk_added": {
+        "ipa": "ˈmjuːtɛks",
+        "ar": "ميُوتِكس"
+      }
+    },
+    {
+      "word": "benchmarking",
+      "field": "it",
+      "us_added": {
+        "ipa": "ˈbɛntʃmɑrkɪŋ",
+        "ar": "بِنتشمَاركِن"
+      }
+    },
+    {
+      "word": "attestation",
+      "field": "it",
+      "us_added": {
+        "ipa": "ˌæt.ɛˈsteɪ.ʃən",
+        "ar": "أَتِستِيْشَن"
+      }
+    },
+    {
+      "word": "waf",
+      "field": "it",
+      "uk_added": {
+        "ipa": "wæf",
+        "ar": "وَاف"
+      },
+      "us_added": {
+        "ipa": "wæf",
+        "ar": "وَاف"
+      }
+    },
+    {
+      "word": "deliverability",
+      "field": "it",
+      "uk_added": {
+        "ipa": "dɪˌlɪvrəˈbɪlɪti",
+        "ar": "دِلِڤرَبِلِتِي"
+      }
+    },
+    {
+      "word": "consolidate",
+      "field": "general",
+      "uk_added": {
+        "ipa": "kənˈsɒl.ɪ.deɪt",
+        "ar": "كَنسُلِدِيْت"
+      }
+    },
+    {
+      "word": "skeptical",
+      "field": "general",
+      "uk_added": {
+        "ipa": "ˈskɛptɪkəl",
+        "ar": "سكِپتِكَل"
+      }
+    }
+  ]
+}
