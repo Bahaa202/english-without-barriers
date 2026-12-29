@@ -296,7 +296,7 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
           {showDash ? "▲ إخفاء لوحة التقدّم" : "📊 لوحة التقدّم ونقاط الضعف"}
         </button>
         <button type="button" className="btn-ghost" onClick={() => setShowCert(true)}>
-          🎓 اعرض شهادتك (PDF)
+          🏆 شهادتك للمشاركة
         </button>
         <button type="button" className="btn-ghost" onClick={exportProgress}>
           ⬇ تصدير تقدمك
@@ -375,6 +375,7 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
           interviewTotal={INTERVIEW_TOTAL}
           bestScore={bestScore}
           testsCount={testsCount}
+          streak={streakInfo.streak}
           onClose={() => setShowCert(false)}
         />
       )}
