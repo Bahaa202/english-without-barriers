@@ -1,0 +1,3931 @@
+{
+  "reviewed_count": 500,
+  "updated_entries": 500,
+  "general_total": 5477,
+  "general_unreviewed_after": 3279,
+  "general_reviewed_after": 2198,
+  "sample_fixes": [
+    {
+      "word": "command",
+      "old_meaning": "القيادة",
+      "new_meaning": "أمر / قيادة / يأمر",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "proof",
+      "old_meaning": "البرهان",
+      "new_meaning": "دليل / برهان / إثبات",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "cream",
+      "old_meaning": "الدهن",
+      "new_meaning": "كريمة / قشدة / كريم",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "believed",
+      "old_meaning": "صدّق",
+      "new_meaning": "صدّقَ / آمنَ بـ",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "create",
+      "old_meaning": "إخلق",
+      "new_meaning": "يُنشئ / يبتكر / يخلق",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "afford",
+      "old_meaning": "تحمّل",
+      "new_meaning": "يتحمّل تكلفة / يقدر ماديًا",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "sunday",
+      "old_meaning": "الأحد",
+      "new_meaning": "يوم الأحد",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "total",
+      "old_meaning": "المجموع",
+      "new_meaning": "إجمالي / مجموع / كلّي",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "dumb",
+      "old_meaning": "أخرس",
+      "new_meaning": "سخيف / غبي (عامية) / أبكم",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "threw",
+      "old_meaning": "رمى",
+      "new_meaning": "رمى / ألقى (الماضي من throw)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "france",
+      "old_meaning": "فرنسا",
+      "new_meaning": "فرنسا",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "birth",
+      "old_meaning": "الميلاد",
+      "new_meaning": "ولادة / ميلاد",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "created",
+      "old_meaning": "مخلوق",
+      "new_meaning": "أنشأَ / مبتكَر / مخلوق",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "realized",
+      "old_meaning": "مدرك",
+      "new_meaning": "أدركَ / حقّقَ",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "british",
+      "old_meaning": "بريطانيّ",
+      "new_meaning": "بريطاني",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "noise",
+      "old_meaning": "الضوضاء",
+      "new_meaning": "ضوضاء / ضجيج",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "nuts",
+      "old_meaning": "البندق",
+      "new_meaning": "مكسّرات / مجنون (عامية)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "students",
+      "old_meaning": "الطلاب",
+      "new_meaning": "طلاب / تلاميذ",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "birds",
+      "old_meaning": "الطّيور",
+      "new_meaning": "طيور",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "brilliant",
+      "old_meaning": "لامع",
+      "new_meaning": "رائع / عبقري / لامع",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "bodies",
+      "old_meaning": "الأجسام",
+      "new_meaning": "أجسام / هيئات",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "tie",
+      "old_meaning": "الربطة",
+      "new_meaning": "يربط / ربطة عنق / تعادل",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "opened",
+      "old_meaning": "مفتوح",
+      "new_meaning": "فتحَ / مفتوح",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "ours",
+      "old_meaning": "لنا",
+      "new_meaning": "خاصّتنا / ملكنا (ضمير ملكية)",
+      "old_pos": "",
+      "new_pos": "pronoun"
+    },
+    {
+      "word": "bucks",
+      "old_meaning": "الدّولارات",
+      "new_meaning": "دولارات (عامية)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "mister",
+      "old_meaning": "السيد",
+      "new_meaning": "السيّد (Mr.)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "ugly",
+      "old_meaning": "قبيح",
+      "new_meaning": "قبيح",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "focus",
+      "old_meaning": "التركيز",
+      "new_meaning": "يركّز / تركيز",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "dan",
+      "old_meaning": "دان",
+      "new_meaning": "دان (اسم عَلَم)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "opens",
+      "old_meaning": "يفتح",
+      "new_meaning": "يفتح (للمفرد الغائب)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "exist",
+      "old_meaning": "جد",
+      "new_meaning": "يوجد / يكون موجودًا",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "followed",
+      "old_meaning": "متلي",
+      "new_meaning": "تبعَ / تابعَ",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "england",
+      "old_meaning": "إنجلترا",
+      "new_meaning": "إنجلترا",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "letters",
+      "old_meaning": "الرسائل",
+      "new_meaning": "رسائل / حروف",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "opening",
+      "old_meaning": "الإفتتاح",
+      "new_meaning": "افتتاح / فتحة / فرصة عمل",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "bullet",
+      "old_meaning": "الرّصاصة",
+      "new_meaning": "رصاصة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "lately",
+      "old_meaning": "مؤخرا",
+      "new_meaning": "مؤخرًا / في الآونة الأخيرة",
+      "old_pos": "",
+      "new_pos": "adverb"
+    },
+    {
+      "word": "stayed",
+      "old_meaning": "باق",
+      "new_meaning": "بقيَ / أقامَ",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "falling",
+      "old_meaning": "السقوط",
+      "new_meaning": "يسقط / سقوط",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "season",
+      "old_meaning": "الفصل",
+      "new_meaning": "فصل / موسم",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "ends",
+      "old_meaning": "النهايات",
+      "new_meaning": "ينتهي / نهايات",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "joy",
+      "old_meaning": "البهجة",
+      "new_meaning": "فرح / بهجة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "distance",
+      "old_meaning": "المسافة",
+      "new_meaning": "مسافة / بُعد",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "whenever",
+      "old_meaning": "حينما",
+      "new_meaning": "كلّما / متى ما",
+      "old_pos": "",
+      "new_pos": "conjunction"
+    },
+    {
+      "word": "thousands",
+      "old_meaning": "الآلاف",
+      "new_meaning": "آلاف",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "sword",
+      "old_meaning": "السيف",
+      "new_meaning": "سيف",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "shower",
+      "old_meaning": "الدش",
+      "new_meaning": "دُش / استحمام / زخة مطر",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "weak",
+      "old_meaning": "ضعيف",
+      "new_meaning": "ضعيف",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "lonely",
+      "old_meaning": "وحيد",
+      "new_meaning": "وحيد / يشعر بالوحدة",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "happiness",
+      "old_meaning": "السعادة",
+      "new_meaning": "سعادة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "tiny",
+      "old_meaning": "صغير جدا",
+      "new_meaning": "صغير جدًا / ضئيل",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "desk",
+      "old_meaning": "المكتب",
+      "new_meaning": "مكتب",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "pool",
+      "old_meaning": "البركة",
+      "new_meaning": "حمام سباحة / بركة / مجموعة مشتركة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "property",
+      "old_meaning": "الملكية",
+      "new_meaning": "ممتلكات / عقار / خاصّية",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "forced",
+      "old_meaning": "إجباري",
+      "new_meaning": "أجبرَ / إجباري / قسري",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "settle",
+      "old_meaning": "المقعد",
+      "new_meaning": "يستقرّ / يسوّي (خلافًا أو فاتورة)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "indistinct",
+      "old_meaning": "غامض",
+      "new_meaning": "غير واضح / غامض",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "weight",
+      "old_meaning": "الوزن",
+      "new_meaning": "وزن / ثقل",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "received",
+      "old_meaning": "مستلم",
+      "new_meaning": "استلمَ / مُستلَم",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "gang",
+      "old_meaning": "العصابة",
+      "new_meaning": "عصابة / شلّة",
+      "old_pos": "",
+      "new_pos": "noun"
+    }
+  ],
+  "changes": [
+    {
+      "word": "command",
+      "old_meaning": "القيادة",
+      "new_meaning": "أمر / قيادة / يأمر",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "proof",
+      "old_meaning": "البرهان",
+      "new_meaning": "دليل / برهان / إثبات",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "cream",
+      "old_meaning": "الدهن",
+      "new_meaning": "كريمة / قشدة / كريم",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "believed",
+      "old_meaning": "صدّق",
+      "new_meaning": "صدّقَ / آمنَ بـ",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "create",
+      "old_meaning": "إخلق",
+      "new_meaning": "يُنشئ / يبتكر / يخلق",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "afford",
+      "old_meaning": "تحمّل",
+      "new_meaning": "يتحمّل تكلفة / يقدر ماديًا",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "sunday",
+      "old_meaning": "الأحد",
+      "new_meaning": "يوم الأحد",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "total",
+      "old_meaning": "المجموع",
+      "new_meaning": "إجمالي / مجموع / كلّي",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "dumb",
+      "old_meaning": "أخرس",
+      "new_meaning": "سخيف / غبي (عامية) / أبكم",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "threw",
+      "old_meaning": "رمى",
+      "new_meaning": "رمى / ألقى (الماضي من throw)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "france",
+      "old_meaning": "فرنسا",
+      "new_meaning": "فرنسا",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "birth",
+      "old_meaning": "الميلاد",
+      "new_meaning": "ولادة / ميلاد",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "created",
+      "old_meaning": "مخلوق",
+      "new_meaning": "أنشأَ / مبتكَر / مخلوق",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "realized",
+      "old_meaning": "مدرك",
+      "new_meaning": "أدركَ / حقّقَ",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "british",
+      "old_meaning": "بريطانيّ",
+      "new_meaning": "بريطاني",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "noise",
+      "old_meaning": "الضوضاء",
+      "new_meaning": "ضوضاء / ضجيج",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "nuts",
+      "old_meaning": "البندق",
+      "new_meaning": "مكسّرات / مجنون (عامية)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "students",
+      "old_meaning": "الطلاب",
+      "new_meaning": "طلاب / تلاميذ",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "birds",
+      "old_meaning": "الطّيور",
+      "new_meaning": "طيور",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "brilliant",
+      "old_meaning": "لامع",
+      "new_meaning": "رائع / عبقري / لامع",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "bodies",
+      "old_meaning": "الأجسام",
+      "new_meaning": "أجسام / هيئات",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "tie",
+      "old_meaning": "الربطة",
+      "new_meaning": "يربط / ربطة عنق / تعادل",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "opened",
+      "old_meaning": "مفتوح",
+      "new_meaning": "فتحَ / مفتوح",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "ours",
+      "old_meaning": "لنا",
+      "new_meaning": "خاصّتنا / ملكنا (ضمير ملكية)",
+      "old_pos": "",
+      "new_pos": "pronoun"
+    },
+    {
+      "word": "bucks",
+      "old_meaning": "الدّولارات",
+      "new_meaning": "دولارات (عامية)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "mister",
+      "old_meaning": "السيد",
+      "new_meaning": "السيّد (Mr.)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "ugly",
+      "old_meaning": "قبيح",
+      "new_meaning": "قبيح",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "focus",
+      "old_meaning": "التركيز",
+      "new_meaning": "يركّز / تركيز",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "dan",
+      "old_meaning": "دان",
+      "new_meaning": "دان (اسم عَلَم)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "opens",
+      "old_meaning": "يفتح",
+      "new_meaning": "يفتح (للمفرد الغائب)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "exist",
+      "old_meaning": "جد",
+      "new_meaning": "يوجد / يكون موجودًا",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "followed",
+      "old_meaning": "متلي",
+      "new_meaning": "تبعَ / تابعَ",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "england",
+      "old_meaning": "إنجلترا",
+      "new_meaning": "إنجلترا",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "letters",
+      "old_meaning": "الرسائل",
+      "new_meaning": "رسائل / حروف",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "opening",
+      "old_meaning": "الإفتتاح",
+      "new_meaning": "افتتاح / فتحة / فرصة عمل",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "bullet",
+      "old_meaning": "الرّصاصة",
+      "new_meaning": "رصاصة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "lately",
+      "old_meaning": "مؤخرا",
+      "new_meaning": "مؤخرًا / في الآونة الأخيرة",
+      "old_pos": "",
+      "new_pos": "adverb"
+    },
+    {
+      "word": "stayed",
+      "old_meaning": "باق",
+      "new_meaning": "بقيَ / أقامَ",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "falling",
+      "old_meaning": "السقوط",
+      "new_meaning": "يسقط / سقوط",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "season",
+      "old_meaning": "الفصل",
+      "new_meaning": "فصل / موسم",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "ends",
+      "old_meaning": "النهايات",
+      "new_meaning": "ينتهي / نهايات",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "joy",
+      "old_meaning": "البهجة",
+      "new_meaning": "فرح / بهجة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "distance",
+      "old_meaning": "المسافة",
+      "new_meaning": "مسافة / بُعد",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "whenever",
+      "old_meaning": "حينما",
+      "new_meaning": "كلّما / متى ما",
+      "old_pos": "",
+      "new_pos": "conjunction"
+    },
+    {
+      "word": "thousands",
+      "old_meaning": "الآلاف",
+      "new_meaning": "آلاف",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "sword",
+      "old_meaning": "السيف",
+      "new_meaning": "سيف",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "shower",
+      "old_meaning": "الدش",
+      "new_meaning": "دُش / استحمام / زخة مطر",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "weak",
+      "old_meaning": "ضعيف",
+      "new_meaning": "ضعيف",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "lonely",
+      "old_meaning": "وحيد",
+      "new_meaning": "وحيد / يشعر بالوحدة",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "happiness",
+      "old_meaning": "السعادة",
+      "new_meaning": "سعادة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "tiny",
+      "old_meaning": "صغير جدا",
+      "new_meaning": "صغير جدًا / ضئيل",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "desk",
+      "old_meaning": "المكتب",
+      "new_meaning": "مكتب",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "pool",
+      "old_meaning": "البركة",
+      "new_meaning": "حمام سباحة / بركة / مجموعة مشتركة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "property",
+      "old_meaning": "الملكية",
+      "new_meaning": "ممتلكات / عقار / خاصّية",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "forced",
+      "old_meaning": "إجباري",
+      "new_meaning": "أجبرَ / إجباري / قسري",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "settle",
+      "old_meaning": "المقعد",
+      "new_meaning": "يستقرّ / يسوّي (خلافًا أو فاتورة)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "indistinct",
+      "old_meaning": "غامض",
+      "new_meaning": "غير واضح / غامض",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "weight",
+      "old_meaning": "الوزن",
+      "new_meaning": "وزن / ثقل",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "received",
+      "old_meaning": "مستلم",
+      "new_meaning": "استلمَ / مُستلَم",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "gang",
+      "old_meaning": "العصابة",
+      "new_meaning": "عصابة / شلّة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "bite",
+      "old_meaning": "العضّة",
+      "new_meaning": "يعضّ / قضمة / لقمة",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "friday",
+      "old_meaning": "الجمعة",
+      "new_meaning": "يوم الجمعة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "disappeared",
+      "old_meaning": "مختفى",
+      "new_meaning": "اختفى",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "expecting",
+      "old_meaning": "التوقّع",
+      "new_meaning": "يتوقّع / في انتظار",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "horses",
+      "old_meaning": "الخيول",
+      "new_meaning": "خيول",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "mayor",
+      "old_meaning": "رئيس البلدية",
+      "new_meaning": "عُمدة / رئيس بلدية",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "babe",
+      "old_meaning": "الطّفل",
+      "new_meaning": "طفل / عزيزتي (تحبّب عامي)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "ancient",
+      "old_meaning": "قديم",
+      "new_meaning": "قديم جدًا / أثري",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "handsome",
+      "old_meaning": "وسيم",
+      "new_meaning": "وسيم / جذاب",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "saturday",
+      "old_meaning": "السّبت",
+      "new_meaning": "يوم السبت",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "lines",
+      "old_meaning": "الخطوط",
+      "new_meaning": "خطوط / سطور / صفوف",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "unit",
+      "old_meaning": "الوحدة",
+      "new_meaning": "وحدة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "fan",
+      "old_meaning": "النصير",
+      "new_meaning": "مروحة / مشجّع / معجب",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "gentleman",
+      "old_meaning": "الرجل المحترم",
+      "new_meaning": "رجل محترم / نبيل",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "fate",
+      "old_meaning": "المصير",
+      "new_meaning": "مصير / قدَر",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "split",
+      "old_meaning": "الإنشقاق",
+      "new_meaning": "يقسّم / ينفصل / انقسام",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "recently",
+      "old_meaning": "مؤخرا",
+      "new_meaning": "مؤخرًا / حديثًا",
+      "old_pos": "",
+      "new_pos": "adverb"
+    },
+    {
+      "word": "expected",
+      "old_meaning": "متوقّع",
+      "new_meaning": "متوقَّع / مُنتظَر",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "add",
+      "old_meaning": "أضف",
+      "new_meaning": "يضيف / يجمع",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "ordered",
+      "old_meaning": "منظّم",
+      "new_meaning": "طلبَ / أمرَ / منظَّم",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "slowly",
+      "old_meaning": "ببطئ",
+      "new_meaning": "ببطء",
+      "old_pos": "",
+      "new_pos": "adverb"
+    },
+    {
+      "word": "alarm",
+      "old_meaning": "الفزع",
+      "new_meaning": "منبّه / إنذار / فزع",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "member",
+      "old_meaning": "العضو",
+      "new_meaning": "عضو",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "slept",
+      "old_meaning": "نيم",
+      "new_meaning": "نامَ (الماضي من sleep)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "enter",
+      "old_meaning": "إدخل",
+      "new_meaning": "يدخل / يُدخل بيانات",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "spanish",
+      "old_meaning": "إسباني",
+      "new_meaning": "إسباني / اللغة الإسبانية",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "garden",
+      "old_meaning": "الحديقة",
+      "new_meaning": "حديقة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "brings",
+      "old_meaning": "يحضر",
+      "new_meaning": "يُحضر / يجلب (للمفرد الغائب)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "brave",
+      "old_meaning": "الشّجعان",
+      "new_meaning": "شجاع / مقدام",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "pig",
+      "old_meaning": "الخنزير",
+      "new_meaning": "خنزير",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "model",
+      "old_meaning": "النموذج",
+      "new_meaning": "نموذج / قدوة / عارض أزياء",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "finger",
+      "old_meaning": "الإصبع",
+      "new_meaning": "إصبع",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "medicine",
+      "old_meaning": "طبّ",
+      "new_meaning": "طبّ / دواء",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "failed",
+      "old_meaning": "فاشل",
+      "new_meaning": "فشلَ / لم ينجح",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "flat",
+      "old_meaning": "الشقّة",
+      "new_meaning": "شقة (بريطانية) / مسطّح / مستوٍ",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "easily",
+      "old_meaning": "بسهولة",
+      "new_meaning": "بسهولة",
+      "old_pos": "",
+      "new_pos": "adverb"
+    },
+    {
+      "word": "discovered",
+      "old_meaning": "مكتشف",
+      "new_meaning": "اكتشفَ / مُكتشَف",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "based",
+      "old_meaning": "أسّس",
+      "new_meaning": "مبني على / مقرّه في (based in)",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "screw",
+      "old_meaning": "البرغي",
+      "new_meaning": "برغي / مسمار قلاووظ / يفسد (screw up)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "insane",
+      "old_meaning": "مجنون",
+      "new_meaning": "مجنون / غير معقول",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "cares",
+      "old_meaning": "العناية",
+      "new_meaning": "يهتمّ (للمفرد الغائب) / هموم",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "weather",
+      "old_meaning": "الطقس",
+      "new_meaning": "طقس / جوّ",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "fingers",
+      "old_meaning": "الأصابع",
+      "new_meaning": "أصابع",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "san",
+      "old_meaning": "سان",
+      "new_meaning": "سان (كلمة تسبق أسماء مدن مثل San Francisco)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "path",
+      "old_meaning": "الطريق",
+      "new_meaning": "مسار / طريق / ممرّ",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "soft",
+      "old_meaning": "ناعم",
+      "new_meaning": "ناعم / لطيف / خفيف",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "harm",
+      "old_meaning": "الأذى",
+      "new_meaning": "يؤذي / ضرر / أذى",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "style",
+      "old_meaning": "الأسلوب",
+      "new_meaning": "أسلوب / نمط / أناقة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "sees",
+      "old_meaning": "يرى",
+      "new_meaning": "يرى (للمفرد الغائب)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "basically",
+      "old_meaning": "أساسًا",
+      "new_meaning": "بشكل أساسي / باختصار",
+      "old_pos": "",
+      "new_pos": "adverb"
+    },
+    {
+      "word": "nope",
+      "old_meaning": "لا",
+      "new_meaning": "لا (عامية)",
+      "old_pos": "",
+      "new_pos": "interjection"
+    },
+    {
+      "word": "spare",
+      "old_meaning": "إحتياطي",
+      "new_meaning": "احتياطي / إضافي / وقت فراغ",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "speech",
+      "old_meaning": "الخطاب",
+      "new_meaning": "خطاب / كلمة / نطق",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "covered",
+      "old_meaning": "مغطّى",
+      "new_meaning": "مغطّى / شملَ",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "shake",
+      "old_meaning": "الهزة",
+      "new_meaning": "يهزّ / يصافح (shake hands)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "loose",
+      "old_meaning": "طليق",
+      "new_meaning": "فضفاض / مفكوك / حرّ",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "snow",
+      "old_meaning": "الثلج",
+      "new_meaning": "ثلج / تثلج",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "russian",
+      "old_meaning": "الروسي",
+      "new_meaning": "روسي / اللغة الروسية",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "lake",
+      "old_meaning": "البحيرة",
+      "new_meaning": "بحيرة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "bright",
+      "old_meaning": "مضيء",
+      "new_meaning": "مشرق / ساطع / ذكي",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "roof",
+      "old_meaning": "السقف",
+      "new_meaning": "سقف / سطح مبنى",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "sending",
+      "old_meaning": "الإرسال",
+      "new_meaning": "يرسل / الإرسال",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "paint",
+      "old_meaning": "الطلاء",
+      "new_meaning": "يدهن / يرسم / طلاء",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "remind",
+      "old_meaning": "ذكّر",
+      "new_meaning": "يُذكّر",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "pal",
+      "old_meaning": "الزميل",
+      "new_meaning": "صديق / زميل (عامية)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "post",
+      "old_meaning": "البريد",
+      "new_meaning": "منشور / بريد / وظيفة / ينشر",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "sugar",
+      "old_meaning": "السكّر",
+      "new_meaning": "سكّر",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "heading",
+      "old_meaning": "العنوان",
+      "new_meaning": "عنوان رئيسي / متّجه إلى",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "streets",
+      "old_meaning": "الشوارع",
+      "new_meaning": "شوارع",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "damage",
+      "old_meaning": "الضرر",
+      "new_meaning": "ضرر / تلف / يُتلف",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "silence",
+      "old_meaning": "الصمت",
+      "new_meaning": "صمت / هدوء",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "doors",
+      "old_meaning": "الأبواب",
+      "new_meaning": "أبواب",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "pete",
+      "old_meaning": "بيت",
+      "new_meaning": "بيت (اسم عَلَم Pete)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "wet",
+      "old_meaning": "رطب",
+      "new_meaning": "مبلّل / رطب",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "amount",
+      "old_meaning": "الكمّيّة",
+      "new_meaning": "كمّيّة / مبلغ",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "members",
+      "old_meaning": "الأعضاء",
+      "new_meaning": "أعضاء",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "harder",
+      "old_meaning": "أصلب",
+      "new_meaning": "أصعب / أقوى / أكثر جدية",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "fbi",
+      "old_meaning": "مكتب التحقيقات الفدرالي",
+      "new_meaning": "مكتب التحقيقات الفيدرالي الأمريكي (FBI)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "block",
+      "old_meaning": "الكتلة",
+      "new_meaning": "كتلة / مبنى / يحظر",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "showing",
+      "old_meaning": "العرض",
+      "new_meaning": "يعرض / عرض",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "fancy",
+      "old_meaning": "الهوى",
+      "new_meaning": "فاخر / أنيق / يشتهي (بريطانية)",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "chef",
+      "old_meaning": "كبير الطبّاخين",
+      "new_meaning": "طاهٍ / شيف",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "dig",
+      "old_meaning": "الحفر",
+      "new_meaning": "يحفر / يعجب بـ (عامية)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "chest",
+      "old_meaning": "الصدر",
+      "new_meaning": "صدر / صندوق كبير",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "drinks",
+      "old_meaning": "المشروبات",
+      "new_meaning": "مشروبات / يشرب",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "buried",
+      "old_meaning": "دفن",
+      "new_meaning": "دُفن / مدفون",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "journey",
+      "old_meaning": "الرحلة",
+      "new_meaning": "رحلة / مسيرة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "stomach",
+      "old_meaning": "المعدة",
+      "new_meaning": "معدة / بطن",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "changes",
+      "old_meaning": "التغييرات",
+      "new_meaning": "تغييرات / يتغيّر",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "details",
+      "old_meaning": "التفاصيل",
+      "new_meaning": "تفاصيل",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "thoughts",
+      "old_meaning": "الأفكار",
+      "new_meaning": "أفكار / خواطر",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "divorce",
+      "old_meaning": "الطلاق",
+      "new_meaning": "طلاق / يطلّق",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "funeral",
+      "old_meaning": "الجنازة",
+      "new_meaning": "جنازة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "football",
+      "old_meaning": "كرة القدم",
+      "new_meaning": "كرة القدم (وفي أمريكا كرة القدم الأمريكية)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "reality",
+      "old_meaning": "الحقيقة",
+      "new_meaning": "واقع / حقيقة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "theory",
+      "old_meaning": "النظرية",
+      "new_meaning": "نظرية",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "gosh",
+      "old_meaning": "يا إلاهي",
+      "new_meaning": "يا إلهي! (تعجب لطيف)",
+      "old_pos": "",
+      "new_pos": "interjection"
+    },
+    {
+      "word": "ruined",
+      "old_meaning": "مخرّب",
+      "new_meaning": "مخرَّب / أفسدَ",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "gate",
+      "old_meaning": "البوّابة",
+      "new_meaning": "بوابة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "spread",
+      "old_meaning": "الإنتشار",
+      "new_meaning": "ينتشر / ينشر / انتشار",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "japanese",
+      "old_meaning": "الياباني",
+      "new_meaning": "ياباني / اللغة اليابانية",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "sudden",
+      "old_meaning": "مفاجئ",
+      "new_meaning": "مفاجئ",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "coat",
+      "old_meaning": "المعطف",
+      "new_meaning": "معطف / جاكيت / طبقة طلاء",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "sooner",
+      "old_meaning": "قريبا",
+      "new_meaning": "أسرع / في وقت أقرب",
+      "old_pos": "",
+      "new_pos": "adverb"
+    },
+    {
+      "word": "cheese",
+      "old_meaning": "الجبن",
+      "new_meaning": "جبن / جبنة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "spring",
+      "old_meaning": "الربيع",
+      "new_meaning": "الربيع / نبع / يقفز / زنبرك",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "page",
+      "old_meaning": "الصفحة",
+      "new_meaning": "صفحة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "ears",
+      "old_meaning": "الآذان",
+      "new_meaning": "آذان",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "simon",
+      "old_meaning": "سايمون",
+      "new_meaning": "سايمون (اسم عَلَم)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "castle",
+      "old_meaning": "القلعة",
+      "new_meaning": "قلعة / قصر حصين",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "hidden",
+      "old_meaning": "مخفي",
+      "new_meaning": "مخفي / مستور",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "storm",
+      "old_meaning": "العاصفة",
+      "new_meaning": "عاصفة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "cos",
+      "old_meaning": "جتا",
+      "new_meaning": "لأنّ (اختصار عامي لـ because)؛ وتعني رياضيًا جيب التمام",
+      "old_pos": "",
+      "new_pos": "conjunction"
+    },
+    {
+      "word": "personally",
+      "old_meaning": "شخصيا",
+      "new_meaning": "شخصيًا",
+      "old_pos": "",
+      "new_pos": "adverb"
+    },
+    {
+      "word": "artist",
+      "old_meaning": "الفنّان",
+      "new_meaning": "فنان / رسّام",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "hill",
+      "old_meaning": "التلّ",
+      "new_meaning": "تلّ / هضبة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "exciting",
+      "old_meaning": "الإثارة",
+      "new_meaning": "مثير / حماسي / ممتع",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "forest",
+      "old_meaning": "الغابة",
+      "new_meaning": "غابة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "barely",
+      "old_meaning": "بالكاد",
+      "new_meaning": "بالكاد / بصعوبة",
+      "old_pos": "",
+      "new_pos": "adverb"
+    },
+    {
+      "word": "eggs",
+      "old_meaning": "البيض",
+      "new_meaning": "بيض",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "lesson",
+      "old_meaning": "الدرس",
+      "new_meaning": "درس / عبرة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "lover",
+      "old_meaning": "الحبيب",
+      "new_meaning": "حبيب / محبّ لشيء",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "bread",
+      "old_meaning": "الخبز",
+      "new_meaning": "خبز / عيش",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "andy",
+      "old_meaning": "أندي",
+      "new_meaning": "أندي (اسم عَلَم)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "subject",
+      "old_meaning": "الموضوع",
+      "new_meaning": "موضوع / مادة دراسية / خاضع لـ",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "growing",
+      "old_meaning": "النمو",
+      "new_meaning": "ينمو / متزايد / نمو",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "ill",
+      "old_meaning": "المرض",
+      "new_meaning": "مريض / سيّئ",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "mood",
+      "old_meaning": "المزاج",
+      "new_meaning": "مزاج / حالة نفسية",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "caused",
+      "old_meaning": "مسبّب",
+      "new_meaning": "سبّبَ / ناتج عن",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "beeping",
+      "old_meaning": "التّصفير",
+      "new_meaning": "يصدر صوت صفير (تنبيه إلكتروني)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "dating",
+      "old_meaning": "التأريخ",
+      "new_meaning": "مواعدة / تأريخ",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "loss",
+      "old_meaning": "الخسارة",
+      "new_meaning": "خسارة / فقدان",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "santa",
+      "old_meaning": "بابا نويل",
+      "new_meaning": "سانتا كلوز (بابا نويل)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "likely",
+      "old_meaning": "من المحتمل",
+      "new_meaning": "محتمل / على الأرجح",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "rent",
+      "old_meaning": "الإيجار",
+      "new_meaning": "إيجار / يستأجر / يؤجّر",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "reasons",
+      "old_meaning": "الأسباب",
+      "new_meaning": "أسباب / دوافع",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "yelling",
+      "old_meaning": "الصّياح",
+      "new_meaning": "يصرخ / صراخ",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "painting",
+      "old_meaning": "الصورة",
+      "new_meaning": "لوحة فنية / طلاء / يرسم",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "trees",
+      "old_meaning": "الأشجار",
+      "new_meaning": "أشجار",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "doctors",
+      "old_meaning": "الأطباء",
+      "new_meaning": "أطباء / دكاترة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "rush",
+      "old_meaning": "يسرع",
+      "new_meaning": "يسرع / اندفاع / وقت ذروة (rush hour)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "rough",
+      "old_meaning": "في العراء",
+      "new_meaning": "خشن / صعب / تقريبي",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "murderer",
+      "old_meaning": "القاتل",
+      "new_meaning": "قاتل / مجرم قتل",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "century",
+      "old_meaning": "القرن",
+      "new_meaning": "قرن (100 سنة)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "nights",
+      "old_meaning": "الليالي",
+      "new_meaning": "ليالٍ",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "pair",
+      "old_meaning": "الزوج",
+      "new_meaning": "زوج / اثنان متطابقان",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "runs",
+      "old_meaning": "المرّات",
+      "new_meaning": "يجري / يشغّل (للمفرد) / دورات أو مرات",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "pocket",
+      "old_meaning": "الجيب",
+      "new_meaning": "جيب",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "farm",
+      "old_meaning": "المزرعة",
+      "new_meaning": "مزرعة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "bike",
+      "old_meaning": "الدّرّاجة",
+      "new_meaning": "دراجة / عجلة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "obvious",
+      "old_meaning": "واضح",
+      "new_meaning": "واضح / بيّن",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "ate",
+      "old_meaning": "أكل",
+      "new_meaning": "أكلَ (الماضي من eat)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "grew",
+      "old_meaning": "نمى",
+      "new_meaning": "نما / كبرَ / ازدادَ (الماضي من grow)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "tim",
+      "old_meaning": "تيم",
+      "new_meaning": "تيم (اسم عَلَم)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "goodness",
+      "old_meaning": "الطيبة",
+      "new_meaning": "طيبة / خير / يا إلهي (my goodness)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "parts",
+      "old_meaning": "الأجزاء",
+      "new_meaning": "أجزاء / قطع غيار / أدوار",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "alan",
+      "old_meaning": "آلان",
+      "new_meaning": "آلان (اسم عَلَم)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "university",
+      "old_meaning": "الجامعة",
+      "new_meaning": "جامعة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "square",
+      "old_meaning": "المربع",
+      "new_meaning": "مربع / ميدان / عادل",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "grandfather",
+      "old_meaning": "الجدّ",
+      "new_meaning": "جدّ",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "europe",
+      "old_meaning": "أوروبا",
+      "new_meaning": "أوروبا",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "genius",
+      "old_meaning": "العبقري",
+      "new_meaning": "عبقري / نبوغ",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "cases",
+      "old_meaning": "الحالات",
+      "new_meaning": "حالات / قضايا / صناديق",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "ruin",
+      "old_meaning": "الخراب",
+      "new_meaning": "يدمّر / يفسد / خراب",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "winter",
+      "old_meaning": "الشتاء",
+      "new_meaning": "الشتاء",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "tongue",
+      "old_meaning": "اللسان",
+      "new_meaning": "لسان / لغة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "memories",
+      "old_meaning": "ذكريات",
+      "new_meaning": "ذكريات",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "cancer",
+      "old_meaning": "السرطان",
+      "new_meaning": "سرطان (مرض)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "clock",
+      "old_meaning": "الساعة",
+      "new_meaning": "ساعة حائط أو منبّه",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "ocean",
+      "old_meaning": "المحيط",
+      "new_meaning": "محيط",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "dna",
+      "old_meaning": "الدي، إن",
+      "new_meaning": "الحمض النووي (DNA)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "liar",
+      "old_meaning": "الكذاب",
+      "new_meaning": "كذّاب",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "tour",
+      "old_meaning": "الجولة",
+      "new_meaning": "جولة / رحلة سياحية",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "thief",
+      "old_meaning": "اللصّ",
+      "new_meaning": "لصّ / سارق",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "rights",
+      "old_meaning": "الحقوق",
+      "new_meaning": "حقوق",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "including",
+      "old_meaning": "بضمن ذلك",
+      "new_meaning": "بما في ذلك / يشمل",
+      "old_pos": "",
+      "new_pos": "preposition"
+    },
+    {
+      "word": "competition",
+      "old_meaning": "المنافسة",
+      "new_meaning": "منافسة / مسابقة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "smith",
+      "old_meaning": "سميث",
+      "new_meaning": "سميث (لقب عائلة / حدّاد قديمًا)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "boring",
+      "old_meaning": "الثّقب",
+      "new_meaning": "مُمِلّ / غير مشوّق",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "victims",
+      "old_meaning": "الضحايا",
+      "new_meaning": "ضحايا",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "mentioned",
+      "old_meaning": "مذكور",
+      "new_meaning": "ذكرَ / مذكور",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "bones",
+      "old_meaning": "العظام",
+      "new_meaning": "عظام",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "plant",
+      "old_meaning": "النبات",
+      "new_meaning": "نبات / مصنع / يزرع",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "bless",
+      "old_meaning": "بارك",
+      "new_meaning": "يبارك / يرحم (bless you)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "knocking",
+      "old_meaning": "الضرب",
+      "new_meaning": "يطرق / طرق على الباب",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "bedroom",
+      "old_meaning": "غرفة النّوم",
+      "new_meaning": "غرفة نوم",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "lower",
+      "old_meaning": "أوطأ",
+      "new_meaning": "أدنى / أقل / يُخفض",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "silver",
+      "old_meaning": "الفضة",
+      "new_meaning": "فضة / فضّي",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "groaning",
+      "old_meaning": "الأنين",
+      "new_meaning": "يتأوه / أنين",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "madame",
+      "old_meaning": "السيدة",
+      "new_meaning": "سيّدتي (فرنسية / رسمية)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "defense",
+      "old_meaning": "الدفاع",
+      "new_meaning": "دفاع / حماية",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "toilet",
+      "old_meaning": "المرحاض",
+      "new_meaning": "مرحاض / دورة مياه",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "complicated",
+      "old_meaning": "معقّد",
+      "new_meaning": "معقّد / صعب الفهم",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "shape",
+      "old_meaning": "الشكل",
+      "new_meaning": "شكل / هيئة / يشكّل",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "priest",
+      "old_meaning": "الكاهن",
+      "new_meaning": "كاهن / قسيس",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "royal",
+      "old_meaning": "أحد أفراد العائلة المالكة",
+      "new_meaning": "ملكي",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "romantic",
+      "old_meaning": "رومانسي",
+      "new_meaning": "رومانسي / عاطفي",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "downstairs",
+      "old_meaning": "الطابق السفلي",
+      "new_meaning": "الطابق السفلي / بالأسفل",
+      "old_pos": "",
+      "new_pos": "adverb"
+    },
+    {
+      "word": "invite",
+      "old_meaning": "إدع",
+      "new_meaning": "يدعو / يعزم",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "fortune",
+      "old_meaning": "الثروة",
+      "new_meaning": "ثروة / حظّ",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "tears",
+      "old_meaning": "الدموع",
+      "new_meaning": "دموع / يمزّق",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "avoid",
+      "old_meaning": "تجنّب",
+      "new_meaning": "يتجنّب / يتحاشى",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "reached",
+      "old_meaning": "واصل",
+      "new_meaning": "وصلَ إلى / تواصلَ مع",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "higher",
+      "old_meaning": "أعلى",
+      "new_meaning": "أعلى",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "familiar",
+      "old_meaning": "مألوف",
+      "new_meaning": "مألوف / معتاد / يعرفه جيدًا",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "telephone",
+      "old_meaning": "الهاتف",
+      "new_meaning": "هاتف / تليفون",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "burning",
+      "old_meaning": "الاحتراق",
+      "new_meaning": "يحترق / احتراق / مشتعل",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "filled",
+      "old_meaning": "مملوء",
+      "new_meaning": "مملوء / عبّأَ",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "airport",
+      "old_meaning": "المطار",
+      "new_meaning": "مطار",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "grown",
+      "old_meaning": "نامي",
+      "new_meaning": "نما / ناضج / بالغ (تصريف ثالث من grow)",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "walter",
+      "old_meaning": "والتر",
+      "new_meaning": "والتر (اسم عَلَم)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "giant",
+      "old_meaning": "العملاق",
+      "new_meaning": "عملاق / ضخم جدًا",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "woods",
+      "old_meaning": "الخشب",
+      "new_meaning": "غابة / أحراش",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "scare",
+      "old_meaning": "الخوف",
+      "new_meaning": "يُخيف / يُرعب / فزع",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "pleased",
+      "old_meaning": "مسرور",
+      "new_meaning": "مسرور / سعيد / راضٍ",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "period",
+      "old_meaning": "الفترة",
+      "new_meaning": "فترة زمنية / نقطة (.) / حصة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "political",
+      "old_meaning": "سياسي",
+      "new_meaning": "سياسي",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "player",
+      "old_meaning": "اللاعب",
+      "new_meaning": "لاعب / مشغّل وسائط",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "stops",
+      "old_meaning": "التوقّفات",
+      "new_meaning": "يتوقّف / محطات / توقّفات",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "secrets",
+      "old_meaning": "الأسرار",
+      "new_meaning": "أسرار",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "repeat",
+      "old_meaning": "الإعادة",
+      "new_meaning": "يعيد / يكرّر",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "finds",
+      "old_meaning": "الإكتشافات",
+      "new_meaning": "يجد / يكتشف (للمفرد) / اكتشافات",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "suck",
+      "old_meaning": "الإمتصاص",
+      "new_meaning": "يمتصّ / سيّئ جدًا (عامية)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "younger",
+      "old_meaning": "أصغر",
+      "new_meaning": "أصغر سنًا",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "china",
+      "old_meaning": "الصين",
+      "new_meaning": "الصين",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "humans",
+      "old_meaning": "البشر",
+      "new_meaning": "بشر / إنسان",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "delicious",
+      "old_meaning": "لذيذ",
+      "new_meaning": "لذيذ / شهيّ",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "particular",
+      "old_meaning": "معيّن",
+      "new_meaning": "معيّن / محدّد / دقيق",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "proper",
+      "old_meaning": "صحيح",
+      "new_meaning": "صحيح / مناسب / لائق",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "rome",
+      "old_meaning": "روما",
+      "new_meaning": "روما (عاصمة إيطاليا)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "belongs",
+      "old_meaning": "يخصّ",
+      "new_meaning": "يخصّ / ينتمي إلى",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "attacked",
+      "old_meaning": "هاجم",
+      "new_meaning": "هاجمَ / تعرّض لهجوم",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "bath",
+      "old_meaning": "الحمّام",
+      "new_meaning": "حمّام / استحمام",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "site",
+      "old_meaning": "الموقع",
+      "new_meaning": "موقع / موقع إلكتروني",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "knowledge",
+      "old_meaning": "المعرفة",
+      "new_meaning": "معرفة / علم / دراية",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "led",
+      "old_meaning": "مقاد",
+      "new_meaning": "قادَ / أدّى إلى (الماضي من lead)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "guests",
+      "old_meaning": "الضيوف",
+      "new_meaning": "ضيوف / نزلاء",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "celebrate",
+      "old_meaning": "إحتفل به",
+      "new_meaning": "يحتفل",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "map",
+      "old_meaning": "الخريطة",
+      "new_meaning": "خريطة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "horn",
+      "old_meaning": "القرن",
+      "new_meaning": "بوق سيارة / قرن حيوان",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "eventually",
+      "old_meaning": "في النهاية",
+      "new_meaning": "في نهاية المطاف / أخيرًا",
+      "old_pos": "",
+      "new_pos": "adverb"
+    },
+    {
+      "word": "pity",
+      "old_meaning": "الشفقة",
+      "new_meaning": "شفقة / خسارة أو للأسف (what a pity)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "powers",
+      "old_meaning": "السلطات",
+      "new_meaning": "قوى / صلاحيات / سلطات",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "ashamed",
+      "old_meaning": "خجلان",
+      "new_meaning": "خجلان / شاعر بالعار",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "assume",
+      "old_meaning": "افترض",
+      "new_meaning": "يفترض / يتولى",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "glasses",
+      "old_meaning": "الأقداح",
+      "new_meaning": "نظّارة / أكواب زجاجية",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "rise",
+      "old_meaning": "الإرتفاع",
+      "new_meaning": "يرتفع / نهوض / زيادة",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "officers",
+      "old_meaning": "الضبّاط",
+      "new_meaning": "ضبّاط / مسؤولون",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "carefully",
+      "old_meaning": "بعناية",
+      "new_meaning": "بعناية / بحذر",
+      "old_pos": "",
+      "new_pos": "adverb"
+    },
+    {
+      "word": "per",
+      "old_meaning": "لكلّ",
+      "new_meaning": "لكلّ / عن كل (per day: يوميًا)",
+      "old_pos": "",
+      "new_pos": "preposition"
+    },
+    {
+      "word": "depends",
+      "old_meaning": "يعتمد",
+      "new_meaning": "يعتمد على (depends on)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "jury",
+      "old_meaning": "هيئة المحلفين",
+      "new_meaning": "هيئة محلّفين",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "waited",
+      "old_meaning": "انتظرَ",
+      "new_meaning": "انتظرَ",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "positive",
+      "old_meaning": "إيجابي",
+      "new_meaning": "إيجابي / متفائل / مؤكّد",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "attorney",
+      "old_meaning": "المحامي",
+      "new_meaning": "محامٍ / وكيل قانوني",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "direction",
+      "old_meaning": "الإتّجاه",
+      "new_meaning": "اتجاه / توجيه / إرشاد",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "families",
+      "old_meaning": "العوائل",
+      "new_meaning": "عائلات / أُسر",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "forces",
+      "old_meaning": "القوات",
+      "new_meaning": "قوات / يُجبر",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "location",
+      "old_meaning": "الموقع",
+      "new_meaning": "موقع / مكان",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "walls",
+      "old_meaning": "الحوائط",
+      "new_meaning": "حوائط / جدران",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "useless",
+      "old_meaning": "عديم الفائدة",
+      "new_meaning": "عديم الفائدة / غير مفيد",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "saving",
+      "old_meaning": "التوفير",
+      "new_meaning": "توفير / ادّخار / إنقاذ / حفظ",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "speaks",
+      "old_meaning": "يتكلّم",
+      "new_meaning": "يتكلّم / يتحدث (للمفرد الغائب)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "fought",
+      "old_meaning": "قوتل",
+      "new_meaning": "قاتلَ / حاربَ / كافحَ (الماضي من fight)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "meal",
+      "old_meaning": "وجبة الطعام",
+      "new_meaning": "وجبة طعام",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "answers",
+      "old_meaning": "الإجابات",
+      "new_meaning": "إجابات / يجيب",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "changing",
+      "old_meaning": "التغيير",
+      "new_meaning": "يتغيّر / متغيّر / تغيير",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "temple",
+      "old_meaning": "المعبد",
+      "new_meaning": "معبد / صُدغ الرأس",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "scary",
+      "old_meaning": "مخيف",
+      "new_meaning": "مخيف / مرعب",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "millions",
+      "old_meaning": "الملايين",
+      "new_meaning": "ملايين",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "regular",
+      "old_meaning": "النظامي",
+      "new_meaning": "عادي / منتظم / دوري",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "carrying",
+      "old_meaning": "الحمل",
+      "new_meaning": "يحمل / نقل",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "official",
+      "old_meaning": "المسؤول",
+      "new_meaning": "رسمي / مسؤول حكومي",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "jacket",
+      "old_meaning": "السترة",
+      "new_meaning": "سترة / جاكيت",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "grave",
+      "old_meaning": "القبر",
+      "new_meaning": "قبر / خطير وجسيم",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "chase",
+      "old_meaning": "المطاردة",
+      "new_meaning": "يطارد / مطاردة",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "role",
+      "old_meaning": "الدور",
+      "new_meaning": "دور / وظيفة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "odd",
+      "old_meaning": "شاذّ",
+      "new_meaning": "غريب / فردي (عدد)",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "faces",
+      "old_meaning": "الوجوه",
+      "new_meaning": "وجوه / يواجه",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "becomes",
+      "old_meaning": "يصبح",
+      "new_meaning": "يصبح / يصير",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "closes",
+      "old_meaning": "يغلق",
+      "new_meaning": "يُغلق / يُختتم",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "badly",
+      "old_meaning": "على نحو رديء",
+      "new_meaning": "بشكل سيّئ / بشدّة",
+      "old_pos": "",
+      "new_pos": "adverb"
+    },
+    {
+      "word": "tall",
+      "old_meaning": "طويل",
+      "new_meaning": "طويل القامة",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "confused",
+      "old_meaning": "مشوّش",
+      "new_meaning": "مرتبك / مشوّش",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "affair",
+      "old_meaning": "الشّأن",
+      "new_meaning": "شأن / مسألة / علاقة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "shock",
+      "old_meaning": "الصدمة",
+      "new_meaning": "صدمة / يصدم",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "raised",
+      "old_meaning": "مرفوع",
+      "new_meaning": "مرفوع / ربّى / جمعَ (مالًا)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "panting",
+      "old_meaning": "اللهث",
+      "new_meaning": "يلهث / لُهاث",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "pizza",
+      "old_meaning": "البيتزا",
+      "new_meaning": "بيتزا",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "clears",
+      "old_meaning": "يوضّح",
+      "new_meaning": "يوضّح / يُخلي / ينظّف",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "patients",
+      "old_meaning": "المرضى",
+      "new_meaning": "مرضى",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "watched",
+      "old_meaning": "مراقب",
+      "new_meaning": "شاهدَ / راقبَ",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "committed",
+      "old_meaning": "ملتزم",
+      "new_meaning": "ملتزم / ارتكبَ (committed a crime)",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "suffer",
+      "old_meaning": "عان",
+      "new_meaning": "يعاني / يتألّم",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "arthur",
+      "old_meaning": "أرثر",
+      "new_meaning": "آرثر (اسم عَلَم)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "wherever",
+      "old_meaning": "حيثما",
+      "new_meaning": "أينما / في أي مكان",
+      "old_pos": "",
+      "new_pos": "conjunction"
+    },
+    {
+      "word": "plate",
+      "old_meaning": "الصحن",
+      "new_meaning": "طبق / صحن / لوحة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "appear",
+      "old_meaning": "اظهر",
+      "new_meaning": "يظهر / يبدو",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "chocolate",
+      "old_meaning": "الشوكولاته",
+      "new_meaning": "شوكولاتة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "clever",
+      "old_meaning": "ذكي",
+      "new_meaning": "ذكي / شاطر / ماهر",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "mercy",
+      "old_meaning": "الرحمة",
+      "new_meaning": "رحمة / رأفة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "shots",
+      "old_meaning": "الطلقات",
+      "new_meaning": "طلقات / لقطات / جرعات تطعيم",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "dealing",
+      "old_meaning": "التعامل",
+      "new_meaning": "يتعامل مع (dealing with) / تعامل",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "trap",
+      "old_meaning": "الفخّ",
+      "new_meaning": "فخّ / يوقع في فخ",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "phil",
+      "old_meaning": "فل",
+      "new_meaning": "فيل (اسم عَلَم Phil)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "bang",
+      "old_meaning": "الدّويّ",
+      "new_meaning": "دويّ / صوت ارتطام / يضرب",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "poison",
+      "old_meaning": "السمّ",
+      "new_meaning": "سمّ / يسمّم",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "drove",
+      "old_meaning": "القطيع",
+      "new_meaning": "قادَ / ساقَ (الماضي من drive)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "yourselves",
+      "old_meaning": "أنفسكما",
+      "new_meaning": "أنفسكم (للجمع)",
+      "old_pos": "",
+      "new_pos": "pronoun"
+    },
+    {
+      "word": "headed",
+      "old_meaning": "برأس",
+      "new_meaning": "متّجه إلى (headed to) / ترأسَ",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "babies",
+      "old_meaning": "الأطفال",
+      "new_meaning": "أطفال رُضَّع",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "yellow",
+      "old_meaning": "أصفر",
+      "new_meaning": "أصفر",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "soup",
+      "old_meaning": "الشوربة",
+      "new_meaning": "شوربة / حساء",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "mystery",
+      "old_meaning": "اللغز",
+      "new_meaning": "لغز / غموض",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "picking",
+      "old_meaning": "الإلتقاط",
+      "new_meaning": "يختار / يلتقط / اختيار",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "sat",
+      "old_meaning": "السّبت",
+      "new_meaning": "جلسَ (الماضي من sit)؛ وتُختصر بها Saturday أحيانًا",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "wound",
+      "old_meaning": "الجرح",
+      "new_meaning": "جرح / إصابة / يجرح",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "courage",
+      "old_meaning": "الشجاعة",
+      "new_meaning": "شجاعة / جرأة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "hunt",
+      "old_meaning": "الصيد",
+      "new_meaning": "يصطاد / يبحث بجد / صيد",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "indian",
+      "old_meaning": "الهندي",
+      "new_meaning": "هندي",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "rat",
+      "old_meaning": "الجرذ",
+      "new_meaning": "جرذ / فأر كبير",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "italian",
+      "old_meaning": "الإيطالي",
+      "new_meaning": "إيطالي / اللغة الإيطالية",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "checking",
+      "old_meaning": "الفحص",
+      "new_meaning": "يفحص / يتحقق / مراجعة",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "disease",
+      "old_meaning": "المرض",
+      "new_meaning": "مرض / داء",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "winner",
+      "old_meaning": "الفائز",
+      "new_meaning": "فائز / رابح",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "council",
+      "old_meaning": "المجلس",
+      "new_meaning": "مجلس / هيئة استشارية",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "appointment",
+      "old_meaning": "الموعد",
+      "new_meaning": "موعد (مع طبيب أو اجتماع) / تعيين",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "monday",
+      "old_meaning": "الإثنين",
+      "new_meaning": "يوم الإثنين",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "crack",
+      "old_meaning": "الشقّ",
+      "new_meaning": "شرخ / شقّ / يكسر / يحلّ (crack a problem)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "threat",
+      "old_meaning": "التهديد",
+      "new_meaning": "تهديد / خطر",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "jenny",
+      "old_meaning": "جيني",
+      "new_meaning": "جيني (اسم عَلَم)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "physical",
+      "old_meaning": "طبيعي",
+      "new_meaning": "جسدي / بدني / مادي / فيزيائي",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "nation",
+      "old_meaning": "الأمة",
+      "new_meaning": "أمة / دولة / شعب",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "source",
+      "old_meaning": "المصدر",
+      "new_meaning": "مصدر / منبع",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "chose",
+      "old_meaning": "إختر",
+      "new_meaning": "اختارَ (الماضي من choose)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "healthy",
+      "old_meaning": "صحّي",
+      "new_meaning": "صحّي / بصحة جيدة",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "victory",
+      "old_meaning": "النصر",
+      "new_meaning": "نصر / فوز",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "rick",
+      "old_meaning": "ريك",
+      "new_meaning": "ريك (اسم عَلَم)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "stood",
+      "old_meaning": "وقف",
+      "new_meaning": "وقفَ (الماضي من stand)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "kicked",
+      "old_meaning": "مرفوس",
+      "new_meaning": "ركلَ / طردَ (kicked out)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "annie",
+      "old_meaning": "أني",
+      "new_meaning": "آني (اسم عَلَم)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "disgusting",
+      "old_meaning": "القرف",
+      "new_meaning": "مقزّز / مثير للاشمئزاز",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "palace",
+      "old_meaning": "القصر",
+      "new_meaning": "قصر",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "below",
+      "old_meaning": "إلى أسفل",
+      "new_meaning": "أسفل / تحت / أدناه",
+      "old_pos": "",
+      "new_pos": "preposition"
+    },
+    {
+      "word": "neighborhood",
+      "old_meaning": "الحيّ",
+      "new_meaning": "حيّ سكني / منطقة مجاورة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "march",
+      "old_meaning": "مارس، آذار",
+      "new_meaning": "مارس (الشهر الثالث) / مسيرة / يسير بانتظام",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "lips",
+      "old_meaning": "الشفاه",
+      "new_meaning": "شفاه",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "midnight",
+      "old_meaning": "منتصف الليل",
+      "new_meaning": "منتصف الليل",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "advantage",
+      "old_meaning": "الميزة",
+      "new_meaning": "ميزة / أفضلية / فائدة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "pure",
+      "old_meaning": "صافي",
+      "new_meaning": "نقي / صافٍ / خالص",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "india",
+      "old_meaning": "الهند",
+      "new_meaning": "الهند",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "aside",
+      "old_meaning": "جانبًا",
+      "new_meaning": "جانبًا / على جنب",
+      "old_pos": "",
+      "new_pos": "adverb"
+    },
+    {
+      "word": "jerk",
+      "old_meaning": "الهزّة",
+      "new_meaning": "شخص فظّ (عامية) / يهتزّ فجأة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "mail",
+      "old_meaning": "بريد",
+      "new_meaning": "بريد / رسائل",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "dawn",
+      "old_meaning": "الفجر",
+      "new_meaning": "الفجر / شروق الصبح",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "effect",
+      "old_meaning": "التأثير",
+      "new_meaning": "تأثير / أثر / نتيجة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "spell",
+      "old_meaning": "النوبة",
+      "new_meaning": "يتهجّى / تعويذة / فترة قصيرة",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "freak",
+      "old_meaning": "النزوة",
+      "new_meaning": "غريب الأطوار / ينهار انفعالًا (freak out)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "wood",
+      "old_meaning": "الخشب",
+      "new_meaning": "خشب / غابة صغيرة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "screwed",
+      "old_meaning": "شدّ",
+      "new_meaning": "ثبّت ببرغي / ورّط نفسه (عامية)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "enemies",
+      "old_meaning": "الأعداء",
+      "new_meaning": "أعداء",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "awake",
+      "old_meaning": "استيقظ",
+      "new_meaning": "مستيقظ / صاحٍ",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "chuckling",
+      "old_meaning": "الضحك",
+      "new_meaning": "يضحك بخفوت",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "violence",
+      "old_meaning": "العنف",
+      "new_meaning": "عنف",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "grandmother",
+      "old_meaning": "الجدة",
+      "new_meaning": "جدّة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "modern",
+      "old_meaning": "حديث",
+      "new_meaning": "حديث / عصري",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "luke",
+      "old_meaning": "لوك",
+      "new_meaning": "لوك (اسم عَلَم)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "prime",
+      "old_meaning": "البداية",
+      "new_meaning": "رئيسي / ممتاز / ذروة (prime time)",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "touched",
+      "old_meaning": "ممسوس",
+      "new_meaning": "متأثّر عاطفيًا / لمسَ",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "piano",
+      "old_meaning": "البيانو",
+      "new_meaning": "بيانو (آلة موسيقية)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "cooking",
+      "old_meaning": "الطبخ",
+      "new_meaning": "يطبخ / الطبخ",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "honour",
+      "old_meaning": "الشرف",
+      "new_meaning": "شرف / تقدير (الصيغة البريطانية لـ honor)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "moves",
+      "old_meaning": "الحركات",
+      "new_meaning": "يتحرّك / حركات / خطوات",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "factory",
+      "old_meaning": "المصنع",
+      "new_meaning": "مصنع",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "central",
+      "old_meaning": "مركزي",
+      "new_meaning": "مركزي / رئيسي",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "mirror",
+      "old_meaning": "مرآة",
+      "new_meaning": "مرآة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "studio",
+      "old_meaning": "الإستوديو",
+      "new_meaning": "استوديو / مرسم / ورشة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "taxi",
+      "old_meaning": "سيارة الأجرة",
+      "new_meaning": "تاكسي / سيارة أجرة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "dies",
+      "old_meaning": "يموت",
+      "new_meaning": "يموت (للمفرد الغائب)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "iron",
+      "old_meaning": "الحديد",
+      "new_meaning": "حديد / مكواة / يكوي",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "hearts",
+      "old_meaning": "القلوب",
+      "new_meaning": "قلوب",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "desire",
+      "old_meaning": "الرغبة",
+      "new_meaning": "رغبة / شوق / يرغب في",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "rob",
+      "old_meaning": "روب",
+      "new_meaning": "يسرق / يسلب (شخصًا أو بنكًا)؛ وأيضًا اسم عَلَم Rob",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "fred",
+      "old_meaning": "فريد",
+      "new_meaning": "فريد (اسم عَلَم)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "songs",
+      "old_meaning": "الأغاني",
+      "new_meaning": "أغانٍ",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "washington",
+      "old_meaning": "واشنطن",
+      "new_meaning": "واشنطن (عاصمة أو ولاية أمريكية)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "monkey",
+      "old_meaning": "القرد",
+      "new_meaning": "قرد",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "pride",
+      "old_meaning": "الفخر",
+      "new_meaning": "فخر / اعتزاز / كبرياء",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "pills",
+      "old_meaning": "الحبوب",
+      "new_meaning": "حبوب دواء / أقراص",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "miracle",
+      "old_meaning": "المعجزة",
+      "new_meaning": "معجزة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "swim",
+      "old_meaning": "السباحة",
+      "new_meaning": "يسبح / السباحة",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "burned",
+      "old_meaning": "احترق",
+      "new_meaning": "احترقَ / محروق / أحرقَ",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "smells",
+      "old_meaning": "الروائح",
+      "new_meaning": "روائح / يشمّ / تفوح رائحته",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "joking",
+      "old_meaning": "التنكيت",
+      "new_meaning": "يمزح / مزاح",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "christian",
+      "old_meaning": "المسيحي",
+      "new_meaning": "مسيحي",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "bleeding",
+      "old_meaning": "النّزيف",
+      "new_meaning": "ينزف / نزيف",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "beating",
+      "old_meaning": "الضّرب",
+      "new_meaning": "يضرب / يهزم / خفقان",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "protection",
+      "old_meaning": "الحماية",
+      "new_meaning": "حماية / وقاية",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "ear",
+      "old_meaning": "الأذن",
+      "new_meaning": "أذن",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "carter",
+      "old_meaning": "كارتر",
+      "new_meaning": "كارتر (لقب عائلة / اسم عَلَم)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "metal",
+      "old_meaning": "المعدن",
+      "new_meaning": "معدن",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "disappear",
+      "old_meaning": "إختف",
+      "new_meaning": "يختفي / يتلاشى",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "extremely",
+      "old_meaning": "جدا",
+      "new_meaning": "للغاية / جدًا جدًا",
+      "old_pos": "",
+      "new_pos": "adverb"
+    },
+    {
+      "word": "treasure",
+      "old_meaning": "الكنز",
+      "new_meaning": "كنز / يعتزّ بـ",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "rescue",
+      "old_meaning": "الإنقاذ",
+      "new_meaning": "ينقذ / إنقاذ",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "capable",
+      "old_meaning": "قدير",
+      "new_meaning": "قادر / كفء / متمكّن",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "passing",
+      "old_meaning": "المرور",
+      "new_meaning": "يمرّ / عابر / نجاح في امتحان",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "chatter",
+      "old_meaning": "الثرثرة",
+      "new_meaning": "ثرثرة / حديث متواصل",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "suffering",
+      "old_meaning": "المعاناة",
+      "new_meaning": "معاناة / يعاني",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "sisters",
+      "old_meaning": "الأخوات",
+      "new_meaning": "أخوات",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "laid",
+      "old_meaning": "وضع",
+      "new_meaning": "وضعَ / ألقى (الماضي من lay)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "governor",
+      "old_meaning": "الحاكم",
+      "new_meaning": "محافظ / حاكم ولاية",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "guards",
+      "old_meaning": "الحرّاس",
+      "new_meaning": "حرّاس / يحرس",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "louis",
+      "old_meaning": "لويس",
+      "new_meaning": "لويس (اسم عَلَم)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "text",
+      "old_meaning": "النصّ",
+      "new_meaning": "نصّ / رسالة نصية / يراسل",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "literally",
+      "old_meaning": "بشكل حرفي",
+      "new_meaning": "حرفيًا / بمعنى الكلمة",
+      "old_pos": "",
+      "new_pos": "adverb"
+    },
+    {
+      "word": "remove",
+      "old_meaning": "الخطوة",
+      "new_meaning": "يزيل / يحذف / ينزع",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "becoming",
+      "old_meaning": "ملائم",
+      "new_meaning": "يصبح / صيرورة (وقد تعني لائقًا)",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "stronger",
+      "old_meaning": "أقوى",
+      "new_meaning": "أقوى / أشدّ",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "deeply",
+      "old_meaning": "بعمق",
+      "new_meaning": "بعمق / بشدة",
+      "old_pos": "",
+      "new_pos": "adverb"
+    },
+    {
+      "word": "scream",
+      "old_meaning": "الصيحة",
+      "new_meaning": "يصرخ / صرخة",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "desert",
+      "old_meaning": "الصحراء",
+      "new_meaning": "صحراء / يهجر",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "vehicle",
+      "old_meaning": "العربة",
+      "new_meaning": "مركبة / سيارة / عربة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "illegal",
+      "old_meaning": "غير شرعي",
+      "new_meaning": "غير قانوني / مخالف للقانون",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "pulling",
+      "old_meaning": "السحب",
+      "new_meaning": "يسحب / شدّ",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "throwing",
+      "old_meaning": "الرمي",
+      "new_meaning": "يرمي / إلقاء",
+      "old_pos": "",
+      "new_pos": "verb"
+    },
+    {
+      "word": "josh",
+      "old_meaning": "جوش",
+      "new_meaning": "جوش (اسم عَلَم)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "unbelievable",
+      "old_meaning": "غير قابل للتصديق",
+      "new_meaning": "لا يُصدَّق / مذهل",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "ted",
+      "old_meaning": "تيد",
+      "new_meaning": "تيد (اسم عَلَم)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "zero",
+      "old_meaning": "الصّفر",
+      "new_meaning": "صفر (0)",
+      "old_pos": "",
+      "new_pos": "number"
+    },
+    {
+      "word": "dean",
+      "old_meaning": "دين",
+      "new_meaning": "عميد كلية / مسؤول أكاديمي؛ وأيضًا اسم عَلَم Dean",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "sean",
+      "old_meaning": "شون",
+      "new_meaning": "شون (اسم عَلَم)",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "candy",
+      "old_meaning": "كاندي",
+      "new_meaning": "حلوى / حلويات",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "bone",
+      "old_meaning": "العظمة",
+      "new_meaning": "عظم / عظمة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "tied",
+      "old_meaning": "مربوط",
+      "new_meaning": "مربوط / متعادل",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "edge",
+      "old_meaning": "الحافة",
+      "new_meaning": "حافّة / طرف / ميزة",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "mountains",
+      "old_meaning": "الجبال",
+      "new_meaning": "جبال",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "boom",
+      "old_meaning": "الانتعاش",
+      "new_meaning": "ازدهار مفاجئ / دويّ انفجار",
+      "old_pos": "",
+      "new_pos": "noun"
+    },
+    {
+      "word": "former",
+      "old_meaning": "الأول",
+      "new_meaning": "سابق / الأوّل (مقابل latter)",
+      "old_pos": "",
+      "new_pos": "adjective"
+    },
+    {
+      "word": "riding",
+      "old_meaning": "الركوب",
+      "new_meaning": "يركب / ركوب",
+      "old_pos": "",
+      "new_pos": "verb"
+    }
+  ]
+}
