@@ -26,7 +26,7 @@ export default function AboutModal({ onClose }: { onClose: () => void }) {
             <li><strong>686 جملة عملية فريدة</strong> مع تحكم سرعة (<code>0.75× / 1× / 1.25×</code>) وتكرار <code>×2</code> وتسجيل صوتي محلي.</li>
             <li><strong>26 درس قواعد متدرّج</strong> (<span dir="ltr" style={{ display: "inline-block", unicodeBidi: "isolate" }}>A1 → C2</span>) مع <strong>390 سؤالًا</strong> فريدًا وعتبة نجاح <strong>85%</strong>.</li>
             <li><strong>8 دروس نطق</strong> (<code>UK vs US</code>) و<strong>75 سؤال إنترفيو</strong> (تشمل كل التخصصات الطبية والهندسية والعلمية) + محلّل CV محلي (PDF / Word / TXT).</li>
-            <li><strong>لوحة تقدّم وشهادة إتمام ذاتية للطباعة (PDF)</strong> — 11 كأسًا ومركز اختبارات غير مؤقت (10 / 30 / 45 سؤالًا).</li>
+            <li><strong>لوحة تقدّم وشهادة تحفيزية من 5 مستويات</strong> (انطلاقة ← برونزي ← فضي ← ذهبي ← ماسي) قابلة للتحميل كصورة <code>PNG</code> والمشاركة والطباعة + 11 كأسًا ومركز اختبارات غير مؤقت (10 / 30 / 45 سؤالًا).</li>
           </ul>
         </section>
 

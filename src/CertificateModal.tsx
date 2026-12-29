@@ -94,7 +94,7 @@ const RANKS: RankSpec[] = [
     badge: "🥈 المستوى الفضي (B1–B2)",
     titleEn: "Silver Progress Certificate",
     stars: 3,
-    unlockHint: "اجتز 9 دروس قواعد (أو 50 كلمة + اختبار 75%+)",
+    unlockHint: "اجتز 9 دروس قواعد (أو 50 كلمة + اختبار 75% فأعلى)",
     outerStart: "#102442",
     outerEnd: "#244775",
     innerBg: "#f9fbff",
@@ -121,7 +121,7 @@ const RANKS: RankSpec[] = [
     badge: "🥇 المستوى الذهبي (C1–C2)",
     titleEn: "Gold Excellence Certificate",
     stars: 4,
-    unlockHint: "اجتز 18 درس قواعد (أو 150 كلمة + اختبار 85%+)",
+    unlockHint: "اجتز 18 درس قواعد (أو 150 كلمة + اختبار 85% فأعلى)",
     outerStart: "#04312d",
     outerEnd: "#0d6359",
     innerBg: "#fffdf6",
@@ -149,7 +149,7 @@ const RANKS: RankSpec[] = [
     badge: "💎 الوسام الماسي — إتقان شامل",
     titleEn: "Diamond Mastery Certificate",
     stars: 5,
-    unlockHint: "أنهِ جميع دروس القواعد (26/26) + نتيجة اختبار 85%+",
+    unlockHint: "أنهِ جميع دروس القواعد (26 من 26) + نتيجة اختبار 85% فأعلى",
     outerStart: "#080c14",
     outerEnd: "#132238",
     innerBg: "#0f1622",
@@ -207,8 +207,8 @@ function computeEarnedRank(
 
 function getHonorRibbon(bestScore: number, testsCount: number, streak: number): string | null {
   if (testsCount > 0 && bestScore === 100) return "🏆 مرتبة الشرف — درجة كاملة 100%";
-  if (testsCount > 0 && bestScore >= 90) return "⭐ تقدير امتياز (90%+)";
-  if (testsCount > 0 && bestScore >= 85) return "✓ اجتياز متميز (85%+)";
+  if (testsCount > 0 && bestScore >= 90) return "⭐ تقدير امتياز (90% فأعلى)";
+  if (testsCount > 0 && bestScore >= 85) return "✓ اجتياز متميز (85% فأعلى)";
   if (streak >= 7) return `🔥 التزام بطولي (${streak} يوم متواصل)`;
   return null;
 }

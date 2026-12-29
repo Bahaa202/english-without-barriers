@@ -953,7 +953,7 @@ export default function Grammar() {
       <main>
         <div className="page-intro">
           <h2>أكاديمية القواعد المتدرّجة (<span dir="ltr" style={{ display: "inline-block", unicodeBidi: "isolate" }}>A1 → C2</span>)</h2>
-          <p>{lessons.length} درسًا شاملًا من التأسيس حتى الاحتراف بدون فجوات! اقرأ الشرح العربي المبسّط ← علّم «خلصت القراءة» ← اجتز الكويز بـ 13 من 15 (85%+) عشان يفتحلك الدرس اللي بعده. وبعدها اختبر نفسك في تبويب «اختبارات» باختبارات شاملة (30 أو 45 سؤال بدون وقت، نجاح من 85%).</p>
+          <p>{lessons.length} درسًا شاملًا من التأسيس حتى الاحتراف بدون فجوات! اقرأ الشرح العربي المبسّط ← علّم «خلصت القراءة» ← اجتز الكويز بـ 13 من 15 (85% فأعلى) عشان يفتحلك الدرس اللي بعده. وبعدها اختبر نفسك في تبويب «اختبارات» باختبارات شاملة (30 أو 45 سؤال بدون وقت، نجاح من 85%).</p>
           <p className="progress-line">التقدم: {passedIds.length} / {lessons.length} دروس مجتازة</p>
           <progress value={passedIds.length} max={lessons.length} />
         </div>
@@ -1202,10 +1202,10 @@ export default function Grammar() {
                 : `🎉 مبروك يا ${name}! جبت ${s}/${qs.length} (${pct}%) وفتحت الدرس اللي بعده.`
             );
           } else {
-            setToastMsg(`ولا يهمك يا ${name}! جبت ${s}/${qs.length} (${pct}%) — راجع الشرح أو شوف فيديو عربي وارجع جرّب تاني (المطلوب ${passMark}/${qs.length} = 85%+).`);
+            setToastMsg(`ولا يهمك يا ${name}! جبت ${s}/${qs.length} (${pct}%) — راجع الشرح أو شوف فيديو عربي وارجع جرّب تاني (المطلوب ${passMark}/${qs.length} = 85% فأعلى).`);
           }
         }}>
-          <h3>تطبيق شامل على الدرس ({qs.length} سؤال — النجاح من {passMark} بنسبة 85%+)</h3>
+          <h3>تطبيق شامل على الدرس ({qs.length} سؤال — النجاح من {passMark} بنسبة 85% فأعلى)</h3>
           {qs.map((x, n) => (
             <fieldset key={x.q} dir="ltr">
               <legend>{n + 1}. {x.q}</legend>
@@ -1238,7 +1238,7 @@ export default function Grammar() {
 
           {score !== null && score < passMark && (
             <div className="result-box warn">
-              <p><b>{score} من {qs.length} ({Math.round((score / qs.length) * 100)}%)</b> — محتاج {passMark} (85%+) عشان تعدّي. راجع الشرح فوق أو استعين بشرح عربي وبعدين جرّب تاني:</p>
+              <p><b>{score} من {qs.length} ({Math.round((score / qs.length) * 100)}%)</b> — محتاج {passMark} (85% فأعلى) عشان تعدّي. راجع الشرح فوق أو استعين بشرح عربي وبعدين جرّب تاني:</p>
               {lesson.youtube ? (
                 <VideoEmbed video={lesson.youtube} open={videoOpen} onToggle={() => setVideoOpen(v => !v)} />
               ) : (
@@ -1258,7 +1258,7 @@ export default function Grammar() {
         );
       })() : (
         <div className="box" style={{ textAlign: "center" }}>
-          <p>اقرأ الشرح اللي فوق واضغط <b>«علّم إنك خلّصت قراءة الشرح»</b> عشان يفتحلك كويز التطبيق ({qs.length} سؤالًا — النجاح من {Math.ceil((qs.length * 85) / 100)} بنسبة 85%+).</p>
+          <p>اقرأ الشرح اللي فوق واضغط <b>«علّم إنك خلّصت قراءة الشرح»</b> عشان يفتحلك كويز التطبيق ({qs.length} سؤالًا — النجاح من {Math.ceil((qs.length * 85) / 100)} بنسبة 85% فأعلى).</p>
         </div>
       )}
 
