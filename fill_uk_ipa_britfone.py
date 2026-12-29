@@ -75,8 +75,35 @@ def load_britfone():
     return out
 
 
+def alt_uk_spellings(w):
+    rules = [
+        (r"ization$", "isation"), (r"izing$", "ising"), (r"ized$", "ised"),
+        (r"izes$", "ises"), (r"ize$", "ise"),
+        (r"yzing$", "ysing"), (r"yzed$", "ysed"), (r"yzes$", "yses"), (r"yze$", "yse"),
+        (r"oring$", "ouring"), (r"ored$", "oured"), (r"ors$", "ours"), (r"or$", "our"),
+        (r"elor$", "ellor"), (r"eler$", "eller"), (r"eling$", "elling"), (r"eled$", "elled"),
+        (r"olor", "olour"), (r"avor", "avour"),
+        (r"anceled", "ancelled"), (r"anceling", "ancelling"),
+        (r"hemat", "haemat"), (r"pediatr", "paediatr"), (r"anesthe", "anaesthe"),
+        (r"orthoped", "orthopaed"), (r"gynecol", "gynaecol"), (r"diarrhe", "diarrhoe"),
+        (r"edem", "oedem"), (r"hemorr", "haemorr"), (r"leukem", "leukaem"),
+        (r"esophag", "oesophag"), (r"tumor", "tumour"), (r"hemoglobin", "haemoglobin"),
+        (r"estrogen", "oestrogen"), (r"fetus", "foetus"),
+    ]
+    cands = []
+    for pat, rep in rules:
+        nw = re.sub(pat, rep, w)
+        if nw != w:
+            cands.append(nw)
+    return cands
+
+
+def camel_split(term):
+    return re.sub(r"([a-z])([A-Z])", r"\1 \2", term).lower()
+
+
 def lookup_uk(term, uk_ipa, bf, clean, arabic):
-    parts = re.findall(r"[a-z']+", term.lower())
+    parts = re.findall(r"[a-z']+", camel_split(term))
     if not parts:
         return None, None
     ipas = []
@@ -89,42 +116,76 @@ def lookup_uk(term, uk_ipa, bf, clean, arabic):
             ipas.append(clean(bf[p]))
             sources.add("britfone-mit")
         else:
-            return None, None
+            hit = None
+            for alt in alt_uk_spellings(p):
+                if alt in uk_ipa:
+                    hit = (clean(uk_ipa[alt]), "ipa-dict-uk-spelling")
+                    break
+                if alt in bf:
+                    hit = (clean(bf[alt]), "britfone-mit-uk-spelling")
+                    break
+            if not hit:
+                return None, None
+            ipas.append(hit[0])
+            sources.add(hit[1])
     ar_parts = [arabic(x, False) for x in ipas]
     if any("؟" in a for a in ar_parts):
         return None, None
-    src_label = "britfone-mit" if "britfone-mit" in sources else "ipa-dict"
+    src_label = sorted(sources)[0]
     return {"ipa": " ".join(ipas), "ar": " ".join(ar_parts)}, src_label
+
+
+def lookup_us_camel(term, us_ipa, clean, arabic):
+    if not re.search(r"[a-z][A-Z]", term):
+        return None
+    parts = re.findall(r"[a-z']+", camel_split(term))
+    if not parts or any(p not in us_ipa for p in parts):
+        return None
+    ipas = [clean(us_ipa[p]) for p in parts]
+    ar_parts = [arabic(x, True) for x in ipas]
+    if any("؟" in a for a in ar_parts):
+        return None
+    return {"ipa": " ".join(ipas), "ar": " ".join(ar_parts)}
 
 
 def main():
     clean, arabic = load_build_helpers()
     uk_ipa = load_ipadict_uk()
     bf = load_britfone()
-    print(f"Loaded ipa-dict en_UK ({len(uk_ipa)}) + Britfone MIT ({len(bf)})")
+    us_text = urllib.request.urlopen(
+        "https://raw.githubusercontent.com/open-dict-data/ipa-dict/master/data/en_US.txt", timeout=20
+    ).read().decode("utf-8")
+    us_ipa = {l.split("\t", 1)[0].lower(): l.split("\t", 1)[1].split(",")[0].strip(" /") for l in us_text.splitlines() if "\t" in l}
+    print(f"Loaded ipa-dict en_UK ({len(uk_ipa)}) + en_US ({len(us_ipa)}) + Britfone MIT ({len(bf)})")
 
     with open(WORDS_PUBLIC, encoding="utf-8") as f:
         master = json.load(f)
 
     filled = []
     for entry in master:
-        if entry.get("uk"):
-            continue
-        res, src_label = lookup_uk(entry["word"], uk_ipa, bf, clean, arabic)
-        if res is None:
-            continue
-        entry["uk"] = res
-        entry["uk_source"] = src_label
-        entry["needs_review"] = any(
-            x is None or "؟" in x["ar"] for x in (entry.get("us"), entry.get("uk"))
-        )
-        filled.append({
-            "word": entry["word"],
-            "field": entry.get("field"),
-            "uk_ipa": res["ipa"],
-            "uk_ar": res["ar"],
-            "source": src_label,
-        })
+        changed = False
+        if not entry.get("uk"):
+            res, src_label = lookup_uk(entry["word"], uk_ipa, bf, clean, arabic)
+            if res is not None:
+                entry["uk"] = res
+                entry["uk_source"] = src_label
+                filled.append({
+                    "word": entry["word"],
+                    "field": entry.get("field"),
+                    "uk_ipa": res["ipa"],
+                    "uk_ar": res["ar"],
+                    "source": src_label,
+                })
+                changed = True
+        if not entry.get("us"):
+            us_res = lookup_us_camel(entry["word"], us_ipa, clean, arabic)
+            if us_res is not None:
+                entry["us"] = us_res
+                changed = True
+        if changed:
+            entry["needs_review"] = any(
+                x is None or "؟" in x["ar"] for x in (entry.get("us"), entry.get("uk"))
+            )
 
     for p in (WORDS_PUBLIC, WORDS_ROOT):
         with open(p, "w", encoding="utf-8") as f:

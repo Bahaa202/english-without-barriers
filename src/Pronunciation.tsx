@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { SpeedToggle, speakOnce, speakTwice, useSpeechRate } from "./speechRate";
 
 type Example = { word: string; tip: string; ipaUk?: string; ipaUs?: string };
 type PronLesson = {
@@ -153,19 +154,12 @@ const LESSONS: PronLesson[] = [
   },
 ];
 
-function speak(text: string, lang: "en-GB" | "en-US", rate: number) {
-  if (!("speechSynthesis" in window)) return;
-  const u = new SpeechSynthesisUtterance(text.replace(/\s*\/\s*/g, ", "));
-  u.lang = lang;
-  u.rate = rate;
-  const voice = speechSynthesis.getVoices().find(v => v.lang.replace("_", "-") === lang);
-  if (voice) u.voice = voice;
-  speechSynthesis.cancel();
-  speechSynthesis.speak(u);
+function cleanPronText(text: string): string {
+  return text.replace(/\s*\/\s*/g, ", ");
 }
 
 export default function Pronunciation() {
-  const [slow, setSlow] = useState(true);
+  const [speed, setSpeed] = useSpeechRate();
   const [doneIds, setDoneIds] = useState<string[]>(() => {
     try { return JSON.parse(localStorage.getItem("pron_done") ?? "[]"); }
     catch { return []; }
@@ -181,12 +175,9 @@ export default function Pronunciation() {
     <main>
       <div className="page-intro">
         <h2>دروس النطق والأكسنت للمتحدث العربي (UK vs US)</h2>
-        <p>8 قواعد نطق عملية تعالج أشهر الأخطاء اللي بتوقع الشباب في الإنترفيو. اضغط <b>UK</b> أو <b>US</b>، اسمع ببطء، وكرّر بصوت عالي ورا النطق.</p>
+        <p>8 قواعد نطق عملية تعالج أشهر الأخطاء اللي بتوقع الشباب في الإنترفيو. اضغط <b>UK</b> أو <b>US</b>، اختار السرعة أو التكرار <b>×2</b>، وكرّر بصوت عالي ورا النطق.</p>
         <div className="tools" style={{ marginBlock: "0.75rem 0" }}>
-          <label className="slow-toggle">
-            <input type="checkbox" checked={slow} onChange={e => setSlow(e.target.checked)} />
-            نطق بطيء للتدريب (0.65×)
-          </label>
+          <SpeedToggle speed={speed} onChange={setSpeed} />
           <span className="pill">مكتمل: {doneIds.length} / {LESSONS.length}</span>
         </div>
         <progress value={doneIds.length} max={LESSONS.length} style={{ marginTop: "0.6rem" }} />
@@ -209,23 +200,52 @@ export default function Pronunciation() {
                 {l.howTo.map(h => <li key={h}>{h}</li>)}
               </ul>
               <div className="grid" style={{ gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 15rem), 1fr))" }}>
-                {l.examples.map(ex => (
-                  <div key={ex.word} className="example-card" style={{ marginBottom: 0 }}>
-                    <strong dir="ltr" style={{ fontSize: "1.05rem" }}>{ex.word}</strong>
-                    <small style={{ color: "var(--muted)" }}>{ex.tip}</small>
-                    {(ex.ipaUk || ex.ipaUs) && (
-                      <small dir="ltr" style={{ fontFamily: "ui-monospace, monospace", opacity: 0.8 }}>
-                        {ex.ipaUk ? `UK ${ex.ipaUk}` : ""}{ex.ipaUs ? ` · US ${ex.ipaUs}` : ""}
-                      </small>
-                    )}
-                    <div style={{ display: "flex", gap: "0.4rem", marginTop: "0.35rem" }}>
-                      <button className="uk" style={{ margin: 0, padding: "0.4rem 0.65rem", fontSize: "0.82rem" }}
-                        onClick={() => speak(ex.word, "en-GB", slow ? 0.65 : 0.95)}>UK ▶</button>
-                      <button className="us" style={{ margin: 0, padding: "0.4rem 0.65rem", fontSize: "0.82rem" }}
-                        onClick={() => speak(ex.word, "en-US", slow ? 0.65 : 0.95)}>US ▶</button>
+                {l.examples.map(ex => {
+                  const spoken = cleanPronText(ex.word);
+                  return (
+                    <div key={ex.word} className="example-card" style={{ marginBottom: 0 }}>
+                      <strong dir="ltr" style={{ fontSize: "1.05rem" }}>{ex.word}</strong>
+                      <small style={{ color: "var(--muted)" }}>{ex.tip}</small>
+                      {(ex.ipaUk || ex.ipaUs) && (
+                        <small dir="ltr" style={{ fontFamily: "ui-monospace, monospace", opacity: 0.8 }}>
+                          {ex.ipaUk ? `UK ${ex.ipaUk}` : ""}{ex.ipaUs ? ` · US ${ex.ipaUs}` : ""}
+                        </small>
+                      )}
+                      <div className="inline-audio" dir="ltr" style={{ marginTop: "0.35rem" }}>
+                        <button
+                          type="button"
+                          className="mini-audio uk"
+                          onClick={() => speakOnce(spoken, "en-GB", speed)}
+                        >
+                          UK ▶
+                        </button>
+                        <button
+                          type="button"
+                          className="mini-audio"
+                          title="تكرار UK مرتين"
+                          onClick={() => speakTwice(spoken, "en-GB", speed)}
+                        >
+                          UK ×2
+                        </button>
+                        <button
+                          type="button"
+                          className="mini-audio us"
+                          onClick={() => speakOnce(spoken, "en-US", speed)}
+                        >
+                          US ▶
+                        </button>
+                        <button
+                          type="button"
+                          className="mini-audio"
+                          title="تكرار US مرتين"
+                          onClick={() => speakTwice(spoken, "en-US", speed)}
+                        >
+                          US ×2
+                        </button>
+                      </div>
                     </div>
-                  </div>
-                ))}
+                  );
+                })}
               </div>
             </section>
           );

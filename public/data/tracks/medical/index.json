@@ -5,9 +5,9 @@
       "id": "medicine",
       "name": "طب بشري",
       "count": 152,
-      "needs_review": 47,
+      "needs_review": 42,
       "file": "data/tracks/medical/medicine.json",
-      "bytes": 48903
+      "bytes": 49454
     },
     {
       "id": "dentistry",
@@ -21,9 +21,9 @@
       "id": "pharmacy",
       "name": "صيدلة",
       "count": 123,
-      "needs_review": 40,
+      "needs_review": 39,
       "file": "data/tracks/medical/pharmacy.json",
-      "bytes": 40669
+      "bytes": 40789
     },
     {
       "id": "veterinary",
@@ -37,9 +37,9 @@
       "id": "physiotherapy",
       "name": "علاج طبيعي",
       "count": 112,
-      "needs_review": 37,
+      "needs_review": 36,
       "file": "data/tracks/medical/physiotherapy.json",
-      "bytes": 38987
+      "bytes": 39094
     },
     {
       "id": "nursing",
@@ -53,9 +53,9 @@
       "id": "labs",
       "name": "تحاليل وأشعة",
       "count": 104,
-      "needs_review": 36,
+      "needs_review": 35,
       "file": "data/tracks/medical/labs.json",
-      "bytes": 35631
+      "bytes": 35723
     }
   ]
 }

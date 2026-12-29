@@ -71899,10 +71899,14 @@
       "ipa": "ˈkaʊnsəlɝ",
       "ar": "كَاونسَلِر"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "ˈkaʊnsɛlə",
+      "ar": "كَاونسِلَه"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "ipa-dict-uk-spelling"
   },
   {
     "word": "carpet",
@@ -89319,10 +89323,14 @@
       "ipa": "ˈtrævəld",
       "ar": "ترَاڤَلد"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "ˈtrævəld",
+      "ar": "ترَاڤَلد"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": false
+    "auto_classified": false,
+    "uk_source": "ipa-dict-uk-spelling"
   },
   {
     "word": "auto",
@@ -89521,10 +89529,14 @@
       "ipa": "ˈkænsəld",
       "ar": "كَانسَلد"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "ˈkænsəld",
+      "ar": "كَانسَلد"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
-    "auto_classified": true
+    "auto_classified": true,
+    "uk_source": "ipa-dict-uk-spelling"
   },
   {
     "word": "tess",
@@ -97021,12 +97033,16 @@
       "ipa": "ˌpidiˈætrɪks",
       "ar": "پِيدِيَاترِكس"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "ˌpiːdɪˈætrɪks",
+      "ar": "پِيدَِاترِكس"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
     "auto_classified": false,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "uk_source": "ipa-dict-uk-spelling"
   },
   {
     "word": "dermatology",
@@ -99377,12 +99393,16 @@
       "ipa": "ˌhiməˈɡloʊbən",
       "ar": "هِيمَجلُوبَن"
     },
-    "uk": null,
-    "needs_review": true,
+    "uk": {
+      "ipa": "ˈhiːməˌɡlɒbɪn",
+      "ar": "هِيمَجلُبِن"
+    },
+    "needs_review": false,
     "meaning_reviewed": true,
     "auto_classified": false,
     "subspecialty": "labs",
-    "subspecialty_name": "تحاليل وأشعة"
+    "subspecialty_name": "تحاليل وأشعة",
+    "uk_source": "ipa-dict-uk-spelling"
   },
   {
     "word": "glucose",
@@ -100947,10 +100967,14 @@
     "pos": "noun",
     "field": "it",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "ˌsiərɪəlaɪˈzeɪʃən",
+      "ar": "سِيَرِيَلَايزِيْشَن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "uk_source": "ipa-dict-uk-spelling"
   },
   {
     "word": "pagination",
@@ -101423,10 +101447,14 @@
       "ipa": "praɪˈɔrəˌtaɪz",
       "ar": "پرَايُورَتَايز"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "praɪˈɒrɪˌtaɪz",
+      "ar": "پرَايُرِتَايز"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "ipa-dict-uk-spelling"
   },
   {
     "word": "waive",
@@ -107175,10 +107203,14 @@
       "ipa": "ˌloʊkələˈzeɪʃən",
       "ar": "لُوكَلَزِيْشَن"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˌləʊkəlaɪˈzeɪʃən",
+      "ar": "لُوكَلَايزِيْشَن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "ipa-dict-uk-spelling"
   },
   {
     "word": "internationalization",
@@ -107189,10 +107221,14 @@
       "ipa": "ˌɪnɝˌnæʃənəlɪˈzeɪʃən",
       "ar": "إِنِرنَاشَنَلِزِيْشَن"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˌɪntəˌnæʃənəlaɪˈzeɪʃən",
+      "ar": "إِنتَنَاشَنَلَايزِيْشَن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "ipa-dict-uk-spelling"
   },
   {
     "word": "prototype",
@@ -109822,10 +109858,14 @@
     "pos": "noun",
     "field": "interviews",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "praɪˌɒrɪtaɪˈzeɪʃən",
+      "ar": "پرَايُرِتَايزِيْشَن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "uk_source": "ipa-dict-uk-spelling"
   },
   {
     "word": "delegation",
@@ -115291,10 +115331,14 @@
       "ipa": "ˈjunjəˌnaɪz",
       "ar": "يُونيَنَايز"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˈjuːniəˌnaɪz",
+      "ar": "يُونِيَنَايز"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "ipa-dict-uk-spelling"
   },
   {
     "word": "collective",
@@ -115476,12 +115520,16 @@
       "ipa": "ɪˈdimə",
       "ar": "إِدِيمَه"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˈiːdɪmə",
+      "ar": "إيدِمَه"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "uk_source": "ipa-dict-uk-spelling"
   },
   {
     "word": "jaundice",
@@ -115985,12 +116033,16 @@
       "ipa": "ˌhɛməˈtɑlədʒi",
       "ar": "هِمَتَالَدجِي"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˌhiːməˈtɒlədʒi",
+      "ar": "هِيمَتُلَدجِي"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "uk_source": "ipa-dict-uk-spelling"
   },
   {
     "word": "oncology",
@@ -116039,12 +116091,16 @@
       "ipa": "ˌɡaɪnəˈkɑlədʒi",
       "ar": "جَاينَكَالَدجِي"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˌɡaɪniːˈkɒlədʒi",
+      "ar": "جَاينِيكُلَدجِي"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "uk_source": "ipa-dict-uk-spelling"
   },
   {
     "word": "neonatology",
@@ -116474,13 +116530,20 @@
     "meaning": "عمر النصف للدواء",
     "pos": "noun",
     "field": "medical",
-    "us": null,
-    "uk": null,
+    "us": {
+      "ipa": "ˈhæf ˈlaɪf",
+      "ar": "هَاف لَايف"
+    },
+    "uk": {
+      "ipa": "ˈhɑːf ˈlaɪf",
+      "ar": "هَاف لَايف"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "pharmacy",
-    "subspecialty_name": "صيدلة"
+    "subspecialty_name": "صيدلة",
+    "uk_source": "ipa-dict"
   },
   {
     "word": "contraindication",
@@ -119052,10 +119115,14 @@
       "ipa": "ˈfənəlɪŋ",
       "ar": "فَنَلِن"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˈfʌnəlɪŋ",
+      "ar": "فَنَلِن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "ipa-dict-uk-spelling"
   },
   {
     "word": "remarketing",
@@ -120820,10 +120887,14 @@
       "ipa": "ˌloʊkələˈzeɪʃən",
       "ar": "لُوكَلَزِيْشَن"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˌləʊkəlaɪˈzeɪʃən",
+      "ar": "لُوكَلَايزِيْشَن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "ipa-dict-uk-spelling"
   },
   {
     "word": "monetize",
@@ -120834,10 +120905,14 @@
       "ipa": "ˈmɑnəˌtaɪz",
       "ar": "مَانَتَايز"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˈmɒnɪˌtaɪz",
+      "ar": "مُنِتَايز"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "ipa-dict-uk-spelling"
   },
   {
     "word": "pricing",
@@ -127690,12 +127765,16 @@
       "ipa": "ˌdaɪɝˈiə",
       "ar": "دَايِرِيَه"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˌdaɪəˈriə",
+      "ar": "دَايَرِيَه"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "uk_source": "ipa-dict-uk-spelling"
   },
   {
     "word": "embolus",
@@ -130472,12 +130551,16 @@
       "ipa": "ˌmoʊbələˈzeɪʃən",
       "ar": "مُوبَلَزِيْشَن"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˌməʊbɪlaɪˈzeɪʃən",
+      "ar": "مُوبِلَايزِيْشَن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true,
+    "needs_review": false,
     "subspecialty": "physiotherapy",
-    "subspecialty_name": "علاج طبيعي"
+    "subspecialty_name": "علاج طبيعي",
+    "uk_source": "ipa-dict-uk-spelling"
   },
   {
     "word": "manipulation",
@@ -153294,12 +153377,16 @@
     "pos": "noun",
     "field": "medical",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "ˌhiːməˈtʃɔːriə",
+      "ar": "هِيمَتشُورِيَه"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
     "needs_review": true,
     "subspecialty": "medicine",
-    "subspecialty_name": "طب بشري"
+    "subspecialty_name": "طب بشري",
+    "uk_source": "ipa-dict-uk-spelling"
   },
   {
     "word": "hemoptysis",
@@ -157036,10 +157123,14 @@
       "ipa": "ˈaɪtəˌmaɪzd ˈbɪl",
       "ar": "آيدَمَايزد بِل"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˈaɪtəˌmaɪzd ˈbɪl",
+      "ar": "آيتَمَايزد بِل"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "ipa-dict"
   },
   {
     "word": "billing period",
@@ -162581,10 +162672,14 @@
       "ipa": "ˈleɪbəlɪŋ ˈfilɪŋ",
       "ar": "لِيْبَلِن فِيلِن"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˈleɪbəlɪŋ ˈfiːlɪŋ",
+      "ar": "لِيْبَلِن فِيلِن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "ipa-dict"
   },
   {
     "word": "tactical pause",
@@ -166626,10 +166721,14 @@
       "ipa": "ˌloʊkələˈzeɪʃən ˈnoʊt",
       "ar": "لُوكَلَزِيْشَن نُوت"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˌləʊkəlaɪˈzeɪʃən ˈnəʊt",
+      "ar": "لُوكَلَايزِيْشَن نُوت"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "ipa-dict"
   },
   {
     "word": "arabic copy",
@@ -169328,10 +169427,14 @@
       "ipa": "məˈtɪriəˌlaɪzd ˈvju",
       "ar": "مَتِرِيَلَايزد ڤيُو"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "məˈtiərɪəˌlaɪzd ˈvjuː",
+      "ar": "مَتِيَرِيَلَايزد ڤيُو"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "ipa-dict"
   },
   {
     "word": "table partition",
@@ -182723,10 +182826,14 @@
     "pos": "noun",
     "field": "it",
     "us": null,
-    "uk": null,
+    "uk": {
+      "ipa": "ˌsiərɪəlaɪˈzeɪʃən ˈfɔːmæt",
+      "ar": "سِيَرِيَلَايزِيْشَن فُومَات"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": true,
+    "uk_source": "ipa-dict"
   },
   {
     "word": "binary protocol",
@@ -185142,10 +185249,14 @@
       "ipa": "məˈtɪriəˌlaɪzd ˈpæθ",
       "ar": "مَتِرِيَلَايزد پَاث"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "məˈtiərɪəˌlaɪzd ˈpɑːθ",
+      "ar": "مَتِيَرِيَلَايزد پَاث"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "britfone-mit"
   },
   {
     "word": "adjacency list",
@@ -186644,10 +186755,14 @@
       "ipa": "ˈlɛɡəsi ˌmɑdɝnaɪˈzeɪʃə",
       "ar": "لِجَسِي مَادِرنَايزِيْشَه"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˈlɛɡəsi ˌmɒdənaɪˈzeɪʃən",
+      "ar": "لِجَسِي مُدَنَايزِيْشَن"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "ipa-dict"
   },
   {
     "word": "migration path",
@@ -189115,10 +189230,14 @@
       "ipa": "ˈɔθɝˌaɪz",
       "ar": "أُوثِرَايز"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˈɔːθɔːˌraɪz",
+      "ar": "أُوثُورَايز"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "ipa-dict-uk-spelling"
   },
   {
     "word": "autonomous",
@@ -193787,10 +193906,14 @@
       "ipa": "ˈskrutəˌnaɪz",
       "ar": "سكرُودَنَايز"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˈskruːtɪˌnaɪz",
+      "ar": "سكرُوتِنَايز"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "ipa-dict-uk-spelling"
   },
   {
     "word": "seldom",
@@ -194104,10 +194227,14 @@
       "ipa": "ˈsəmɝˌaɪz",
       "ar": "سَمِرَايز"
     },
-    "uk": null,
+    "uk": {
+      "ipa": "ˈsʌməˌraɪz",
+      "ar": "سَمَرَايز"
+    },
     "meaning_reviewed": true,
     "auto_classified": false,
-    "needs_review": true
+    "needs_review": false,
+    "uk_source": "ipa-dict-uk-spelling"
   },
   {
     "word": "superb",

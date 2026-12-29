@@ -7,70 +7,70 @@
       "name": "عام",
       "goal": 5400,
       "count": 5456,
-      "needs_review": 122,
+      "needs_review": 117,
       "unreviewed_meanings": 0,
       "file": "data/tracks/general.json",
-      "bytes": 1423794
+      "bytes": 1424220
     },
     {
       "id": "customer-service",
       "name": "خدمة العملاء",
       "goal": 800,
       "count": 800,
-      "needs_review": 54,
+      "needs_review": 51,
       "unreviewed_meanings": 0,
       "file": "data/tracks/customer-service.json",
-      "bytes": 254662
+      "bytes": 254922
     },
     {
       "id": "sales",
       "name": "المبيعات",
       "goal": 700,
       "count": 708,
-      "needs_review": 78,
+      "needs_review": 77,
       "unreviewed_meanings": 0,
       "file": "data/tracks/sales.json",
-      "bytes": 219440
+      "bytes": 219535
     },
     {
       "id": "marketing",
       "name": "التسويق",
       "goal": 700,
       "count": 703,
-      "needs_review": 131,
+      "needs_review": 129,
       "unreviewed_meanings": 0,
       "file": "data/tracks/marketing.json",
-      "bytes": 217120
+      "bytes": 217310
     },
     {
       "id": "it",
       "name": "تكنولوجيا المعلومات",
       "goal": 1500,
       "count": 1870,
-      "needs_review": 518,
+      "needs_review": 513,
       "unreviewed_meanings": 0,
       "file": "data/tracks/it.json",
-      "bytes": 600128
+      "bytes": 600949
     },
     {
       "id": "business",
       "name": "البيزنس",
       "goal": 500,
       "count": 505,
-      "needs_review": 41,
+      "needs_review": 39,
       "unreviewed_meanings": 0,
       "file": "data/tracks/business.json",
-      "bytes": 148300
+      "bytes": 148490
     },
     {
       "id": "hr",
       "name": "الوظيفة والـ HR",
       "goal": 400,
       "count": 402,
-      "needs_review": 47,
+      "needs_review": 46,
       "unreviewed_meanings": 0,
       "file": "data/tracks/hr.json",
-      "bytes": 119657
+      "bytes": 119748
     },
     {
       "id": "interviews",
@@ -80,17 +80,17 @@
       "needs_review": 25,
       "unreviewed_meanings": 0,
       "file": "data/tracks/interviews.json",
-      "bytes": 129676
+      "bytes": 129790
     },
     {
       "id": "medical",
       "name": "المجال الطبي",
       "goal": 800,
       "count": 805,
-      "needs_review": 258,
+      "needs_review": 250,
       "unreviewed_meanings": 0,
       "file": "data/tracks/medical.json",
-      "bytes": 265430,
+      "bytes": 266300,
       "subtracks_index": "data/tracks/medical/index.json"
     }
   ]
