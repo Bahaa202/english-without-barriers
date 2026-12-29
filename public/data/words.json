@@ -72202,8 +72202,8 @@
   },
   {
     "word": "pale",
-    "meaning": "الحضيرة",
-    "pos": "",
+    "meaning": "شاحب / باهت اللون",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈpeɪl",
@@ -72214,13 +72214,13 @@
       "ar": "پِيْل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "significant",
-    "meaning": "هامّ",
-    "pos": "",
+    "meaning": "مهمّ / ذو دلالة / ملحوظ",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "səɡˈnɪfɪkənt",
@@ -72231,13 +72231,13 @@
       "ar": "سِجنِفِكَنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "duncan",
-    "meaning": "دنكان",
-    "pos": "",
+    "meaning": "دنكان (اسم عَلَم/لقب Duncan)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈdəŋkən",
@@ -72245,13 +72245,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "clubs",
-    "meaning": "النوادي",
-    "pos": "",
+    "meaning": "أندية / نوادٍ / مضارب / هراوات",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkləbz",
@@ -72262,7 +72262,7 @@
       "ar": "كلَبز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -72284,8 +72284,8 @@
   },
   {
     "word": "embassy",
-    "meaning": "السفارة",
-    "pos": "",
+    "meaning": "سفارة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈɛmbəsi",
@@ -72296,13 +72296,13 @@
       "ar": "إِمبَسِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "defence",
-    "meaning": "الدفاع",
-    "pos": "",
+    "meaning": "دفاع (الصيغة البريطانية لـ defense)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "dɪˈfɛns",
@@ -72310,13 +72310,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "cabinet",
-    "meaning": "الوزارة",
-    "pos": "",
+    "meaning": "خزانة ذات أدراج / مجلس وزراء",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkæbənət",
@@ -72327,13 +72327,13 @@
       "ar": "كَابِنَت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "display",
-    "meaning": "العرض",
-    "pos": "",
+    "meaning": "يعرض / شاشة / عرض",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "dɪsˈpleɪ",
@@ -72344,13 +72344,13 @@
       "ar": "دِسپلِيْ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "fame",
-    "meaning": "الشهرة",
-    "pos": "",
+    "meaning": "شهرة / صيت واسع",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈfeɪm",
@@ -72361,13 +72361,13 @@
       "ar": "فِيْم"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "gibbs",
-    "meaning": "جيبس",
-    "pos": "",
+    "meaning": "جيبس (لقب عائلة Gibbs)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈɡɪbz",
@@ -72375,13 +72375,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "drowned",
-    "meaning": "غارق",
-    "pos": "",
+    "meaning": "غرقَ / غريق / مغمور",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈdraʊnd",
@@ -72392,13 +72392,13 @@
       "ar": "درَاوند"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "wolves",
-    "meaning": "الذئاب",
-    "pos": "",
+    "meaning": "ذئاب",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈwʊlvz",
@@ -72409,13 +72409,13 @@
       "ar": "وُلڤز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "filming",
-    "meaning": "التصوير",
-    "pos": "",
+    "meaning": "تصوير (فيديو أو سينما)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈfɪlmɪŋ",
@@ -72426,13 +72426,13 @@
       "ar": "فِلمِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "cursed",
-    "meaning": "ملعون",
-    "pos": "",
+    "meaning": "ملعون / منحوس / لعنَ",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈkɝst",
@@ -72440,13 +72440,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "twin",
-    "meaning": "التوأم",
-    "pos": "",
+    "meaning": "توأم",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈtwɪn",
@@ -72457,13 +72457,13 @@
       "ar": "توِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "sorrow",
-    "meaning": "الحزن",
-    "pos": "",
+    "meaning": "حزن عميق / أسى",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈsɑroʊ",
@@ -72474,13 +72474,13 @@
       "ar": "سُرُو"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "defeated",
-    "meaning": "مهزوم",
-    "pos": "",
+    "meaning": "مهزوم / هزمَ",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "dɪˈfitəd",
@@ -72491,13 +72491,13 @@
       "ar": "دِفِيتِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "watson",
-    "meaning": "واتسون",
-    "pos": "",
+    "meaning": "واتسون (لقب عائلة شائع Watson)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈwɑtsən",
@@ -72505,7 +72505,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -72527,8 +72527,8 @@
   },
   {
     "word": "pepper",
-    "meaning": "الفلفل",
-    "pos": "",
+    "meaning": "فلفل",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈpɛpɝ",
@@ -72539,13 +72539,13 @@
       "ar": "پِپَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "speaker",
-    "meaning": "المتكلّم",
-    "pos": "",
+    "meaning": "متحدّث / مكبّر صوت (سماعة)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈspikɝ",
@@ -72556,13 +72556,13 @@
       "ar": "سپِيكَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "compare",
-    "meaning": "المقارنة",
-    "pos": "",
+    "meaning": "يقارن بين",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "kəmˈpɛr",
@@ -72573,13 +72573,13 @@
       "ar": "كَمپِيَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "satan",
-    "meaning": "الشيطان",
-    "pos": "",
+    "meaning": "الشيطان / إبليس",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈseɪtən",
@@ -72587,13 +72587,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "helmet",
-    "meaning": "الخوذة",
-    "pos": "",
+    "meaning": "خوذة (للرأس)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈhɛlmət",
@@ -72604,13 +72604,13 @@
       "ar": "هِلمِت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "scar",
-    "meaning": "الندبة",
-    "pos": "",
+    "meaning": "ندبة / أثر جرح",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈskɑr",
@@ -72621,13 +72621,13 @@
       "ar": "سكَا"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "copies",
-    "meaning": "النسخ",
-    "pos": "",
+    "meaning": "نسخ / ينسخ (للمفرد الغائب)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkɑpiz",
@@ -72638,13 +72638,13 @@
       "ar": "كُپِز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "fuss",
-    "meaning": "الإهتمام",
-    "pos": "",
+    "meaning": "ضجّة / جلبة / اهتمام مبالَغ فيه",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈfəs",
@@ -72655,13 +72655,13 @@
       "ar": "فَس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "envelope",
-    "meaning": "الظرف",
-    "pos": "",
+    "meaning": "ظرف (خطاب) / غلاف",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈɛnvəˌloʊp",
@@ -72669,13 +72669,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "perry",
-    "meaning": "بيري",
-    "pos": "",
+    "meaning": "بيري (اسم عَلَم/لقب Perry)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈpɛri",
@@ -72686,13 +72686,13 @@
       "ar": "پِرِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "stinks",
-    "meaning": "ينتن",
-    "pos": "",
+    "meaning": "رائحته كريهة / سيئ جدًا (عامية)",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈstɪŋks",
@@ -72703,13 +72703,13 @@
       "ar": "ستِنكس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "african",
-    "meaning": "الإفريقيّ",
-    "pos": "",
+    "meaning": "أفريقي",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈæfrəkən",
@@ -72717,13 +72717,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "arrangements",
-    "meaning": "التّرتيبات",
-    "pos": "",
+    "meaning": "ترتيبات / تجهيزات",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ɝˈeɪndʒmənts",
@@ -72734,13 +72734,13 @@
       "ar": "أَرِيْندجمَنتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "wished",
-    "meaning": "متمنّى",
-    "pos": "",
+    "meaning": "تمنّى",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈwɪʃt",
@@ -72751,13 +72751,13 @@
       "ar": "وِشت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "honored",
-    "meaning": "مشرّف",
-    "pos": "",
+    "meaning": "متشرّف / مكرَّم / شرّفَ",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈɑnɝd",
@@ -72768,13 +72768,13 @@
       "ar": "أُنَد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "believing",
-    "meaning": "التّصديق",
-    "pos": "",
+    "meaning": "يؤمن / يصدّق / الإيمان",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "bɪˈlivɪŋ",
@@ -72785,13 +72785,13 @@
       "ar": "بِلِيڤِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "discussed",
-    "meaning": "مناقش",
-    "pos": "",
+    "meaning": "ناقشَ / تمت مناقشته",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "dɪˈskəst",
@@ -72802,13 +72802,13 @@
       "ar": "دِسكَست"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "assigned",
-    "meaning": "كلّف",
-    "pos": "",
+    "meaning": "مكلَّف / مُسنَد / كلّفَ أو خصّصَ",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "əˈsaɪnd",
@@ -72819,13 +72819,13 @@
       "ar": "أَسَايند"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "rosa",
-    "meaning": "روزا",
-    "pos": "",
+    "meaning": "روزا (اسم عَلَم Rosa)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈroʊzə",
@@ -72833,13 +72833,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "oven",
-    "meaning": "الفرن",
-    "pos": "",
+    "meaning": "فرن",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈəvən",
@@ -72850,13 +72850,13 @@
       "ar": "أَڤَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "attacking",
-    "meaning": "المهاجمة",
-    "pos": "",
+    "meaning": "يهاجم / مهاجمة",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "əˈtækɪŋ",
@@ -72867,13 +72867,13 @@
       "ar": "أَتَاكِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "tin",
-    "meaning": "العلبة",
-    "pos": "",
+    "meaning": "قصدير / علبة معدنية",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈtɪn",
@@ -72884,13 +72884,13 @@
       "ar": "تِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "sonic",
-    "meaning": "صوتي",
-    "pos": "",
+    "meaning": "صوتي (متعلق بالصوت أو سرعته)",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈsɑnɪk",
@@ -72901,13 +72901,13 @@
       "ar": "سُنِك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "collar",
-    "meaning": "الياقة",
-    "pos": "",
+    "meaning": "ياقة (قميص) / طوق (للرقبة)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkɑlɝ",
@@ -72918,13 +72918,13 @@
       "ar": "كُلَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "mere",
-    "meaning": "البحيرة",
-    "pos": "",
+    "meaning": "مجرّد / ليس أكثر من",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈmɪr",
@@ -72935,13 +72935,13 @@
       "ar": "مِيَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "romeo",
-    "meaning": "روميو",
-    "pos": "",
+    "meaning": "روميو (اسم عَلَم/شخصية أدبية Romeo)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈroʊmiˌoʊ",
@@ -72952,13 +72952,13 @@
       "ar": "رُومِيَُ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "belief",
-    "meaning": "الإيمان",
-    "pos": "",
+    "meaning": "إيمان / اعتقاد / قناعة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "bɪˈlif",
@@ -72969,13 +72969,13 @@
       "ar": "بِلِيف"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "rusty",
-    "meaning": "صدئ",
-    "pos": "",
+    "meaning": "صدئ / متراجع المهارة بسبب عدم الممارسة",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈrəsti",
@@ -72986,13 +72986,13 @@
       "ar": "رَستِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "psycho",
-    "meaning": "نفسي",
-    "pos": "",
+    "meaning": "مختلّ عقليًا / مضطرب (عامية)",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈsaɪkoʊ",
@@ -73003,13 +73003,13 @@
       "ar": "سَايكُو"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "climbing",
-    "meaning": "التسلّق",
-    "pos": "",
+    "meaning": "تسلّق / يصعد",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈklaɪmɪŋ",
@@ -73020,13 +73020,13 @@
       "ar": "كلَايمِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "fears",
-    "meaning": "المخاوف",
-    "pos": "",
+    "meaning": "مخاوف / يخاف (للمفرد الغائب)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈfɪrz",
@@ -73037,13 +73037,13 @@
       "ar": "فِيَز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "sum",
-    "meaning": "المبلغ",
-    "pos": "",
+    "meaning": "مجموع / مبلغ مالي / يلخّص (sum up)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈsəm",
@@ -73054,13 +73054,13 @@
       "ar": "سَم"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "ladder",
-    "meaning": "السلّم",
-    "pos": "",
+    "meaning": "سلّم (متنقّل)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈlædɝ",
@@ -73071,13 +73071,13 @@
       "ar": "لَادَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "alternative",
-    "meaning": "البديل",
-    "pos": "",
+    "meaning": "بديل / خيار آخر",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ɔlˈtɝnətɪv",
@@ -73088,13 +73088,13 @@
       "ar": "أُولتِينَتِڤ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "raid",
-    "meaning": "الهجوم",
-    "pos": "",
+    "meaning": "غارة / مداهمة / يداهم",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈreɪd",
@@ -73105,13 +73105,13 @@
       "ar": "رِيْد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "dining",
-    "meaning": "التعشّي",
-    "pos": "",
+    "meaning": "تناول الطعام (وخصوصًا العشاء)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈdaɪnɪŋ",
@@ -73122,7 +73122,7 @@
       "ar": "دَاينِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -73144,8 +73144,8 @@
   },
   {
     "word": "folk",
-    "meaning": "القوم",
-    "pos": "",
+    "meaning": "أهل / ناس / شعبي (موسيقى أو تراث)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈfoʊk",
@@ -73156,13 +73156,13 @@
       "ar": "فُوك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "jon",
-    "meaning": "جون",
-    "pos": "",
+    "meaning": "جون (اسم عَلَم Jon)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈdʒɑn",
@@ -73170,7 +73170,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -73192,8 +73192,8 @@
   },
   {
     "word": "bailey",
-    "meaning": "الفناء",
-    "pos": "",
+    "meaning": "بيلي (اسم عَلَم/لقب Bailey)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈbeɪli",
@@ -73204,13 +73204,13 @@
       "ar": "بِيْلِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "heels",
-    "meaning": "كعوب الحذاء",
-    "pos": "",
+    "meaning": "كعوب الحذاء / كعب القدم",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈhilz",
@@ -73221,13 +73221,13 @@
       "ar": "هِيلز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "duties",
-    "meaning": "الواجبات",
-    "pos": "",
+    "meaning": "واجبات / مهام / رسوم جمركية",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈdutiz",
@@ -73238,13 +73238,13 @@
       "ar": "ديُوتِز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "smarter",
-    "meaning": "أذكى",
-    "pos": "",
+    "meaning": "أذكى / أكثر أناقة (بريطانية)",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈsmɑrtɝ",
@@ -73255,13 +73255,13 @@
       "ar": "سمَاتَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "existed",
-    "meaning": "موجود",
-    "pos": "",
+    "meaning": "كان موجودًا / وُجِدَ",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ɪɡˈzɪstəd",
@@ -73272,13 +73272,13 @@
       "ar": "إِجزِستِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "surprising",
-    "meaning": "المفاجئة",
-    "pos": "",
+    "meaning": "مفاجئ / مدهش",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "səˈpraɪzɪŋ",
@@ -73289,13 +73289,13 @@
       "ar": "سَپرَايزِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "chess",
-    "meaning": "الشطرنج",
-    "pos": "",
+    "meaning": "شطرنج",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈtʃɛs",
@@ -73306,7 +73306,7 @@
       "ar": "تشِس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -73328,8 +73328,8 @@
   },
   {
     "word": "cruise",
-    "meaning": "الجولة البحرية",
-    "pos": "",
+    "meaning": "رحلة بحرية سياحية / يسير بسرعة ثابتة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkruz",
@@ -73340,13 +73340,13 @@
       "ar": "كرُوز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "rhythm",
-    "meaning": "الإيقاع",
-    "pos": "",
+    "meaning": "إيقاع / نسق منتظم",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈrɪðəm",
@@ -73357,13 +73357,13 @@
       "ar": "رِذَم"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "drum",
-    "meaning": "الطبل",
-    "pos": "",
+    "meaning": "طبل / برميل أسطواني",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈdrəm",
@@ -73374,13 +73374,13 @@
       "ar": "درَم"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "models",
-    "meaning": "النماذج",
-    "pos": "",
+    "meaning": "نماذج / طُرز / عارضو أزياء",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈmɑdəlz",
@@ -73391,13 +73391,13 @@
       "ar": "مُدَلز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "motorcycle",
-    "meaning": "الدراجة البخارية",
-    "pos": "",
+    "meaning": "درّاجة نارية",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈmoʊtɝˌsaɪkəl",
@@ -73408,13 +73408,13 @@
       "ar": "مُوتَسَايكَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "adopted",
-    "meaning": "إقامة",
-    "pos": "",
+    "meaning": "تبنّى / متبنّى / اعتمدَ (فكرة أو أسلوبًا)",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "əˈdɑptɪd",
@@ -73425,13 +73425,13 @@
       "ar": "أَدُپتِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "barrel",
-    "meaning": "البرميل",
-    "pos": "",
+    "meaning": "برميل / ماسورة (سلاح)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈbærəl",
@@ -73442,13 +73442,13 @@
       "ar": "بَارَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "cargo",
-    "meaning": "الشحن",
-    "pos": "",
+    "meaning": "شحنة / بضائع مشحونة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkɑrˌɡoʊ",
@@ -73459,13 +73459,13 @@
       "ar": "كَاجُو"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "planets",
-    "meaning": "الكواكب",
-    "pos": "",
+    "meaning": "كواكب",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈplænəts",
@@ -73476,13 +73476,13 @@
       "ar": "پلَانِتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "shove",
-    "meaning": "الدفعة",
-    "pos": "",
+    "meaning": "يدفع بقوة / دَفعة خشنة",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈʃəv",
@@ -73493,13 +73493,13 @@
       "ar": "شَڤ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "surprises",
-    "meaning": "المفاجئات",
-    "pos": "",
+    "meaning": "مفاجآت / يفاجئ",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "səˈpraɪzɪz",
@@ -73510,13 +73510,13 @@
       "ar": "سَپرَايزِز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "rosie",
-    "meaning": "روزي",
-    "pos": "",
+    "meaning": "روزي (اسم عَلَم Rosie)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈroʊzi",
@@ -73524,13 +73524,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "trailer",
-    "meaning": "المقطورة",
-    "pos": "",
+    "meaning": "مقطورة / إعلان ترويجي لفيلم (تريلر)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈtreɪlɝ",
@@ -73541,13 +73541,13 @@
       "ar": "ترِيْلَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "cannon",
-    "meaning": "المدفع",
-    "pos": "",
+    "meaning": "مدفع",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkænən",
@@ -73558,13 +73558,13 @@
       "ar": "كَانَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "tables",
-    "meaning": "المناضد",
-    "pos": "",
+    "meaning": "طاولات / جداول بيانات",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈteɪbəlz",
@@ -73575,13 +73575,13 @@
       "ar": "تِيْبَلز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "arse",
-    "meaning": "العجيزة",
-    "pos": "",
+    "meaning": "مؤخرة (لفظ عامي بريطاني فظ)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈɑrs",
@@ -73592,13 +73592,13 @@
       "ar": "آس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "ally",
-    "meaning": "الحليف",
-    "pos": "",
+    "meaning": "حليف / يتحالف مع",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈælaɪ",
@@ -73606,13 +73606,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "lawrence",
-    "meaning": "لورانس",
-    "pos": "",
+    "meaning": "لورانس (اسم عَلَم/لقب Lawrence)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈlɔrəns",
@@ -73620,13 +73620,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "wee",
-    "meaning": "صغير جدا",
-    "pos": "",
+    "meaning": "صغير جدًا (اسكتلندية/بريطانية)",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈwi",
@@ -73637,13 +73637,13 @@
       "ar": "وِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "tapes",
-    "meaning": "الأشرطة",
-    "pos": "",
+    "meaning": "أشرطة / يسجّل على شريط",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈteɪps",
@@ -73654,13 +73654,13 @@
       "ar": "تِيْپس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "dull",
-    "meaning": "مملّ",
-    "pos": "",
+    "meaning": "مملّ / باهت / غير حادّ",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈdəl",
@@ -73671,13 +73671,13 @@
       "ar": "دَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "sandra",
-    "meaning": "ساندرا",
-    "pos": "",
+    "meaning": "ساندرا (اسم عَلَم Sandra)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈsændrə",
@@ -73685,13 +73685,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "teenage",
-    "meaning": "مراهق",
-    "pos": "",
+    "meaning": "مراهق / في سن المراهقة",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈtiˌneɪdʒ",
@@ -73702,13 +73702,13 @@
       "ar": "تِينِيْدج"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "kent",
-    "meaning": "كينت",
-    "pos": "",
+    "meaning": "كينت (اسم عَلَم/مقاطعة إنجليزية Kent)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkɛnt",
@@ -73719,13 +73719,13 @@
       "ar": "كِنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "cooperate",
-    "meaning": "تعاون",
-    "pos": "",
+    "meaning": "يتعاون",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈkwɑpɝˌeɪt",
@@ -73736,7 +73736,7 @@
       "ar": "كُوُپَرِيْت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -73758,8 +73758,8 @@
   },
   {
     "word": "dug",
-    "meaning": "الحلمة",
-    "pos": "",
+    "meaning": "حفرَ (ماضي وتصريف ثالث من dig)",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈdəɡ",
@@ -73770,13 +73770,13 @@
       "ar": "دَج"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "worthless",
-    "meaning": "عديم القيمة",
-    "pos": "",
+    "meaning": "عديم القيمة / لا يساوي شيئًا",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈwɝθləs",
@@ -73787,13 +73787,13 @@
       "ar": "وِيثلَس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "arriving",
-    "meaning": "الوصول",
-    "pos": "",
+    "meaning": "يصل / الوصول",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ɝˈaɪvɪŋ",
@@ -73804,13 +73804,13 @@
       "ar": "أَرَايڤِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "kindness",
-    "meaning": "الشفقة",
-    "pos": "",
+    "meaning": "لطف / طيبة / إحسان",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkaɪndnəs",
@@ -73821,13 +73821,13 @@
       "ar": "كَايندنَس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "ties",
-    "meaning": "الروابط",
-    "pos": "",
+    "meaning": "روابط / علاقات / ربطات عنق / تعادلات",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈtaɪz",
@@ -73838,13 +73838,13 @@
       "ar": "تَايز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "items",
-    "meaning": "المواد",
-    "pos": "",
+    "meaning": "عناصر / أصناف / أغراض",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈaɪtəmz",
@@ -73855,13 +73855,13 @@
       "ar": "آيتَمز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "grip",
-    "meaning": "القبضة",
-    "pos": "",
+    "meaning": "قبضة محكمة / يمسك بقوة / يستوعب",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈɡrɪp",
@@ -73872,7 +73872,7 @@
       "ar": "جرِپ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -73894,8 +73894,8 @@
   },
   {
     "word": "rumor",
-    "meaning": "الإشاعة",
-    "pos": "",
+    "meaning": "إشاعة / شائعة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈrumɝ",
@@ -73903,13 +73903,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "skirt",
-    "meaning": "التنورة",
-    "pos": "",
+    "meaning": "تنورة / جيبة / يتفادى",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈskɝt",
@@ -73920,13 +73920,13 @@
       "ar": "سكِيت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "frog",
-    "meaning": "الضفدع",
-    "pos": "",
+    "meaning": "ضفدع",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈfrɑɡ",
@@ -73937,13 +73937,13 @@
       "ar": "فرُج"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "lloyd",
-    "meaning": "لويد",
-    "pos": "",
+    "meaning": "لويد (اسم عَلَم/لقب Lloyd)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈlɔɪd",
@@ -73951,13 +73951,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "claimed",
-    "meaning": "مدّعى",
-    "pos": "",
+    "meaning": "ادّعى / طالب بـ / زُعم أنه",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈkleɪmd",
@@ -73968,13 +73968,13 @@
       "ar": "كلِيْمد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "perfume",
-    "meaning": "العطر",
-    "pos": "",
+    "meaning": "عطر / برفان",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "pɝfˈjum",
@@ -73982,13 +73982,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "instrumental",
-    "meaning": "ذو دور فعّال",
-    "pos": "",
+    "meaning": "فعّال ومحوري / موسيقي بدون غناء",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˌɪnstrəˈmɛnəl",
@@ -73999,13 +73999,13 @@
       "ar": "إِنسترَمِنتَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "flames",
-    "meaning": "النيران",
-    "pos": "",
+    "meaning": "ألسنة اللهب / نيران",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈfleɪmz",
@@ -74016,13 +74016,13 @@
       "ar": "فلِيْمز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "association",
-    "meaning": "الجمعيّة",
-    "pos": "",
+    "meaning": "جمعية / رابطة / ارتباط ذهني",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "əˌsoʊsiˈeɪʃən",
@@ -74033,13 +74033,13 @@
       "ar": "أَسُوسِِيْشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "loses",
-    "meaning": "يفقد",
-    "pos": "",
+    "meaning": "يفقد / يخسر (للمفرد الغائب)",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈluzəz",
@@ -74050,13 +74050,13 @@
       "ar": "لُوزِز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "january",
-    "meaning": "يناير، كانون الثّاني",
-    "pos": "",
+    "meaning": "يناير (الشهر الأول)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈdʒænjuˌɛri",
@@ -74064,13 +74064,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "spike",
-    "meaning": "المسمار",
-    "pos": "",
+    "meaning": "مسمار كبير / ارتفاع حادّ مفاجئ",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈspaɪk",
@@ -74081,13 +74081,13 @@
       "ar": "سپَايك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "israel",
-    "meaning": "إسرائيل",
-    "pos": "",
+    "meaning": "إسرائيل (اسم دولة)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈɪzreɪl",
@@ -74095,13 +74095,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "eleven",
-    "meaning": "أحد عشر",
-    "pos": "",
+    "meaning": "أحد عشر (11)",
+    "pos": "number",
     "field": "general",
     "us": {
       "ipa": "ˈilɛvən",
@@ -74112,13 +74112,13 @@
       "ar": "إِلِڤَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "gallery",
-    "meaning": "المعرض",
-    "pos": "",
+    "meaning": "معرض فنون / شرفة / ألبوم صور",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈɡælɝi",
@@ -74129,13 +74129,13 @@
       "ar": "جَالَرِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "ginger",
-    "meaning": "الزنجبيل",
-    "pos": "",
+    "meaning": "زنجبيل / أشقر مائل للأحمر",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈdʒɪndʒɝ",
@@ -74146,13 +74146,13 @@
       "ar": "دجِندجَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "activities",
-    "meaning": "الأنشطة",
-    "pos": "",
+    "meaning": "أنشطة / فعاليات",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ækˈtɪvətiz",
@@ -74163,13 +74163,13 @@
       "ar": "أَكتِڤِتِيز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "iraq",
     "meaning": "العراق",
-    "pos": "",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˌaɪˈrɑk",
@@ -74177,13 +74177,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "boarding",
-    "meaning": "الرّكوب",
-    "pos": "",
+    "meaning": "صعود (على الطائرة أو السفينة) / إقامة داخلية",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈbɔrdɪŋ",
@@ -74194,13 +74194,13 @@
       "ar": "بُودِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "fist",
-    "meaning": "القبضة",
-    "pos": "",
+    "meaning": "قبضة اليد",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈfɪst",
@@ -74211,13 +74211,13 @@
       "ar": "فِست"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "stuffed",
-    "meaning": "محشو",
-    "pos": "",
+    "meaning": "محشوّ / ممتلئ بالطعام (عامية)",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈstəft",
@@ -74228,13 +74228,13 @@
       "ar": "ستَفت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "creation",
-    "meaning": "الخلق",
-    "pos": "",
+    "meaning": "إنشاء / خلق / إبداع",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "kriˈeɪʃən",
@@ -74245,13 +74245,13 @@
       "ar": "كرِيِيْشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "connie",
-    "meaning": "كوني",
-    "pos": "",
+    "meaning": "كوني (اسم عَلَم Connie)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkɔni",
@@ -74259,13 +74259,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "strikes",
-    "meaning": "الضربات",
-    "pos": "",
+    "meaning": "ضربات / إضرابات عمالية / يضرب",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈstraɪks",
@@ -74276,13 +74276,13 @@
       "ar": "سترَايكس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "wiped",
-    "meaning": "ممسوح",
-    "pos": "",
+    "meaning": "مسحَ / ممسوح / منهك جدًا (wiped out)",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈwaɪpt",
@@ -74293,13 +74293,13 @@
       "ar": "وَايپت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "tension",
-    "meaning": "التوتّر",
-    "pos": "",
+    "meaning": "توتر / شدّ",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈtɛnʃən",
@@ -74310,13 +74310,13 @@
       "ar": "تِنشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "whistles",
-    "meaning": "الصافرات",
-    "pos": "",
+    "meaning": "صفارات / يصفّر",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈhwɪsəlz",
@@ -74327,13 +74327,13 @@
       "ar": "وِسَلز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "kindly",
-    "meaning": "بلطف",
-    "pos": "",
+    "meaning": "بلطف / من فضلك (في مخاطبة رسمية)",
+    "pos": "adverb",
     "field": "general",
     "us": {
       "ipa": "ˈkaɪndli",
@@ -74344,7 +74344,7 @@
       "ar": "كَايندلِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -74363,8 +74363,8 @@
   },
   {
     "word": "curtis",
-    "meaning": "كيرتيس",
-    "pos": "",
+    "meaning": "كيرتس (اسم عَلَم/لقب Curtis)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkɝtəs",
@@ -74372,13 +74372,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "bold",
-    "meaning": "اجترئ",
-    "pos": "",
+    "meaning": "جريء / شجاع / خط عريض (bold text)",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈboʊld",
@@ -74389,13 +74389,13 @@
       "ar": "بُولد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "threats",
-    "meaning": "التهديدات",
-    "pos": "",
+    "meaning": "تهديدات",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈθrɛts",
@@ -74406,13 +74406,13 @@
       "ar": "ثرِتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "claudia",
-    "meaning": "كلوديا",
-    "pos": "",
+    "meaning": "كلوديا (اسم عَلَم Claudia)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈklɔdiə",
@@ -74420,13 +74420,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "twisted",
-    "meaning": "ملتوي",
-    "pos": "",
+    "meaning": "ملتوٍ / مُحرَّف / معقّد أو منحرف",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈtwɪstɪd",
@@ -74437,13 +74437,13 @@
       "ar": "توِستِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "affected",
-    "meaning": "متكلّف",
-    "pos": "",
+    "meaning": "أثّرَ في / متأثّر بـ / مصطنع",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "əˈfɛktɪd",
@@ -74454,13 +74454,13 @@
       "ar": "أَفِكتِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "envy",
-    "meaning": "الحسد",
-    "pos": "",
+    "meaning": "حسد / غيرة / يحسد",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈɛnvi",
@@ -74471,13 +74471,13 @@
       "ar": "إِنڤِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "whale",
-    "meaning": "الحوت",
-    "pos": "",
+    "meaning": "حوت",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈhweɪl",
@@ -74488,13 +74488,13 @@
       "ar": "وِيْل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "dial",
-    "meaning": "الوجه",
-    "pos": "",
+    "meaning": "يتّصل برقم / قرص مؤشّر",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈdaɪəl",
@@ -74505,13 +74505,13 @@
       "ar": "دَايَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "cameron",
-    "meaning": "كاميرون",
-    "pos": "",
+    "meaning": "كاميرون (اسم عَلَم/لقب Cameron)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkæmɝən",
@@ -74519,13 +74519,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "martial",
-    "meaning": "عسكري",
-    "pos": "",
+    "meaning": "قتالي / عسكري (مثل martial arts)",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈmɑrʃəl",
@@ -74536,13 +74536,13 @@
       "ar": "مَاشَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "lung",
-    "meaning": "الرئة",
-    "pos": "",
+    "meaning": "رئة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈləŋ",
@@ -74553,13 +74553,13 @@
       "ar": "لَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "coal",
-    "meaning": "الفحم",
-    "pos": "",
+    "meaning": "فحم",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkoʊl",
@@ -74570,13 +74570,13 @@
       "ar": "كُول"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "upside",
-    "meaning": "الأعلى",
-    "pos": "",
+    "meaning": "الجانب الإيجابي / الميزة (upside down = مقلوب)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈəpˈsaɪd",
@@ -74587,13 +74587,13 @@
       "ar": "أَپسَايد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "imperial",
-    "meaning": "الإمبراطور",
-    "pos": "",
+    "meaning": "إمبراطوري / نظام قياس بريطاني",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˌɪmˈpɪriəl",
@@ -74604,13 +74604,13 @@
       "ar": "إِمپِيَرِيَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "pam",
-    "meaning": "بام",
-    "pos": "",
+    "meaning": "بام (اسم عَلَم Pam)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈpæm",
@@ -74618,13 +74618,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "paranoid",
-    "meaning": "المذعور",
-    "pos": "",
+    "meaning": "شديد الارتياب / مصاب بجنون العظمة",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈpɛrəˌnɔɪd",
@@ -74635,13 +74635,13 @@
       "ar": "پَارَنُويد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "signing",
-    "meaning": "التوقيع",
-    "pos": "",
+    "meaning": "توقيع / يوقّع",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈsaɪnɪŋ",
@@ -74652,13 +74652,13 @@
       "ar": "سَاينِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "congress",
-    "meaning": "الكونجرس",
-    "pos": "",
+    "meaning": "الكونغرس (البرلمان الأمريكي) / مؤتمر",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkɑŋɡrəs",
@@ -74666,13 +74666,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "villa",
-    "meaning": "الفيللا",
-    "pos": "",
+    "meaning": "فيلا / بيت واسع مستقل",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈvɪlə",
@@ -74683,13 +74683,13 @@
       "ar": "ڤِلَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "candles",
-    "meaning": "الشموع",
-    "pos": "",
+    "meaning": "شموع",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkændəlz",
@@ -74700,13 +74700,13 @@
       "ar": "كَاندَلز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "becky",
-    "meaning": "بيكي",
-    "pos": "",
+    "meaning": "بيكي (اسم عَلَم Becky)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈbɛki",
@@ -74714,13 +74714,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "comic",
-    "meaning": "مجلة الصور المتحركة",
-    "pos": "",
+    "meaning": "فكاهي / هزلي / مجلة قصص مصوّرة (كوميكس)",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈkɑmɪk",
@@ -74731,13 +74731,13 @@
       "ar": "كُمِك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "faint",
-    "meaning": "الإغماء",
-    "pos": "",
+    "meaning": "خافت / ضعيف / يُغمى عليه",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈfeɪnt",
@@ -74748,13 +74748,13 @@
       "ar": "فِيْنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "volunteer",
-    "meaning": "المتطوّع",
-    "pos": "",
+    "meaning": "متطوّع / يتطوّع",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˌvɑlənˈtɪr",
@@ -74765,7 +74765,7 @@
       "ar": "ڤُلَنتِيَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -74784,8 +74784,8 @@
   },
   {
     "word": "bleed",
-    "meaning": "انزف",
-    "pos": "",
+    "meaning": "ينزف",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈblid",
@@ -74796,13 +74796,13 @@
       "ar": "بلِيد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "positions",
-    "meaning": "المواقع",
-    "pos": "",
+    "meaning": "مواقع / مناصب وظيفية / أوضاع",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "pəˈzɪʃənz",
@@ -74813,13 +74813,13 @@
       "ar": "پَزِشَنز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "cindy",
-    "meaning": "سيندي",
-    "pos": "",
+    "meaning": "سيندي (اسم عَلَم Cindy)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈsɪndi",
@@ -74827,13 +74827,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "narrow",
-    "meaning": "ضيّق",
-    "pos": "",
+    "meaning": "ضيّق / محدود / يضيّق",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈnæroʊ",
@@ -74844,13 +74844,13 @@
       "ar": "نَارُو"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "forbid",
-    "meaning": "محرّم",
-    "pos": "",
+    "meaning": "يمنع / يحظُر / يحرّم",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "fɝˈbɪd",
@@ -74861,13 +74861,13 @@
       "ar": "فَبِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "stuart",
-    "meaning": "ستيوارت",
-    "pos": "",
+    "meaning": "ستيوارت (اسم عَلَم/لقب Stuart)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈstjuɝt",
@@ -74875,13 +74875,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "perspective",
-    "meaning": "المنظور",
-    "pos": "",
+    "meaning": "منظور / وجهة نظر",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "pɝˈspɛktɪv",
@@ -74892,13 +74892,13 @@
       "ar": "پَسپِكتِڤ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "faced",
-    "meaning": "ووجه",
-    "pos": "",
+    "meaning": "واجهَ / في مواجهة",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈfeɪst",
@@ -74909,13 +74909,13 @@
       "ar": "فِيْسد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "neat",
-    "meaning": "أنيق",
-    "pos": "",
+    "meaning": "أنيق / مرتّب / رائع (عامية)",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈnit",
@@ -74926,13 +74926,13 @@
       "ar": "نِيت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "pierce",
-    "meaning": "إثقب",
-    "pos": "",
+    "meaning": "يثقب / يخترق",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈpɪrs",
@@ -74943,13 +74943,13 @@
       "ar": "پِيَس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "observe",
-    "meaning": "لاحظ",
-    "pos": "",
+    "meaning": "يلاحظ / يراقب / يلتزم بـ",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "əbˈzɝv",
@@ -74960,13 +74960,13 @@
       "ar": "أُبزِيڤ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "cycle",
-    "meaning": "الدورة",
-    "pos": "",
+    "meaning": "دورة / يقود درّاجة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈsaɪkəl",
@@ -74977,13 +74977,13 @@
       "ar": "سَايكَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "psychic",
-    "meaning": "روحي",
-    "pos": "",
+    "meaning": "روحي / نفسي / مدّعي معرفة الغيب أو قراءة الأفكار",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈsaɪkɪk",
@@ -74994,13 +74994,13 @@
       "ar": "سَايكِك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "handling",
-    "meaning": "المعالجة",
-    "pos": "",
+    "meaning": "التعامل مع / معالجة / إدارة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈhændəlɪŋ",
@@ -75011,13 +75011,13 @@
       "ar": "هَاندلِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "goose",
-    "meaning": "الأوزّة",
-    "pos": "",
+    "meaning": "أوزّة / إوز",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈɡus",
@@ -75028,13 +75028,13 @@
       "ar": "جُوس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "accidentally",
-    "meaning": "بصورة غير متعمّدة، مصادفة",
-    "pos": "",
+    "meaning": "عن غير قصد / بالصدفة",
+    "pos": "adverb",
     "field": "general",
     "us": {
       "ipa": "ˌæksəˈdɛnəli",
@@ -75045,13 +75045,13 @@
       "ar": "أَكسِدِنتَلِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "conclusion",
-    "meaning": "الخاتمة",
-    "pos": "",
+    "meaning": "خاتمة / استنتاج / خلاصة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "kənˈkluʒən",
@@ -75062,7 +75062,7 @@
       "ar": "كَنكلُوچَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -75084,8 +75084,8 @@
   },
   {
     "word": "sits",
-    "meaning": "يجلس",
-    "pos": "",
+    "meaning": "يجلس (للمفرد الغائب)",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈsɪts",
@@ -75096,13 +75096,13 @@
       "ar": "سِتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "importance",
-    "meaning": "الأهمية",
-    "pos": "",
+    "meaning": "أهمية",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˌɪmˈpɔrtəns",
@@ -75113,13 +75113,13 @@
       "ar": "إِمپُوتَنس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "spots",
-    "meaning": "البقع",
-    "pos": "",
+    "meaning": "بقع / أماكن / يرصد (للمفرد الغائب)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈspɑts",
@@ -75130,13 +75130,13 @@
       "ar": "سپُتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "francs",
-    "meaning": "الفرنكات",
-    "pos": "",
+    "meaning": "فرنكات (عملة سويسرية وتاريخية)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈfræŋks",
@@ -75147,13 +75147,13 @@
       "ar": "فرَانكس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "sweep",
-    "meaning": "التفتيش",
-    "pos": "",
+    "meaning": "يكنس / يجتاح / عملية مسح أو تمشيط شاملة",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈswip",
@@ -75164,13 +75164,13 @@
       "ar": "سوِيپ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "destroying",
-    "meaning": "التحطيم",
-    "pos": "",
+    "meaning": "يدمّر / تدمير",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "dɪˈstrɔɪɪŋ",
@@ -75181,13 +75181,13 @@
       "ar": "دِسترُويِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "communist",
     "meaning": "شيوعي",
-    "pos": "",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈkɑmjənəst",
@@ -75198,13 +75198,13 @@
       "ar": "كُميُونِست"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "blackmail",
-    "meaning": "الابتزاز",
-    "pos": "",
+    "meaning": "ابتزاز / يبتزّ",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈblækˌmeɪl",
@@ -75215,13 +75215,13 @@
       "ar": "بلَاكمِيْل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "pacific",
-    "meaning": "المحيط الهادي",
-    "pos": "",
+    "meaning": "المحيط الهادئ / مسالم",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "pəˈsɪfɪk",
@@ -75232,13 +75232,13 @@
       "ar": "پَسِفِك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "risky",
-    "meaning": "خطر",
-    "pos": "",
+    "meaning": "محفوف بالمخاطر / خطر",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈrɪski",
@@ -75249,13 +75249,13 @@
       "ar": "رِسكِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "glorious",
-    "meaning": "مجيد",
-    "pos": "",
+    "meaning": "مجيد / رائع / باهر",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈɡlɔriəs",
@@ -75266,13 +75266,13 @@
       "ar": "جلُورِيَس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "filed",
-    "meaning": "محفوظ",
-    "pos": "",
+    "meaning": "قدّمَ (طلبًا أو شكوى) / أرشفَ / محفوظ في ملف",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈfaɪld",
@@ -75283,13 +75283,13 @@
       "ar": "فَايلد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "hatred",
-    "meaning": "الكراهية",
-    "pos": "",
+    "meaning": "كراهية / بغضاء",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈheɪtrəd",
@@ -75300,13 +75300,13 @@
       "ar": "هِيْترِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "cam",
-    "meaning": "الحدبة",
-    "pos": "",
+    "meaning": "كام / كاميرا (اختصار camera أو اسم عَلَم Cam)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkæm",
@@ -75317,7 +75317,7 @@
       "ar": "كَام"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -75339,8 +75339,8 @@
   },
   {
     "word": "fooling",
-    "meaning": "الخداع",
-    "pos": "",
+    "meaning": "يخدع / يمازح",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈfulɪŋ",
@@ -75351,13 +75351,13 @@
       "ar": "فُولِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "persons",
-    "meaning": "الأشخاص",
-    "pos": "",
+    "meaning": "أشخاص (صيغة قانونية ورسمية لجمع person)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈpɝsənz",
@@ -75368,13 +75368,13 @@
       "ar": "پِيسَنز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "scotch",
-    "meaning": "إسكتلندي",
-    "pos": "",
+    "meaning": "إسكتلندي / ويسكي إسكتلندي / شريط لاصق",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈskɑtʃ",
@@ -75385,13 +75385,13 @@
       "ar": "سكُتش"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "executed",
-    "meaning": "منفّذ",
-    "pos": "",
+    "meaning": "نُفِّذَ / نفّذَ / أُعدِمَ",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈɛksəkˌjutɪd",
@@ -75402,13 +75402,13 @@
       "ar": "إِكسِكيُوتِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "brakes",
-    "meaning": "الفرامل",
-    "pos": "",
+    "meaning": "فرامل / مكابح",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈbreɪks",
@@ -75419,13 +75419,13 @@
       "ar": "برِيْكس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "blank",
-    "meaning": "الفراغ",
-    "pos": "",
+    "meaning": "فارغ / خالٍ / فراغ (في سؤال)",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈblæŋk",
@@ -75436,7 +75436,7 @@
       "ar": "بلَانك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -75458,8 +75458,8 @@
   },
   {
     "word": "turner",
-    "meaning": "عامل المخرطة",
-    "pos": "",
+    "meaning": "تيرنر (لقب عائلة Turner)؛ عامل خراطة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈtɝnɝ",
@@ -75470,13 +75470,13 @@
       "ar": "تِينَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "tub",
-    "meaning": "الحوض",
-    "pos": "",
+    "meaning": "حوض استحمام / علبة دائرية (مثل tub of yogurt)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈtəb",
@@ -75487,13 +75487,13 @@
       "ar": "تَب"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "sucker",
-    "meaning": "المصّاص",
-    "pos": "",
+    "meaning": "شخص ساذج سهل الخداع (عامية) / مصّاصة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈsəkɝ",
@@ -75504,13 +75504,13 @@
       "ar": "سَكَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "slight",
-    "meaning": "الإهانة",
-    "pos": "",
+    "meaning": "طفيف / بسيط / قليل",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈslaɪt",
@@ -75521,13 +75521,13 @@
       "ar": "سلَايت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "addition",
-    "meaning": "الإضافة",
-    "pos": "",
+    "meaning": "إضافة / عملية جمع",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "əˈdɪʃən",
@@ -75538,13 +75538,13 @@
       "ar": "أَدِشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "campus",
     "meaning": "الحرم الجامعي",
-    "pos": "",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkæmpəs",
@@ -75555,13 +75555,13 @@
       "ar": "كَامپَس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "ritual",
-    "meaning": "الطقوس",
-    "pos": "",
+    "meaning": "طقس / شعيرة / عادة متكرّرة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈrɪtʃuəl",
@@ -75572,13 +75572,13 @@
       "ar": "رِتشُوَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "prey",
-    "meaning": "الفريسة",
-    "pos": "",
+    "meaning": "فريسة / يعتاش على الافتراس",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈpreɪ",
@@ -75589,13 +75589,13 @@
       "ar": "پرِيْ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "anyways",
-    "meaning": "على أيّ حال",
-    "pos": "",
+    "meaning": "على أي حال (عامية شائعة لـ anyway)",
+    "pos": "adverb",
     "field": "general",
     "us": {
       "ipa": "ˈɛniˌweɪz",
@@ -75606,13 +75606,13 @@
       "ar": "إِنِوِيْز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "fry",
-    "meaning": "صغار السمك",
-    "pos": "",
+    "meaning": "يقلي / بطاطس مقلية (fries)",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈfraɪ",
@@ -75623,13 +75623,13 @@
       "ar": "فرَاي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "genuine",
-    "meaning": "أصيل",
-    "pos": "",
+    "meaning": "حقيقي / أصيل / صادق",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈdʒɛnˈjuˌwaɪn",
@@ -75640,13 +75640,13 @@
       "ar": "دجِنيُوِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "ned",
-    "meaning": "نيد",
-    "pos": "",
+    "meaning": "نيد (اسم عَلَم Ned)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈnɛd",
@@ -75654,13 +75654,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "judging",
-    "meaning": "الحكم",
-    "pos": "",
+    "meaning": "يحكم على / إصدار حكم / تقييم",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈdʒədʒɪŋ",
@@ -75671,13 +75671,13 @@
       "ar": "دجَدجِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "doubts",
-    "meaning": "الشكوك",
-    "pos": "",
+    "meaning": "شكوك / يشكّ",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈdaʊts",
@@ -75688,13 +75688,13 @@
       "ar": "دَاوتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "warden",
-    "meaning": "المراقب",
-    "pos": "",
+    "meaning": "مأمور سجن / مراقب / مشرف",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈwɔrdən",
@@ -75705,13 +75705,13 @@
       "ar": "وُودَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "ceiling",
-    "meaning": "السقف",
-    "pos": "",
+    "meaning": "سقف داخلي / الحدّ الأعلى",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈsilɪŋ",
@@ -75722,13 +75722,13 @@
       "ar": "سِيلِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "practicing",
-    "meaning": "الممارسة",
-    "pos": "",
+    "meaning": "يتدرّب / يمارس / الممارسة",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈpræktəsɪŋ",
@@ -75739,13 +75739,13 @@
       "ar": "پرَاكتِسِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "somewhat",
-    "meaning": "بعض الشّيء",
-    "pos": "",
+    "meaning": "إلى حدٍّ ما / نوعًا ما",
+    "pos": "adverb",
     "field": "general",
     "us": {
       "ipa": "ˈsəmˈwət",
@@ -75756,13 +75756,13 @@
       "ar": "سَموُت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "established",
-    "meaning": "قائم",
-    "pos": "",
+    "meaning": "راسخ / قائم / أسّسَ",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ɪˈstæblɪʃt",
@@ -75773,13 +75773,13 @@
       "ar": "إِستَابلِشت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "attempted",
-    "meaning": "مدبّر",
-    "pos": "",
+    "meaning": "حاولَ / محاوَلة (مثل attempted theft)",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "əˈtɛmptɪd",
@@ -75790,13 +75790,13 @@
       "ar": "أَتِمپتِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "zombie",
-    "meaning": "الكسول",
-    "pos": "",
+    "meaning": "زومبي (جثّة متحرّكة في الخيال) / منهك فاقد التركيز",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈzɑmbi",
@@ -75807,13 +75807,13 @@
       "ar": "زُمبِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "generations",
-    "meaning": "الأجيال",
-    "pos": "",
+    "meaning": "أجيال",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˌdʒɛnɝˈeɪʃənz",
@@ -75824,13 +75824,13 @@
       "ar": "دجِنَرِيْشَنز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "gathering",
-    "meaning": "الإجتماع",
-    "pos": "",
+    "meaning": "تجمّع / اجتماع / جمع",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈɡæðɝɪŋ",
@@ -75841,13 +75841,13 @@
       "ar": "جَاذَرِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "warriors",
-    "meaning": "المحاربون",
-    "pos": "",
+    "meaning": "محاربون / مقاتلون",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈwɔriɝz",
@@ -75858,13 +75858,13 @@
       "ar": "وُرِيَز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "mick",
-    "meaning": "ميك",
-    "pos": "",
+    "meaning": "ميك (اسم عَلَم Mick)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈmɪk",
@@ -75875,7 +75875,7 @@
       "ar": "مِك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -75897,8 +75897,8 @@
   },
   {
     "word": "collins",
-    "meaning": "الكولنز، شراب كحوليّ",
-    "pos": "",
+    "meaning": "كولينز (لقب عائلة Collins)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkɑlɪnz",
@@ -75909,13 +75909,13 @@
       "ar": "كُلِنز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "sobs",
-    "meaning": "البكاء",
-    "pos": "",
+    "meaning": "ينتحب / شهقات بكاء",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈsɑbz",
@@ -75926,13 +75926,13 @@
       "ar": "سُبز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "couples",
-    "meaning": "الأزواج",
-    "pos": "",
+    "meaning": "أزواج / ثنائيات",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkəpəlz",
@@ -75943,13 +75943,13 @@
       "ar": "كَپَلز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "depend",
-    "meaning": "إعتمد",
-    "pos": "",
+    "meaning": "يعتمد على (depend on)",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "dɪˈpɛnd",
@@ -75960,13 +75960,13 @@
       "ar": "دِپِند"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "institute",
-    "meaning": "المعهد",
-    "pos": "",
+    "meaning": "معهد / مؤسّسة بحثية أو تعليمية / يسنّ",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈɪnstəˌtut",
@@ -75977,13 +75977,13 @@
       "ar": "إِنستِتيُوت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "miranda",
-    "meaning": "ميراندا",
-    "pos": "",
+    "meaning": "ميراندا (اسم عَلَم Miranda)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "mɝˈændə",
@@ -75991,13 +75991,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "principle",
-    "meaning": "المبدأ",
-    "pos": "",
+    "meaning": "مبدأ / قاعدة أساسية",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈprɪnsəpəl",
@@ -76008,13 +76008,13 @@
       "ar": "پرِنسِپَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "fixing",
-    "meaning": "التثبيت",
-    "pos": "",
+    "meaning": "إصلاح / تثبيت / يعدّل",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈfɪksɪŋ",
@@ -76025,13 +76025,13 @@
       "ar": "فِكسِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "compete",
-    "meaning": "تنافس",
-    "pos": "",
+    "meaning": "ينافس / يتنافس",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "kəmˈpit",
@@ -76042,13 +76042,13 @@
       "ar": "كَمپِيت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "compliment",
-    "meaning": "التقدير",
-    "pos": "",
+    "meaning": "مجاملة / إطراء / يمدح",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkɑmpləmɛnt",
@@ -76056,13 +76056,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "worship",
-    "meaning": "العبادة",
-    "pos": "",
+    "meaning": "عبادة / يعبد",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈwɝʃəp",
@@ -76073,13 +76073,13 @@
       "ar": "وِيشِپ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "residence",
-    "meaning": "السكن",
-    "pos": "",
+    "meaning": "مسكن / مقرّ إقامة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈrɛzɪdəns",
@@ -76090,13 +76090,13 @@
       "ar": "رِزِدَنس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "democracy",
-    "meaning": "الديمقراطية",
-    "pos": "",
+    "meaning": "ديمقراطية",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "dɪˈmɑkrəsi",
@@ -76107,13 +76107,13 @@
       "ar": "دِمُكرَسِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "joel",
-    "meaning": "يوئيل",
-    "pos": "",
+    "meaning": "جويل (اسم عَلَم Joel)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈdʒoʊəl",
@@ -76121,7 +76121,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -76143,8 +76143,8 @@
   },
   {
     "word": "myth",
-    "meaning": "الأسطورة",
-    "pos": "",
+    "meaning": "أسطورة / خرافة شائعة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈmɪθ",
@@ -76155,13 +76155,13 @@
       "ar": "مِث"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "helpless",
-    "meaning": "عاجز",
-    "pos": "",
+    "meaning": "عاجز / لا حول له ولا قوة",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈhɛlpləs",
@@ -76172,13 +76172,13 @@
       "ar": "هِلپلَس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "screwing",
-    "meaning": "الشدّ",
-    "pos": "",
+    "meaning": "يشدّ برغيًا / يفسد (screw up عامية)",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈskruɪŋ",
@@ -76189,13 +76189,13 @@
       "ar": "سكرُوِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "kennedy",
-    "meaning": "كندي",
-    "pos": "",
+    "meaning": "كينيدي (لقب عائلة Kennedy)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkɛnədi",
@@ -76203,13 +76203,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "appetite",
-    "meaning": "الشّهيّة",
-    "pos": "",
+    "meaning": "شهية (للطعام أو لشيء)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈæpəˌtaɪt",
@@ -76220,13 +76220,13 @@
       "ar": "أَپِتَايت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "formal",
-    "meaning": "الثوب",
-    "pos": "",
+    "meaning": "رسمي / مُلتزم بالقواعد أو الزي الرسمي",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈfɔrməl",
@@ -76237,13 +76237,13 @@
       "ar": "فُومَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "strictly",
-    "meaning": "بصرامة",
-    "pos": "",
+    "meaning": "بصرامة / بدقّة تامّة / حصريًا",
+    "pos": "adverb",
     "field": "general",
     "us": {
       "ipa": "ˈstrɪktli",
@@ -76254,13 +76254,13 @@
       "ar": "سترِكتلِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "sucked",
-    "meaning": "ممتصّ",
-    "pos": "",
+    "meaning": "كان سيئًا جدًا (عامية) / امتصّ",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈsəkt",
@@ -76271,13 +76271,13 @@
       "ar": "سَكت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "tanks",
-    "meaning": "الدبابات",
-    "pos": "",
+    "meaning": "دبّابات / خزّانات",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈtæŋks",
@@ -76288,13 +76288,13 @@
       "ar": "تَانكس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "chickens",
-    "meaning": "الدجاج",
-    "pos": "",
+    "meaning": "دجاج / جبان (عامية)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈtʃɪkənz",
@@ -76305,13 +76305,13 @@
       "ar": "تشِكِنز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "gwen",
-    "meaning": "جوين",
-    "pos": "",
+    "meaning": "جوين (اسم عَلَم Gwen)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈɡwɛn",
@@ -76319,7 +76319,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -76341,8 +76341,8 @@
   },
   {
     "word": "stella",
-    "meaning": "ستيلا",
-    "pos": "",
+    "meaning": "ستيلا (اسم عَلَم Stella)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈstɛlə",
@@ -76350,13 +76350,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "rod",
-    "meaning": "القضيب",
-    "pos": "",
+    "meaning": "قضيب / عصا (وأيضًا اسم عَلَم Rod)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈrɑd",
@@ -76367,13 +76367,13 @@
       "ar": "رُد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "meets",
-    "meaning": "الإجتماعات",
-    "pos": "",
+    "meaning": "يلتقي / يفي بـ (للمفرد الغائب)؛ أو لقاءات رياضية",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈmits",
@@ -76384,13 +76384,13 @@
       "ar": "مِيتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "shepherd",
-    "meaning": "راعي الغنم",
-    "pos": "",
+    "meaning": "راعي غنم / يرشد أو يقود",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈʃɛpɝd",
@@ -76401,13 +76401,13 @@
       "ar": "شِپَد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "brazil",
     "meaning": "البرازيل",
-    "pos": "",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "brəˈzɪl",
@@ -76418,13 +76418,13 @@
       "ar": "برَزِل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "brutal",
-    "meaning": "وحشيّ",
-    "pos": "",
+    "meaning": "وحشي / قاسٍ جدًا",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈbrutəl",
@@ -76435,13 +76435,13 @@
       "ar": "برُوتَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "alison",
-    "meaning": "أليسون",
-    "pos": "",
+    "meaning": "أليسون (اسم عَلَم Alison)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈælɪsən",
@@ -76449,13 +76449,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "vain",
-    "meaning": "بلا قيمة",
-    "pos": "",
+    "meaning": "مغرور / بلا جدوى (in vain)",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈveɪn",
@@ -76466,13 +76466,13 @@
       "ar": "ڤِيْن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "switched",
-    "meaning": "تحوّل",
-    "pos": "",
+    "meaning": "بدّلَ / غيّرَ / انتقل إلى",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈswɪtʃt",
@@ -76483,13 +76483,13 @@
       "ar": "سوِتشت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "chi",
-    "meaning": "تشي",
-    "pos": "",
+    "meaning": "تشي (طاقة الحياة في الثقافة الصينية / حرف يوناني)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkaɪ",
@@ -76500,13 +76500,13 @@
       "ar": "تشَاي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "deer",
-    "meaning": "الأيّل",
-    "pos": "",
+    "meaning": "غزال / أيّل (المفرد والجمع بنفس الصيغة)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈdɪr",
@@ -76517,13 +76517,13 @@
       "ar": "دِيَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "brooklyn",
-    "meaning": "بروكلين",
-    "pos": "",
+    "meaning": "بروكلين (حي في نيويورك)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈbrʊklən",
@@ -76531,13 +76531,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "dresses",
-    "meaning": "الألبسة",
-    "pos": "",
+    "meaning": "فساتين / يرتدي ملابسه (للمفرد الغائب)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈdrɛsəz",
@@ -76548,7 +76548,7 @@
       "ar": "درِسِز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -76570,8 +76570,8 @@
   },
   {
     "word": "overcome",
-    "meaning": "تغلّب عليه",
-    "pos": "",
+    "meaning": "يتغلّب على / يقهر",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈoʊvɝˌkəm",
@@ -76582,13 +76582,13 @@
       "ar": "أُوڤَكَم"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "inspiration",
-    "meaning": "الإلهام",
-    "pos": "",
+    "meaning": "إلهام / مصدر وحي",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˌɪnspɝˈeɪʃən",
@@ -76599,13 +76599,13 @@
       "ar": "إِنسپَرِيْشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "benjamin",
-    "meaning": "بنيامين",
-    "pos": "",
+    "meaning": "بنجامين / بنيامين (اسم عَلَم Benjamin)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈbɛndʒəmən",
@@ -76616,13 +76616,13 @@
       "ar": "بِندجَمِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "thrilled",
-    "meaning": "مبتهج",
-    "pos": "",
+    "meaning": "مبتهج جدًا / متحمّس بشدة",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈθrɪld",
@@ -76633,13 +76633,13 @@
       "ar": "ثرِلد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "suggestion",
-    "meaning": "الإقتراح",
-    "pos": "",
+    "meaning": "اقتراح / توصية",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "səˈdʒɛstʃən",
@@ -76650,13 +76650,13 @@
       "ar": "سَدجِستشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "dummy",
-    "meaning": "الدمية",
-    "pos": "",
+    "meaning": "دمية عرض أو اختبار / أحمق (عامية) / نسخة تجريبية",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈdəmi",
@@ -76667,13 +76667,13 @@
       "ar": "دَمِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "sailor",
-    "meaning": "البحّار",
-    "pos": "",
+    "meaning": "بحّار",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈseɪlɝ",
@@ -76684,13 +76684,13 @@
       "ar": "سِيْلَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "destination",
-    "meaning": "الإتجاه",
-    "pos": "",
+    "meaning": "وجهة / مقصد السفر",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˌdɛstəˈneɪʃən",
@@ -76701,13 +76701,13 @@
       "ar": "دِستِنِيْشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "bass",
-    "meaning": "الباس",
-    "pos": "",
+    "meaning": "صوت باس عميق / آلة الباس / نوع سمك",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈbæs",
@@ -76715,13 +76715,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "picnic",
-    "meaning": "النزهة",
-    "pos": "",
+    "meaning": "نزهة في الهواء الطلق مع طعام",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈpɪkˌnɪk",
@@ -76732,13 +76732,13 @@
       "ar": "پِكنِك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "idol",
-    "meaning": "المعبود",
-    "pos": "",
+    "meaning": "قدوة / نجم محبوب جدًا / معبود",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈaɪdəl",
@@ -76749,13 +76749,13 @@
       "ar": "آيدَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "trucks",
-    "meaning": "الشاحنات",
-    "pos": "",
+    "meaning": "شاحنات",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈtrəks",
@@ -76766,13 +76766,13 @@
       "ar": "ترَكس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "rank",
-    "meaning": "الرتبة",
-    "pos": "",
+    "meaning": "رتبة / مرتبة / يصنّف",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈræŋk",
@@ -76783,13 +76783,13 @@
       "ar": "رَانك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "denise",
-    "meaning": "دنيس",
-    "pos": "",
+    "meaning": "دينيس (اسم عَلَم Denise)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "dɪˈnis",
@@ -76797,13 +76797,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "veronica",
-    "meaning": "فيرونيكا",
-    "pos": "",
+    "meaning": "فيرونيكا (اسم عَلَم Veronica)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "vɝˈɑnɪkə",
@@ -76814,13 +76814,13 @@
       "ar": "ڤَرُنِكَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "blocked",
-    "meaning": "سدّ",
-    "pos": "",
+    "meaning": "مسدود / محظور / حجبَ أو سدّ",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈblɑkt",
@@ -76831,13 +76831,13 @@
       "ar": "بلُكت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "strict",
-    "meaning": "صارم",
-    "pos": "",
+    "meaning": "صارم / دقيق / حازم",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈstrɪkt",
@@ -76848,13 +76848,13 @@
       "ar": "سترِكت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "formula",
-    "meaning": "الصيغة",
-    "pos": "",
+    "meaning": "صيغة / معادلة / وصفة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈfɔrmjələ",
@@ -76865,13 +76865,13 @@
       "ar": "فُوميُلَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "clerk",
-    "meaning": "الكاتب",
-    "pos": "",
+    "meaning": "موظّف إداري / كاتب حسابات أو بائع (أمريكية)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈklɝk",
@@ -76882,13 +76882,13 @@
       "ar": "كلَاك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "disturbed",
-    "meaning": "قلق",
-    "pos": "",
+    "meaning": "منزعج / مضطرب / أزعجَ",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "dɪˈstɝbd",
@@ -76899,13 +76899,13 @@
       "ar": "دِستِيبد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "vera",
-    "meaning": "فيرا",
-    "pos": "",
+    "meaning": "فيرا (اسم عَلَم Vera)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈvɛrə",
@@ -76913,13 +76913,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "cafe",
-    "meaning": "المقهى",
-    "pos": "",
+    "meaning": "مقهى / كافيه",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "kæˈfeɪ",
@@ -76927,13 +76927,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "wandering",
-    "meaning": "التجوّل",
-    "pos": "",
+    "meaning": "يتجوّل بلا هدف / شارد / التيه",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈwɑndɝɪŋ",
@@ -76944,13 +76944,13 @@
       "ar": "وُندَرِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "consciousness",
-    "meaning": "الوعي",
-    "pos": "",
+    "meaning": "الوعي / الإدراك",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkɑnʃəsnəs",
@@ -76961,13 +76961,13 @@
       "ar": "كُنشَسنَس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "val",
-    "meaning": "إختصار لـ وادي، قيمة",
-    "pos": "",
+    "meaning": "فال (اسم عَلَم Val؛ اختصار Valentine/Valerie)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈvæl",
@@ -76975,13 +76975,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "min",
-    "meaning": "دقيقة",
-    "pos": "",
+    "meaning": "اختصار دقيقة (minute) أو حدّ أدنى (minimum)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈmɪn",
@@ -76989,13 +76989,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "bare",
-    "meaning": "عاري",
-    "pos": "",
+    "meaning": "عارٍ / مكشوف / مجرّد (bare minimum)",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈbɛr",
@@ -77006,13 +77006,13 @@
       "ar": "بِيَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "caleb",
-    "meaning": "كاليب",
-    "pos": "",
+    "meaning": "كاليب (اسم عَلَم Caleb)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkeɪləb",
@@ -77020,13 +77020,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "butcher",
-    "meaning": "الجزّار",
-    "pos": "",
+    "meaning": "جزّار / يذبح أو يفسد بوحشية",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈbʊtʃɝ",
@@ -77037,13 +77037,13 @@
       "ar": "بُتشَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "arrangement",
-    "meaning": "التّرتيب",
-    "pos": "",
+    "meaning": "ترتيب / تنظيم / اتفاق",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ɝˈeɪndʒmənt",
@@ -77054,13 +77054,13 @@
       "ar": "أَرِيْندجمَنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "chased",
-    "meaning": "مطارد",
-    "pos": "",
+    "meaning": "طاردَ / مُطارَد",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈtʃeɪst",
@@ -77071,13 +77071,13 @@
       "ar": "تشِيْست"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "ministry",
     "meaning": "وزارة",
-    "pos": "",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈmɪnəstri",
@@ -77088,13 +77088,13 @@
       "ar": "مِنِسترِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "brandy",
-    "meaning": "الخمر",
-    "pos": "",
+    "meaning": "براندي (مشروب كحولي)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈbrændi",
@@ -77105,13 +77105,13 @@
       "ar": "برَاندِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "sweater",
-    "meaning": "البلوز",
-    "pos": "",
+    "meaning": "سترة صوفية / بلوفر",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈswɛtɝ",
@@ -77122,13 +77122,13 @@
       "ar": "سوِتَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "locate",
-    "meaning": "حدّد مكان",
-    "pos": "",
+    "meaning": "يحدّد موقع / يجد مكان",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈloʊˌkeɪt",
@@ -77139,13 +77139,13 @@
       "ar": "لُوكِيْت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "nazi",
-    "meaning": "النازي",
-    "pos": "",
+    "meaning": "نازي",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈnɑtsi",
@@ -77153,13 +77153,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "parole",
-    "meaning": "إطلاق السراح",
-    "pos": "",
+    "meaning": "إفراج مشروط (عن سجين)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "pɝˈoʊl",
@@ -77170,13 +77170,13 @@
       "ar": "پَرُول"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "examine",
-    "meaning": "إفحص",
-    "pos": "",
+    "meaning": "يفحص / يدرس بعناية / يختبر",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ɪɡˈzæmɪn",
@@ -77187,13 +77187,13 @@
       "ar": "إِجزَامِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "trains",
-    "meaning": "القطارات",
-    "pos": "",
+    "meaning": "قطارات / يدرّب (للمفرد الغائب)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈtreɪnz",
@@ -77204,13 +77204,13 @@
       "ar": "ترِيْنز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "candle",
-    "meaning": "الشمعة",
-    "pos": "",
+    "meaning": "شمعة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkændəl",
@@ -77221,13 +77221,13 @@
       "ar": "كَاندَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "prior",
-    "meaning": "مسبّق",
-    "pos": "",
+    "meaning": "سابق / مُسبق (prior to = قبل)",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈpraɪɝ",
@@ -77238,13 +77238,13 @@
       "ar": "پرَايَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "stream",
-    "meaning": "الجدول",
-    "pos": "",
+    "meaning": "جدول ماء / بثّ مباشر / تدفّق بيانات",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈstrim",
@@ -77255,13 +77255,13 @@
       "ar": "سترِيم"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "passage",
-    "meaning": "المرور",
-    "pos": "",
+    "meaning": "ممرّ / فقرة أو مقطع نصّي / مرور",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈpæsədʒ",
@@ -77272,13 +77272,13 @@
       "ar": "پَاسِدج"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "reaching",
-    "meaning": "الوصول",
-    "pos": "",
+    "meaning": "يصل إلى / يمدّ يده / الوصول",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈritʃɪŋ",
@@ -77289,13 +77289,13 @@
       "ar": "رِيتشِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "organ",
-    "meaning": "العضو",
-    "pos": "",
+    "meaning": "عضو حيوي / آلة الأرغن الموسيقية",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈɔrɡən",
@@ -77306,13 +77306,13 @@
       "ar": "أُوجَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "directions",
-    "meaning": "الإتّجاهات",
-    "pos": "",
+    "meaning": "اتجاهات / إرشادات أو تعليمات",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "daɪˈrɛkʃɪnz",
@@ -77323,13 +77323,13 @@
       "ar": "دَايرِكشَنز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "outer",
     "meaning": "خارجي",
-    "pos": "",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈaʊtɝ",
@@ -77340,13 +77340,13 @@
       "ar": "آوتَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "proves",
-    "meaning": "يثبت",
-    "pos": "",
+    "meaning": "يثبت / يبرهن (للمفرد الغائب)",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈpruvz",
@@ -77357,13 +77357,13 @@
       "ar": "پرُوڤز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "morris",
-    "meaning": "موريس، رقصة موريس الإنجليزية",
-    "pos": "",
+    "meaning": "موريس (اسم عَلَم/لقب عائلة Morris)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈmɔrəs",
@@ -77374,13 +77374,13 @@
       "ar": "مُرِس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "luxury",
-    "meaning": "الترف",
-    "pos": "",
+    "meaning": "فخامة / ترف / سلعة كمالية",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈləɡʒɝi",
@@ -77391,13 +77391,13 @@
       "ar": "لَكشَرِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "pistol",
-    "meaning": "المسدّس",
-    "pos": "",
+    "meaning": "مسدّس",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈpɪstəl",
@@ -77408,13 +77408,13 @@
       "ar": "پِستَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "losers",
-    "meaning": "الخاسرون",
-    "pos": "",
+    "meaning": "خاسرون / فاشلون",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈluzɝz",
@@ -77425,7 +77425,7 @@
       "ar": "لُوزَز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -77447,8 +77447,8 @@
   },
   {
     "word": "sunset",
-    "meaning": "الغروب",
-    "pos": "",
+    "meaning": "غروب الشمس",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈsənˌsɛt",
@@ -77459,13 +77459,13 @@
       "ar": "سَنسِت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "strings",
-    "meaning": "الخيوط",
-    "pos": "",
+    "meaning": "خيوط / أوتار / سلاسل نصّية (في البرمجة)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈstrɪŋz",
@@ -77476,13 +77476,13 @@
       "ar": "سترِنز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "fortunately",
     "meaning": "لحسن الحظ",
-    "pos": "",
+    "pos": "adverb",
     "field": "general",
     "us": {
       "ipa": "ˈfɔrtʃənətli",
@@ -77493,13 +77493,13 @@
       "ar": "فُوتشَنَتلِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "gotcha",
-    "meaning": "مسكْتك",
-    "pos": "",
+    "meaning": "أمسكتك! / فهمتك! (عامية أمريكية)",
+    "pos": "interjection",
     "field": "general",
     "us": {
       "ipa": "ˈɡɑtʃə",
@@ -77510,13 +77510,13 @@
       "ar": "جُتشَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "tomb",
-    "meaning": "القبر",
-    "pos": "",
+    "meaning": "قبر / ضريح",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈtum",
@@ -77527,13 +77527,13 @@
       "ar": "تُوم"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "freddie",
-    "meaning": "فريدي",
-    "pos": "",
+    "meaning": "فريدي (اسم عَلَم Freddie)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈfrɛdi",
@@ -77541,7 +77541,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -77563,8 +77563,8 @@
   },
   {
     "word": "element",
-    "meaning": "العنصر",
-    "pos": "",
+    "meaning": "عنصر / مكوّن أساسي",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈɛləmənt",
@@ -77575,13 +77575,13 @@
       "ar": "إِلِمَنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "balloon",
-    "meaning": "المنطاد",
-    "pos": "",
+    "meaning": "بالون / منطاد",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "bəˈlun",
@@ -77592,7 +77592,7 @@
       "ar": "بَلُون"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -77614,8 +77614,8 @@
   },
   {
     "word": "spray",
-    "meaning": "الرذاذ",
-    "pos": "",
+    "meaning": "رذاذ / بخّاخ / يرشّ",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈspreɪ",
@@ -77626,13 +77626,13 @@
       "ar": "سپرِيْ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "eternity",
-    "meaning": "الخلود",
-    "pos": "",
+    "meaning": "الخلود / الأبدية",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "iˈtɝnəti",
@@ -77643,13 +77643,13 @@
       "ar": "إِتِينِتِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "handy",
-    "meaning": "مفيد",
-    "pos": "",
+    "meaning": "عملي ومفيد / سهل المتناول",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈhændi",
@@ -77660,13 +77660,13 @@
       "ar": "هَاندِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "slice",
-    "meaning": "الشريحة",
-    "pos": "",
+    "meaning": "شريحة / يقطّع شرائح",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈslaɪs",
@@ -77677,13 +77677,13 @@
       "ar": "سلَايس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "nations",
-    "meaning": "الأمم",
-    "pos": "",
+    "meaning": "أمم / دول",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈneɪʃənz",
@@ -77694,13 +77694,13 @@
       "ar": "نِيْشَنز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "behaviour",
-    "meaning": "السّلوك",
-    "pos": "",
+    "meaning": "سلوك / تصرّف (الصيغة البريطانية لـ behavior)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "bɪˈheɪvjɝ",
@@ -77711,13 +77711,13 @@
       "ar": "بِهِيْڤيَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "pace",
-    "meaning": "السرعة",
-    "pos": "",
+    "meaning": "وتيرة / سرعة السير أو التقدّم / خطوة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈpeɪs",
@@ -77725,13 +77725,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "stiff",
-    "meaning": "الجثّة",
-    "pos": "",
+    "meaning": "متصلّب / جامد / صارم وغير مرن",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈstɪf",
@@ -77742,13 +77742,13 @@
       "ar": "ستِف"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "lick",
-    "meaning": "اللعقة",
-    "pos": "",
+    "meaning": "يلعق / لعقة",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈlɪk",
@@ -77759,13 +77759,13 @@
       "ar": "لِك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "concrete",
-    "meaning": "الخرسانة",
-    "pos": "",
+    "meaning": "خرسانة / ملموس ومحدّد (عكس abstract)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkɑnkrit",
@@ -77776,13 +77776,13 @@
       "ar": "كُنكرِيت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "allah",
-    "meaning": "اللّه",
-    "pos": "",
+    "meaning": "الله",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈɑlə",
@@ -77790,13 +77790,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "vegetables",
-    "meaning": "الخضار",
-    "pos": "",
+    "meaning": "خضروات / خضار",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈvɛdʒtəbəlz",
@@ -77807,13 +77807,13 @@
       "ar": "ڤِدجِتَبَلز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "sausage",
-    "meaning": "السجق",
-    "pos": "",
+    "meaning": "سجق / نقانق",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈsɔsədʒ",
@@ -77824,13 +77824,13 @@
       "ar": "سُسِدج"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "constable",
-    "meaning": "الشرطي",
-    "pos": "",
+    "meaning": "شرطي (رتبة في بريطانيا ودول الكومنولث)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkɑnstəbəl",
@@ -77841,13 +77841,13 @@
       "ar": "كُنستَبَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "spinning",
-    "meaning": "التسريع",
-    "pos": "",
+    "meaning": "يدور بسرعة / غَزْل (الغزل والنسيج)",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈspɪnɪŋ",
@@ -77858,13 +77858,13 @@
       "ar": "سپِنِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "rolls",
-    "meaning": "اللفّات",
-    "pos": "",
+    "meaning": "لفّات / خبز صغير مستدير / يتدحرج",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈroʊlz",
@@ -77875,13 +77875,13 @@
       "ar": "رُولز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "genetic",
-    "meaning": "وراثي",
-    "pos": "",
+    "meaning": "وراثي / جيني",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "dʒəˈnɛtɪk",
@@ -77892,13 +77892,13 @@
       "ar": "دجِنِتِك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "loudly",
-    "meaning": "بصوت عالي",
-    "pos": "",
+    "meaning": "بصوت عالٍ",
+    "pos": "adverb",
     "field": "general",
     "us": {
       "ipa": "ˈlaʊdli",
@@ -77909,13 +77909,13 @@
       "ar": "لَاودلِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "marvelous",
-    "meaning": "رائع",
-    "pos": "",
+    "meaning": "رائع / مذهل / بديع",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈmɑrvələs",
@@ -77923,13 +77923,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "subway",
-    "meaning": "النفق",
-    "pos": "",
+    "meaning": "مترو الأنفاق (أمريكية) / نفق مشاة (بريطانية)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈsəbˌweɪ",
@@ -77940,13 +77940,13 @@
       "ar": "سَبوِيْ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "creep",
-    "meaning": "إزحف",
-    "pos": "",
+    "meaning": "يزحف / يتسلّل ببطء / شخص مريب ومزعج (عامية)",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈkrip",
@@ -77957,13 +77957,13 @@
       "ar": "كرِيپ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "scheme",
-    "meaning": "الخطّة",
-    "pos": "",
+    "meaning": "مخطّط / نظام / برنامج (في بريطانيا: خطة رسمية)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈskim",
@@ -77974,13 +77974,13 @@
       "ar": "سكِيم"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "performed",
-    "meaning": "مؤدّى",
-    "pos": "",
+    "meaning": "أدّى / نفّذَ / مُؤدّى",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "pɝˈfɔrmd",
@@ -77991,13 +77991,13 @@
       "ar": "پَفُومد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "plug",
-    "meaning": "السدادة",
-    "pos": "",
+    "meaning": "قابس كهربائي (فيشة) / سدّادة / يروّج لـ",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈpləɡ",
@@ -78008,13 +78008,13 @@
       "ar": "پلَج"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "rejected",
-    "meaning": "مرفوض",
-    "pos": "",
+    "meaning": "مرفوض / رفضَ",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "riˈdʒɛktɪd",
@@ -78025,13 +78025,13 @@
       "ar": "رِدجِكتِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "brenda",
-    "meaning": "بريندا",
-    "pos": "",
+    "meaning": "بريندا (اسم عَلَم Brenda)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈbrɛndə",
@@ -78039,13 +78039,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "respected",
-    "meaning": "محترم",
-    "pos": "",
+    "meaning": "محترم / يحظى بالاحترام / احترمَ",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "riˈspɛktɪd",
@@ -78056,13 +78056,13 @@
       "ar": "رِسپِكتِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "backs",
-    "meaning": "الظّهور",
-    "pos": "",
+    "meaning": "ظهور / يدعم (للمفرد الغائب)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈbæks",
@@ -78073,7 +78073,7 @@
       "ar": "بَاكس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -78095,8 +78095,8 @@
   },
   {
     "word": "muscles",
-    "meaning": "العضلات",
-    "pos": "",
+    "meaning": "عضلات",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈməsəlz",
@@ -78107,13 +78107,13 @@
       "ar": "مَسَلز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "kidney",
-    "meaning": "الكلية",
-    "pos": "",
+    "meaning": "كُلية (أحد الأعضاء)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkɪdni",
@@ -78124,13 +78124,13 @@
       "ar": "كِدنِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "finishing",
-    "meaning": "الإنتهاء",
-    "pos": "",
+    "meaning": "ينهي / إنهاء / تشطيب أخير",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈfɪnɪʃɪŋ",
@@ -78141,7 +78141,7 @@
       "ar": "فِنِشِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -78163,8 +78163,8 @@
   },
   {
     "word": "invasion",
-    "meaning": "الإحتلال",
-    "pos": "",
+    "meaning": "غزو / اجتياح",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˌɪnˈveɪʒən",
@@ -78175,13 +78175,13 @@
       "ar": "إِنڤِيْچَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "affection",
-    "meaning": "المحبّة",
-    "pos": "",
+    "meaning": "مودّة / عاطفة / محبّة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "əˈfɛkʃən",
@@ -78192,13 +78192,13 @@
       "ar": "أَفِكشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "woody",
-    "meaning": "خشبيّ",
-    "pos": "",
+    "meaning": "خشبي (وأيضًا اسم عَلَم Woody)",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈwʊdi",
@@ -78209,13 +78209,13 @@
       "ar": "وُدِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "endless",
-    "meaning": "لانهائي",
-    "pos": "",
+    "meaning": "لا ينتهي / بلا نهاية",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈɛndləs",
@@ -78226,7 +78226,7 @@
       "ar": "إِندلَس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -78248,8 +78248,8 @@
   },
   {
     "word": "horns",
-    "meaning": "القرون",
-    "pos": "",
+    "meaning": "قرون / أبواق / كلاكس السيارة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈhɔrnz",
@@ -78260,7 +78260,7 @@
       "ar": "هُونز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -78282,8 +78282,8 @@
   },
   {
     "word": "waking",
-    "meaning": "الإستيقاظ",
-    "pos": "",
+    "meaning": "يستيقظ / الاستيقاظ",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈweɪkɪŋ",
@@ -78294,13 +78294,13 @@
       "ar": "وِيْكِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "dudes",
-    "meaning": "الرجال",
-    "pos": "",
+    "meaning": "شباب / رفاق (عامية أمريكية)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈdjudz",
@@ -78311,13 +78311,13 @@
       "ar": "ديُودز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "philosophy",
-    "meaning": "الفلسفة",
-    "pos": "",
+    "meaning": "فلسفة / منهج فكري",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "fəˈlɑsəfi",
@@ -78328,13 +78328,13 @@
       "ar": "فِلُسَفِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "cracked",
-    "meaning": "متصدّع",
-    "pos": "",
+    "meaning": "متصدّع / مشروخ / كسرَ (ماضي crack)",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈkrækt",
@@ -78345,13 +78345,13 @@
       "ar": "كرَاكت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "nicholas",
-    "meaning": "نيقولاس",
-    "pos": "",
+    "meaning": "نيكولاس (اسم عَلَم Nicholas)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈnɪkələs",
@@ -78359,13 +78359,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "reed",
-    "meaning": "ريد",
-    "pos": "",
+    "meaning": "قَصَب / ريد (لقب عائلة Reed)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈrid",
@@ -78376,13 +78376,13 @@
       "ar": "رِيد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "verdict",
-    "meaning": "القرار",
-    "pos": "",
+    "meaning": "حكم المحكمة / قرار نهائي",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈvɝdɪkt",
@@ -78393,13 +78393,13 @@
       "ar": "ڤِيدِكت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "drake",
-    "meaning": "درايك",
-    "pos": "",
+    "meaning": "دريك (اسم عَلَم/لقب Drake)؛ ذكر البط",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈdreɪk",
@@ -78410,13 +78410,13 @@
       "ar": "درِيْك"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "connections",
-    "meaning": "الإرتباطات",
-    "pos": "",
+    "meaning": "روابط / اتصالات / علاقات أو معارف",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "kəˈnɛkʃənz",
@@ -78427,13 +78427,13 @@
       "ar": "كَنِكشَنز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "privilege",
-    "meaning": "الإمتياز",
-    "pos": "",
+    "meaning": "امتياز / ميزة خاصّة / شرف",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈprɪvɪlədʒ",
@@ -78444,13 +78444,13 @@
       "ar": "پرِڤِلِدج"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "anyhow",
-    "meaning": "بأيّة حال",
-    "pos": "",
+    "meaning": "على أي حال / كيفما كان",
+    "pos": "adverb",
     "field": "general",
     "us": {
       "ipa": "ˈɛniˌhaʊ",
@@ -78461,13 +78461,13 @@
       "ar": "إِنِهَاو"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "scent",
-    "meaning": "الرائحة",
-    "pos": "",
+    "meaning": "رائحة / عطر خفيف",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈsɛnt",
@@ -78478,13 +78478,13 @@
       "ar": "سِنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "naive",
-    "meaning": "ساذج",
-    "pos": "",
+    "meaning": "ساذج / بريء قليل الخبرة",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˌnaɪˈiv",
@@ -78495,13 +78495,13 @@
       "ar": "نَايِيڤ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "daylight",
-    "meaning": "ضوء الشمس",
-    "pos": "",
+    "meaning": "ضوء النهار / وضح النهار",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈdeɪˌlaɪt",
@@ -78512,13 +78512,13 @@
       "ar": "دِيْلَايت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "controls",
-    "meaning": "السيطرة",
-    "pos": "",
+    "meaning": "ضوابط / أدوات تحكّم / يتحكّم في",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "kənˈtroʊlz",
@@ -78529,13 +78529,13 @@
       "ar": "كَنترُولز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "airplane",
-    "meaning": "الطّائرة",
-    "pos": "",
+    "meaning": "طائرة (أمريكية؛ يقابلها aeroplane بريطانية)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈɛrˌpleɪn",
@@ -78543,7 +78543,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -78565,8 +78565,8 @@
   },
   {
     "word": "jolly",
-    "meaning": "مرح",
-    "pos": "",
+    "meaning": "مرح / بشوش / جدًا (عامية بريطانية قديمة)",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈdʒɑli",
@@ -78577,13 +78577,13 @@
       "ar": "دجُلِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "swore",
-    "meaning": "أقسم",
-    "pos": "",
+    "meaning": "أقسمَ / حلفَ / شتمَ (ماضي swear)",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈswɔr",
@@ -78594,13 +78594,13 @@
       "ar": "سوُو"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "blaring",
-    "meaning": "النّعر",
-    "pos": "",
+    "meaning": "صاخب جدًا / مدوٍّ (صوت موسيقى أو صفارة)",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈblɛrɪŋ",
@@ -78611,13 +78611,13 @@
       "ar": "بلِيَرِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "puzzle",
-    "meaning": "اللغز",
-    "pos": "",
+    "meaning": "لغز / أحجية / يحيّر",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈpəzəl",
@@ -78628,13 +78628,13 @@
       "ar": "پَزَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "disagree",
-    "meaning": "إختلف",
-    "pos": "",
+    "meaning": "يختلف في الرأي / لا يوافق",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "dɪsəˈɡri",
@@ -78645,13 +78645,13 @@
       "ar": "دِسَجرِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "winds",
-    "meaning": "الرياح",
-    "pos": "",
+    "meaning": "رياح / يلفّ (للمفرد الغائب)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈwaɪndz",
@@ -78659,13 +78659,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "vanished",
-    "meaning": "مختفى",
-    "pos": "",
+    "meaning": "اختفى تمامًا / تلاشى",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈvænɪʃt",
@@ -78676,13 +78676,13 @@
       "ar": "ڤَانِشت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "wizard",
-    "meaning": "الساحر",
-    "pos": "",
+    "meaning": "ساحر / بارع جدًا في مجال (مثل tech wizard)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈwɪzɝd",
@@ -78693,13 +78693,13 @@
       "ar": "وِزَد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "ranger",
-    "meaning": "الحارس",
-    "pos": "",
+    "meaning": "حارس غابات أو محمية / جندي قوات خاصة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈreɪndʒɝ",
@@ -78710,7 +78710,7 @@
       "ar": "رِيْندجَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -78732,8 +78732,8 @@
   },
   {
     "word": "sniffles",
-    "meaning": "يشهق",
-    "pos": "",
+    "meaning": "يتنشّق (مع زكام أو بكاء) / زكام خفيف",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈsnɪfəlz",
@@ -78744,7 +78744,7 @@
       "ar": "سنِفَلز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -78766,8 +78766,8 @@
   },
   {
     "word": "aha",
-    "meaning": "آها",
-    "pos": "",
+    "meaning": "آها! (تعبير فهم مفاجئ أو اكتشاف)",
+    "pos": "interjection",
     "field": "general",
     "us": {
       "ipa": "ˌɑˈhɑ",
@@ -78778,13 +78778,13 @@
       "ar": "آهَا"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "intentions",
-    "meaning": "النوايا",
-    "pos": "",
+    "meaning": "نوايا / مقاصد",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˌɪnˈtɛntʃənz",
@@ -78795,13 +78795,13 @@
       "ar": "إِنتِنشَنز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "plague",
-    "meaning": "الطاعون",
-    "pos": "",
+    "meaning": "طاعون / وباء / يبتلي أو يزعج باستمرار",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈpleɪɡ",
@@ -78812,13 +78812,13 @@
       "ar": "پلِيْج"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "farmers",
-    "meaning": "المزارعون",
-    "pos": "",
+    "meaning": "مزارعون / فلّاحون",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈfɑrmɝz",
@@ -78829,13 +78829,13 @@
       "ar": "فَامَز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "breeze",
-    "meaning": "النّسيم",
-    "pos": "",
+    "meaning": "نسيم عليل / أمر سهل جدًا (a breeze)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈbriz",
@@ -78846,13 +78846,13 @@
       "ar": "برِيز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "rascal",
-    "meaning": "النذل",
-    "pos": "",
+    "meaning": "مشاغب / محتال ظريف / شقي",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈræskəl",
@@ -78863,13 +78863,13 @@
       "ar": "رَاسكَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "convenient",
-    "meaning": "سهل",
-    "pos": "",
+    "meaning": "مناسب / مريح / عملي وسهل",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "kənˈvinjənt",
@@ -78880,7 +78880,7 @@
       "ar": "كَنڤِينِيَنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -78902,8 +78902,8 @@
   },
   {
     "word": "dong",
-    "meaning": "الدونغ",
-    "pos": "",
+    "meaning": "دونغ (صوت دقّ جرس / عملة فيتنام)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈdɔŋ",
@@ -78914,13 +78914,13 @@
       "ar": "دُن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "hush",
-    "meaning": "الصمت",
-    "pos": "",
+    "meaning": "اسكت! / هدوء وصمت / يهدّئ",
+    "pos": "interjection",
     "field": "general",
     "us": {
       "ipa": "ˈhəʃ",
@@ -78931,13 +78931,13 @@
       "ar": "هَش"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "instinct",
-    "meaning": "الغريزة",
-    "pos": "",
+    "meaning": "غريزة / حدس فطري",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈɪnstɪŋkt",
@@ -78945,13 +78945,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "entitled",
-    "meaning": "معنون",
-    "pos": "",
+    "meaning": "يحقّ له / مستحقّ لـ / بعنوان / متغطرس يشعر بالاستحقاق",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ɛnˈtaɪtəld",
@@ -78962,13 +78962,13 @@
       "ar": "إِنتَايتَلد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "porter",
-    "meaning": "الشّيّال",
-    "pos": "",
+    "meaning": "حمّال حقائب / بوّاب / لقب عائلة Porter",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈpɔrtɝ",
@@ -78979,13 +78979,13 @@
       "ar": "پُوتَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "maurice",
-    "meaning": "موريس",
-    "pos": "",
+    "meaning": "موريس (اسم عَلَم Maurice)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈmɑrɪs",
@@ -78993,13 +78993,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "wrist",
-    "meaning": "المعصم",
-    "pos": "",
+    "meaning": "مِعصَم / رُسغ اليد",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈrɪst",
@@ -79010,13 +79010,13 @@
       "ar": "رِست"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "originally",
-    "meaning": "أصلا",
-    "pos": "",
+    "meaning": "في الأصل / أصلًا / بدايةً",
+    "pos": "adverb",
     "field": "general",
     "us": {
       "ipa": "ɝˈɪdʒənəli",
@@ -79027,13 +79027,13 @@
       "ar": "أَرِدجِنَلِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "coins",
-    "meaning": "العملات المعدنية",
-    "pos": "",
+    "meaning": "عملات معدنية",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkɔɪnz",
@@ -79044,13 +79044,13 @@
       "ar": "كُوينز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "drain",
-    "meaning": "البالوعة",
-    "pos": "",
+    "meaning": "مصرف / بالوعة / يستنزف",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈdreɪn",
@@ -79061,13 +79061,13 @@
       "ar": "درِيْن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "physics",
-    "meaning": "الفيزياء",
-    "pos": "",
+    "meaning": "علم الفيزياء",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈfɪzɪks",
@@ -79078,13 +79078,13 @@
       "ar": "فِزِكس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "phoebe",
-    "meaning": "فويب",
-    "pos": "",
+    "meaning": "فيبي (اسم عَلَم Phoebe)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈfibi",
@@ -79095,13 +79095,13 @@
       "ar": "فِيبِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "furious",
-    "meaning": "عنيف",
-    "pos": "",
+    "meaning": "غاضب بشدة / ثائر",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈfjʊriəs",
@@ -79112,13 +79112,13 @@
       "ar": "فيُورِيَس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "sniffs",
-    "meaning": "الشمّة",
-    "pos": "",
+    "meaning": "يشمّ بتنشّق / يتنشّق",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈsnɪfs",
@@ -79129,13 +79129,13 @@
       "ar": "سنِفس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "vampires",
-    "meaning": "مصاصو الدماء",
-    "pos": "",
+    "meaning": "مصّاصو الدماء",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈvæmpaɪrz",
@@ -79146,13 +79146,13 @@
       "ar": "ڤَامپَايَز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "defending",
-    "meaning": "الدفاع",
-    "pos": "",
+    "meaning": "يدافع عن / الدفاع",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "dɪˈfɛndɪŋ",
@@ -79163,7 +79163,7 @@
       "ar": "دِفِندِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -79202,8 +79202,8 @@
   },
   {
     "word": "finn",
-    "meaning": "الفنلندي",
-    "pos": "",
+    "meaning": "فنلندي / فين (اسم عَلَم Finn)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈfɪn",
@@ -79211,13 +79211,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "offended",
-    "meaning": "مهان",
-    "pos": "",
+    "meaning": "مستاء / مجروح الشعور / أهانَ",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "əˈfɛndəd",
@@ -79228,13 +79228,13 @@
       "ar": "أَفِندِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "decides",
-    "meaning": "يقرّر",
-    "pos": "",
+    "meaning": "يقرّر (للمفرد الغائب)",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˌdɪˈsaɪdz",
@@ -79245,13 +79245,13 @@
       "ar": "دِسَايدز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "laser",
-    "meaning": "الليزر",
-    "pos": "",
+    "meaning": "ليزر",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈleɪzɝ",
@@ -79262,13 +79262,13 @@
       "ar": "لِيْزَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "fled",
-    "meaning": "هرب",
-    "pos": "",
+    "meaning": "فرّ / هربَ (ماضي وتصريف ثالث من flee)",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈflɛd",
@@ -79279,13 +79279,13 @@
       "ar": "فلِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "beers",
-    "meaning": "كؤوس البيرة",
-    "pos": "",
+    "meaning": "زجاجات أو أكواب بيرة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈbɪrz",
@@ -79296,13 +79296,13 @@
       "ar": "بِيَز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "boxing",
-    "meaning": "الملاكمة",
-    "pos": "",
+    "meaning": "ملاكمة / وضع في صناديق",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈbɑksɪŋ",
@@ -79313,13 +79313,13 @@
       "ar": "بُكسِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "accurate",
-    "meaning": "دقيق",
-    "pos": "",
+    "meaning": "دقيق / صحيح وخالٍ من الأخطاء",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈækjɝət",
@@ -79330,13 +79330,13 @@
       "ar": "أَكيُرَت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "snakes",
-    "meaning": "الأفاعي",
-    "pos": "",
+    "meaning": "ثعابين / أفاعٍ",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈsneɪks",
@@ -79347,13 +79347,13 @@
       "ar": "سنِيْكس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "thumb",
-    "meaning": "الإبهام",
-    "pos": "",
+    "meaning": "إبهام اليد",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈθəm",
@@ -79364,13 +79364,13 @@
       "ar": "ثَم"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "bald",
-    "meaning": "أصلع",
-    "pos": "",
+    "meaning": "أصلع / مكشوف بلا غطاء",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈbɔld",
@@ -79381,13 +79381,13 @@
       "ar": "بُولد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "suspicion",
-    "meaning": "الشكّ",
-    "pos": "",
+    "meaning": "شكّ / ريبة / اشتباه",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "səˈspɪʃən",
@@ -79398,13 +79398,13 @@
       "ar": "سَسپِشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "convicted",
-    "meaning": "مدان",
-    "pos": "",
+    "meaning": "مُدان (بحكم قضائي) / أدانَ",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "kənˈvɪktəd",
@@ -79415,13 +79415,13 @@
       "ar": "كَنڤِكتِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "roots",
-    "meaning": "الجذور",
-    "pos": "",
+    "meaning": "جذور / أصول",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈruts",
@@ -79432,7 +79432,7 @@
       "ar": "رُوتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -79454,8 +79454,8 @@
   },
   {
     "word": "bernard",
-    "meaning": "برنار",
-    "pos": "",
+    "meaning": "برنارد (اسم عَلَم Bernard)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈbɝnɝd",
@@ -79463,13 +79463,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "jessie",
-    "meaning": "جيسي",
-    "pos": "",
+    "meaning": "جيسي (اسم عَلَم Jessie)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈdʒɛsi",
@@ -79477,13 +79477,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "wang",
-    "meaning": "وانج",
-    "pos": "",
+    "meaning": "وانغ (لقب عائلة صيني شائع Wang)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈwæŋ",
@@ -79491,13 +79491,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "harrison",
-    "meaning": "هاريسن",
-    "pos": "",
+    "meaning": "هاريسون (اسم عَلَم/لقب Harrison)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈhɛrɪsən",
@@ -79505,13 +79505,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "blues",
-    "meaning": "البلووز",
-    "pos": "",
+    "meaning": "موسيقى البلوز / شعور بالحزن والكآبة (the blues)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈbluz",
@@ -79522,13 +79522,13 @@
       "ar": "بلُوز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "confusing",
-    "meaning": "التشويش",
-    "pos": "",
+    "meaning": "مُربِك / محيّر / غير واضح",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "kənˈfjuzɪŋ",
@@ -79539,13 +79539,13 @@
       "ar": "كَنفيُوزِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "lobby",
-    "meaning": "اللوبي",
-    "pos": "",
+    "meaning": "بهو الاستقبال / مجموعة ضغط (لوبي) / يضغط سياسيًا",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈlɑbi",
@@ -79556,13 +79556,13 @@
       "ar": "لُبِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "recipe",
-    "meaning": "الوصفة",
-    "pos": "",
+    "meaning": "وصفة طعام / خطة لتحقيق نتيجة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈrɛsəpi",
@@ -79573,13 +79573,13 @@
       "ar": "رِسِپِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "las",
-    "meaning": "رِبَاط",
-    "pos": "",
+    "meaning": "لاس (أداة تعريف إسبانية للمؤنث الجمع، كما في Las Vegas)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈɛˈleɪˈɛs",
@@ -79587,13 +79587,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "winston",
-    "meaning": "وينستن",
-    "pos": "",
+    "meaning": "ونستون (اسم عَلَم/لقب Winston)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈwɪnstən",
@@ -79601,13 +79601,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "generally",
-    "meaning": "عموما",
-    "pos": "",
+    "meaning": "عمومًا / بشكل عام",
+    "pos": "adverb",
     "field": "general",
     "us": {
       "ipa": "ˈdʒɛnɝəli",
@@ -79618,13 +79618,13 @@
       "ar": "دجِنَرَلِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "seeking",
-    "meaning": "الطلب",
-    "pos": "",
+    "meaning": "يبحث عن / يسعى إلى",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈsikɪŋ",
@@ -79635,13 +79635,13 @@
       "ar": "سِيكِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "secretly",
-    "meaning": "سرّا",
-    "pos": "",
+    "meaning": "سرًّا / في الخفاء",
+    "pos": "adverb",
     "field": "general",
     "us": {
       "ipa": "ˈsikrɪtli",
@@ -79652,13 +79652,13 @@
       "ar": "سِيكرَتلِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "declare",
-    "meaning": "أعلن",
-    "pos": "",
+    "meaning": "يعلن / يصرّح رسميًا",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "dɪˈklɛr",
@@ -79669,13 +79669,13 @@
       "ar": "دِكلِيَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "missile",
-    "meaning": "الصاروخ",
-    "pos": "",
+    "meaning": "صاروخ (موجَّه)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈmɪsəl",
@@ -79686,13 +79686,13 @@
       "ar": "مِسَايل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "ensure",
-    "meaning": "إضمن",
-    "pos": "",
+    "meaning": "يضمن / يتأكّد من",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ɛnˈʃʊr",
@@ -79703,13 +79703,13 @@
       "ar": "إِنشُو"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "tricky",
-    "meaning": "صعب",
-    "pos": "",
+    "meaning": "صعب ومعقّد / خادع / يحتاج مهارة",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈtrɪki",
@@ -79720,13 +79720,13 @@
       "ar": "ترِكِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "pointed",
-    "meaning": "مدبّب",
-    "pos": "",
+    "meaning": "مدبّب / أشارَ إلى / مباشر وحادّ (تعليق)",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈpɔɪnəd",
@@ -79737,13 +79737,13 @@
       "ar": "پُوينتِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "hockey",
-    "meaning": "الهوكي",
-    "pos": "",
+    "meaning": "رياضة الهوكي",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈhɑki",
@@ -79754,13 +79754,13 @@
       "ar": "هُكِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "bubble",
-    "meaning": "الفقّاعة",
-    "pos": "",
+    "meaning": "فقّاعة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈbəbəl",
@@ -79771,13 +79771,13 @@
       "ar": "بَبَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "contacts",
-    "meaning": "الإتصالات",
-    "pos": "",
+    "meaning": "جهات اتصال / عدسات لاصقة / معارف",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkɑnˌtæks",
@@ -79788,13 +79788,13 @@
       "ar": "كُنتَاكتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "maximum",
-    "meaning": "الحدّ الأعلى",
-    "pos": "",
+    "meaning": "الحدّ الأقصى",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈmæksəməm",
@@ -79805,13 +79805,13 @@
       "ar": "مَاكسِمَم"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "reminded",
-    "meaning": "مذكّر",
-    "pos": "",
+    "meaning": "ذكّرَ (شخصًا بشيء)",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "riˈmaɪndɪd",
@@ -79822,13 +79822,13 @@
       "ar": "رِمَايندِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "carriage",
-    "meaning": "العربة",
-    "pos": "",
+    "meaning": "عربة (تجرّها خيول أو عربة قطار)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkærɪdʒ",
@@ -79839,13 +79839,13 @@
       "ar": "كَارِدج"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "curtain",
-    "meaning": "الستارة",
-    "pos": "",
+    "meaning": "ستارة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkɝtən",
@@ -79856,13 +79856,13 @@
       "ar": "كِيتَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "clues",
-    "meaning": "الأفكار",
-    "pos": "",
+    "meaning": "أدلّة / قرائن / مفاتيح حل (لغز أو جريمة)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkluz",
@@ -79873,13 +79873,13 @@
       "ar": "كلُوز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "hostages",
-    "meaning": "الرهائن",
-    "pos": "",
+    "meaning": "رهائن",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈhɑstədʒəz",
@@ -79890,13 +79890,13 @@
       "ar": "هُستِدجِز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "circles",
-    "meaning": "الدوائر",
-    "pos": "",
+    "meaning": "دوائر / أوساط اجتماعية أو مهنية",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈsɝkəlz",
@@ -79907,13 +79907,13 @@
       "ar": "سِيكَلز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "author",
-    "meaning": "المؤلّف",
-    "pos": "",
+    "meaning": "مؤلّف / كاتب",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈɔθɝ",
@@ -79924,13 +79924,13 @@
       "ar": "أُوثَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "wallace",
-    "meaning": "والاس",
-    "pos": "",
+    "meaning": "والاس (لقب عائلة/اسم عَلَم Wallace)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈwɔləs",
@@ -79938,13 +79938,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "receiving",
-    "meaning": "الإستلام",
-    "pos": "",
+    "meaning": "يستلم / يتلقّى / الاستلام",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "rəˈsivɪŋ",
@@ -79955,7 +79955,7 @@
       "ar": "رِسِيڤِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -79977,8 +79977,8 @@
   },
   {
     "word": "cellar",
-    "meaning": "القبو",
-    "pos": "",
+    "meaning": "قبو / بدروم (لتخزين المؤن أو الأغراض)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈsɛlɝ",
@@ -79989,13 +79989,13 @@
       "ar": "سِلَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "tortured",
-    "meaning": "معذّب",
-    "pos": "",
+    "meaning": "معذَّب / عذّبَ",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈtɔrtʃɝd",
@@ -80006,13 +80006,13 @@
       "ar": "تُوتشَد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "tips",
-    "meaning": "النصائح",
-    "pos": "",
+    "meaning": "نصائح / إرشادات / بقشيش / أطراف",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈtɪps",
@@ -80023,13 +80023,13 @@
       "ar": "تِپس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "mates",
-    "meaning": "الأصحاب",
-    "pos": "",
+    "meaning": "رفاق / أصدقاء (بريطانية وأسترالية) / أزواج",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈmeɪts",
@@ -80040,13 +80040,13 @@
       "ar": "مِيْتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "mortal",
-    "meaning": "الإنسان",
-    "pos": "",
+    "meaning": "فانٍ / مميت / إنسان بشري",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈmɔrtəl",
@@ -80057,13 +80057,13 @@
       "ar": "مُوتَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "reporters",
-    "meaning": "المراسلون",
-    "pos": "",
+    "meaning": "مراسلون / صحفيون",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "rɪˈpɔrtɝz",
@@ -80074,13 +80074,13 @@
       "ar": "رِپُوتَز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "associate",
-    "meaning": "مساعد",
-    "pos": "",
+    "meaning": "يربط بين / شريك أو زميل / مساعد",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "əˈsoʊsiˌeɪt",
@@ -80088,13 +80088,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "honesty",
-    "meaning": "الأمانة",
-    "pos": "",
+    "meaning": "صدق / أمانة / صراحة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈɑnəsti",
@@ -80105,7 +80105,7 @@
       "ar": "أُنِستِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -80127,8 +80127,8 @@
   },
   {
     "word": "jung",
-    "meaning": "جانج",
-    "pos": "",
+    "meaning": "يونغ (لقب عائلة ألماني/كوري Jung)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈjʊŋ",
@@ -80136,13 +80136,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "katherine",
-    "meaning": "كاثرين",
-    "pos": "",
+    "meaning": "كاثرين (اسم عَلَم Katherine)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkæθɝɪn",
@@ -80150,13 +80150,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "rainbow",
     "meaning": "قوس قزح",
-    "pos": "",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈreɪnˌboʊ",
@@ -80167,13 +80167,13 @@
       "ar": "رِيْنبُو"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "mature",
-    "meaning": "بالغ",
-    "pos": "",
+    "meaning": "ناضج / بالغ / ينضج",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "məˈtʃʊr",
@@ -80184,13 +80184,13 @@
       "ar": "مَتشُو"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "deed",
-    "meaning": "العمل",
-    "pos": "",
+    "meaning": "عمل / فِعل / صكّ ملكية قانوني",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈdid",
@@ -80201,13 +80201,13 @@
       "ar": "دِيد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "kay",
-    "meaning": "كاي",
-    "pos": "",
+    "meaning": "كاي (اسم عَلَم Kay)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkeɪ",
@@ -80215,7 +80215,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -80237,8 +80237,8 @@
   },
   {
     "word": "discussing",
-    "meaning": "المناقشة",
-    "pos": "",
+    "meaning": "يناقش / المناقشة",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "dɪˈskəsɪŋ",
@@ -80249,13 +80249,13 @@
       "ar": "دِسكَسِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "pirate",
-    "meaning": "القرصان",
-    "pos": "",
+    "meaning": "قرصان / ينسخ بشكل غير قانوني",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈpaɪrət",
@@ -80266,13 +80266,13 @@
       "ar": "پَايرَت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "meals",
-    "meaning": "وجبات الطعام",
-    "pos": "",
+    "meaning": "وجبات طعام",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈmilz",
@@ -80283,13 +80283,13 @@
       "ar": "مِيلز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "performing",
-    "meaning": "الإداء",
-    "pos": "",
+    "meaning": "يؤدّي / يقوم بعرض / الأداء",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "pɝˈfɔrmɪŋ",
@@ -80300,13 +80300,13 @@
       "ar": "پَفُومِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "remained",
-    "meaning": "باق",
-    "pos": "",
+    "meaning": "بقيَ / ظلّ",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "riˈmeɪnd",
@@ -80317,13 +80317,13 @@
       "ar": "رِمِيْند"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "prostitute",
-    "meaning": "المومس",
-    "pos": "",
+    "meaning": "مومس / بائعة هوى (لفظ رسمي غير مهذّب)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈprɑstəˌtut",
@@ -80334,13 +80334,13 @@
       "ar": "پرُستِتيُوت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "adams",
-    "meaning": "أبناء آدم",
-    "pos": "",
+    "meaning": "آدامز (لقب عائلة شائع Adams)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈædəmz",
@@ -80348,7 +80348,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -80387,8 +80387,8 @@
   },
   {
     "word": "claus",
-    "meaning": "كلوس",
-    "pos": "",
+    "meaning": "كلوز (كما في Santa Claus)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈklɔz",
@@ -80396,13 +80396,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "beds",
-    "meaning": "الأسرّة",
-    "pos": "",
+    "meaning": "أسرّة (جمع bed)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈbɛdz",
@@ -80413,13 +80413,13 @@
       "ar": "بِدز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "writes",
-    "meaning": "يكتب",
-    "pos": "",
+    "meaning": "يكتب (للمفرد الغائب)",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈraɪts",
@@ -80430,13 +80430,13 @@
       "ar": "رَايتس"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "illusion",
-    "meaning": "الوهم",
-    "pos": "",
+    "meaning": "وهم / خداع بصري أو ذهني",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˌɪˈluʒən",
@@ -80447,13 +80447,13 @@
       "ar": "إِلُوچَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "mill",
-    "meaning": "الطاحونة",
-    "pos": "",
+    "meaning": "طاحونة / مطحن / مصنع صغير",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈmɪl",
@@ -80464,13 +80464,13 @@
       "ar": "مِل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "dealt",
-    "meaning": "تعامل",
-    "pos": "",
+    "meaning": "تعاملَ مع / وزّعَ (ورق اللعب) — ماضي deal",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈdɛlt",
@@ -80481,13 +80481,13 @@
       "ar": "دِلت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "hears",
-    "meaning": "يسمع",
-    "pos": "",
+    "meaning": "يسمع (للمفرد الغائب)",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈhirz",
@@ -80498,13 +80498,13 @@
       "ar": "هِيَز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "manhattan",
-    "meaning": "كوكتيل مانهاتان",
-    "pos": "",
+    "meaning": "مانهاتن (حي شهير في مدينة نيويورك)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "mænˈhætən",
@@ -80515,13 +80515,13 @@
       "ar": "مَانهَاتَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "mole",
-    "meaning": "الخلد",
-    "pos": "",
+    "meaning": "شامة (خال) / خلد (حيوان) / جاسوس مزروع",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈmoʊl",
@@ -80529,13 +80529,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "rang",
-    "meaning": "دقّ",
-    "pos": "",
+    "meaning": "رنّ / دقّ / اتّصل هاتفيًا (ماضي ring)",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈræŋ",
@@ -80546,13 +80546,13 @@
       "ar": "رَان"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "prosecution",
-    "meaning": "الإدّعاء",
-    "pos": "",
+    "meaning": "الادّعاء العام / ملاحقة قضائية",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˌprɑsəkˈjuʃən",
@@ -80563,13 +80563,13 @@
       "ar": "پرُسِكيُوشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "fatal",
-    "meaning": "قاتل",
-    "pos": "",
+    "meaning": "قاتل / مميت / فادح",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈfeɪtəl",
@@ -80580,13 +80580,13 @@
       "ar": "فِيْتَل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "copper",
-    "meaning": "النحاس",
-    "pos": "",
+    "meaning": "نحاس (معدن) / شرطي (عامية بريطانية قديمة)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈkɑpɝ",
@@ -80597,13 +80597,13 @@
       "ar": "كُپَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "troubled",
-    "meaning": "قلق",
-    "pos": "",
+    "meaning": "قلق / مضطرب / أزعجَ",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈtrəbəld",
@@ -80614,13 +80614,13 @@
       "ar": "ترَبَلد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "heir",
-    "meaning": "الوريث",
-    "pos": "",
+    "meaning": "وريث",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈɛr",
@@ -80631,13 +80631,13 @@
       "ar": "إيَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "traces",
-    "meaning": "الآثار",
-    "pos": "",
+    "meaning": "آثار / علامات خفيفة / يتتبّع",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈtreɪsəz",
@@ -80648,7 +80648,7 @@
       "ar": "ترِيْسِز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -80670,8 +80670,8 @@
   },
   {
     "word": "length",
-    "meaning": "الطول",
-    "pos": "",
+    "meaning": "طول / مدّة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈlɛŋkθ",
@@ -80682,13 +80682,13 @@
       "ar": "لِنث"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "lesbian",
-    "meaning": "السحاقية",
-    "pos": "",
+    "meaning": "مثلية الجنس (امرأة)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈlɛzbiən",
@@ -80699,7 +80699,7 @@
       "ar": "لِسبِيَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -80721,8 +80721,8 @@
   },
   {
     "word": "tournament",
-    "meaning": "البطولة",
-    "pos": "",
+    "meaning": "بطولة / دوري مسابقات",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈtʊrnəmənt",
@@ -80733,13 +80733,13 @@
       "ar": "تُونَمَنت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "travelling",
-    "meaning": "السفر",
-    "pos": "",
+    "meaning": "السفر / مسافر (الصيغة البريطانية لـ traveling)",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈtrævəlɪŋ",
@@ -80750,13 +80750,13 @@
       "ar": "ترَاڤَلِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "confessed",
-    "meaning": "معترف",
-    "pos": "",
+    "meaning": "اعترفَ / أقرّ",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "kənˈfɛst",
@@ -80767,13 +80767,13 @@
       "ar": "كَنفِست"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "roast",
-    "meaning": "الشواء",
-    "pos": "",
+    "meaning": "يشوي (في الفرن) / مشوي / يحمّص (قهوة)",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈroʊst",
@@ -80784,13 +80784,13 @@
       "ar": "رُوست"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "flood",
-    "meaning": "الفيضان",
-    "pos": "",
+    "meaning": "فيضان / يغمر / يتدفّق بغزارة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈfləd",
@@ -80801,13 +80801,13 @@
       "ar": "فلَد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "harbor",
-    "meaning": "الميناء",
-    "pos": "",
+    "meaning": "ميناء / مرفأ / يؤوي أو يضمر (شعورًا)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈhɑrbɝ",
@@ -80818,13 +80818,13 @@
       "ar": "هَابَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "lola",
-    "meaning": "لولا",
-    "pos": "",
+    "meaning": "لولا (اسم عَلَم Lola)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈloʊlə",
@@ -80832,13 +80832,13 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "mansion",
-    "meaning": "القصر",
-    "pos": "",
+    "meaning": "قصر / فيلا فخمة كبيرة",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈmænʃən",
@@ -80849,13 +80849,13 @@
       "ar": "مَانشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "mademoiselle",
-    "meaning": "آنسة",
-    "pos": "",
+    "meaning": "آنسة (لقب فرنسي للسيدات غير المتزوجات)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˌmædəməˈzɛl",
@@ -80866,13 +80866,13 @@
       "ar": "مَادَمَزِل"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "auction",
-    "meaning": "المزاد",
-    "pos": "",
+    "meaning": "مزاد علني / يبيع بالمزاد",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈɑkʃən",
@@ -80883,13 +80883,13 @@
       "ar": "أُوكشَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "desires",
-    "meaning": "الرغبات",
-    "pos": "",
+    "meaning": "رغبات / يرغب في",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "dɪˈzaɪɝz",
@@ -80900,13 +80900,13 @@
       "ar": "دِزَايَز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "bachelor",
-    "meaning": "الأعزب",
-    "pos": "",
+    "meaning": "أعزب / درجة البكالوريوس (bachelor's degree)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈbætʃəlɝ",
@@ -80917,13 +80917,13 @@
       "ar": "بَاتشَلَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "haunted",
-    "meaning": "مطارد",
-    "pos": "",
+    "meaning": "مسكون بالأشباح / تطارده ذكريات أو مخاوف",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈhɔntɪd",
@@ -80934,13 +80934,13 @@
       "ar": "هُونتِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "distracted",
-    "meaning": "صرف إنتباهه",
-    "pos": "",
+    "meaning": "مشتَّت الانتباه / شارد الذهن",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "dɪˈstræktəd",
@@ -80951,13 +80951,13 @@
       "ar": "دِسترَاكتِد"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "smashed",
-    "meaning": "محطّم",
-    "pos": "",
+    "meaning": "محطَّم / حطّمَ / ثمل جدًا (عامية)",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈsmæʃt",
@@ -80968,13 +80968,13 @@
       "ar": "سمَاشت"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "rodney",
-    "meaning": "رودني",
-    "pos": "",
+    "meaning": "رودني (اسم عَلَم Rodney)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈrɑdni",
@@ -80982,7 +80982,7 @@
     },
     "uk": null,
     "needs_review": true,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
@@ -81004,8 +81004,8 @@
   },
   {
     "word": "champ",
-    "meaning": "البطل",
-    "pos": "",
+    "meaning": "بطل (اختصار champion)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈtʃæmp",
@@ -81016,13 +81016,13 @@
       "ar": "تشَامپ"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "allows",
-    "meaning": "يسمح",
-    "pos": "",
+    "meaning": "يسمح بـ / يتيح (للمفرد الغائب)",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "əˈlaʊz",
@@ -81033,13 +81033,13 @@
       "ar": "أَلَاوز"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "shotgun",
-    "meaning": "البندقية",
-    "pos": "",
+    "meaning": "بندقية صيد (شوتجن)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈʃɑtˌɡən",
@@ -81050,13 +81050,13 @@
       "ar": "شُتجَن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "donkey",
-    "meaning": "الحمار",
-    "pos": "",
+    "meaning": "حمار",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈdɑŋki",
@@ -81067,13 +81067,13 @@
       "ar": "دُنكِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "pointing",
-    "meaning": "الإشارة",
-    "pos": "",
+    "meaning": "يشير إلى / الإشارة",
+    "pos": "verb",
     "field": "general",
     "us": {
       "ipa": "ˈpɔɪntɪŋ",
@@ -81084,13 +81084,13 @@
       "ar": "پُوينتِن"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "butler",
-    "meaning": "رئيس الخدم",
-    "pos": "",
+    "meaning": "رئيس الخدم (في منزل كبير)",
+    "pos": "noun",
     "field": "general",
     "us": {
       "ipa": "ˈbətlɝ",
@@ -81101,13 +81101,13 @@
       "ar": "بَتلَه"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
     "word": "dizzy",
-    "meaning": "مشوش",
-    "pos": "",
+    "meaning": "دائخ / يشعر بدوار",
+    "pos": "adjective",
     "field": "general",
     "us": {
       "ipa": "ˈdɪzi",
@@ -81118,7 +81118,7 @@
       "ar": "دِزِي"
     },
     "needs_review": false,
-    "meaning_reviewed": false,
+    "meaning_reviewed": true,
     "auto_classified": false
   },
   {
