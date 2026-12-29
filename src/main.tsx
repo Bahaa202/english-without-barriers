@@ -8,6 +8,7 @@ import "./index.css";
 import App from "./App";
 import AssessmentCenter from "./AssessmentCenter";
 import { sentences } from "./content";
+import { SpeedToggle, speakOnce, speakTwice, useSpeechRate } from "./speechRate";
 
 class ErrorBoundary extends Component<{ children: ReactNode }, { hasError: boolean; message: string }> {
   state = { hasError: false, message: "" };
@@ -45,17 +46,6 @@ class ErrorBoundary extends Component<{ children: ReactNode }, { hasError: boole
   }
 }
 
-function say(text: string, lang: string, rate = 0.85) {
-  if (!("speechSynthesis" in window)) return;
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = lang;
-  u.rate = rate;
-  const voice = speechSynthesis.getVoices().find(v => v.lang.replace("_", "-") === lang);
-  if (voice) u.voice = voice;
-  speechSynthesis.cancel();
-  speechSynthesis.speak(u);
-}
-
 const SENTENCE_TRACKS = [
   ["all", "الكل"],
   ["interviews", "المقابلات"],
@@ -71,7 +61,7 @@ const SENTENCE_TRACKS = [
 function SentencesTab() {
   const [track, setTrack] = useState("all");
   const [q, setQ] = useState("");
-  const [slow, setSlow] = useState(false);
+  const [speed, setSpeed] = useSpeechRate();
 
   const shown = sentences.filter(s =>
     (track === "all" || s.track === track) &&
@@ -99,10 +89,7 @@ function SentencesTab() {
 
       <div className="tools">
         <input value={q} onChange={e => setQ(e.target.value)} placeholder="دوّر في الجمل بالعربي أو الإنجليزي..." aria-label="بحث في الجمل" />
-        <label className="slow-toggle">
-          <input type="checkbox" checked={slow} onChange={e => setSlow(e.target.checked)} />
-          نطق بطيء
-        </label>
+        <SpeedToggle speed={speed} onChange={setSpeed} />
       </div>
 
       <section className="grid">
@@ -113,8 +100,14 @@ function SentencesTab() {
             </div>
             <h2 dir="ltr" style={{ fontSize: "1.08rem" }}>{s.en}</h2>
             <p className="meaning">{s.ar}</p>
-            <button className="uk" onClick={() => say(s.en, "en-GB", slow ? 0.6 : 0.9)}><b>UK ▶</b><span>استماع بريطاني</span></button>
-            <button className="us" onClick={() => say(s.en, "en-US", slow ? 0.6 : 0.9)}><b>US ▶</b><span>استماع أمريكي</span></button>
+            <div className="accent-row">
+              <button className="uk" onClick={() => speakOnce(s.en, "en-GB", speed)}><b>UK ▶</b><span>استماع بريطاني</span></button>
+              <button type="button" className="repeat-btn" title="تكرار UK مرتين للتدريب" aria-label="تكرار UK مرتين" onClick={() => speakTwice(s.en, "en-GB", speed)} dir="ltr">×2</button>
+            </div>
+            <div className="accent-row">
+              <button className="us" onClick={() => speakOnce(s.en, "en-US", speed)}><b>US ▶</b><span>استماع أمريكي</span></button>
+              <button type="button" className="repeat-btn" title="تكرار US مرتين للتدريب" aria-label="تكرار US مرتين" onClick={() => speakTwice(s.en, "en-US", speed)} dir="ltr">×2</button>
+            </div>
             <VoiceRecorder />
           </article>
         ))}

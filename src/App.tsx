@@ -1,5 +1,6 @@
 import Coach from "./Coach";
 import { useEffect, useRef, useState } from "react";
+import { SpeedToggle, speakOnce, speakTwice, useSpeechRate } from "./speechRate";
 
 type Accent = { ipa: string; ar: string } | null;
 type Word = {
@@ -47,17 +48,6 @@ type MedIndex = {
   specialties: MedSubMeta[];
 };
 
-function speak(text: string, lang: "en-GB" | "en-US", rate: number) {
-  if (!("speechSynthesis" in window)) return alert("المتصفح ده مش بيدعم النطق");
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = lang;
-  u.rate = rate;
-  const voice = speechSynthesis.getVoices().find(v => v.lang.replace("_", "-") === lang);
-  if (voice) u.voice = voice;
-  speechSynthesis.cancel();
-  speechSynthesis.speak(u);
-}
-
 function loadSaved(): string[] {
   try { return JSON.parse(localStorage.getItem("saved") ?? "[]"); }
   catch { return []; }
@@ -75,7 +65,7 @@ export default function App() {
   const [medSub, setMedSub] = useState("all");
   const [loadedMedSubs, setLoadedMedSubs] = useState<Record<string, Word[]>>({});
   const loadingMedRef = useRef<Set<string>>(new Set());
-  const [slow, setSlow] = useState(false);
+  const [speed, setSpeed] = useSpeechRate();
   const [reviewedOnly, setReviewedOnly] = useState(false);
   const [saved, setSaved] = useState(loadSaved);
   const [limit, setLimit] = useState(60);
@@ -304,10 +294,7 @@ export default function App() {
           placeholder="دوّر بالعربي أو الإنجليزي..."
           aria-label="بحث"
         />
-        <label className="slow-toggle">
-          <input type="checkbox" checked={slow} onChange={e => setSlow(e.target.checked)} />
-          نطق بطيء
-        </label>
+        <SpeedToggle speed={speed} onChange={setSpeed} />
         <label className="slow-toggle" title="إخفاء المعاني الآلية من FreeDict التي لم تُراجع بعد">
           <input
             type="checkbox"
@@ -335,15 +322,26 @@ export default function App() {
             </div>
             <p className="meaning">{w.meaning}</p>
             {(["uk", "us"] as const).map(a => (
-              <button
-                key={a}
-                className={a}
-                onClick={() => speak(w.word, a === "uk" ? "en-GB" : "en-US", slow ? 0.6 : 0.95)}
-              >
-                <b>{a.toUpperCase()} ▶</b>
-                <span>{w[a]?.ar ?? "تحت المراجعة"}</span>
-                <small dir="ltr">{w[a] ? `/${w[a]?.ipa}/` : ""}</small>
-              </button>
+              <div key={a} className="accent-row">
+                <button
+                  className={a}
+                  onClick={() => speakOnce(w.word, a === "uk" ? "en-GB" : "en-US", speed)}
+                >
+                  <b>{a.toUpperCase()} ▶</b>
+                  <span>{w[a]?.ar ?? "تحت المراجعة"}</span>
+                  <small dir="ltr">{w[a] ? `/${w[a]?.ipa}/` : ""}</small>
+                </button>
+                <button
+                  type="button"
+                  className="repeat-btn"
+                  title={`تكرار ${a.toUpperCase()} مرتين للتدريب (Shadowing)`}
+                  aria-label={`تكرار النطق ${a.toUpperCase()} مرتين`}
+                  onClick={() => speakTwice(w.word, a === "uk" ? "en-GB" : "en-US", speed)}
+                  dir="ltr"
+                >
+                  ×2
+                </button>
+              </div>
             ))}
             <footer>
               <a

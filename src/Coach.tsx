@@ -9,6 +9,35 @@ type Cup = {
   met: boolean;
 };
 
+type TestAttempt = {
+  passed?: boolean;
+  mode?: string;
+  percent?: number;
+  weakTopics?: { topic: string; missed: number; total: number }[];
+};
+
+const GRAMMAR_TOTAL = 26;
+const PRON_TOTAL = 8;
+const INTERVIEW_TOTAL = 38;
+
+function estimateCefr(grammarPassed: number, hasStrongTest: boolean): { level: string; label: string } {
+  if (grammarPassed >= 24 && hasStrongTest) return { level: "C2", label: "إتقان متقدم" };
+  if (grammarPassed >= 19) return { level: "C1", label: "متقدم" };
+  if (grammarPassed >= 14) return { level: "B2", label: "فوق المتوسط" };
+  if (grammarPassed >= 9) return { level: "B1", label: "متوسط" };
+  if (grammarPassed >= 4) return { level: "A2", label: "أساسي متقدم" };
+  return { level: "A1", label: "تأسيسي" };
+}
+
+function readArray(key: string): unknown[] {
+  try {
+    const parsed = JSON.parse(localStorage.getItem(key) ?? "[]");
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+}
+
 function updateStreak(): { streak: number; gapDays: number } {
   const today = new Date().toISOString().slice(0, 10);
   const last = localStorage.getItem("ewb_last_day");
@@ -33,16 +62,47 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
   const [name, setName] = useState(() => localStorage.getItem("name") ?? "");
   const [draft, setDraft] = useState("");
   const [popup, setPopup] = useState<string | null>(null);
+  const [showDash, setShowDash] = useState(false);
   const [streakInfo] = useState(updateStreak);
   const prevSavedCount = useRef(saved.length);
 
   const n = saved.length;
-  const grammarPassed = Number(localStorage.getItem("grammar") ?? 0);
-  let testPassed = false;
-  try {
-    const hist = JSON.parse(localStorage.getItem("ewb_test_history") ?? "[]") as { passed?: boolean; mode?: string }[];
-    testPassed = Array.isArray(hist) && hist.some(h => h.passed && (h.mode === "mini" || h.mode === "comprehensive"));
-  } catch {}
+  const passedIds = readArray("grammar_passed_ids");
+  const grammarPassed = Math.max(Number(localStorage.getItem("grammar") ?? 0), passedIds.length);
+  const grammarRemaining = Math.max(0, GRAMMAR_TOTAL - grammarPassed);
+  const pronDone = readArray("pron_done").length;
+  const interviewDone = readArray("ewb_interview_done").length;
+
+  const history = readArray("ewb_test_history") as TestAttempt[];
+  const testsCount = history.length;
+  const passedTests = history.filter(h => h.passed).length;
+  const failedTests = testsCount - passedTests;
+  const percents = history.map(h => (typeof h.percent === "number" ? h.percent : 0));
+  const avgScore = testsCount > 0 ? Math.round(percents.reduce((a, b) => a + b, 0) / testsCount) : 0;
+  const bestScore = testsCount > 0 ? Math.max(...percents) : 0;
+  const testPassed = history.some(h => h.passed && (h.mode === "mini" || h.mode === "comprehensive"));
+
+  // Aggregate weak grammar topics across all attempts
+  const weakMap = new Map<string, number>();
+  for (const h of history) {
+    if (!Array.isArray(h.weakTopics)) continue;
+    for (const wt of h.weakTopics) {
+      if (!wt?.topic || !wt.missed) continue;
+      weakMap.set(wt.topic, (weakMap.get(wt.topic) ?? 0) + wt.missed);
+    }
+  }
+  const weakTopics = [...weakMap.entries()]
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 5);
+
+  const cefr = estimateCefr(grammarPassed, testPassed);
+
+  // Weighted overall learning progress (transparent local formula)
+  const wordScore = Math.min(1, n / 200);
+  const grammarScore = Math.min(1, grammarPassed / GRAMMAR_TOTAL);
+  const pronScore = Math.min(1, pronDone / PRON_TOTAL);
+  const intScore = Math.min(1, interviewDone / INTERVIEW_TOTAL);
+  const overallPct = Math.round((wordScore * 0.25 + grammarScore * 0.45 + pronScore * 0.15 + intScore * 0.15) * 100);
 
   const cups: Cup[] = [
     { id: "b1", emoji: "🥉", tier: "برونزية", title: "أول 5 كلمات", met: n >= 5 },
@@ -62,15 +122,13 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
   const earnedKey = earned.map(c => c.id).join(",");
   const nextMilestone = (Math.floor(n / 10) + 1) * 10;
 
-  // Milestone pop-ups when user saves words or unlocks a new cup
   useEffect(() => {
     if (!name) return;
     const prev = prevSavedCount.current;
     prevSavedCount.current = n;
 
     const seenKey = "ewb_seen_cups";
-    let seenCups: string[] = [];
-    try { seenCups = JSON.parse(localStorage.getItem(seenKey) ?? "[]"); } catch {}
+    const seenCups = readArray(seenKey) as string[];
 
     const newlyEarned = earned.filter(c => !seenCups.includes(c.id));
     if (newlyEarned.length > 0) {
@@ -89,7 +147,6 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
     }
   }, [n, name, earnedKey, nextMilestone]);
 
-  // Comeback popup once per session if user returned after 2+ days
   useEffect(() => {
     if (!name || streakInfo.gapDays < 2) return;
     const shown = sessionStorage.getItem("ewb_comeback_shown");
@@ -124,9 +181,10 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
   }
 
   let tip = "";
-  if (n === 0) tip = "ابدأ بحفظ أول 5 كلمات في مجال شغلك عشان تفتح أول كأس برونزية 🥉.";
+  if (weakTopics.length > 0) tip = `أكتر نقطة محتاجة مراجعة حاليًا: «${weakTopics[0][0]}» — ارجع لدرسها في تبويب القواعد وجرّب الكويز تاني.`;
+  else if (n === 0) tip = "ابدأ بحفظ أول 5 كلمات في مجال شغلك عشان تفتح أول كأس برونزية 🥉.";
   else if (grammarPassed === 0) tip = "ممتاز في الكلمات! جرّب تبويب «القواعد» وابدأ بدرس Present Simple.";
-  else if (grammarPassed < 3) tip = `قطعت شوط حلو في القواعد (${grammarPassed}/26). كمّل درس جديد النهارده!`;
+  else if (grammarPassed < 3) tip = `قطعت شوط حلو في القواعد (${grammarPassed}/${GRAMMAR_TOTAL}). كمّل درس جديد النهارده!`;
   else tip = `أداءك قوي جدًا! فاضلك ${nextMilestone - n} كلمة للوصول لـ ${nextMilestone} كلمة محفوظة.`;
 
   function exportProgress() {
@@ -134,16 +192,16 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
       app: "english-without-barriers",
       exported_at: new Date().toISOString(),
       name: localStorage.getItem("name") ?? "",
-      saved: JSON.parse(localStorage.getItem("saved") ?? "[]"),
+      saved: readArray("saved"),
       grammar: Number(localStorage.getItem("grammar") ?? 0),
-      grammar_passed_ids: JSON.parse(localStorage.getItem("grammar_passed_ids") ?? "[]"),
-      grammar_read: JSON.parse(localStorage.getItem("grammar_read") ?? "[]"),
-      pron_done: JSON.parse(localStorage.getItem("pron_done") ?? "[]"),
+      grammar_passed_ids: readArray("grammar_passed_ids"),
+      grammar_read: readArray("grammar_read"),
+      pron_done: readArray("pron_done"),
       ewb_streak: Number(localStorage.getItem("ewb_streak") ?? 0),
       ewb_last_day: localStorage.getItem("ewb_last_day") ?? "",
-      ewb_seen_cups: JSON.parse(localStorage.getItem("ewb_seen_cups") ?? "[]"),
-      ewb_interview_done: JSON.parse(localStorage.getItem("ewb_interview_done") ?? "[]"),
-      ewb_test_history: JSON.parse(localStorage.getItem("ewb_test_history") ?? "[]"),
+      ewb_seen_cups: readArray("ewb_seen_cups"),
+      ewb_interview_done: readArray("ewb_interview_done"),
+      ewb_test_history: readArray("ewb_test_history"),
     };
     const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
     const url = URL.createObjectURL(blob);
@@ -191,16 +249,35 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
       <div className="coach-top">
         <div>
           <strong>نورت يا {name} 👋</strong>
-          <span className="pill subtle">🔥 سلسلة: {streakInfo.streak} يوم</span>
-          <span className="pill subtle">🏆 {earned.length}/{cups.length} كؤوس</span>
+          <span className="pill" title="تقدير تقريبي بناءً على الدروس المجتازة محليًا">المستوى: <span dir="ltr">{cefr.level}</span></span>
+          <span className="pill subtle">🔥 {streakInfo.streak} يوم</span>
+          <span className="pill subtle">🏆 {earned.length}/{cups.length}</span>
         </div>
-        <span className="coach-note">رفيق محلي ذكي (<span dir="ltr">$0</span> — بدون API مدفوع)</span>
+        <span className="coach-note">تقدمك محفوظ محليًا (<span dir="ltr">$0</span> — بدون سيرفر)</span>
       </div>
 
-      <p>{n === 0 ? `يلا يا ${name}، حفظت 0 من ${total} كلمة.` : `آخر كلمة حفظتها: ${saved[n - 1]} • معاك ${n} من ${total}.`}</p>
+      <div className="coach-kpis" aria-label="ملخّص التقدّم">
+        <div className="kpi-item">
+          <b dir="ltr">{grammarPassed}/{GRAMMAR_TOTAL}</b>
+          <span>دروس قواعد مجتازة</span>
+        </div>
+        <div className="kpi-item">
+          <b dir="ltr">{n}</b>
+          <span>كلمة محفوظة (من {total})</span>
+        </div>
+        <div className="kpi-item">
+          <b dir="ltr">{testsCount > 0 ? `${avgScore}%` : "—"}</b>
+          <span>متوسط الاختبارات ({testsCount})</span>
+        </div>
+        <div className="kpi-item">
+          <b dir="ltr">{overallPct}%</b>
+          <span>التقدّم العام</span>
+        </div>
+      </div>
+
       <div className="coach-progress-wrap">
-        <progress value={n} max={nextMilestone} aria-label="التقدم نحو الهدف التالي" />
-        <small dir="ltr">{n} / {nextMilestone}</small>
+        <progress value={overallPct} max={100} aria-label="التقدم العام في المنصة" />
+        <small dir="ltr">{overallPct}%</small>
       </div>
       <div className="coach-tip-box">💡 {tip}</div>
 
@@ -213,8 +290,11 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
       </div>
 
       <div className="backup-row">
+        <button type="button" className="btn-ghost" onClick={() => setShowDash(v => !v)} aria-expanded={showDash}>
+          {showDash ? "▲ إخفاء لوحة التقدّم" : "📊 لوحة التقدّم ونقاط الضعف"}
+        </button>
         <button type="button" className="btn-ghost" onClick={exportProgress}>
-          ⬇ تصدير تقدمك (نسخة احتياطية)
+          ⬇ تصدير تقدمك
         </button>
         <label className="btn-ghost import-label">
           ⬆ استيراد تقدم
@@ -226,6 +306,55 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
           />
         </label>
       </div>
+
+      {showDash && (
+        <section className="coach-dashboard" aria-label="لوحة التقدم التفصيلية">
+          <div className="dash-grid">
+            <div className="dash-card">
+              <h4>المستوى والدروس</h4>
+              <p>مستواك التقديري: <strong>{cefr.level} ({cefr.label})</strong></p>
+              <ul>
+                <li>القواعد المكتملة: <b dir="ltr">{grammarPassed} / {GRAMMAR_TOTAL}</b> (المتبقي: <b dir="ltr">{grammarRemaining}</b>)</li>
+                <li>دروس النطق: <b dir="ltr">{pronDone} / {PRON_TOTAL}</b></li>
+                <li>أسئلة الإنترفيو المتدرَّب عليها: <b dir="ltr">{interviewDone} / {INTERVIEW_TOTAL}</b></li>
+                <li>الهدف التالي في الكلمات: <b dir="ltr">{n} / {nextMilestone}</b></li>
+              </ul>
+            </div>
+            <div className="dash-card">
+              <h4>نتائج الاختبارات (<span dir="ltr">85%+</span>)</h4>
+              {testsCount === 0 ? (
+                <p className="dash-muted">لسه ما خضتش أي اختبار في تبويب «اختبارات». ابدأ باختبار سريع 10 أسئلة عشان تظهرلك تحليلاتك!</p>
+              ) : (
+                <ul>
+                  <li>إجمالي المحاولات: <b dir="ltr">{testsCount}</b> (ناجح: <b dir="ltr">{passedTests}</b> • محتاج إعادة: <b dir="ltr">{failedTests}</b>)</li>
+                  <li>متوسط الدرجات: <b dir="ltr">{avgScore}%</b></li>
+                  <li>أعلى درجة: <b dir="ltr">{bestScore}%</b></li>
+                </ul>
+              )}
+            </div>
+          </div>
+
+          <div className="dash-card">
+            <h4>أضعف الموضوعات اللي محتاجة مراجعة</h4>
+            {weakTopics.length === 0 ? (
+              <p className="dash-muted">
+                {testsCount === 0
+                  ? "هتظهر هنا الموضوعات اللي تغلط فيها تلقائيًا بعد أول اختبار في تبويب «اختبارات»."
+                  : "ممتاز! مفيش نقاط ضعف متكررة مسجلة في محاولاتك الحالية 🎉"}
+              </p>
+            ) : (
+              <div className="weak-chips">
+                {weakTopics.map(([topic, missed]) => (
+                  <span key={topic} className="pill warn-pill">
+                    {topic} (<b dir="ltr">{missed}</b> خطأ)
+                  </span>
+                ))}
+              </div>
+            )}
+          </div>
+          <p className="dash-footnote">ملاحظة أمانة: المستوى التقديري والتوصيات بتتحسب محليًا بقواعد واضحة (Rule-Based) من سجل جهازك بدون AI مدفوع أو إرسال أي بيانات لسيرفر خارجي.</p>
+        </section>
+      )}
 
       {popup && (
         <Toast onClose={() => setPopup(null)}>

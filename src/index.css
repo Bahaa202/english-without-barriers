@@ -1488,6 +1488,153 @@ footer label:has(input:checked) {
 .ok-text { color: var(--ok-ink); }
 .assess-why { display: block; margin-top: 0.3rem; color: var(--muted); font-size: 0.82rem; }
 
+/* Speech Speed Toggle & Shadowing Repeat */
+.speed-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.2rem 0.35rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--card);
+}
+.speed-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink-2);
+  padding-inline: 0.25rem;
+}
+.speed-toggle button {
+  width: auto;
+  margin: 0;
+  padding: 0.28rem 0.5rem;
+  min-height: 1.85rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ink-2);
+  border: 1px solid transparent;
+  box-shadow: none;
+}
+.speed-toggle button.active {
+  background: var(--brand-soft);
+  color: var(--brand);
+  border-color: var(--brand);
+}
+.accent-row {
+  display: flex;
+  align-items: stretch;
+  gap: 0.38rem;
+  margin-top: 0.45rem;
+}
+.accent-row > button.uk,
+.accent-row > button.us {
+  flex: 1;
+  margin: 0;
+}
+.repeat-btn {
+  width: 2.55rem;
+  flex-shrink: 0;
+  margin: 0;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  font-weight: 800;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--subtle);
+  color: var(--ink-2);
+  box-shadow: none;
+}
+.repeat-btn:hover:not(:disabled) {
+  border-color: var(--brand);
+  color: var(--brand);
+  background: var(--brand-soft);
+}
+
+/* Coach Progress & Achievements Dashboard */
+.coach-kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(7.2rem, 1fr));
+  gap: 0.55rem;
+  margin: 0.75rem 0 0.55rem;
+}
+.kpi-item {
+  background: var(--subtle);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 0.55rem 0.65rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+  text-align: center;
+}
+.kpi-item b {
+  font-size: 1.08rem;
+  color: var(--brand);
+  line-height: 1.25;
+}
+.kpi-item span {
+  font-size: 0.74rem;
+  color: var(--ink-2);
+}
+.coach-dashboard {
+  margin-top: 0.85rem;
+  padding-top: 0.85rem;
+  border-top: 1px dashed var(--line-strong);
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.dash-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 0.65rem;
+}
+.dash-card {
+  background: var(--subtle);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 0.9rem;
+}
+.dash-card h4 {
+  margin: 0 0 0.45rem;
+  font-size: 0.9rem;
+  color: var(--ink);
+}
+.dash-card p {
+  margin: 0 0 0.35rem;
+  font-size: 0.84rem;
+  color: var(--ink-2);
+}
+.dash-card ul {
+  margin: 0;
+  padding-inline-start: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.84rem;
+  color: var(--ink-2);
+}
+.dash-muted {
+  color: var(--muted);
+  font-size: 0.82rem;
+  margin: 0;
+}
+.weak-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.dash-footnote {
+  margin: 0;
+  font-size: 0.74rem;
+  color: var(--muted);
+}
+
 /* Respect user reduced motion settings */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
