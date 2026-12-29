@@ -228,7 +228,7 @@ export default function App() {
         <div className="hero-stats" aria-label="ملخص التقدم والمنصة">
           <span>حفظت <strong>{saved.length}</strong> / <strong>{totalWords}</strong> كلمة</span>
           <span className="hero-dot" aria-hidden="true" />
-          <span><strong>{manifest?.tracks.length ?? 11}</strong> مسارات (<strong>7</strong> طبية · <strong>7</strong> هندسية · <strong>6</strong> علمية)</span>
+          <span><strong>{manifest?.tracks.length ?? 11}</strong> {(manifest?.tracks.length ?? 11) >= 11 ? "مسارًا" : "مسارات"} (<strong>7</strong> طبية · <strong>7</strong> هندسية · <strong>6</strong> علمية)</span>
           <span className="hero-dot" aria-hidden="true" />
           <span>مجاني ويعمل أوفلاين</span>
         </div>

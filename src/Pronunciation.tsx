@@ -247,7 +247,7 @@ export default function Pronunciation() {
     <main>
       <div className="page-intro">
         <h2>دروس النطق والأكسنت للمتحدث العربي (UK vs US)</h2>
-        <p>{LESSONS.length} قواعد نطق عملية تعالج أشهر الأخطاء اللي بتوقع الشباب في الإنترفيو. اضغط <b>UK</b> أو <b>US</b>، اختار السرعة أو التكرار <b>×2</b>، وكرّر بصوت عالي ورا النطق.</p>
+        <p>{LESSONS.length} {LESSONS.length >= 11 ? "قاعدة" : "قواعد"} نطق عملية تعالج أشهر الأخطاء اللي بتوقع الشباب في الإنترفيو. اضغط <b>UK</b> أو <b>US</b>، اختار السرعة أو التكرار <b>×2</b>، وكرّر بصوت عالي ورا النطق.</p>
         <div className="tools" style={{ marginBlock: "0.75rem 0" }}>
           <SpeedToggle speed={speed} onChange={setSpeed} />
           <span className="pill">مكتمل: {doneIds.length} / {LESSONS.length}</span>

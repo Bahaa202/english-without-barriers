@@ -1268,7 +1268,7 @@ export default function InterviewSim() {
       <section className="box int-stage" key={current.id}>
         <div className="lesson-topbar">
           <span className="pill">
-            سؤال <span dir="ltr">{idx + 1} / {pool.length}</span>
+            سؤال {idx + 1} من {pool.length}
           </span>
           <div style={{ display: "flex", gap: "0.4rem", alignItems: "center" }}>
             <span className="pill subtle">{current.level}</span>
