@@ -89,3 +89,22 @@ synchronous motor,محرك تزامني,noun,engineering,electrical
 brushless motor,محرك بدون فرش (BLDC),noun,engineering,electrical
 diesel generator,مولّد ديزل احتياطي,noun,engineering,electrical
 transfer switch,مفتاح تحويل تلقائي (ATS),noun,engineering,electrical
+circuit diagram,مخطط دائرة كهربائية,noun,engineering,electrical
+bus duct,مجاري قضبان توزيع الكهرباء,noun,engineering,electrical
+panel board,لوحة توزيع كهربائية,noun,engineering,electrical
+ring main unit,وحدة ربط حلقي (RMU),noun,engineering,electrical
+step up transformer,محوّل رافع للجهد,noun,engineering,electrical
+step down transformer,محوّل خافض للجهد,noun,engineering,electrical
+current transformer,محوّل تيار (CT),noun,engineering,electrical
+voltage transformer,محوّل جهد (VT),noun,engineering,electrical
+protective relay,مرحّل حماية (ريليه وقاية),noun,engineering,electrical
+differential protection,وقاية تفاضلية,noun,engineering,electrical
+overcurrent,تيار زائد,noun,engineering,electrical
+short circuit rating,قدرة تحمّل تيار القصر,noun,engineering,electrical
+inrush current,تيار بدء / اندفاع لحظي,noun,engineering,electrical
+harmonic filter,مرشح توافقيات كهربائية,noun,engineering,electrical
+peak load,حمل الذروة,noun,engineering,electrical
+base load,الحمل الأساسي للشبكة,noun,engineering,electrical
+lux level,شدة الإضاءة (باللوكس),noun,engineering,electrical
+emergency lighting,إضاءة الطوارئ,noun,engineering,electrical
+lightning protection,نظام الحماية من الصواعق,noun,engineering,electrical

@@ -89,3 +89,23 @@ tunneling,نفق كمّي,noun,science,physics
 reynolds number,رقم رينولدز (لنوع السريان),noun,science,physics
 bernoulli,مبدأ برنولي (للضغط والسرعة),noun,science,physics
 thermal conductivity,الموصلية الحرارية,noun,science,physics
+escape velocity,سرعة الإفلات من الجاذبية,noun,science,physics
+orbital period,الزمن الدوري للمدار,noun,science,physics
+angular acceleration,تسارع زاوي,noun,science,physics
+moment of inertia,عزم القصور الذاتي,noun,science,physics
+hookes law,قانون هوك للمرونة,noun,science,physics
+snells law,قانون سنيل لانكسار الضوء,noun,science,physics
+brewsters angle,زاوية بروستر للاستقطاب,noun,science,physics
+refractive index,معامل الانكسار,noun,science,physics
+total internal reflection,انعكاس كلي داخلي,noun,science,physics
+blackbody radiation,إشعاع الجسم الأسود,noun,science,physics
+compton scattering,تشتت كومبتون,noun,science,physics
+de broglie wavelength,طول موجة دي برولي,noun,science,physics
+heisenberg uncertainty,مبدأ عدم اليقين لهايزنبرج,noun,science,physics
+eigenstate,حالة ذاتية (كمومية),noun,science,physics
+quantum entanglement,التشابك الكمومي,noun,science,physics
+magnetic flux,تدفق مغناطيسي,noun,science,physics
+eddy current,تيار دوّامي,noun,science,physics
+lorentz force,قوة لورنتز الكهرومغناطيسية,noun,science,physics
+carnot cycle,دورة كارنو الحرارية,noun,science,physics
+latent heat,حرارة كامنة (لتغيير الحالة),noun,science,physics

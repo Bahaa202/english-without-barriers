@@ -214,26 +214,28 @@ def main():
     with open(idx_path, "w", encoding="utf-8") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=2)
 
-    # Re-sync medical subspecialty JSON files + medical/index.json
-    med_idx_path = os.path.join(MED_DIR, "index.json")
-    if os.path.exists(med_idx_path):
-        with open(med_idx_path, encoding="utf-8") as f:
-            med_idx = json.load(f)
-        med_items = by_field.get("medical", [])
-        by_sub = {}
-        for w in med_items:
-            by_sub.setdefault(w.get("subspecialty", ""), []).append(w)
-        for s in med_idx["specialties"]:
-            s_items = by_sub.get(s["id"], [])
-            spath = os.path.join(MED_DIR, os.path.basename(s["file"]))
-            with open(spath, "w", encoding="utf-8") as f:
-                json.dump(s_items, f, ensure_ascii=False, separators=(",", ":"))
-            s["count"] = len(s_items)
-            s["needs_review"] = sum(1 for x in s_items if x.get("needs_review"))
-            s["bytes"] = os.path.getsize(spath)
-        med_idx["total_words"] = len(med_items)
-        with open(med_idx_path, "w", encoding="utf-8") as f:
-            json.dump(med_idx, f, ensure_ascii=False, indent=2)
+    # Re-sync all subspecialty JSON files + index.json (medical, engineering, science)
+    for sub_field in ("medical", "engineering", "science"):
+        sub_dir = os.path.join(TRACKS_DIR, sub_field)
+        sub_idx_path = os.path.join(sub_dir, "index.json")
+        if os.path.exists(sub_idx_path):
+            with open(sub_idx_path, encoding="utf-8") as f:
+                sub_idx = json.load(f)
+            sub_items = by_field.get(sub_field, [])
+            by_sub = {}
+            for w in sub_items:
+                by_sub.setdefault(w.get("subspecialty", ""), []).append(w)
+            for s in sub_idx["specialties"]:
+                s_items = by_sub.get(s["id"], [])
+                spath = os.path.join(sub_dir, os.path.basename(s["file"]))
+                with open(spath, "w", encoding="utf-8") as f:
+                    json.dump(s_items, f, ensure_ascii=False, separators=(",", ":"))
+                s["count"] = len(s_items)
+                s["needs_review"] = sum(1 for x in s_items if x.get("needs_review"))
+                s["bytes"] = os.path.getsize(spath)
+            sub_idx["total_words"] = len(sub_items)
+            with open(sub_idx_path, "w", encoding="utf-8") as f:
+                json.dump(sub_idx, f, ensure_ascii=False, indent=2)
 
     remaining_uk = sum(1 for w in master if not w.get("uk"))
     remaining_us = sum(1 for w in master if not w.get("us"))

@@ -89,3 +89,23 @@ plinth,قاعدة / وزرة سفلية للمبنى,noun,engineering,civil
 parabolic arch,قوس إنشائي متكافئ,noun,engineering,civil
 cantilever bridge,كوبري كابولي,noun,engineering,civil
 roadbed,جسم الطريق الترابي,noun,engineering,civil
+wind load,حمل الرياح (المؤثر على المبنى),noun,engineering,civil
+seismic load,حمل الزلازل (القوة الزلزالية التصميمية),noun,engineering,civil
+core wall,حائط قلب خرساني (مقاوم للزلازل والرياح),noun,engineering,civil
+shear wall,حائط قص خرساني,noun,engineering,civil
+drop panel,سقوط سقف خرساني حول العمود,noun,engineering,civil
+flat slab,بلاطة لا كمرية (فلات سلاب),noun,engineering,civil
+hollow block,طوب أو بلاطة مفرّغة (هولو بلوك),noun,engineering,civil
+tie beam,ميدة / سمل رابط بين القواعد,noun,engineering,civil
+strap beam,كمرة شدادة رابطة لقواعد الجار,noun,engineering,civil
+pile cap,هامة / قبعة خوازيق,noun,engineering,civil
+anchor bolt,مسمار تثبيت (أنكور بولت),noun,engineering,civil
+bar bending schedule,جدول تفريد حديد التسليح,noun,engineering,civil
+concrete vibrator,هزاز خرسانة,noun,engineering,civil
+waterstop,شريط مانع لتسرب المياه في الفواصل,noun,engineering,civil
+bitumen,بيتومين (مادة عازلة وإسفلتية),noun,engineering,civil
+geotextile,نسيج جيوتكستايل (لفصل وتدعيم التربة),noun,engineering,civil
+gabion,سلة حجرية شبكية (جابيون لحماية الميول),noun,engineering,civil
+rip rap,دبش حماية من تآكل المياه,noun,engineering,civil
+total station,جهاز التوتال ستيشن المساحي,noun,engineering,civil
+leveling,ميزانية مساحية (قياس المناسيب),noun,engineering,civil

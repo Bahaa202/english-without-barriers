@@ -88,3 +88,23 @@ checksum,مجموع تحقّق لكشف تلف البيانات,noun,engineering
 signal to noise,نسبة الإشارة إلى الضوضاء,noun,engineering,electronics
 phase shift,إزاحة طور الموجة,noun,engineering,electronics
 jitter,تذبذب طفيف في توقيت الإشارة,noun,engineering,electronics
+impedance matching,مواءمة الممانعة,noun,engineering,electronics
+reflection coefficient,معامل الانعكاس للموجة,noun,engineering,electronics
+standing wave ratio,نسبة الموجة الموقوفة (VSWR),noun,engineering,electronics
+link budget,ميزانية وصلة الاتصال,noun,engineering,electronics
+path loss,فقد المسار اللاسلكي,noun,engineering,electronics
+fading,تلاشي الإشارة اللاسلكية,noun,engineering,electronics
+multipath,تعدّد المسارات للإشارة,noun,engineering,electronics
+beamforming,تشكيل الحزمة الهوائية,noun,engineering,electronics
+phased array,مصفوفة هوائيات طورية,noun,engineering,electronics
+quadrature modulation,تضمين تربيعي (QAM),noun,engineering,electronics
+frequency hopping,قفز ترددي,noun,engineering,electronics
+spread spectrum,طيف منتشر,noun,engineering,electronics
+channel coding,ترميز القناة (لتصحيح الأخطاء),noun,engineering,electronics
+forward error correction,تصحيح الأخطاء الأمامي (FEC),noun,engineering,electronics
+interleaving,تشابك البيانات (لتقليل أخطاء الرشقات),noun,engineering,electronics
+clock recovery,استعادة إشارة الساعة,noun,engineering,electronics
+phase locked loop,حلقة مغلقة الطور (PLL),noun,engineering,electronics
+bandpass filter,مرشح تمرير نطاق ترددي,noun,engineering,electronics
+notch filter,مرشح إزالة تردد معين,noun,engineering,electronics
+spectrum analyzer,محلل الطيف الترددي,noun,engineering,electronics

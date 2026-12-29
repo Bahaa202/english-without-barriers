@@ -89,3 +89,23 @@ octane number,رقم الأوكتان (جودة البنزين),noun,engineering
 cetane number,رقم السيتان (جودة السولار),noun,engineering,chemical
 flare stack,مدخنة شعلة حرق الغازات,noun,engineering,chemical
 containment,حوض احتواء لمنع تسرب الكيماويات,noun,engineering,chemical
+mass transfer,انتقال الكتلة,noun,engineering,chemical
+heat transfer coefficient,معامل انتقال الحرارة,noun,engineering,chemical
+residence time,زمن البقاء داخل المفاعل,noun,engineering,chemical
+plug flow reactor,مفاعل جريان سدادِي (PFR),noun,engineering,chemical
+batch reactor,مفاعل دفعات (Batch),noun,engineering,chemical
+fluidized bed,طبقة مميّعة,noun,engineering,chemical
+packed bed,طبقة محشوة,noun,engineering,chemical
+steam reforming,إصلاح بالبخار (لإنتاج الهيدروجين),noun,engineering,chemical
+catalytic converter,محوّل حفّاز,noun,engineering,chemical
+distillate,المقطّر (الناتج العلوي من التقطير),noun,engineering,chemical
+bottoms,المنتج السفلي في برج التقطير,noun,engineering,chemical
+azeotrope,مخلوط أزيوتروبي (ثابت درجة الغليان),noun,engineering,chemical
+dew point,نقطة الندى,noun,engineering,chemical
+bubble point,نقطة الفقاعة (بدء الغليان),noun,engineering,chemical
+check valve flange,شفة صمام عدم رجوع,noun,engineering,chemical
+rupture disc,قرص انفجار (للحماية من الضغط الزائد),noun,engineering,chemical
+steam header,مجمّع بخار رئيسي,noun,engineering,chemical
+cooling water loop,دائرة مياه التبريد,noun,engineering,chemical
+cathodic protection,حماية كاثودية ضد التآكل,noun,engineering,chemical
+safety interlock,قفل أمان مترابط آليًا,noun,engineering,chemical

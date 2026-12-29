@@ -87,3 +87,23 @@ cover crop,محصول غطاء لحماية التربة,noun,science,environmen
 intercropping,الزراعة البينية (أكثر من محصول معًا),noun,science,environmental
 precision agriculture,الزراعة الدقيقة (بالحساسات والبيانات),noun,science,environmental
 drip tape,خراطيم الري بالتنقيط,noun,science,environmental
+greenhouse effect,ظاهرة الاحتباس الحراري,noun,science,environmental
+radiative forcing,القسر الإشعاعي المناخي,noun,science,environmental
+albedo,معامل انعكاس سطح الأرض (ألبيدو),noun,science,environmental
+thermal inversion,انقلاب حراري (يحبس التلوث),noun,science,environmental
+photochemical smog,ضباب دخاني كيميائي ضوئي,noun,science,environmental
+heavy metals,معادن ثقيلة ملوِّثة,noun,science,environmental
+bioaccumulation,تراكم حيوي للملوّثات,noun,science,environmental
+biomagnification,تضخّم حيوي عبر السلسلة الغذائية,noun,science,environmental
+point source pollution,تلوث محدد المصدر,noun,science,environmental
+nonpoint source,تلوث منتشر غير محدد المصدر,noun,science,environmental
+life cycle assessment,تقييم دورة الحياة البيئية (LCA),noun,science,environmental
+carrying capacity,القدرة الاستيعابية للنظام البيئي,noun,science,environmental
+ecological footprint,البصمة البيئية,noun,science,environmental
+water scarcity,ندرة المياه,noun,science,environmental
+soil compaction,تضاغط التربة الزراعية,noun,science,environmental
+integrated pest management,مكافحة متكاملة للآفات (IPM),noun,science,environmental
+zero tillage,الزراعة بدون حرث,noun,science,environmental
+rainwater harvesting,حصاد مياه الأمطار,noun,science,environmental
+desalination brine,مياه راجعة عالية الملوحة من التحلية,noun,science,environmental
+renewable portfolio,مزيج الطاقة المتجددة,noun,science,environmental

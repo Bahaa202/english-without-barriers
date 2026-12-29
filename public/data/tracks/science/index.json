@@ -1,53 +1,53 @@
 {
-  "total_words": 537,
+  "total_words": 656,
   "specialties": [
     {
       "id": "physics",
       "name": "فيزياء",
-      "count": 90,
-      "needs_review": 11,
+      "count": 110,
+      "needs_review": 17,
       "file": "data/tracks/science/physics.json",
-      "bytes": 28485
+      "bytes": 35312
     },
     {
       "id": "chemistry",
       "name": "كيمياء",
-      "count": 89,
-      "needs_review": 23,
+      "count": 109,
+      "needs_review": 24,
       "file": "data/tracks/science/chemistry.json",
-      "bytes": 27472
+      "bytes": 35144
     },
     {
       "id": "biology",
       "name": "أحياء وعلوم حياة",
-      "count": 90,
-      "needs_review": 20,
+      "count": 109,
+      "needs_review": 19,
       "file": "data/tracks/science/biology.json",
-      "bytes": 28955
+      "bytes": 36843
     },
     {
       "id": "mathematics",
       "name": "رياضيات وإحصاء",
-      "count": 90,
-      "needs_review": 11,
+      "count": 110,
+      "needs_review": 10,
       "file": "data/tracks/science/mathematics.json",
-      "bytes": 29626
+      "bytes": 38123
     },
     {
       "id": "geology",
       "name": "جيولوجيا وعلوم الأرض",
-      "count": 90,
-      "needs_review": 16,
+      "count": 110,
+      "needs_review": 14,
       "file": "data/tracks/science/geology.json",
-      "bytes": 29093
+      "bytes": 36923
     },
     {
       "id": "environmental",
       "name": "علوم البيئة والزراعة",
-      "count": 88,
-      "needs_review": 17,
+      "count": 108,
+      "needs_review": 18,
       "file": "data/tracks/science/environmental.json",
-      "bytes": 31491
+      "bytes": 40092
     }
   ]
 }

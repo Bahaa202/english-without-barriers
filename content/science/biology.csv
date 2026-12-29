@@ -89,3 +89,22 @@ spores,جراثيم / أبواغ نباتية أو فطرية,noun,science,biolo
 pollen,حبوب اللقاح,noun,science,biology
 xylem,نسيج الخشب (نقل الماء في النبات),noun,science,biology
 phloem,نسيج اللحاء (نقل الغذاء في النبات),noun,science,biology
+gene expression,التعبير الجيني,noun,science,biology
+codon,كودون (شفرة ثلاثية في الـ RNA),noun,science,biology
+anticodon,كودون مضاد في tRNA,noun,science,biology
+operon,أوبيرون (مجموعة جينات منظّمة),noun,science,biology
+epigenetics,علم الوراثة فوق الجيني,noun,science,biology
+apoptosis,الموت الخلوي المبرمج,noun,science,biology
+signal transduction,نقل الإشارة داخل الخلية,noun,science,biology
+action potential,جهد الفعل العصبي,noun,science,biology
+synapse,مشبك عصبي,noun,science,biology
+neurotransmitter,ناقل عصبي,noun,science,biology
+phagocytosis,بلعمة خلوية,noun,science,biology
+endocytosis,إدخال خلوي,noun,science,biology
+exocytosis,إخراج خلوي,noun,science,biology
+active transport,نقل نشط عبر الغشاء,noun,science,biology
+passive transport,نقل سلبي بدون طاقة,noun,science,biology
+trophic level,مستوى غذائي في السلسلة,noun,science,biology
+keystone species,نوع محوري في النظام البيئي,noun,science,biology
+speciation,تشكّل أنواع جديدة,noun,science,biology
+phylogeny,شجرة القرابة التطورية,noun,science,biology

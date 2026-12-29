@@ -1,61 +1,61 @@
 {
-  "total_words": 627,
+  "total_words": 763,
   "specialties": [
     {
       "id": "civil",
       "name": "هندسة مدنية",
-      "count": 90,
-      "needs_review": 18,
+      "count": 110,
+      "needs_review": 13,
       "file": "data/tracks/engineering/civil.json",
-      "bytes": 29931
+      "bytes": 37718
     },
     {
       "id": "mechanical",
       "name": "هندسة ميكانيكية",
-      "count": 90,
-      "needs_review": 12,
+      "count": 110,
+      "needs_review": 9,
       "file": "data/tracks/engineering/mechanical.json",
-      "bytes": 30201
+      "bytes": 38147
     },
     {
       "id": "electrical",
       "name": "هندسة كهربائية وطاقة",
-      "count": 90,
+      "count": 109,
       "needs_review": 17,
       "file": "data/tracks/engineering/electrical.json",
-      "bytes": 31987
+      "bytes": 39760
     },
     {
       "id": "architecture",
       "name": "عمارة وتخطيط",
-      "count": 90,
+      "count": 109,
       "needs_review": 16,
       "file": "data/tracks/engineering/architecture.json",
-      "bytes": 30092
+      "bytes": 37525
     },
     {
       "id": "electronics",
       "name": "اتصالات وإلكترونيات",
-      "count": 89,
-      "needs_review": 29,
+      "count": 109,
+      "needs_review": 30,
       "file": "data/tracks/engineering/electronics.json",
-      "bytes": 30456
+      "bytes": 38444
     },
     {
       "id": "chemical",
       "name": "هندسة كيميائية وبترول",
-      "count": 90,
-      "needs_review": 15,
+      "count": 110,
+      "needs_review": 17,
       "file": "data/tracks/engineering/chemical.json",
-      "bytes": 31951
+      "bytes": 39758
     },
     {
       "id": "industrial",
       "name": "هندسة صناعية وإنتاج",
-      "count": 88,
+      "count": 106,
       "needs_review": 21,
       "file": "data/tracks/engineering/industrial.json",
-      "bytes": 31339
+      "bytes": 39421
     }
   ]
 }

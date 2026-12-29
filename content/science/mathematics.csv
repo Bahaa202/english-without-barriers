@@ -89,3 +89,23 @@ contradiction,البرهان بالتناقض,noun,science,mathematics
 bayes theorem,نظرية بايز (الاحتمال الشرطي),noun,science,mathematics
 conditional probability,الاحتمال الشرطي,noun,science,mathematics
 expected value,القيمة المتوقعة,noun,science,mathematics
+partial derivative,مشتقة جزئية,noun,science,mathematics
+chain rule,قاعدة السلسلة للاشتقاق,noun,science,mathematics
+product rule,قاعدة ضرب الدوال في الاشتقاق,noun,science,mathematics
+integration by parts,التكامل بالتجزئة,noun,science,mathematics
+taylor series,متسلسلة تايلور التقريبية,noun,science,mathematics
+fourier transform,تحويل فورييه للترددات,noun,science,mathematics
+laplace transform,تحويل لابلاس,noun,science,mathematics
+characteristic polynomial,كثيرة الحدود المميزة,noun,science,mathematics
+eigenvector,متجه ذاتي,noun,science,mathematics
+singular value,قيمة مفردة للمصفوفة,noun,science,mathematics
+rank of matrix,رتبة المصفوفة,noun,science,mathematics
+null space,الفضاء الصفري للمصفوفة,noun,science,mathematics
+convex function,دالة محدّبة,noun,science,mathematics
+saddle point,نقطة سرج (ليست عظمى ولا صغرى),noun,science,mathematics
+markov chain,سلسلة ماركوف الاحتمالية,noun,science,mathematics
+poisson distribution,توزيع بواسون,noun,science,mathematics
+binomial distribution,توزيع ذي الحدين,noun,science,mathematics
+chi square test,اختبار مربع كاي الإحصائي,noun,science,mathematics
+null hypothesis,الفرضية الصفرية,noun,science,mathematics
+central limit theorem,مبرهنة النهاية المركزية,noun,science,mathematics

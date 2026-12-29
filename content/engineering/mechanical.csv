@@ -89,3 +89,23 @@ steam trap,مصيدة بخار,noun,engineering,mechanical
 cooling tower,برج تبريد مياه,noun,engineering,mechanical
 chilled water,مياه مثلجة (للتكييف المركزي),noun,engineering,mechanical
 air handling unit,وحدة مناولة هواء (AHU),noun,engineering,mechanical
+gear ratio,نسبة التروس (نسبة نقل السرعة),noun,engineering,mechanical
+belt drive,نقل حركة بالسير,noun,engineering,mechanical
+chain drive,نقل حركة بالجنزير,noun,engineering,mechanical
+hydraulic ram,مكبس هيدروليكي,noun,engineering,mechanical
+relief port,فتحة تنفيس ضغط,noun,engineering,mechanical
+expansion valve,صمام تمدد (في التبريد),noun,engineering,mechanical
+thermostat,ثرموستات / منظّم حرارة,noun,engineering,mechanical
+heat sink fin,زعنفة تبريد لتبديد الحرارة,noun,engineering,mechanical
+draft tube,أنبوب سحب (في التوربينات المائية),noun,engineering,mechanical
+journal bearing,كرسي محور انزلاقي,noun,engineering,mechanical
+ball bearing,رمان بلي / محمل كريات,noun,engineering,mechanical
+roller bearing,محمل أسطواني,noun,engineering,mechanical
+o ring,حلقة إحكام مطاطية (O-ring),noun,engineering,mechanical
+shaft alignment,محاذاة الأعمدة الدوّارة,noun,engineering,mechanical
+dynamic balancing,اتزان ديناميكي للأجزاء الدوّارة,noun,engineering,mechanical
+yield strength,مقاومة الخضوع للمعدن,noun,engineering,mechanical
+annealing,تلدين (معالجة حرارية لتليين المعدن),noun,engineering,mechanical
+quenching,تبريد سريع / سقي المعدن,noun,engineering,mechanical
+tempering,مراجعة حرارية (بعد السقي),noun,engineering,mechanical
+non destructive testing,اختبار غير إتلافي (NDT),noun,engineering,mechanical
