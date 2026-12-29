@@ -18,7 +18,7 @@ export default defineConfig({
       manifest: {
         name: 'إتقان أكاديمي — English Without Barriers',
         short_name: 'إتقان أكاديمي',
-        description: 'منصة مجانية لتعلّم الإنجليزية للعمل والنطق البريطاني والأمريكي والقواعد من A1 حتى C1.',
+        description: 'منصة مجانية لتعلّم الإنجليزية للعمل والنطق البريطاني والأمريكي والقواعد من A1 حتى C2.',
         lang: 'ar',
         dir: 'rtl',
         start_url: '/english-without-barriers/',
@@ -43,7 +43,7 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,json,webmanifest}'],
-        globIgnores: ['data/words.json', 'data/tracks/general.json', 'assets/pdf-*.js', 'assets/pdf.worker*', 'assets/lib-*.js'],
+        globIgnores: ['data/words.json', 'data/tracks/general.json', 'assets/pdf-*.js', 'assets/pdf.worker*', 'assets/lib-*.js', 'assets/index.esm-*.js'],
         maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
         navigateFallback: '/english-without-barriers/index.html',
         cleanupOutdatedCaches: true,

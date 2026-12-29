@@ -1,5 +1,13 @@
 import { useEffect, useRef, useState } from "react";
 import Toast from "./Toast";
+import {
+  isCloudConfigured,
+  signInWithGoogle,
+  signOutGoogle,
+  subscribeAuth,
+  syncProgressWithCloud,
+  type CloudUser,
+} from "./cloudSync";
 
 type Cup = {
   id: string;
@@ -34,7 +42,78 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
   const [draft, setDraft] = useState("");
   const [popup, setPopup] = useState<string | null>(null);
   const [streakInfo] = useState(updateStreak);
+  const [cloudUser, setCloudUser] = useState<CloudUser | null>(null);
+  const [syncBusy, setSyncBusy] = useState(false);
   const prevSavedCount = useRef(saved.length);
+
+  useEffect(() => {
+    if (!isCloudConfigured) return;
+    let active = true;
+    let unsub: (() => void) | null = null;
+    void subscribeAuth(u => {
+      if (active) setCloudUser(u);
+    }).then(fn => {
+      if (active) unsub = fn;
+      else fn();
+    });
+    return () => {
+      active = false;
+      if (unsub) unsub();
+    };
+  }, []);
+
+  async function handleGoogleSignIn() {
+    setSyncBusy(true);
+    try {
+      const user = await signInWithGoogle();
+      setCloudUser(user);
+      if (!name && user.displayName) {
+        localStorage.setItem("name", user.displayName);
+        setName(user.displayName);
+      }
+      const { pulledRemote } = await syncProgressWithCloud(user);
+      if (pulledRemote) {
+        setPopup(`✅ أهلاً بيك يا ${user.displayName}! تمت مزامنة تقدمك من حساب جوجل — جاري تحديث الشاشة.`);
+        setTimeout(() => window.location.reload(), 900);
+      } else {
+        setPopup(`✅ تم ربط حساب جوجل (${user.email}) وحفظ تقدمك السحابي بنجاح!`);
+      }
+    } catch (err) {
+      const code = (err as { code?: string })?.code ?? "";
+      if (code === "auth/popup-closed-by-user") {
+        setPopup("تم إلغاء نافذة تسجيل الدخول بجوجل.");
+      } else if (code === "auth/unauthorized-domain") {
+        setPopup("الدومين ده لسه مش مضاف في Authorized domains داخل Firebase Console.");
+      } else {
+        setPopup("تعذر تسجيل الدخول بجوجل حاليًا. تقدر تكمّل استخدام الموقع محليًا بشكل طبيعي.");
+      }
+    } finally {
+      setSyncBusy(false);
+    }
+  }
+
+  async function handleManualSync() {
+    if (!cloudUser) return;
+    setSyncBusy(true);
+    try {
+      await syncProgressWithCloud(cloudUser);
+      setPopup("☁️ تمت مزامنة تقدمك وكؤوسك وسجل اختباراتك مع حساب جوجل بنجاح!");
+    } catch {
+      setPopup("تعذرت المزامنة حاليًا. تأكد من الاتصال بالإنترنت وحاول تاني.");
+    } finally {
+      setSyncBusy(false);
+    }
+  }
+
+  async function handleGoogleSignOut() {
+    try {
+      await signOutGoogle();
+      setCloudUser(null);
+      setPopup("تم تسجيل الخروج. تقدمك المحلي لسه محفوظ على جهازك بأمان.");
+    } catch {
+      setPopup("حصلت مشكلة أثناء تسجيل الخروج.");
+    }
+  }
 
   const n = saved.length;
   const grammarPassed = Number(localStorage.getItem("grammar") ?? 0);
@@ -119,6 +198,16 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
           <input value={draft} onChange={e => setDraft(e.target.value)} placeholder="اكتب اسمك هنا..." aria-label="اسمك" />
           <button type="submit" className="primary">ابدأ</button>
         </div>
+        {isCloudConfigured && (
+          <div style={{ marginTop: "0.75rem", display: "flex", flexWrap: "wrap", alignItems: "center", gap: "0.5rem" }}>
+            <button type="button" className="btn-ghost" disabled={syncBusy} onClick={() => void handleGoogleSignIn()}>
+              {syncBusy ? "جاري الربط..." : "🔐 دخول بحساب جوجل (مزامنة اختيارية)"}
+            </button>
+            <a href={`${import.meta.env.BASE_URL}privacy.html`} target="_blank" rel="noreferrer" style={{ fontSize: "0.78rem", color: "var(--muted)" }}>
+              سياسة الخصوصية
+            </a>
+          </div>
+        )}
       </form>
     );
   }
@@ -213,6 +302,24 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
       </div>
 
       <div className="backup-row">
+        {isCloudConfigured && !cloudUser && (
+          <button type="button" className="primary" style={{ width: "auto", margin: 0, padding: "0.44rem 0.9rem", fontSize: "0.84rem" }} disabled={syncBusy} onClick={() => void handleGoogleSignIn()}>
+            {syncBusy ? "جاري الربط..." : "🔐 دخول بحساب جوجل للمزامنة"}
+          </button>
+        )}
+        {isCloudConfigured && cloudUser && (
+          <>
+            <span className="pill subtle" title={cloudUser.email}>
+              ☁️ {cloudUser.displayName}
+            </span>
+            <button type="button" className="btn-ghost" disabled={syncBusy} onClick={() => void handleManualSync()}>
+              {syncBusy ? "جاري المزامنة..." : "🔄 مزامنة الآن"}
+            </button>
+            <button type="button" className="btn-ghost" onClick={() => void handleGoogleSignOut()}>
+              تسجيل خروج
+            </button>
+          </>
+        )}
         <button type="button" className="btn-ghost" onClick={exportProgress}>
           ⬇ تصدير تقدمك (نسخة احتياطية)
         </button>
@@ -225,6 +332,9 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
             onChange={e => { void importProgress(e.target.files?.[0]); e.target.value = ""; }}
           />
         </label>
+        <a href={`${import.meta.env.BASE_URL}privacy.html`} target="_blank" rel="noreferrer" style={{ fontSize: "0.78rem", color: "var(--muted)", alignSelf: "center", marginInlineStart: "auto" }}>
+          الخصوصية
+        </a>
       </div>
 
       {popup && (
