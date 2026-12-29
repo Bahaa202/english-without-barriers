@@ -185,6 +185,20 @@ def main():
 
     print(f"Parsed valid Wiktionary IPAs for {len(wiki_map)} unique words!")
 
+    deny_pairs = {
+        ("gina", "uk"),
+        ("debugger", "us"),
+        ("monetization", "us"),
+        ("louver", "us"),
+        ("demodulation", "uk"),
+        ("coaxial", "uk"),
+        ("phagocytosis", "us"),
+        ("lahar", "uk"),
+        ("diffuser", "us"),
+        ("desiccator", "us"),
+        ("streetscape", "uk"),
+    }
+
     filled_uk = 0
     filled_us = 0
     changes = []
@@ -197,13 +211,13 @@ def main():
         uk_obj, us_obj = wiki_map[key]
         changed = False
         rec = {"word": entry["word"], "field": entry.get("field")}
-        if not entry.get("uk") and uk_obj:
+        if not entry.get("uk") and uk_obj and (key, "uk") not in deny_pairs:
             entry["uk"] = uk_obj
             entry["uk_source"] = "wiktionary-cc-by-sa-4.0"
             filled_uk += 1
             rec["uk_added"] = uk_obj
             changed = True
-        if not entry.get("us") and us_obj:
+        if not entry.get("us") and us_obj and (key, "us") not in deny_pairs:
             entry["us"] = us_obj
             entry["us_source"] = "wiktionary-cc-by-sa-4.0"
             filled_us += 1

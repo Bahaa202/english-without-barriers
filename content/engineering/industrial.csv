@@ -105,3 +105,23 @@ rough cut capacity,تخطيط تقريبي للطاقة الإنتاجية,noun,
 shop floor control,مراقبة وإدارة أرضية المصنع,noun,engineering,industrial
 gemba walk,جولة ميدانية في موقع العمل,noun,engineering,industrial
 mistake proofing,تصميم يمنع الأخطاء البشرية,noun,engineering,industrial
+takt rhythm,إيقاع الإنتاج المطلوب لمجاراة الطلب,noun,engineering,industrial
+andon board,لوحة تنبيه مرئية فورية على خط الإنتاج,noun,engineering,industrial
+work instruction,تعليمات عمل قياسية مصوّرة,noun,engineering,industrial
+visual management,إدارة مرئية لتسهيل متابعة الأداء,noun,engineering,industrial
+standard work,العمل القياسي الموحّد,noun,engineering,industrial
+line stop,إيقاف خط الإنتاج لمعالجة خلل فورًا,noun,engineering,industrial
+defect per million,معدل العيوب في كل مليون فرصة (DPMO),noun,engineering,industrial
+sigma level,مستوى سيجما لجودة العملية,noun,engineering,industrial
+design of experiments,تصميم التجارب الهندسية (DOE),noun,engineering,industrial
+gage repeatability,تكرارية واستقرار أداة القياس,noun,engineering,industrial
+supplier scorecard,بطاقة تقييم أداء المورّدين,noun,engineering,industrial
+demand smoothing,تمهيد وتثبيت وتيرة الطلب,noun,engineering,industrial
+push system,نظام إنتاج بالدفع حسب التوقعات,noun,engineering,industrial
+pull system,نظام إنتاج بالسحب حسب الطلب الفعلي,noun,engineering,industrial
+safety audit,تدقيق سلامة مهنية دوري,noun,engineering,industrial
+near miss,حادث وشيك لم يقع ضرره بعد,noun,engineering,industrial
+ergonomic risk,مخاطر إجهاد عضلي من وضعية العمل,noun,engineering,industrial
+motion study,دراسة الحركة لتبسيط خطوات العمل,noun,engineering,industrial
+warehouse slotting,تنظيم مواقع التخزين حسب سرعة الدوران,noun,engineering,industrial
+cycle counting,جرد دوري مستمر لجزء من المخزون,noun,engineering,industrial

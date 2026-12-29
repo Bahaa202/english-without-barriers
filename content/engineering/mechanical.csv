@@ -109,3 +109,22 @@ annealing,تلدين (معالجة حرارية لتليين المعدن),noun,
 quenching,تبريد سريع / سقي المعدن,noun,engineering,mechanical
 tempering,مراجعة حرارية (بعد السقي),noun,engineering,mechanical
 non destructive testing,اختبار غير إتلافي (NDT),noun,engineering,mechanical
+stress concentration,تركّز الإجهادات عند الزوايا أو الثقوب,noun,engineering,mechanical
+factor of safety,معامل الأمان التصميمي,noun,engineering,mechanical
+brittleness,هشاشة المادة (تنكسر دون مطالة),noun,engineering,mechanical
+ductility,مطيلية المادة (قابليتها للاستطالة),noun,engineering,mechanical
+malleability,قابليّة الطرق والتشكيل,noun,engineering,mechanical
+hardness test,اختبار الصلادة للمعادن,noun,engineering,mechanical
+hydraulic fluid,سائل هيدروليكي,noun,engineering,mechanical
+pneumatic cylinder,أسطوانة هواء مضغوط,noun,engineering,mechanical
+pressure relief valve,صمام أمان لتنفيس الضغط الزائد,noun,engineering,mechanical
+throttle valve,صمام خانق للتحكم في التدفق,noun,engineering,mechanical
+cavitation erosion,تآكل ناتج عن ظاهرة التكهف,noun,engineering,mechanical
+heat recovery,استرجاع الحرارة المهدورة,noun,engineering,mechanical
+thermal expansion,تمدد حراري للمعادن,noun,engineering,mechanical
+shrink fit,تجميع بالتبريد/التسخين (شحط),noun,engineering,mechanical
+surface roughness,خشونة السطح المُشغَّل,noun,engineering,mechanical
+runout,انحراف دوراني في الأعمدة أو الأقراص,noun,engineering,mechanical
+backlash,خلوص / لعب بين أسنان التروس,noun,engineering,mechanical
+preventive overhaul,عمرة وقائية شاملة للماكينة,noun,engineering,mechanical
+coolant,سائل تبريد وتزييت للتشغيل,noun,engineering,mechanical

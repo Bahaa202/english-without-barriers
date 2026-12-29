@@ -108,3 +108,23 @@ trophic level,مستوى غذائي في السلسلة,noun,science,biology
 keystone species,نوع محوري في النظام البيئي,noun,science,biology
 speciation,تشكّل أنواع جديدة,noun,science,biology
 phylogeny,شجرة القرابة التطورية,noun,science,biology
+allosteric site,موقع تنظيمي غير نشط في الإنزيم,noun,science,biology
+competitive inhibition,تثبيط تنافسي لنشاط الإنزيم,noun,science,biology
+feedback inhibition,تثبيط بالتغذية الراجعة,noun,science,biology
+oxidative phosphorylation,الفسفرة التأكسدية لإنتاج ATP,noun,science,biology
+glycolysis,التحلل السكري لإنتاج الطاقة,noun,science,biology
+citric acid cycle,دورة كريبس (حمض الستريك),noun,science,biology
+calvin cycle,دورة كالفن لتثبيت الكربون,noun,science,biology
+messenger rna,الحمض النووي الرسول (mRNA),noun,science,biology
+transfer rna,الحمض النووي الناقل (tRNA),noun,science,biology
+ribosomal rna,الحمض النووي الريبوسومي (rRNA),noun,science,biology
+crossing over,العبور الوراثي أثناء الانقسام الاختزالي,noun,science,biology
+homozygous,متماثل الأليلات,adjective,science,biology
+heterozygous,متباين الأليلات,adjective,science,biology
+dominant allele,أليل سائد,noun,science,biology
+recessive allele,أليل متنحي,noun,science,biology
+punnett square,مربع بانيت لتوقّع التوارث,noun,science,biology
+innate immunity,مناعة فطرية طبيعية,noun,science,biology
+adaptive immunity,مناعة مكتسبة متخصصة,noun,science,biology
+vascular bundle,حزمة وعائية في النبات,noun,science,biology
+stomata,ثغور الأوراق لتبادل الغازات,noun,science,biology

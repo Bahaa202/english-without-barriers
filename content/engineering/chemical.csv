@@ -109,3 +109,23 @@ steam header,مجمّع بخار رئيسي,noun,engineering,chemical
 cooling water loop,دائرة مياه التبريد,noun,engineering,chemical
 cathodic protection,حماية كاثودية ضد التآكل,noun,engineering,chemical
 safety interlock,قفل أمان مترابط آليًا,noun,engineering,chemical
+boundary layer,الطبقة الحدية في جريان الموائع,noun,engineering,chemical
+nusselt number,رقم نسلت لانتقال الحرارة بالحمل,noun,engineering,chemical
+prandtl number,رقم برانتل لخصائص المائع الحرارية,noun,engineering,chemical
+heat integration,تكامل حراري لتوفير الطاقة بالمصنع,noun,engineering,chemical
+pinch analysis,تحليل القرص الحراري لتصميم المبادلات,noun,engineering,chemical
+flash drum,وعاء فصل وميضي بالسحب,noun,engineering,chemical
+knockout drum,وعاء فصل قطرات السائل من الغاز,noun,engineering,chemical
+coalescer,مجمّع قطرات لفصل المستحلبات,noun,engineering,chemical
+hydrocyclone,فاصل إعصاري هيدروليكي,noun,engineering,chemical
+spray dryer,مجفف بالرش للصناعات الغذائية والدوائية,noun,engineering,chemical
+ball valve seat,مقعد صمام الكرة,noun,engineering,chemical
+steam tracing,تدفئة الأنابيب بخطوط بخار جانبية,noun,engineering,chemical
+thermal runaway,انفلات حراري غير مسيطر عليه في المفاعل,noun,engineering,chemical
+blast wall,حائط حماية من الانفجارات,noun,engineering,chemical
+permit to work,تصريح عمل آمن داخل المصنع,noun,engineering,chemical
+confined space,حيز محصور يتطلب إجراءات سلامة خاصة,noun,engineering,chemical
+gas detector,كاشف تسرب غازات سامة أو قابلة للاشتعال,noun,engineering,chemical
+flare header,خط تجميع الغازات للشعلة,noun,engineering,chemical
+sour gas,غاز حامضي يحتوي على كبريتيد الهيدروجين,noun,engineering,chemical
+sweetening,تحلية الغاز وإزالة الكبريت منه,noun,engineering,chemical

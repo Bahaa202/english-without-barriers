@@ -109,3 +109,23 @@ eddy current,تيار دوّامي,noun,science,physics
 lorentz force,قوة لورنتز الكهرومغناطيسية,noun,science,physics
 carnot cycle,دورة كارنو الحرارية,noun,science,physics
 latent heat,حرارة كامنة (لتغيير الحالة),noun,science,physics
+restoring force,قوة الإرجاع نحو موضع الاتزان,noun,science,physics
+simple harmonic,حركة توافقية بسيطة,adjective,science,physics
+phase difference,فرق الطور بين موجتين,noun,science,physics
+constructive interference,تداخل بنّاء للموجات,noun,science,physics
+destructive interference,تداخل هدّام للموجات,noun,science,physics
+polarization angle,زاوية الاستقطاب,noun,science,physics
+optical fiber,ليف بصري لنقل الضوء,noun,science,physics
+critical angle,الزاوية الحرجة للانعكاس الكلي,noun,science,physics
+threshold frequency,تردد العتبة للتأثير الكهروضوئي,noun,science,physics
+work function,دالة الشغل لإخراج الإلكترون,noun,science,physics
+pauli exclusion,مبدأ استبعاد باولي,noun,science,physics
+spin quantum number,عدد الكم المغزلي,noun,science,physics
+faradays law,قانون فاراداي للحث الكهرومغناطيسي,noun,science,physics
+lenzs law,قانون لنز لاتجاه التيار المستحث,noun,science,physics
+gauss law,قانون جاوس للتدفق الكهربائي,noun,science,physics
+ohms law,قانون أوم للجهد والتيار والمقاومة,noun,science,physics
+kirchhoffs law,قوانين كيرشوف للدوائر الكهربائية,noun,science,physics
+adiabatic process,عملية أديباتية (بدون تبادل حراري),noun,science,physics
+isothermal process,عملية أيزوثرمية (ثابتة الحرارة),noun,science,physics
+isobaric process,عملية أيزوبارية (ثابتة الضغط),noun,science,physics

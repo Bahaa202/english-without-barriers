@@ -1,37 +1,13 @@
 {
   "source": "English Wiktionary (https://en.wiktionary.org/, CC BY-SA 4.0)",
-  "queried_unique_words": 802,
-  "filled_uk_entries": 50,
+  "queried_unique_words": 834,
+  "filled_uk_entries": 54,
   "filled_us_entries": 70,
-  "updated_entries": 101,
-  "remaining_uk_null": 1103,
-  "remaining_us_null": 956,
-  "remaining_needs_review": 1299,
+  "updated_entries": 104,
+  "remaining_uk_null": 1158,
+  "remaining_us_null": 1010,
+  "remaining_needs_review": 1375,
   "sample": [
-    {
-      "word": "gina",
-      "field": "general",
-      "uk_added": {
-        "ipa": "ˈdʒaɪnə",
-        "ar": "دجَاينَه"
-      }
-    },
-    {
-      "word": "debugger",
-      "field": "it",
-      "us_added": {
-        "ipa": "diːˈbʊɡə",
-        "ar": "دِيبُجَه"
-      }
-    },
-    {
-      "word": "monetization",
-      "field": "marketing",
-      "us_added": {
-        "ipa": "ˌmɒnətaɪˈzeɪʃən",
-        "ar": "مُنَتَايزِيْشَن"
-      }
-    },
     {
       "word": "rebar",
       "field": "engineering",
@@ -109,6 +85,14 @@
       }
     },
     {
+      "word": "admixture",
+      "field": "engineering",
+      "us_added": {
+        "ipa": "ədˈmɪkstʃɚ",
+        "ar": "أَدمِكستشَر"
+      }
+    },
+    {
       "word": "kinematics",
       "field": "engineering",
       "us_added": {
@@ -149,11 +133,15 @@
       }
     },
     {
-      "word": "diffuser",
+      "word": "runout",
       "field": "engineering",
+      "uk_added": {
+        "ipa": "ˈrʌnaʊt",
+        "ar": "رَنَاوت"
+      },
       "us_added": {
-        "ipa": "dɪˈfjuːsər",
-        "ar": "دِفيُوسَر"
+        "ipa": "ˈrʌnaʊt",
+        "ar": "رَنَاوت"
       }
     },
     {
@@ -214,10 +202,6 @@
       "uk_added": {
         "ipa": "ˈluːvə",
         "ar": "لُوڤَه"
-      },
-      "us_added": {
-        "ipa": "ˈluːvə",
-        "ar": "لُوڤَه"
       }
     },
     {
@@ -229,6 +213,14 @@
       }
     },
     {
+      "word": "streetscape",
+      "field": "engineering",
+      "uk_added": {
+        "ipa": "ˈstritˌskeɪp",
+        "ar": "سترِيتسكِيْپ"
+      }
+    },
+    {
       "word": "microcontroller",
       "field": "engineering",
       "us_added": {
@@ -237,27 +229,11 @@
       }
     },
     {
-      "word": "demodulation",
-      "field": "engineering",
-      "uk_added": {
-        "ipa": "dɪˌmɒdʃəˈleɪʃən",
-        "ar": "دِمُدشَلِيْشَن"
-      }
-    },
-    {
       "word": "transceiver",
       "field": "engineering",
       "us_added": {
         "ipa": "trænˈsi.vɚ",
         "ar": "ترَانسِيڤَر"
-      }
-    },
-    {
-      "word": "coaxial",
-      "field": "engineering",
-      "uk_added": {
-        "ipa": "kəʊˈæk.sɪi.əl",
-        "ar": "كُوَاكسِِيَل"
       }
     },
     {
@@ -294,6 +270,14 @@
       "us_added": {
         "ipa": "ˈdʒɪtɚ",
         "ar": "دجِدَر"
+      }
+    },
+    {
+      "word": "equalizer",
+      "field": "engineering",
+      "uk_added": {
+        "ipa": "ˈiː.kwəˌlaɪ.zə",
+        "ar": "إيكوَلَايزَه"
       }
     },
     {
@@ -351,33 +335,29 @@
         "ipa": "ˈkanban",
         "ar": "كَنبَن"
       }
+    },
+    {
+      "word": "iso",
+      "field": "engineering",
+      "uk_added": {
+        "ipa": "ˈaɪsəʊ",
+        "ar": "آيسُو"
+      },
+      "us_added": {
+        "ipa": "ˈaɪsoʊ",
+        "ar": "آيسُو"
+      }
+    },
+    {
+      "word": "refraction",
+      "field": "science",
+      "us_added": {
+        "ipa": "rəˈfrækʃən",
+        "ar": "رَفرَاكشَن"
+      }
     }
   ],
   "changes": [
-    {
-      "word": "gina",
-      "field": "general",
-      "uk_added": {
-        "ipa": "ˈdʒaɪnə",
-        "ar": "دجَاينَه"
-      }
-    },
-    {
-      "word": "debugger",
-      "field": "it",
-      "us_added": {
-        "ipa": "diːˈbʊɡə",
-        "ar": "دِيبُجَه"
-      }
-    },
-    {
-      "word": "monetization",
-      "field": "marketing",
-      "us_added": {
-        "ipa": "ˌmɒnətaɪˈzeɪʃən",
-        "ar": "مُنَتَايزِيْشَن"
-      }
-    },
     {
       "word": "rebar",
       "field": "engineering",
@@ -455,6 +435,14 @@
       }
     },
     {
+      "word": "admixture",
+      "field": "engineering",
+      "us_added": {
+        "ipa": "ədˈmɪkstʃɚ",
+        "ar": "أَدمِكستشَر"
+      }
+    },
+    {
       "word": "kinematics",
       "field": "engineering",
       "us_added": {
@@ -495,11 +483,15 @@
       }
     },
     {
-      "word": "diffuser",
+      "word": "runout",
       "field": "engineering",
+      "uk_added": {
+        "ipa": "ˈrʌnaʊt",
+        "ar": "رَنَاوت"
+      },
       "us_added": {
-        "ipa": "dɪˈfjuːsər",
-        "ar": "دِفيُوسَر"
+        "ipa": "ˈrʌnaʊt",
+        "ar": "رَنَاوت"
       }
     },
     {
@@ -560,10 +552,6 @@
       "uk_added": {
         "ipa": "ˈluːvə",
         "ar": "لُوڤَه"
-      },
-      "us_added": {
-        "ipa": "ˈluːvə",
-        "ar": "لُوڤَه"
       }
     },
     {
@@ -575,6 +563,14 @@
       }
     },
     {
+      "word": "streetscape",
+      "field": "engineering",
+      "uk_added": {
+        "ipa": "ˈstritˌskeɪp",
+        "ar": "سترِيتسكِيْپ"
+      }
+    },
+    {
       "word": "microcontroller",
       "field": "engineering",
       "us_added": {
@@ -583,27 +579,11 @@
       }
     },
     {
-      "word": "demodulation",
-      "field": "engineering",
-      "uk_added": {
-        "ipa": "dɪˌmɒdʃəˈleɪʃən",
-        "ar": "دِمُدشَلِيْشَن"
-      }
-    },
-    {
       "word": "transceiver",
       "field": "engineering",
       "us_added": {
         "ipa": "trænˈsi.vɚ",
         "ar": "ترَانسِيڤَر"
-      }
-    },
-    {
-      "word": "coaxial",
-      "field": "engineering",
-      "uk_added": {
-        "ipa": "kəʊˈæk.sɪi.əl",
-        "ar": "كُوَاكسِِيَل"
       }
     },
     {
@@ -640,6 +620,14 @@
       "us_added": {
         "ipa": "ˈdʒɪtɚ",
         "ar": "دجِدَر"
+      }
+    },
+    {
+      "word": "equalizer",
+      "field": "engineering",
+      "uk_added": {
+        "ipa": "ˈiː.kwəˌlaɪ.zə",
+        "ar": "إيكوَلَايزَه"
       }
     },
     {
@@ -851,6 +839,18 @@
       }
     },
     {
+      "word": "desiccator",
+      "field": "science",
+      "uk_added": {
+        "ipa": "ˈdɛsɪkeɪtə",
+        "ar": "دِسِكِيْتَه"
+      },
+      "us_added": {
+        "ipa": "ˈdɛsɪkeɪtə",
+        "ar": "دِسِكِيْدَه"
+      }
+    },
+    {
       "word": "ribosome",
       "field": "science",
       "us_added": {
@@ -991,14 +991,6 @@
       }
     },
     {
-      "word": "phagocytosis",
-      "field": "science",
-      "us_added": {
-        "ipa": "ˌfæɡ.oʊ.saɪˈtəʊ.sɪs",
-        "ar": "فَاجُوسَايتُوسِس"
-      }
-    },
-    {
       "word": "endocytosis",
       "field": "science",
       "uk_added": {
@@ -1020,6 +1012,22 @@
       "uk_added": {
         "ipa": "faɪˈlɒdʒəni",
         "ar": "فَايلُدجَنِي"
+      }
+    },
+    {
+      "word": "glycolysis",
+      "field": "science",
+      "uk_added": {
+        "ipa": "ɡlaɪˈkɒlɪsɪs",
+        "ar": "جلَايكُلِسِس"
+      }
+    },
+    {
+      "word": "homozygous",
+      "field": "science",
+      "uk_added": {
+        "ipa": "ˌhəʊməʊˈzaɪɡəs",
+        "ar": "هُومُوزَايجَس"
       }
     },
     {
@@ -1099,6 +1107,14 @@
       }
     },
     {
+      "word": "covariance",
+      "field": "science",
+      "uk_added": {
+        "ipa": "kəʊˈvɛː.ri.əns",
+        "ar": "كُوڤِرِيَنس"
+      }
+    },
+    {
       "word": "epicenter",
       "field": "science",
       "uk_added": {
@@ -1169,13 +1185,29 @@
     {
       "word": "lahar",
       "field": "science",
-      "uk_added": {
-        "ipa": "ˈlɑhɑr",
-        "ar": "لَاهَار"
-      },
       "us_added": {
         "ipa": "ˈlɑhɑr",
         "ar": "لَاهَار"
+      }
+    },
+    {
+      "word": "evaporite",
+      "field": "science",
+      "uk_added": {
+        "ipa": "ɪˈvæp.əˌraɪt",
+        "ar": "إِڤَاپَرَايت"
+      },
+      "us_added": {
+        "ipa": "ɪˈvæp.əˌraɪt",
+        "ar": "إِڤَاپَرَايت"
+      }
+    },
+    {
+      "word": "syncline",
+      "field": "science",
+      "us_added": {
+        "ipa": "ˈsɪn.klaɪn",
+        "ar": "سِنكلَاين"
       }
     },
     {

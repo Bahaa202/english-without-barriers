@@ -109,3 +109,23 @@ binomial distribution,توزيع ذي الحدين,noun,science,mathematics
 chi square test,اختبار مربع كاي الإحصائي,noun,science,mathematics
 null hypothesis,الفرضية الصفرية,noun,science,mathematics
 central limit theorem,مبرهنة النهاية المركزية,noun,science,mathematics
+implicit differentiation,الاشتقاق الضمني للدوال,noun,science,mathematics
+lhopitals rule,قاعدة لوبيتال لحساب النهايات غير المحددة,noun,science,mathematics
+riemann sum,مجموع ريمان لتقريب التكامل,noun,science,mathematics
+improper integral,تكامل معتل (بحدود لا نهائية),noun,science,mathematics
+maclaurin series,متسلسلة ماكلورين حول الصفر,noun,science,mathematics
+power series,متسلسلة قوى,noun,science,mathematics
+inner product,ضرب داخلي للمتجهات,noun,science,mathematics
+cross product,ضرب اتجاهي للمتجهات,noun,science,mathematics
+dot product,ضرب نقطي / قياسي للمتجهات,noun,science,mathematics
+basis vector,متجه أساس في الفضاء,noun,science,mathematics
+linear independence,الاستقلال الخطي للمتجهات,noun,science,mathematics
+graph theory,نظرية الرسوم والشبكات (Graph Theory),noun,science,mathematics
+adjacency matrix,مصفوفة التجاور للرسم البياني,noun,science,mathematics
+spanning tree,شجرة ممتدة تغطي كل الرؤوس,noun,science,mathematics
+expected variance,التباين المتوقّع للمتغير العشوائي,noun,science,mathematics
+covariance,التغاير الإحصائي بين متغيرين,noun,science,mathematics
+maximum likelihood,تقدير الإمكان الأعظم (MLE),noun,science,mathematics
+type one error,خطأ من النوع الأول (رفض فرضية صحيحة),noun,science,mathematics
+type two error,خطأ من النوع الثاني (عدم رفض فرضية خاطئة),noun,science,mathematics
+statistical power,القوة الإحصائية للاختبار,noun,science,mathematics

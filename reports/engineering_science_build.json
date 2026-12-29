@@ -1,122 +1,122 @@
 {
   "engineering": {
-    "total": 763,
-    "needs_review": 148,
+    "total": 899,
+    "needs_review": 179,
     "specialties": [
       {
         "id": "civil",
         "name": "هندسة مدنية",
-        "count": 110,
-        "needs_review": 21,
+        "count": 129,
+        "needs_review": 26,
         "file": "data/tracks/engineering/civil.json",
-        "bytes": 36845
+        "bytes": 43745
       },
       {
         "id": "mechanical",
         "name": "هندسة ميكانيكية",
-        "count": 110,
-        "needs_review": 12,
+        "count": 129,
+        "needs_review": 17,
         "file": "data/tracks/engineering/mechanical.json",
-        "bytes": 37715
+        "bytes": 44806
       },
       {
         "id": "electrical",
         "name": "هندسة كهربائية وطاقة",
-        "count": 109,
-        "needs_review": 19,
+        "count": 128,
+        "needs_review": 23,
         "file": "data/tracks/engineering/electrical.json",
-        "bytes": 39412
+        "bytes": 46992
       },
       {
         "id": "architecture",
         "name": "عمارة وتخطيط",
-        "count": 109,
-        "needs_review": 19,
+        "count": 128,
+        "needs_review": 20,
         "file": "data/tracks/engineering/architecture.json",
-        "bytes": 37120
+        "bytes": 44584
       },
       {
         "id": "electronics",
         "name": "اتصالات وإلكترونيات",
-        "count": 109,
-        "needs_review": 34,
+        "count": 129,
+        "needs_review": 43,
         "file": "data/tracks/engineering/electronics.json",
-        "bytes": 37832
+        "bytes": 45056
       },
       {
         "id": "chemical",
         "name": "هندسة كيميائية وبترول",
-        "count": 110,
-        "needs_review": 19,
+        "count": 130,
+        "needs_review": 23,
         "file": "data/tracks/engineering/chemical.json",
-        "bytes": 39397
+        "bytes": 46968
       },
       {
         "id": "industrial",
         "name": "هندسة صناعية وإنتاج",
-        "count": 106,
-        "needs_review": 24,
+        "count": 126,
+        "needs_review": 27,
         "file": "data/tracks/engineering/industrial.json",
-        "bytes": 38975
+        "bytes": 46874
       }
     ]
   },
   "science": {
-    "total": 656,
-    "needs_review": 146,
+    "total": 775,
+    "needs_review": 189,
     "specialties": [
       {
         "id": "physics",
         "name": "فيزياء",
-        "count": 110,
-        "needs_review": 21,
+        "count": 130,
+        "needs_review": 28,
         "file": "data/tracks/science/physics.json",
-        "bytes": 34780
+        "bytes": 41748
       },
       {
         "id": "chemistry",
         "name": "كيمياء",
-        "count": 109,
-        "needs_review": 31,
+        "count": 129,
+        "needs_review": 39,
         "file": "data/tracks/science/chemistry.json",
-        "bytes": 34026
+        "bytes": 40973
       },
       {
         "id": "biology",
         "name": "أحياء وعلوم حياة",
-        "count": 109,
-        "needs_review": 33,
+        "count": 129,
+        "needs_review": 43,
         "file": "data/tracks/science/biology.json",
-        "bytes": 34831
+        "bytes": 41724
       },
       {
         "id": "mathematics",
         "name": "رياضيات وإحصاء",
-        "count": 110,
-        "needs_review": 16,
+        "count": 130,
+        "needs_review": 21,
         "file": "data/tracks/science/mathematics.json",
-        "bytes": 37064
+        "bytes": 44596
       },
       {
         "id": "geology",
         "name": "جيولوجيا وعلوم الأرض",
-        "count": 110,
-        "needs_review": 22,
+        "count": 129,
+        "needs_review": 31,
         "file": "data/tracks/science/geology.json",
-        "bytes": 36036
+        "bytes": 42311
       },
       {
         "id": "environmental",
         "name": "علوم البيئة والزراعة",
-        "count": 108,
-        "needs_review": 23,
+        "count": 128,
+        "needs_review": 27,
         "file": "data/tracks/science/environmental.json",
-        "bytes": 39322
+        "bytes": 47617
       }
     ]
   },
-  "overall_total_words": 13071,
+  "overall_total_words": 13326,
   "overall_total_goal": 12050,
   "overall_tracks_count": 11,
-  "overall_needs_review": 1377
+  "overall_needs_review": 1451
 }

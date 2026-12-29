@@ -108,3 +108,22 @@ soffit,بطنية / أسفل البروز أو السقف,noun,engineering,archi
 wainscot panel,كسوة حائط سفلية ديكورية,noun,engineering,architecture
 mood board,لوحة الإلهام والمواد (مود بورد),noun,engineering,architecture
 concept design,التصميم المبدئي / الفكرة المعمارية,noun,engineering,architecture
+building envelope,الغلاف الخارجي للمبنى,noun,engineering,architecture
+mass timber,خشب هندسي إنشائي ضخم,noun,engineering,architecture
+curtain glazing,واجهات زجاجية معلّقة,noun,engineering,architecture
+thermal mass,كتلة حرارية لتخزين الحرارة,noun,engineering,architecture
+stack effect,تهوية طبيعية بتأثير المدخنة الحراري,noun,engineering,architecture
+shading device,كاسرات شمس ومظلات واجهة,noun,engineering,architecture
+light well,منور / بئر إضاءة طبيعية,noun,engineering,architecture
+plinth area,مساحة الدور الأرضي الصافية للبناء,noun,engineering,architecture
+floor area ratio,معامل البناء / النسبة البنائية (FAR),noun,engineering,architecture
+net floor area,المساحة الصافية القابلة للاستخدام,noun,engineering,architecture
+gross floor area,إجمالي المساحة المبنية (GFA),noun,engineering,architecture
+circulation core,نواة الحركة الرأسية (مصاعد وسلالم),noun,engineering,architecture
+fire compartment,قطاع عزل حريق داخل المبنى,noun,engineering,architecture
+acoustic privacy,خصوصية صوتية بين الفراغات,noun,engineering,architecture
+lighting fixture,وحدة إضاءة معمارية,noun,engineering,architecture
+material board,لوحة عينات الخامات والتشطيبات,noun,engineering,architecture
+landscape buffer,حزام شجري / فاصل جمالي وبيئي,noun,engineering,architecture
+streetscape,مشهد وتنسيق الشارع الحضري,noun,engineering,architecture
+adaptive reuse,إعادة توظيف المباني التراثية لاستخدام جديد,noun,engineering,architecture

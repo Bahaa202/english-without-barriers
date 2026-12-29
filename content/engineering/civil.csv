@@ -109,3 +109,22 @@ gabion,سلة حجرية شبكية (جابيون لحماية الميول),nou
 rip rap,دبش حماية من تآكل المياه,noun,engineering,civil
 total station,جهاز التوتال ستيشن المساحي,noun,engineering,civil
 leveling,ميزانية مساحية (قياس المناسيب),noun,engineering,civil
+slump cone,مخروط اختبار هبوط الخرسانة,noun,engineering,civil
+cube test,اختبار مكعبات مقاومة الضغط للخرسانة,noun,engineering,civil
+admixture,إضافة كيميائية لتحسين الخرسانة,noun,engineering,civil
+superplasticizer,مُلدّن فائق لزيادة تشغيلية الخرسانة,noun,engineering,civil
+honeycombing,تعشيش الخرسانة (فراغات بعد الصب),noun,engineering,civil
+segregation,انفصال حبيبي في الخرسانة,noun,engineering,civil
+spalling,تشرّخ وتساقط غطاء الخرسانة,noun,engineering,civil
+cover block,بسكوت خرساني (لضبط الغطاء),noun,engineering,civil
+lapping length,طول الوصلة / التراكب في حديد التسليح,noun,engineering,civil
+development length,طول التماسك لسيخ التسليح,noun,engineering,civil
+punching shear,قص ثاقب (حول الأعمدة في الفلات سلاب),noun,engineering,civil
+moment redistribution,إعادة توزيع العزوم الإنشائية,noun,engineering,civil
+tributary area,المساحة المحمولة على عمود أو كمرة,noun,engineering,civil
+slenderness ratio,نسبة النحافة للأعمدة,noun,engineering,civil
+differential settlement,هبوط تفاضلي غير متساوٍ,noun,engineering,civil
+soil stabilization,تثبيت التربة وتحسين خواصها,noun,engineering,civil
+plate load test,اختبار تحميل اللوح للتربة,noun,engineering,civil
+french drain,مصرف فرنسي محاط بالحصى,noun,engineering,civil
+box culvert,بربخ / عبارة صندوقية خرسانية,noun,engineering,civil

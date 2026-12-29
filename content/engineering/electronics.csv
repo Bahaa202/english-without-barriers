@@ -108,3 +108,23 @@ phase locked loop,حلقة مغلقة الطور (PLL),noun,engineering,electron
 bandpass filter,مرشح تمرير نطاق ترددي,noun,engineering,electronics
 notch filter,مرشح إزالة تردد معين,noun,engineering,electronics
 spectrum analyzer,محلل الطيف الترددي,noun,engineering,electronics
+insertion loss,فقد الإدخال عبر دائرة أو وصلة,noun,engineering,electronics
+return loss,فقد الانعكاس (مؤشر جودة المواءمة),noun,engineering,electronics
+noise figure,معامل الضوضاء للمكبّر أو المستقبل,noun,engineering,electronics
+dynamic range,النطاق الديناميكي للإشارة,noun,engineering,electronics
+aliasing,تداخل طيفي بسبب ضعف التقطيع,noun,engineering,electronics
+nyquist rate,معدل نايكوست لأخذ العينات,noun,engineering,electronics
+quantization noise,ضوضاء التكميم الرقمي,noun,engineering,electronics
+bit error rate,معدل خطأ البتات (BER),noun,engineering,electronics
+frame sync,مزامنة الإطارات الرقمية,noun,engineering,electronics
+equalizer,معادل قناة لتقليل التشويه,noun,engineering,electronics
+duplexer,موزّع إرسال واستقبال على نفس الهوائي,noun,engineering,electronics
+circulator,مدوّر موجات ميكروويف,noun,engineering,electronics
+low noise amplifier,مكبّر منخفض الضوضاء (LNA),noun,engineering,electronics
+power amplifier,مكبّر قدرة للإرسال,noun,engineering,electronics
+voltage controlled oscillator,مذبذب متحكّم فيه بالجهد (VCO),noun,engineering,electronics
+differential pair,زوج مسارات تفاضلية على PCB,noun,engineering,electronics
+decoupling capacitor,مكثف فصل لتقليل ضوضاء التغذية,noun,engineering,electronics
+esd protection,حماية من التفريغ الكهروستاتيكي,noun,engineering,electronics
+bootloader,محمّل الإقلاع في الأنظمة المدمجة,noun,engineering,electronics
+dma controller,متحكم نقل الذاكرة المباشر (DMA),noun,engineering,electronics

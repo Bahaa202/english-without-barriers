@@ -152,6 +152,78 @@ const LESSONS: PronLesson[] = [
       { word: "infrastructure", tip: "IN-fra-struc-ture (الأول)", ipaUk: "/ˈɪn.frə.strʌk.tʃə/", ipaUs: "/ˈɪn.frə.strʌk.tʃɚ/" },
     ],
   },
+  {
+    id: "schwa-weak",
+    title: "صوت الـ Schwa (/ə/) والـ Weak Forms — سر السرعة الطبيعية",
+    badge: "طلاقة",
+    summary:
+      "صوت /ə/ هو أكثر صوت متكرر في الإنجليزي كله! أي حرف علة مش مشدّد بيتحول غالبًا لـ «أه» خفيفة وسريعة جدًا (زي أول a في about). لو نطقت كل كلمة قصيرة بقوة، كلامك هيبان متقطع وروبوتي!",
+    howTo: [
+      "كلمات الربط القصيرة (to, for, of, at, can) بتتنطق خفيفة وسريعة جوه الجملة: to → /tə/، for → /fə/.",
+      "رخّي الفك واللسان تمامًا وطلّع صوت قصير محايد جدًا من نص الفم.",
+      "تشديدك على الكلمات المهمة (الأسماء والأفعال) وإرخاء الكلمات القصيرة بيخلّي إنجليزيتك طبيعية فورًا!",
+    ],
+    examples: [
+      { word: "about", tip: "أَ-باوت (الـ a الأولى خفيفة جدًا)", ipaUk: "/əˈbaʊt/" },
+      { word: "support", tip: "سَ-پُورت (الـ u مش مضمومة بقوة!)", ipaUk: "/səˈpɔːt/", ipaUs: "/səˈpɔːrt/" },
+      { word: "a cup of tea", tip: "بتتلصق بسرعة: أَ كَپ أَڤ تِي", ipaUk: "/ə ˈkʌp əv ˈtiː/" },
+      { word: "ready to go", tip: "to خفيفة: رِيدِي تَ جُو", ipaUk: "/ˈred.i tə ˈɡəʊ/", ipaUs: "/ˈred.i tə ˈɡoʊ/" },
+    ],
+  },
+  {
+    id: "linking",
+    title: "وصل الكلام (Connected Speech & Linking)",
+    badge: "استماع + طلاقة",
+    summary:
+      "ليه لما تسمع أجنبي بتحس إنه بيتكلم بسرعة رهيبة مع إنك عارف الكلمات؟ عشان هو بيوصل آخر حرف ساكن في كلمة بأول حرف متحرك في الكلمة اللي بعدها كأنهم كلمة واحدة!",
+    howTo: [
+      "ساكن + متحرك: ادمجهم فورًا → check it out = che-ki-tout، an email = a-nemail.",
+      "لو نفس الصوت الساكن اتكرر بين كلمتين: انطقه مرة واحدة مطوّلة شوية → best time = bes-time.",
+      "مفيش داعي توقف بين كل كلمة والتانية — اتدرّب على نطق الجملة في نفَس واحد سلس.",
+    ],
+    examples: [
+      { word: "check it out", tip: "تْشِـكِـت آوت (كلمة واحدة)", ipaUk: "/ˈtʃek ɪt ˈaʊt/" },
+      { word: "turn it off", tip: "تِـرْنِـت أوف", ipaUk: "/ˈtɜːn ɪt ˈɒf/", ipaUs: "/ˈtɝːn ɪt ˈɑːf/" },
+      { word: "hold on", tip: "هُولْـدُون", ipaUk: "/ˈhəʊld ˈɒn/", ipaUs: "/ˈhoʊld ˈɑːn/" },
+      { word: "next time", tip: "الـ t بتندمج: نِكس-تَايم", ipaUk: "/ˈnekst ˈtaɪm/" },
+    ],
+  },
+  {
+    id: "sh-ch-j",
+    title: "الفرق بين /ʃ/ (ش) و /tʃ/ (تش) و /dʒ/ (دج)",
+    badge: "دقة النطق",
+    summary:
+      "ناس كتير بتخلط بين share وchair أو cash وcatch أو بين ج/دج. الفرق الصغير ده بيوضح احترافيتك جدًا في عروض البيزنس ومكالمات العملاء!",
+    howTo: [
+      "/ʃ/ (ش مستمرة): هواء ناعم وممتد → share, ship, cash, issue.",
+      "/tʃ/ (تش مقطوعة): المس طرف اللسان سقف الحلق واقطعه فورًا → chair, chip, catch, launch.",
+      "/dʒ/ (دج مجهورة): نفس وضع /tʃ/ لكن باهتزاز واضح في الحنجرة → job, project, manager.",
+    ],
+    examples: [
+      { word: "share / chair", tip: "يشارك / كرسي — ركّز على وقفة البداية", ipaUk: "/ʃeə/ · /tʃeə/", ipaUs: "/ʃer/ · /tʃer/" },
+      { word: "cash / catch", tip: "كاش / يمسك", ipaUk: "/kæʃ/ · /kætʃ/" },
+      { word: "cheap / jeep", tip: "رخيص / جيب — هوا فقط مقابل اهتزاز", ipaUk: "/tʃiːp/ · /dʒiːp/" },
+      { word: "project", tip: "پـرُودجِكت (دج واضحة)", ipaUk: "/ˈprɒdʒ.ekt/", ipaUs: "/ˈprɑːdʒ.ekt/" },
+    ],
+  },
+  {
+    id: "uk-us-vowels",
+    title: "فروق الحركات بين UK و US (can't و ask و process)",
+    badge: "UK vs US",
+    summary:
+      "في كلمات مشهورة جدًا بتلخبط حتى المستويات المتقدمة لأن نطق حرف العلة أو حرف كامل بيختلف بين البريطاني والأمريكي — وأشهرها الفرق بين can (أقدر) وcan't (مقدرش)!",
+    howTo: [
+      "في البريطانية (UK): ask, fast, bath, can't بصوت /ɑː/ الطويل العميق (أَااسك، كانت).",
+      "في الأمريكية (US): نفس الكلمات بصوت /æ/ العريض المسطّح (آسك، كآنت) — الفرق في الجملة إن can't بتتقال أطول وأشد من can.",
+      "اختار أكسنت واحدة تتكلم بيها باتساق، وافهم التانية عشان السمع!",
+    ],
+    examples: [
+      { word: "can't", tip: "UK بصوت آ عميق / US بصوت æ واضح", ipaUk: "/kɑːnt/", ipaUs: "/kænt/" },
+      { word: "ask", tip: "يسأل — أوضح فرق يومي في الاجتماعات", ipaUk: "/ɑːsk/", ipaUs: "/æsk/" },
+      { word: "process", tip: "عملية — UK /əʊ/ قصير / US /ɑː/", ipaUk: "/ˈprəʊ.ses/", ipaUs: "/ˈprɑː.ses/" },
+      { word: "privacy", tip: "خصوصية — UK /ɪ/ / US /aɪ/", ipaUk: "/ˈprɪv.ə.si/", ipaUs: "/ˈpraɪ.və.si/" },
+    ],
+  },
 ];
 
 function cleanPronText(text: string): string {
@@ -175,7 +247,7 @@ export default function Pronunciation() {
     <main>
       <div className="page-intro">
         <h2>دروس النطق والأكسنت للمتحدث العربي (UK vs US)</h2>
-        <p>8 قواعد نطق عملية تعالج أشهر الأخطاء اللي بتوقع الشباب في الإنترفيو. اضغط <b>UK</b> أو <b>US</b>، اختار السرعة أو التكرار <b>×2</b>، وكرّر بصوت عالي ورا النطق.</p>
+        <p>{LESSONS.length} قواعد نطق عملية تعالج أشهر الأخطاء اللي بتوقع الشباب في الإنترفيو. اضغط <b>UK</b> أو <b>US</b>، اختار السرعة أو التكرار <b>×2</b>، وكرّر بصوت عالي ورا النطق.</p>
         <div className="tools" style={{ marginBlock: "0.75rem 0" }}>
           <SpeedToggle speed={speed} onChange={setSpeed} />
           <span className="pill">مكتمل: {doneIds.length} / {LESSONS.length}</span>

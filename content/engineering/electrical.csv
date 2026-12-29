@@ -108,3 +108,22 @@ base load,الحمل الأساسي للشبكة,noun,engineering,electrical
 lux level,شدة الإضاءة (باللوكس),noun,engineering,electrical
 emergency lighting,إضاءة الطوارئ,noun,engineering,electrical
 lightning protection,نظام الحماية من الصواعق,noun,engineering,electrical
+arc extinction,إطفاء القوس الكهربائي,noun,engineering,electrical
+insulated cable,كابل معزول كهربائيًا,noun,engineering,electrical
+armored cable,كابل مدرّع للحماية الميكانيكية,noun,engineering,electrical
+voltage regulation,تنظيم الجهد واستقراره,noun,engineering,electrical
+reactive compensation,تعويض القدرة غير الفعّالة,noun,engineering,electrical
+synchronization,مزامنة المولدات مع الشبكة,noun,engineering,electrical
+grid tie inverter,إنفرتر ربط مع الشبكة العامة,noun,engineering,electrical
+mppt,متتبع نقطة القدرة القصوى (في الطاقة الشمسية),noun,engineering,electrical
+string inverter,إنفرتر مجموعات ألواح شمسية,noun,engineering,electrical
+battery bank,مصرف بطاريات تخزين طاقة,noun,engineering,electrical
+charge controller,منظّم شحن بطاريات,noun,engineering,electrical
+earth pit,بئر / غرفة تأريض,noun,engineering,electrical
+bonding jumper,وصلة ربط تأريضي,noun,engineering,electrical
+surge arrester,مانع ارتفاع الجهد المفاجئ,noun,engineering,electrical
+selective coordination,تناسق انتقائي لأجهزة الحماية,noun,engineering,electrical
+thermal imaging,فحص حراري بالأشعة تحت الحمراء,noun,engineering,electrical
+dielectric test,اختبار متانة العزل الكهربائي,noun,engineering,electrical
+insulation resistance,مقاومة العزل الكهربائي,noun,engineering,electrical
+energy audit,مراجعة وتدقيق استهلاك الطاقة,noun,engineering,electrical
