@@ -1,0 +1,7763 @@
+{
+  "sources": {
+    "primary_uk": "open-dict-data/ipa-dict (en_UK.txt)",
+    "fallback_uk": "JoseLlarena/Britfone (britfone.main.3.0.1.csv, MIT License)"
+  },
+  "filled_count": 1067,
+  "remaining_uk_null": 1084,
+  "remaining_us_null": 911,
+  "remaining_needs_review": 1274,
+  "sample_filled": [
+    {
+      "word": "increase",
+      "field": "business",
+      "uk_ipa": "ˈɪnˌkriːs",
+      "uk_ar": "إِنكرِيس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "resolve",
+      "field": "customer-service",
+      "uk_ipa": "rɪˈzɒlv",
+      "uk_ar": "رِزُلڤ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "prospect",
+      "field": "sales",
+      "uk_ipa": "ˈprɒspɛkt",
+      "uk_ar": "پرُسپِكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "contract",
+      "field": "sales",
+      "uk_ipa": "ˈkɒnˌtrækt",
+      "uk_ar": "كُنترَاكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "content",
+      "field": "marketing",
+      "uk_ipa": "ˈkɒntɛnt",
+      "uk_ar": "كُنتِنت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "segment",
+      "field": "marketing",
+      "uk_ipa": "ˈsɛgmənt",
+      "uk_ar": "سِجمَنت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "survey",
+      "field": "marketing",
+      "uk_ipa": "səˈveɪ",
+      "uk_ar": "سَڤِيْ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "report",
+      "field": "business",
+      "uk_ipa": "rɪˈpɔːt",
+      "uk_ar": "رِپُوت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "delegate",
+      "field": "business",
+      "uk_ipa": "ˈdɛlɪgɪt",
+      "uk_ar": "دِلِجِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "resume",
+      "field": "hr",
+      "uk_ipa": "ˈrɛzəˌmeɪ",
+      "uk_ar": "رِزَمِيْ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "graduate",
+      "field": "interviews",
+      "uk_ipa": "ˈgrædjʊˌeɪt",
+      "uk_ar": "جرَاديُِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "have",
+      "field": "general",
+      "uk_ipa": "ˈhæv",
+      "uk_ar": "هَاڤ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "are",
+      "field": "general",
+      "uk_ipa": "ˈɑː",
+      "uk_ar": "آ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "okay",
+      "field": "general",
+      "uk_ipa": "ˌəʊˈkeɪ",
+      "uk_ar": "أُوكِيْ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "won",
+      "field": "general",
+      "uk_ipa": "ˈwən",
+      "uk_ar": "وَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "put",
+      "field": "general",
+      "uk_ipa": "ˈpʊt",
+      "uk_ar": "پُت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "does",
+      "field": "general",
+      "uk_ipa": "ˈdəz",
+      "uk_ar": "دَز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "nice",
+      "field": "general",
+      "uk_ipa": "ˈnaɪs",
+      "uk_ar": "نَايس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "fine",
+      "field": "general",
+      "uk_ipa": "ˈfaɪn",
+      "uk_ar": "فَاين",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "house",
+      "field": "general",
+      "uk_ipa": "ˈhaʊs",
+      "uk_ar": "هَاوس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "mother",
+      "field": "general",
+      "uk_ipa": "ˈməðə",
+      "uk_ar": "مَذَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "job",
+      "field": "hr",
+      "uk_ipa": "ˈdʒɒb",
+      "uk_ar": "دجُب",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "real",
+      "field": "general",
+      "uk_ipa": "ˈrɪəl",
+      "uk_ar": "رِيَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "live",
+      "field": "general",
+      "uk_ipa": "ˈlɪv",
+      "uk_ar": "لِڤ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "used",
+      "field": "general",
+      "uk_ipa": "ˈjuːzd",
+      "uk_ar": "يُوزد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "use",
+      "field": "general",
+      "uk_ipa": "ˈjuːz",
+      "uk_ar": "يُوز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "excuse",
+      "field": "general",
+      "uk_ipa": "ɪksˈkjuːz",
+      "uk_ar": "إِكسكيُوز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "second",
+      "field": "general",
+      "uk_ipa": "ˈsɛkənd",
+      "uk_ar": "سِكَند",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "minute",
+      "field": "general",
+      "uk_ipa": "ˈmɪnɪt",
+      "uk_ar": "مِنِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "inside",
+      "field": "general",
+      "uk_ipa": "ɪnˈsaɪd",
+      "uk_ar": "إِنسَايد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "quite",
+      "field": "general",
+      "uk_ipa": "ˈkwaɪt",
+      "uk_ar": "كوَايت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "close",
+      "field": "general",
+      "uk_ipa": "ˈkləʊz",
+      "uk_ar": "كلُوز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "number",
+      "field": "general",
+      "uk_ipa": "ˈnəmbə",
+      "uk_ar": "نَمبَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "read",
+      "field": "general",
+      "uk_ipa": "ˈriːd",
+      "uk_ar": "رِيد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "supposed",
+      "field": "general",
+      "uk_ipa": "səˈpəʊzd",
+      "uk_ar": "سَپُوزد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "outside",
+      "field": "general",
+      "uk_ipa": "ˈaʊtsaɪd",
+      "uk_ar": "آوتسَايد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "perfect",
+      "field": "general",
+      "uk_ipa": "ˈpɜːˌfɪkt",
+      "uk_ar": "پِيفِكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lives",
+      "field": "general",
+      "uk_ipa": "ˈlɪvz",
+      "uk_ar": "لِڤز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "cannot",
+      "field": "general",
+      "uk_ipa": "ˈkænɒt",
+      "uk_ar": "كَانُت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "evening",
+      "field": "general",
+      "uk_ipa": "ˈiːvnɪŋ",
+      "uk_ar": "إيڤنِن",
+      "source": "britfone-mit"
+    }
+  ],
+  "filled": [
+    {
+      "word": "increase",
+      "field": "business",
+      "uk_ipa": "ˈɪnˌkriːs",
+      "uk_ar": "إِنكرِيس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "resolve",
+      "field": "customer-service",
+      "uk_ipa": "rɪˈzɒlv",
+      "uk_ar": "رِزُلڤ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "prospect",
+      "field": "sales",
+      "uk_ipa": "ˈprɒspɛkt",
+      "uk_ar": "پرُسپِكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "contract",
+      "field": "sales",
+      "uk_ipa": "ˈkɒnˌtrækt",
+      "uk_ar": "كُنترَاكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "content",
+      "field": "marketing",
+      "uk_ipa": "ˈkɒntɛnt",
+      "uk_ar": "كُنتِنت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "segment",
+      "field": "marketing",
+      "uk_ipa": "ˈsɛgmənt",
+      "uk_ar": "سِجمَنت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "survey",
+      "field": "marketing",
+      "uk_ipa": "səˈveɪ",
+      "uk_ar": "سَڤِيْ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "report",
+      "field": "business",
+      "uk_ipa": "rɪˈpɔːt",
+      "uk_ar": "رِپُوت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "delegate",
+      "field": "business",
+      "uk_ipa": "ˈdɛlɪgɪt",
+      "uk_ar": "دِلِجِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "resume",
+      "field": "hr",
+      "uk_ipa": "ˈrɛzəˌmeɪ",
+      "uk_ar": "رِزَمِيْ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "graduate",
+      "field": "interviews",
+      "uk_ipa": "ˈgrædjʊˌeɪt",
+      "uk_ar": "جرَاديُِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "have",
+      "field": "general",
+      "uk_ipa": "ˈhæv",
+      "uk_ar": "هَاڤ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "are",
+      "field": "general",
+      "uk_ipa": "ˈɑː",
+      "uk_ar": "آ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "okay",
+      "field": "general",
+      "uk_ipa": "ˌəʊˈkeɪ",
+      "uk_ar": "أُوكِيْ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "won",
+      "field": "general",
+      "uk_ipa": "ˈwən",
+      "uk_ar": "وَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "put",
+      "field": "general",
+      "uk_ipa": "ˈpʊt",
+      "uk_ar": "پُت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "does",
+      "field": "general",
+      "uk_ipa": "ˈdəz",
+      "uk_ar": "دَز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "nice",
+      "field": "general",
+      "uk_ipa": "ˈnaɪs",
+      "uk_ar": "نَايس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "fine",
+      "field": "general",
+      "uk_ipa": "ˈfaɪn",
+      "uk_ar": "فَاين",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "house",
+      "field": "general",
+      "uk_ipa": "ˈhaʊs",
+      "uk_ar": "هَاوس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "mother",
+      "field": "general",
+      "uk_ipa": "ˈməðə",
+      "uk_ar": "مَذَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "job",
+      "field": "hr",
+      "uk_ipa": "ˈdʒɒb",
+      "uk_ar": "دجُب",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "real",
+      "field": "general",
+      "uk_ipa": "ˈrɪəl",
+      "uk_ar": "رِيَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "live",
+      "field": "general",
+      "uk_ipa": "ˈlɪv",
+      "uk_ar": "لِڤ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "used",
+      "field": "general",
+      "uk_ipa": "ˈjuːzd",
+      "uk_ar": "يُوزد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "use",
+      "field": "general",
+      "uk_ipa": "ˈjuːz",
+      "uk_ar": "يُوز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "excuse",
+      "field": "general",
+      "uk_ipa": "ɪksˈkjuːz",
+      "uk_ar": "إِكسكيُوز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "second",
+      "field": "general",
+      "uk_ipa": "ˈsɛkənd",
+      "uk_ar": "سِكَند",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "minute",
+      "field": "general",
+      "uk_ipa": "ˈmɪnɪt",
+      "uk_ar": "مِنِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "inside",
+      "field": "general",
+      "uk_ipa": "ɪnˈsaɪd",
+      "uk_ar": "إِنسَايد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "quite",
+      "field": "general",
+      "uk_ipa": "ˈkwaɪt",
+      "uk_ar": "كوَايت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "close",
+      "field": "general",
+      "uk_ipa": "ˈkləʊz",
+      "uk_ar": "كلُوز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "number",
+      "field": "general",
+      "uk_ipa": "ˈnəmbə",
+      "uk_ar": "نَمبَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "read",
+      "field": "general",
+      "uk_ipa": "ˈriːd",
+      "uk_ar": "رِيد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "supposed",
+      "field": "general",
+      "uk_ipa": "səˈpəʊzd",
+      "uk_ar": "سَپُوزد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "outside",
+      "field": "general",
+      "uk_ipa": "ˈaʊtsaɪd",
+      "uk_ar": "آوتسَايد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "perfect",
+      "field": "general",
+      "uk_ipa": "ˈpɜːˌfɪkt",
+      "uk_ar": "پِيفِكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lives",
+      "field": "general",
+      "uk_ipa": "ˈlɪvz",
+      "uk_ar": "لِڤز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "cannot",
+      "field": "general",
+      "uk_ipa": "ˈkænɒt",
+      "uk_ar": "كَانُت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "evening",
+      "field": "general",
+      "uk_ipa": "ˈiːvnɪŋ",
+      "uk_ar": "إيڤنِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "jesus",
+      "field": "general",
+      "uk_ipa": "ˈdʒiːzəs",
+      "uk_ar": "دجِيزَس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "return",
+      "field": "customer-service",
+      "uk_ipa": "rɪˈtɜːn",
+      "uk_ar": "رِتِين",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "secret",
+      "field": "general",
+      "uk_ipa": "ˈsiːkrɪt",
+      "uk_ar": "سِيكرِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "none",
+      "field": "general",
+      "uk_ipa": "ˈnən",
+      "uk_ar": "نَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "finish",
+      "field": "general",
+      "uk_ipa": "ˈfɪnɪʃ",
+      "uk_ar": "فِنِش",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "mouth",
+      "field": "general",
+      "uk_ipa": "ˈmaʊθ",
+      "uk_ar": "مَاوث",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "wear",
+      "field": "general",
+      "uk_ipa": "ˈwɛə",
+      "uk_ar": "وَِه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "christmas",
+      "field": "general",
+      "uk_ipa": "ˈkrɪsməs",
+      "uk_ar": "كرِسمَس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lead",
+      "field": "general",
+      "uk_ipa": "ˈliːd",
+      "uk_ar": "لِيد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "present",
+      "field": "general",
+      "uk_ipa": "prɪˈzɛnt",
+      "uk_ar": "پرِزِنت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "american",
+      "field": "general",
+      "uk_ipa": "əˈmɛrɪkən",
+      "uk_ar": "أَمِرِكَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "charge",
+      "field": "customer-service",
+      "uk_ipa": "ˈtʃɑːdʒ",
+      "uk_ar": "تشَادج",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "record",
+      "field": "business",
+      "uk_ipa": "ˈrɛkɔːd",
+      "uk_ar": "رِكُود",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "america",
+      "field": "general",
+      "uk_ipa": "əˈmɛrɪkə",
+      "uk_ar": "أَمِرِكَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "afternoon",
+      "field": "general",
+      "uk_ipa": "ˌɑːftəˈnuːn",
+      "uk_ar": "آفتَنُون",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "realize",
+      "field": "general",
+      "uk_ipa": "ˈrɪəˌlaɪz",
+      "uk_ar": "رِيَلَايز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "sake",
+      "field": "general",
+      "uk_ipa": "ˈseɪk",
+      "uk_ar": "سِيْك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "upset",
+      "field": "general",
+      "uk_ipa": "əpˈsɛt",
+      "uk_ar": "أَپسِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "contact",
+      "field": "customer-service",
+      "uk_ipa": "kənˈtækt",
+      "uk_ar": "كَنتَاكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "putting",
+      "field": "general",
+      "uk_ipa": "ˈpʊtɪŋ",
+      "uk_ar": "پُتِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "wind",
+      "field": "general",
+      "uk_ipa": "ˈwɪnd",
+      "uk_ar": "وِند",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "seconds",
+      "field": "general",
+      "uk_ipa": "ˈsɛkəndz",
+      "uk_ar": "سِكَندز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "christ",
+      "field": "general",
+      "uk_ipa": "ˈkraɪst",
+      "uk_ar": "كرَايست",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "river",
+      "field": "general",
+      "uk_ipa": "ˈrɪvə",
+      "uk_ar": "رِڤَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "mate",
+      "field": "general",
+      "uk_ipa": "ˈmeɪt",
+      "uk_ar": "مِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "paris",
+      "field": "general",
+      "uk_ipa": "ˈpærɪs",
+      "uk_ar": "پَارِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "learned",
+      "field": "general",
+      "uk_ipa": "ˈlɜːnd",
+      "uk_ar": "لِيند",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "london",
+      "field": "general",
+      "uk_ipa": "ˈləndən",
+      "uk_ar": "لَندَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "jim",
+      "field": "general",
+      "uk_ipa": "ˈdʒɪm",
+      "uk_ar": "دجِم",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "upstairs",
+      "field": "general",
+      "uk_ipa": "əpˈstɛəz",
+      "uk_ar": "أَپستَِز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "reading",
+      "field": "general",
+      "uk_ipa": "ˈriːdɪŋ",
+      "uk_ar": "رِيدِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "closer",
+      "field": "general",
+      "uk_ipa": "ˈkləʊsə",
+      "uk_ar": "كلُوسَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "suspect",
+      "field": "general",
+      "uk_ipa": "səˈspɛkt",
+      "uk_ar": "سَسپِكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "flowers",
+      "field": "general",
+      "uk_ipa": "ˈflaʊəz",
+      "uk_ar": "فلَاوَز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "princess",
+      "field": "general",
+      "uk_ipa": "ˈprɪnsɛs",
+      "uk_ar": "پرِنسِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "rose",
+      "field": "general",
+      "uk_ipa": "ˈrəʊz",
+      "uk_ar": "رُوز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "file",
+      "field": "it",
+      "uk_ipa": "ˈfaɪl",
+      "uk_ar": "فَايل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lied",
+      "field": "general",
+      "uk_ipa": "ˈlaɪd",
+      "uk_ar": "لَايد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "color",
+      "field": "general",
+      "uk_ipa": "ˈkələ",
+      "uk_ar": "كَلَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "project",
+      "field": "business",
+      "uk_ipa": "ˈprɒdʒɛkt",
+      "uk_ar": "پرُدجِكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "chinese",
+      "field": "general",
+      "uk_ipa": "tʃaɪˈniːz",
+      "uk_ar": "تشَاينِيز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "records",
+      "field": "business",
+      "uk_ipa": "ˈrɛkɔːdz",
+      "uk_ar": "رِكُودز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "recognize",
+      "field": "general",
+      "uk_ipa": "ˈrɛkəgˌnaɪz",
+      "uk_ar": "رِكَجنَايز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "aye",
+      "field": "general",
+      "uk_ipa": "ˈaɪ",
+      "uk_ar": "آي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "release",
+      "field": "it",
+      "uk_ipa": "rɪˈliːs",
+      "uk_ar": "رِلِيس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "sunday",
+      "field": "general",
+      "uk_ipa": "ˈsəndi",
+      "uk_ar": "سَندِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "france",
+      "field": "general",
+      "uk_ipa": "ˈfrɑːns",
+      "uk_ar": "فرَانس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "realized",
+      "field": "general",
+      "uk_ipa": "ˈrɪəˌlaɪzd",
+      "uk_ar": "رِيَلَايزد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "british",
+      "field": "general",
+      "uk_ipa": "ˈbrɪtɪʃ",
+      "uk_ar": "برِتِش",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "dan",
+      "field": "general",
+      "uk_ipa": "ˈdæn",
+      "uk_ar": "دَان",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "england",
+      "field": "general",
+      "uk_ipa": "ˈɪŋglənd",
+      "uk_ar": "إِنجلَند",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "process",
+      "field": "business",
+      "uk_ipa": "ˈprəʊˌsɛs",
+      "uk_ar": "پرُوسِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "shower",
+      "field": "general",
+      "uk_ipa": "ˈʃaʊə",
+      "uk_ar": "شَاوَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "friday",
+      "field": "general",
+      "uk_ipa": "ˈfraɪdi",
+      "uk_ar": "فرَايدِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "saturday",
+      "field": "general",
+      "uk_ipa": "ˈsætədi",
+      "uk_ar": "سَاتَدِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "spanish",
+      "field": "general",
+      "uk_ipa": "ˈspænɪʃ",
+      "uk_ar": "سپَانِش",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "san",
+      "field": "general",
+      "uk_ipa": "ˈsæn",
+      "uk_ar": "سَان",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "path",
+      "field": "general",
+      "uk_ipa": "ˈpɑːθ",
+      "uk_ar": "پَاث",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "russian",
+      "field": "general",
+      "uk_ipa": "ˈrəʃən",
+      "uk_ar": "رَشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "pete",
+      "field": "general",
+      "uk_ipa": "ˈpiːt",
+      "uk_ar": "پِيت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "japanese",
+      "field": "general",
+      "uk_ipa": "ˌdʒæpəˈniːz",
+      "uk_ar": "دجَاپَنِيز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "simon",
+      "field": "general",
+      "uk_ipa": "ˈsaɪmən",
+      "uk_ar": "سَايمَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "cos",
+      "field": "general",
+      "uk_ipa": "ˈkɒs",
+      "uk_ar": "كُس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "andy",
+      "field": "general",
+      "uk_ipa": "ˈændi",
+      "uk_ar": "أَندِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "subject",
+      "field": "general",
+      "uk_ipa": "ˈsəbdʒɪkt",
+      "uk_ar": "سَبدجِكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "santa",
+      "field": "general",
+      "uk_ipa": "ˈsæntə",
+      "uk_ar": "سَانتَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "ate",
+      "field": "general",
+      "uk_ipa": "ˈeɪt",
+      "uk_ar": "إيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tim",
+      "field": "general",
+      "uk_ipa": "ˈtɪm",
+      "uk_ar": "تِم",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "alan",
+      "field": "general",
+      "uk_ipa": "ˈælən",
+      "uk_ar": "أَلَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "europe",
+      "field": "general",
+      "uk_ipa": "ˈjʊərəp",
+      "uk_ar": "يُوَرَپ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lower",
+      "field": "general",
+      "uk_ipa": "ˈləʊə",
+      "uk_ar": "لُوَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "defense",
+      "field": "general",
+      "uk_ipa": "dɪˈfɛns",
+      "uk_ar": "دِفِنس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "downstairs",
+      "field": "general",
+      "uk_ipa": "ˈdaʊnˌstɛəz",
+      "uk_ar": "دَاونستَِز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "invite",
+      "field": "general",
+      "uk_ipa": "ɪnˈvaɪt",
+      "uk_ar": "إِنڤَايت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tears",
+      "field": "general",
+      "uk_ipa": "ˈtɪəz",
+      "uk_ar": "تِيَز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "walter",
+      "field": "general",
+      "uk_ipa": "ˈwɔːltə",
+      "uk_ar": "وُولتَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "rome",
+      "field": "general",
+      "uk_ipa": "ˈrəʊm",
+      "uk_ar": "رُوم",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "grave",
+      "field": "general",
+      "uk_ipa": "ˈgreɪv",
+      "uk_ar": "جرِيْڤ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "closes",
+      "field": "general",
+      "uk_ipa": "ˈkləʊzɪz",
+      "uk_ar": "كلُوزِز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "arthur",
+      "field": "general",
+      "uk_ipa": "ˈɑːθə",
+      "uk_ar": "آثَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "charges",
+      "field": "customer-service",
+      "uk_ipa": "ˈtʃɑːdʒɪz",
+      "uk_ar": "تشَادجِز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "phil",
+      "field": "general",
+      "uk_ipa": "ˈfɪl",
+      "uk_ar": "فِل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "wound",
+      "field": "general",
+      "uk_ipa": "ˈwuːnd",
+      "uk_ar": "وُوند",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "indian",
+      "field": "general",
+      "uk_ipa": "ˈɪndɪən",
+      "uk_ar": "إِندِيَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "italian",
+      "field": "general",
+      "uk_ipa": "ɪˈtæljən",
+      "uk_ar": "إِتَاليَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "monday",
+      "field": "general",
+      "uk_ipa": "ˈməndi",
+      "uk_ar": "مَندِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "annie",
+      "field": "general",
+      "uk_ipa": "ˈæni",
+      "uk_ar": "أَنِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "india",
+      "field": "general",
+      "uk_ipa": "ˈɪndɪə",
+      "uk_ar": "إِندِيَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "luke",
+      "field": "general",
+      "uk_ipa": "ˈluːk",
+      "uk_ar": "لُوك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "fred",
+      "field": "general",
+      "uk_ipa": "ˈfrɛd",
+      "uk_ar": "فرِد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "washington",
+      "field": "general",
+      "uk_ipa": "ˈwɒʃɪŋtən",
+      "uk_ar": "وُشِنتَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "desert",
+      "field": "general",
+      "uk_ipa": "dɪˈzɜːt",
+      "uk_ar": "دِزِيت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "ted",
+      "field": "general",
+      "uk_ipa": "ˈtɛd",
+      "uk_ar": "تِد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "sean",
+      "field": "general",
+      "uk_ipa": "ˈʃɔːn",
+      "uk_ar": "شُون",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "sue",
+      "field": "general",
+      "uk_ipa": "ˈsuː",
+      "uk_ar": "سُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "flower",
+      "field": "general",
+      "uk_ipa": "ˈflaʊə",
+      "uk_ar": "فلَاوَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "refuse",
+      "field": "general",
+      "uk_ipa": "rɪˈfjuːz",
+      "uk_ar": "رِفيُوز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "thou",
+      "field": "general",
+      "uk_ipa": "ˈðaʊ",
+      "uk_ar": "ذَاو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "germany",
+      "field": "general",
+      "uk_ipa": "ˈdʒɜːməni",
+      "uk_ar": "دجِيمَنِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "africa",
+      "field": "general",
+      "uk_ipa": "ˈæfrɪkə",
+      "uk_ar": "أَفرِكَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tear",
+      "field": "general",
+      "uk_ipa": "ˈtɪə",
+      "uk_ar": "تِيَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "americans",
+      "field": "general",
+      "uk_ipa": "əˈmɛrɪkənz",
+      "uk_ar": "أَمِرِكَنز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "april",
+      "field": "general",
+      "uk_ipa": "ˈeɪprəl",
+      "uk_ar": "إيْپرَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "blake",
+      "field": "general",
+      "uk_ipa": "ˈbleɪk",
+      "uk_ar": "بلِيْك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "separate",
+      "field": "general",
+      "uk_ipa": "ˈsɛprɪt",
+      "uk_ar": "سِپرِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "california",
+      "field": "general",
+      "uk_ipa": "ˌkælɪˈfɔːnjə",
+      "uk_ar": "كَالِفُونيَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "chicago",
+      "field": "general",
+      "uk_ipa": "ʃɪˈkɑːgəʊ",
+      "uk_ar": "شِكَاجُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "jackson",
+      "field": "general",
+      "uk_ipa": "ˈdʒæksən",
+      "uk_ar": "دجَاكسَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tower",
+      "field": "general",
+      "uk_ipa": "ˈtaʊə",
+      "uk_ar": "تَاوَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "taylor",
+      "field": "general",
+      "uk_ipa": "ˈteɪlə",
+      "uk_ar": "تِيْلَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "sin",
+      "field": "general",
+      "uk_ipa": "ˈsɪn",
+      "uk_ar": "سِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "gordon",
+      "field": "general",
+      "uk_ipa": "ˈgɔːdən",
+      "uk_ar": "جُودَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "mexico",
+      "field": "general",
+      "uk_ipa": "ˈmɛksɪˌkəʊ",
+      "uk_ar": "مِكسِكُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "leading",
+      "field": "general",
+      "uk_ipa": "ˈliːdɪŋ",
+      "uk_ar": "لِيدِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "jones",
+      "field": "general",
+      "uk_ipa": "ˈdʒəʊnz",
+      "uk_ar": "دجُونز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "julia",
+      "field": "general",
+      "uk_ipa": "ˈdʒuːlɪə",
+      "uk_ar": "دجُولِيَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "collect",
+      "field": "general",
+      "uk_ipa": "kəˈlɛkt",
+      "uk_ar": "كَلِكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "morgan",
+      "field": "general",
+      "uk_ipa": "ˈmɔːgən",
+      "uk_ar": "مُوجَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "puts",
+      "field": "general",
+      "uk_ipa": "ˈpʊts",
+      "uk_ar": "پُتس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "leads",
+      "field": "general",
+      "uk_ipa": "ˈliːdz",
+      "uk_ar": "لِيدز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "maggie",
+      "field": "general",
+      "uk_ipa": "ˈmægi",
+      "uk_ar": "مَاجِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "howard",
+      "field": "general",
+      "uk_ipa": "ˈhaʊəd",
+      "uk_ar": "هَاوَد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "hitler",
+      "field": "general",
+      "uk_ipa": "ˈhɪtlə",
+      "uk_ar": "هِتلَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "beloved",
+      "field": "general",
+      "uk_ipa": "bɪˈləvd",
+      "uk_ar": "بِلَڤد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "anne",
+      "field": "general",
+      "uk_ipa": "ˈæn",
+      "uk_ar": "أَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "johnson",
+      "field": "general",
+      "uk_ipa": "ˈdʒɒnsən",
+      "uk_ar": "دجُنسَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "patrick",
+      "field": "general",
+      "uk_ipa": "ˈpætrɪk",
+      "uk_ar": "پَاترِك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "andrew",
+      "field": "general",
+      "uk_ipa": "ˈændruː",
+      "uk_ar": "أَندرُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "hollywood",
+      "field": "general",
+      "uk_ipa": "ˈhɒlɪˌwʊd",
+      "uk_ar": "هُلِوُد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "jackie",
+      "field": "general",
+      "uk_ipa": "ˈdʒæki",
+      "uk_ar": "دجَاكِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "bow",
+      "field": "general",
+      "uk_ipa": "ˈbəʊ",
+      "uk_ar": "بُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "committee",
+      "field": "general",
+      "uk_ipa": "kəˈmɪti",
+      "uk_ar": "كَمِتِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "marie",
+      "field": "general",
+      "uk_ipa": "məˈriː",
+      "uk_ar": "مَرِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "doug",
+      "field": "general",
+      "uk_ipa": "ˈdəg",
+      "uk_ar": "دَج",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "vegas",
+      "field": "general",
+      "uk_ipa": "ˈveɪgəs",
+      "uk_ar": "ڤِيْجَس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "katie",
+      "field": "general",
+      "uk_ipa": "ˈkeɪti",
+      "uk_ar": "كِيْتِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "supply",
+      "field": "sales",
+      "uk_ipa": "səˈplaɪ",
+      "uk_ar": "سَپلَاي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "roy",
+      "field": "general",
+      "uk_ipa": "ˈrɔɪ",
+      "uk_ar": "رُوي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lou",
+      "field": "general",
+      "uk_ipa": "ˈluː",
+      "uk_ar": "لُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "thursday",
+      "field": "general",
+      "uk_ipa": "ˈθɜːzdi",
+      "uk_ar": "ثِيزدِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "albert",
+      "field": "general",
+      "uk_ipa": "ˈælbət",
+      "uk_ar": "أَلبَت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "june",
+      "field": "general",
+      "uk_ipa": "ˈdʒuːn",
+      "uk_ar": "دجُون",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "germans",
+      "field": "general",
+      "uk_ipa": "ˈdʒɜːmənz",
+      "uk_ar": "دجِيمَنز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tuesday",
+      "field": "general",
+      "uk_ipa": "ˈtjuːzdi",
+      "uk_ar": "تيُوزدِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "parker",
+      "field": "general",
+      "uk_ipa": "ˈpɑːkə",
+      "uk_ar": "پَاكَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "oliver",
+      "field": "general",
+      "uk_ipa": "ˈɒlɪvə",
+      "uk_ar": "أُلِڤَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "wilson",
+      "field": "general",
+      "uk_ipa": "ˈwɪlsən",
+      "uk_ar": "وِلسَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "accent",
+      "field": "general",
+      "uk_ipa": "əkˈsɛnt",
+      "uk_ar": "أَكسِنت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "mobile",
+      "field": "it",
+      "uk_ipa": "ˈməʊbaɪl",
+      "uk_ar": "مُوبَايل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "sec",
+      "field": "general",
+      "uk_ipa": "ˈsɛk",
+      "uk_ar": "سِك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "italy",
+      "field": "general",
+      "uk_ipa": "ˈɪtəli",
+      "uk_ar": "إِتَلِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "vincent",
+      "field": "general",
+      "uk_ipa": "ˈvɪnsənt",
+      "uk_ar": "ڤِنسَنت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "angela",
+      "field": "general",
+      "uk_ipa": "ˈændʒələ",
+      "uk_ar": "أَندجَلَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "concert",
+      "field": "general",
+      "uk_ipa": "ˈkɒnsət",
+      "uk_ar": "كُنسَت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "singer",
+      "field": "general",
+      "uk_ipa": "ˈsɪŋə",
+      "uk_ar": "سِنَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "steven",
+      "field": "general",
+      "uk_ipa": "ˈstiːvən",
+      "uk_ar": "ستِيڤَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "entrance",
+      "field": "general",
+      "uk_ipa": "ˈɛntrəns",
+      "uk_ar": "إِنترَنس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "neighbor",
+      "field": "general",
+      "uk_ipa": "ˈneɪbə",
+      "uk_ar": "نِيْبَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "kong",
+      "field": "general",
+      "uk_ipa": "ˈkɒŋ",
+      "uk_ar": "كُن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "cave",
+      "field": "general",
+      "uk_ipa": "ˈkeɪv",
+      "uk_ar": "كِيْڤ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "jordan",
+      "field": "general",
+      "uk_ipa": "ˈdʒɔːdən",
+      "uk_ar": "دجُودَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "texas",
+      "field": "general",
+      "uk_ipa": "ˈtɛksəs",
+      "uk_ar": "تِكسَس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "marcus",
+      "field": "general",
+      "uk_ipa": "ˈmɑːkəs",
+      "uk_ar": "مَاكَس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "nathan",
+      "field": "general",
+      "uk_ipa": "ˈneɪθən",
+      "uk_ar": "نِيْثَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "ross",
+      "field": "general",
+      "uk_ipa": "ˈrɒs",
+      "uk_ar": "رُس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tyler",
+      "field": "general",
+      "uk_ipa": "ˈtaɪlə",
+      "uk_ar": "تَايلَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "catherine",
+      "field": "general",
+      "uk_ipa": "ˈkæθrɪn",
+      "uk_ar": "كَاثرِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "stephen",
+      "field": "general",
+      "uk_ipa": "ˈstiːvən",
+      "uk_ar": "ستِيڤَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "blessed",
+      "field": "general",
+      "uk_ipa": "ˈblɛst",
+      "uk_ar": "بلِست",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "barbara",
+      "field": "general",
+      "uk_ipa": "ˈbɑːbrə",
+      "uk_ar": "بَابرَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "jewish",
+      "field": "general",
+      "uk_ipa": "ˈdʒuːɪʃ",
+      "uk_ar": "دجُوِش",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "russia",
+      "field": "general",
+      "uk_ipa": "ˈrəʃə",
+      "uk_ar": "رَشَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "contest",
+      "field": "general",
+      "uk_ipa": "ˈkɒntɛst",
+      "uk_ar": "كُنتِست",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tina",
+      "field": "general",
+      "uk_ipa": "ˈtiːnə",
+      "uk_ar": "تِينَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "jeremy",
+      "field": "general",
+      "uk_ipa": "ˈdʒɛrɪmi",
+      "uk_ar": "دجِرِمِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "ellen",
+      "field": "general",
+      "uk_ipa": "ˈɛlən",
+      "uk_ar": "إِلَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "nina",
+      "field": "general",
+      "uk_ipa": "ˈniːnə",
+      "uk_ar": "نِينَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "vice",
+      "field": "general",
+      "uk_ipa": "ˈvaɪs",
+      "uk_ar": "ڤَايس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "underground",
+      "field": "general",
+      "uk_ipa": "ˈəndəˌgraʊnd",
+      "uk_ar": "أَندَجرَاوند",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "presents",
+      "field": "general",
+      "uk_ipa": "prɪˈzɛnts",
+      "uk_ar": "پرِزِنتس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "routine",
+      "field": "general",
+      "uk_ipa": "ruːˈtiːn",
+      "uk_ar": "رُوتِين",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "uses",
+      "field": "general",
+      "uk_ipa": "ˈjuːsɪz",
+      "uk_ar": "يُوسِز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "sophie",
+      "field": "general",
+      "uk_ipa": "ˈsəʊfi",
+      "uk_ar": "سُوفِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "oscar",
+      "field": "general",
+      "uk_ipa": "ˈɒskə",
+      "uk_ar": "أُسكَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tokyo",
+      "field": "general",
+      "uk_ipa": "ˈtəʊkɪəʊ",
+      "uk_ar": "تُوكِيَُ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "davis",
+      "field": "general",
+      "uk_ipa": "ˈdeɪvɪs",
+      "uk_ar": "دِيْڤِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "ian",
+      "field": "general",
+      "uk_ipa": "ˈiːən",
+      "uk_ar": "إيَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "spain",
+      "field": "general",
+      "uk_ipa": "ˈspeɪn",
+      "uk_ar": "سپِيْن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "jews",
+      "field": "general",
+      "uk_ipa": "ˈdʒuːz",
+      "uk_ar": "دجُوز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "russell",
+      "field": "general",
+      "uk_ipa": "ˈrəsəl",
+      "uk_ar": "رَسَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "judy",
+      "field": "general",
+      "uk_ipa": "ˈdʒuːdi",
+      "uk_ar": "دجُودِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "documents",
+      "field": "business",
+      "uk_ipa": "ˈdɒkjʊmɛnts",
+      "uk_ar": "دُكيُمِنتس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "complex",
+      "field": "general",
+      "uk_ipa": "kəmˈplɛks",
+      "uk_ar": "كَمپلِكس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "prayer",
+      "field": "general",
+      "uk_ipa": "ˈprɛə",
+      "uk_ar": "پرَِه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "martha",
+      "field": "general",
+      "uk_ipa": "ˈmɑːθə",
+      "uk_ar": "مَاثَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "harvey",
+      "field": "general",
+      "uk_ipa": "ˈhɑːvi",
+      "uk_ar": "هَاڤِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "ann",
+      "field": "general",
+      "uk_ipa": "ˈæn",
+      "uk_ar": "أَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "jonathan",
+      "field": "general",
+      "uk_ipa": "ˈdʒɒnəθən",
+      "uk_ar": "دجُنَثَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "dennis",
+      "field": "general",
+      "uk_ipa": "ˈdɛnɪs",
+      "uk_ar": "دِنِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "dylan",
+      "field": "general",
+      "uk_ipa": "ˈdɪlən",
+      "uk_ar": "دِلَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "eva",
+      "field": "general",
+      "uk_ipa": "ˈiːvə",
+      "uk_ar": "إيڤَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "francisco",
+      "field": "general",
+      "uk_ipa": "frænˈsɪskəʊ",
+      "uk_ar": "فرَانسِسكُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "organization",
+      "field": "business",
+      "uk_ipa": "ˌɔːgənaɪˈzeɪʃən",
+      "uk_ar": "أُوجَنَايزِيْشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "anthony",
+      "field": "general",
+      "uk_ipa": "ˈænθəni",
+      "uk_ar": "أَنثَنِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "boston",
+      "field": "general",
+      "uk_ipa": "ˈbɒstən",
+      "uk_ar": "بُستَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "produce",
+      "field": "general",
+      "uk_ipa": "prəˈdjuːs",
+      "uk_ar": "پرَديُوس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "ron",
+      "field": "general",
+      "uk_ipa": "ˈrɒn",
+      "uk_ar": "رُن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "wednesday",
+      "field": "general",
+      "uk_ipa": "ˈwɛnzdi",
+      "uk_ar": "وِنزدِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "greek",
+      "field": "general",
+      "uk_ipa": "ˈgriːk",
+      "uk_ar": "جرِيك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "virginia",
+      "field": "general",
+      "uk_ipa": "vəˈdʒɪnjə",
+      "uk_ar": "ڤَدجِنيَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "traveling",
+      "field": "general",
+      "uk_ipa": "ˈtrævəlɪŋ",
+      "uk_ar": "ترَاڤَلِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "matthew",
+      "field": "general",
+      "uk_ipa": "ˈmæθjuː",
+      "uk_ar": "مَاثيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "francis",
+      "field": "general",
+      "uk_ipa": "ˈfrɑːnsɪs",
+      "uk_ar": "فرَانسِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "britain",
+      "field": "general",
+      "uk_ipa": "ˈbrɪtən",
+      "uk_ar": "برِتَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "jacob",
+      "field": "general",
+      "uk_ipa": "ˈdʒeɪkəb",
+      "uk_ar": "دجِيْكَب",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "apply",
+      "field": "general",
+      "uk_ipa": "əˈplaɪ",
+      "uk_ar": "أَپلَاي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "represent",
+      "field": "general",
+      "uk_ipa": "ˌrɛprɪˈzɛnt",
+      "uk_ar": "رِپرِزِنت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "offense",
+      "field": "general",
+      "uk_ipa": "əˈfɛns",
+      "uk_ar": "أَفِنس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "liz",
+      "field": "general",
+      "uk_ipa": "ˈlɪz",
+      "uk_ar": "لِز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "august",
+      "field": "general",
+      "uk_ipa": "ˈɔːgəst",
+      "uk_ar": "أُوجَست",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "escort",
+      "field": "general",
+      "uk_ipa": "ˈɛˌskɔːt",
+      "uk_ar": "إِسكُوت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "louise",
+      "field": "general",
+      "uk_ipa": "luːˈiːz",
+      "uk_ar": "لُوِيز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "williams",
+      "field": "general",
+      "uk_ipa": "ˈwɪljəmz",
+      "uk_ar": "وِليَمز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "ralph",
+      "field": "general",
+      "uk_ipa": "ˈrælf",
+      "uk_ar": "رَالف",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "caroline",
+      "field": "general",
+      "uk_ipa": "ˈkærəˌlaɪn",
+      "uk_ar": "كَارَلَاين",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "transport",
+      "field": "general",
+      "uk_ipa": "trænˈspɔːt",
+      "uk_ar": "ترَانسپُوت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "keith",
+      "field": "general",
+      "uk_ipa": "ˈkiːθ",
+      "uk_ar": "كِيث",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "malcolm",
+      "field": "general",
+      "uk_ipa": "ˈmælkəm",
+      "uk_ar": "مَالكَم",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "romance",
+      "field": "general",
+      "uk_ipa": "ˈrəʊmæns",
+      "uk_ar": "رُومَانس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "stanley",
+      "field": "general",
+      "uk_ipa": "ˈstænli",
+      "uk_ar": "ستَانلِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "july",
+      "field": "general",
+      "uk_ipa": "dʒəˈlaɪ",
+      "uk_ar": "دجَلَاي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "latin",
+      "field": "general",
+      "uk_ipa": "ˈlætɪn",
+      "uk_ar": "لَاتِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "toby",
+      "field": "general",
+      "uk_ipa": "ˈtəʊbi",
+      "uk_ar": "تُوبِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "joan",
+      "field": "general",
+      "uk_ipa": "ˈdʒəʊn",
+      "uk_ar": "دجُون",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "sammy",
+      "field": "general",
+      "uk_ipa": "ˈsæmi",
+      "uk_ar": "سَامِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "philip",
+      "field": "general",
+      "uk_ipa": "ˈfɪlɪp",
+      "uk_ar": "فِلِپ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "carrie",
+      "field": "general",
+      "uk_ipa": "ˈkæri",
+      "uk_ar": "كَارِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "suspects",
+      "field": "general",
+      "uk_ipa": "səˈspɛkts",
+      "uk_ar": "سَسپِكتس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "julian",
+      "field": "general",
+      "uk_ipa": "ˈdʒuːljən",
+      "uk_ar": "دجُوليَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "alexander",
+      "field": "general",
+      "uk_ipa": "ˌælɪgˈzɑːndə",
+      "uk_ar": "أَلِجزَاندَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "florida",
+      "field": "general",
+      "uk_ipa": "ˈflɒrɪdə",
+      "uk_ar": "فلُرِدَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "aaron",
+      "field": "general",
+      "uk_ipa": "ˈɛərən",
+      "uk_ar": "إَِرَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "diane",
+      "field": "general",
+      "uk_ipa": "daɪˈæn",
+      "uk_ar": "دَايَان",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "craig",
+      "field": "general",
+      "uk_ipa": "ˈkreɪg",
+      "uk_ar": "كرِيْج",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "harold",
+      "field": "general",
+      "uk_ipa": "ˈhærəld",
+      "uk_ar": "هَارَلد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "monica",
+      "field": "general",
+      "uk_ipa": "ˈmɒnɪkə",
+      "uk_ar": "مُنِكَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "abuse",
+      "field": "general",
+      "uk_ipa": "əˈbjuːz",
+      "uk_ar": "أَبيُوز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "zoe",
+      "field": "general",
+      "uk_ipa": "ˈzəʊi",
+      "uk_ar": "زُوِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "diana",
+      "field": "general",
+      "uk_ipa": "daɪˈænə",
+      "uk_ar": "دَايَانَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "miami",
+      "field": "general",
+      "uk_ipa": "maɪˈæmi",
+      "uk_ar": "مَايَامِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "insult",
+      "field": "general",
+      "uk_ipa": "ɪnˈsəlt",
+      "uk_ar": "إِنسَلت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "owen",
+      "field": "general",
+      "uk_ipa": "ˈəʊən",
+      "uk_ar": "أُوَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "marshall",
+      "field": "general",
+      "uk_ipa": "ˈmɑːʃəl",
+      "uk_ar": "مَاشَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "scotland",
+      "field": "general",
+      "uk_ipa": "ˈskɒtlənd",
+      "uk_ar": "سكُتلَند",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "indians",
+      "field": "general",
+      "uk_ipa": "ˈɪndɪənz",
+      "uk_ar": "إِندِيَنز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "canada",
+      "field": "general",
+      "uk_ipa": "ˈkænədə",
+      "uk_ar": "كَانَدَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "appropriate",
+      "field": "general",
+      "uk_ipa": "əˈprəʊprɪət",
+      "uk_ar": "أَپرُوپرِيَت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "pan",
+      "field": "general",
+      "uk_ipa": "ˈpæn",
+      "uk_ar": "پَان",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "wicked",
+      "field": "general",
+      "uk_ipa": "ˈwɪkɪd",
+      "uk_ar": "وِكِد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "september",
+      "field": "general",
+      "uk_ipa": "sɛpˈtɛmbə",
+      "uk_ar": "سِپتِمبَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "russians",
+      "field": "general",
+      "uk_ipa": "ˈrəʃənz",
+      "uk_ar": "رَشَنز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "norman",
+      "field": "general",
+      "uk_ipa": "ˈnɔːmən",
+      "uk_ar": "نُومَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "natalie",
+      "field": "general",
+      "uk_ipa": "ˈnætəli",
+      "uk_ar": "نَاتَلِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "korea",
+      "field": "general",
+      "uk_ipa": "kəˈriːə",
+      "uk_ar": "كَرِيَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "janet",
+      "field": "general",
+      "uk_ipa": "ˈdʒænɪt",
+      "uk_ar": "دجَانِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "harris",
+      "field": "general",
+      "uk_ipa": "ˈhærɪs",
+      "uk_ar": "هَارِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "combat",
+      "field": "general",
+      "uk_ipa": "ˈkɒmˌbæt",
+      "uk_ar": "كُمبَات",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "polish",
+      "field": "general",
+      "uk_ipa": "ˈpɒlɪʃ",
+      "uk_ar": "پُلِش",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "raymond",
+      "field": "general",
+      "uk_ipa": "ˈreɪmənd",
+      "uk_ar": "رِيْمَند",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "wendy",
+      "field": "general",
+      "uk_ipa": "ˈwɛndi",
+      "uk_ar": "وِندِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "sydney",
+      "field": "general",
+      "uk_ipa": "ˈsɪdni",
+      "uk_ar": "سِدنِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "recover",
+      "field": "general",
+      "uk_ipa": "rɪˈkəvə",
+      "uk_ar": "رِكَڤَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "neil",
+      "field": "general",
+      "uk_ipa": "ˈniːl",
+      "uk_ar": "نِيل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "affect",
+      "field": "general",
+      "uk_ipa": "əˈfɛkt",
+      "uk_ar": "أَفِكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "humor",
+      "field": "general",
+      "uk_ipa": "ˈhjuːmə",
+      "uk_ar": "هيُومَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "moscow",
+      "field": "general",
+      "uk_ipa": "ˈmɒˌskəʊ",
+      "uk_ar": "مُسكُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "noah",
+      "field": "general",
+      "uk_ipa": "ˈnəʊə",
+      "uk_ar": "نُوَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "christine",
+      "field": "general",
+      "uk_ipa": "krɪˈstiːn",
+      "uk_ar": "كرِستِين",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lame",
+      "field": "general",
+      "uk_ipa": "ˈleɪm",
+      "uk_ar": "لِيْم",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "irish",
+      "field": "general",
+      "uk_ipa": "ˈaɪrɪʃ",
+      "uk_ar": "آيرِش",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "october",
+      "field": "general",
+      "uk_ipa": "ɒkˈtəʊbə",
+      "uk_ar": "أُكتُوبَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "contrary",
+      "field": "general",
+      "uk_ipa": "ˈkɒntrəri",
+      "uk_ar": "كُنترَرِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "korean",
+      "field": "general",
+      "uk_ipa": "kəˈriːən",
+      "uk_ar": "كَرِيَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "carla",
+      "field": "general",
+      "uk_ipa": "ˈkɑːlə",
+      "uk_ar": "كَالَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lincoln",
+      "field": "general",
+      "uk_ipa": "ˈlɪŋkən",
+      "uk_ar": "لِنكَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "travis",
+      "field": "general",
+      "uk_ipa": "ˈtrævɪs",
+      "uk_ar": "ترَاڤِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "leslie",
+      "field": "general",
+      "uk_ipa": "ˈlɛzli",
+      "uk_ar": "لِزلِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lauren",
+      "field": "general",
+      "uk_ipa": "ˈlɔːrən",
+      "uk_ar": "لُورَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "repair",
+      "field": "customer-service",
+      "uk_ipa": "rɪˈpɛə",
+      "uk_ar": "رِپَِه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "brandon",
+      "field": "general",
+      "uk_ipa": "ˈbrændən",
+      "uk_ar": "برَاندَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "recognized",
+      "field": "general",
+      "uk_ipa": "ˈrɛkəgˌnaɪzd",
+      "uk_ar": "رِكَجنَايزد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "holmes",
+      "field": "general",
+      "uk_ipa": "ˈhəʊmz",
+      "uk_ar": "هُومز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "european",
+      "field": "general",
+      "uk_ipa": "ˌjʊərəˈpiːən",
+      "uk_ar": "يُوَرَپِيَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "permit",
+      "field": "general",
+      "uk_ipa": "ˈpɜːˌmɪt",
+      "uk_ar": "پِيمِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "antonio",
+      "field": "general",
+      "uk_ipa": "ænˈtəʊnɪəʊ",
+      "uk_ar": "أَنتُونِيَُ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "australia",
+      "field": "general",
+      "uk_ipa": "ɒˈstreɪlɪə",
+      "uk_ar": "أُسترِيْلِيَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "mexican",
+      "field": "general",
+      "uk_ipa": "ˈmɛksɪkən",
+      "uk_ar": "مِكسِكَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "diego",
+      "field": "general",
+      "uk_ipa": "dɪˈeɪgəʊ",
+      "uk_ar": "دِِيْجُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "recovered",
+      "field": "general",
+      "uk_ipa": "rɪˈkəvəd",
+      "uk_ar": "رِكَڤَد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "conduct",
+      "field": "general",
+      "uk_ipa": "ˈkɒndəkt",
+      "uk_ar": "كُندَكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "prayers",
+      "field": "general",
+      "uk_ipa": "ˈprɛəz",
+      "uk_ar": "پرَِز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "leonard",
+      "field": "general",
+      "uk_ipa": "ˈlɛnəd",
+      "uk_ar": "لِنَد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "adrian",
+      "field": "general",
+      "uk_ipa": "ˈeɪdrɪən",
+      "uk_ar": "إيْدرِيَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "donald",
+      "field": "general",
+      "uk_ipa": "ˈdɒnəld",
+      "uk_ar": "دُنَلد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "november",
+      "field": "general",
+      "uk_ipa": "nəʊˈvɛmbə",
+      "uk_ar": "نُوڤِمبَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "debbie",
+      "field": "general",
+      "uk_ipa": "ˈdɛbi",
+      "uk_ar": "دِبِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "gabriel",
+      "field": "general",
+      "uk_ipa": "ˈgeɪbrɪəl",
+      "uk_ar": "جِيْبرِيَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "organized",
+      "field": "interviews",
+      "uk_ipa": "ˈɔːgəˌnaɪzd",
+      "uk_ar": "أُوجَنَايزد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "halloween",
+      "field": "general",
+      "uk_ipa": "ˌhæləˈwiːn",
+      "uk_ar": "هَالَوِين",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "ellie",
+      "field": "general",
+      "uk_ipa": "ˈɛli",
+      "uk_ar": "إِلِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "drawer",
+      "field": "general",
+      "uk_ipa": "ˈdrɔːə",
+      "uk_ar": "درُوَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "christina",
+      "field": "general",
+      "uk_ipa": "krɪˈstiːnə",
+      "uk_ar": "كرِستِينَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "christopher",
+      "field": "general",
+      "uk_ipa": "ˈkrɪstəfə",
+      "uk_ar": "كرِستَفَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "objects",
+      "field": "general",
+      "uk_ipa": "əbˈdʒɛkts",
+      "uk_ar": "أَبدجِكتس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "overnight",
+      "field": "general",
+      "uk_ipa": "ˈəʊvənaɪt",
+      "uk_ar": "أُوڤَنَايت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "dorothy",
+      "field": "general",
+      "uk_ipa": "ˈdɒrəθi",
+      "uk_ar": "دُرَثِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tracy",
+      "field": "general",
+      "uk_ipa": "ˈtreɪsi",
+      "uk_ar": "ترِيْسِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "impress",
+      "field": "general",
+      "uk_ipa": "ɪmˈprɛs",
+      "uk_ar": "إِمپرِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "mitchell",
+      "field": "general",
+      "uk_ipa": "ˈmɪtʃəl",
+      "uk_ar": "مِتشَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "document",
+      "field": "business",
+      "uk_ipa": "ˈdɒkjʊmɛnt",
+      "uk_ar": "دُكيُمِنت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "vietnam",
+      "field": "general",
+      "uk_ipa": "ˌvjɛtˈnæm",
+      "uk_ar": "ڤيِتنَام",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "paula",
+      "field": "general",
+      "uk_ipa": "ˈpɔːlə",
+      "uk_ar": "پُولَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "taxes",
+      "field": "business",
+      "uk_ipa": "ˈtæksɪz",
+      "uk_ar": "تَاكسِز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "marked",
+      "field": "general",
+      "uk_ipa": "ˈmɑːkt",
+      "uk_ar": "مَاكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "suite",
+      "field": "general",
+      "uk_ipa": "ˈswiːt",
+      "uk_ar": "سوِيت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "carpet",
+      "field": "general",
+      "uk_ipa": "ˈkɑːpɪt",
+      "uk_ar": "كَاپِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "allen",
+      "field": "general",
+      "uk_ipa": "ˈælən",
+      "uk_ar": "أَلَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "audrey",
+      "field": "general",
+      "uk_ipa": "ˈɔːdri",
+      "uk_ar": "أُودرِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "walt",
+      "field": "general",
+      "uk_ipa": "ˈwɔːlt",
+      "uk_ar": "وُولت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "anderson",
+      "field": "general",
+      "uk_ipa": "ˈændəsən",
+      "uk_ar": "أَندَسَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "nora",
+      "field": "general",
+      "uk_ipa": "ˈnɔːrə",
+      "uk_ar": "نُورَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "december",
+      "field": "general",
+      "uk_ipa": "dɪˈsɛmbə",
+      "uk_ar": "دِسِمبَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "egypt",
+      "field": "general",
+      "uk_ipa": "ˈiːdʒɪpt",
+      "uk_ar": "إيدجِپت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "protest",
+      "field": "general",
+      "uk_ipa": "ˈprəʊtɛst",
+      "uk_ar": "پرُوتِست",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "andrea",
+      "field": "general",
+      "uk_ipa": "ˈændrɪə",
+      "uk_ar": "أَندرِيَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "excuses",
+      "field": "general",
+      "uk_ipa": "ɪksˈkjuːsɪz",
+      "uk_ar": "إِكسكيُوسِز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "jew",
+      "field": "general",
+      "uk_ipa": "ˈdʒuː",
+      "uk_ar": "دجُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "peggy",
+      "field": "general",
+      "uk_ipa": "ˈpɛgi",
+      "uk_ar": "پِجِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "duncan",
+      "field": "general",
+      "uk_ipa": "ˈdəŋkən",
+      "uk_ar": "دَنكَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "defence",
+      "field": "general",
+      "uk_ipa": "dɪˈfɛns",
+      "uk_ar": "دِفِنس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "cursed",
+      "field": "general",
+      "uk_ipa": "ˈkɜːst",
+      "uk_ar": "كِيست",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "watson",
+      "field": "general",
+      "uk_ipa": "ˈwɒtsən",
+      "uk_ar": "وُتسَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "satan",
+      "field": "general",
+      "uk_ipa": "ˈseɪtən",
+      "uk_ar": "سِيْتَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "envelope",
+      "field": "general",
+      "uk_ipa": "ˈɛnvəˌləʊp",
+      "uk_ar": "إِنڤَلُوپ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "african",
+      "field": "general",
+      "uk_ipa": "ˈæfrɪkən",
+      "uk_ar": "أَفرِكَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "jon",
+      "field": "general",
+      "uk_ipa": "ˈdʒɒn",
+      "uk_ar": "دجُن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "rosie",
+      "field": "general",
+      "uk_ipa": "ˈrəʊzi",
+      "uk_ar": "رُوزِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "ally",
+      "field": "general",
+      "uk_ipa": "əˈlaɪ",
+      "uk_ar": "أَلَاي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lawrence",
+      "field": "general",
+      "uk_ipa": "ˈlɒrəns",
+      "uk_ar": "لُرَنس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "sandra",
+      "field": "general",
+      "uk_ipa": "ˈsɑːndrə",
+      "uk_ar": "سَاندرَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "rumor",
+      "field": "general",
+      "uk_ipa": "ˈruːmə",
+      "uk_ar": "رُومَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lloyd",
+      "field": "general",
+      "uk_ipa": "ˈlɔɪd",
+      "uk_ar": "لُويد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "perfume",
+      "field": "general",
+      "uk_ipa": "ˈpɜːfjuːm",
+      "uk_ar": "پِيفيُوم",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "january",
+      "field": "general",
+      "uk_ipa": "ˈdʒænjʊəri",
+      "uk_ar": "دجَانيُوَرِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "israel",
+      "field": "general",
+      "uk_ipa": "ˈɪzreɪl",
+      "uk_ar": "إِزرِيْل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "iraq",
+      "field": "general",
+      "uk_ipa": "ɪˈrɑːk",
+      "uk_ar": "إِرَاك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "connie",
+      "field": "general",
+      "uk_ipa": "ˈkɒni",
+      "uk_ar": "كُنِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "certificate",
+      "field": "interviews",
+      "uk_ipa": "səˈtɪfɪkɪt",
+      "uk_ar": "سَتِفِكِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "cameron",
+      "field": "general",
+      "uk_ipa": "ˈkæmərən",
+      "uk_ar": "كَامَرَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "pam",
+      "field": "general",
+      "uk_ipa": "ˈpæm",
+      "uk_ar": "پَام",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "congress",
+      "field": "general",
+      "uk_ipa": "ˈkɒŋgrɛs",
+      "uk_ar": "كُنجرِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "becky",
+      "field": "general",
+      "uk_ipa": "ˈbɛki",
+      "uk_ar": "بِكِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tech",
+      "field": "it",
+      "uk_ipa": "ˈtɛk",
+      "uk_ar": "تِك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "cindy",
+      "field": "general",
+      "uk_ipa": "ˈsɪndi",
+      "uk_ar": "سِندِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "stuart",
+      "field": "general",
+      "uk_ipa": "ˈstjʊət",
+      "uk_ar": "ستيُوَت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "compliment",
+      "field": "general",
+      "uk_ipa": "ˈkɒmplɪmənt",
+      "uk_ar": "كُمپلِمَنت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "joel",
+      "field": "general",
+      "uk_ipa": "ˈdʒəʊəl",
+      "uk_ar": "دجُوَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "kennedy",
+      "field": "general",
+      "uk_ipa": "ˈkɛnɪdi",
+      "uk_ar": "كِنِدِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "alison",
+      "field": "general",
+      "uk_ipa": "ˈælɪsən",
+      "uk_ar": "أَلِسَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "brooklyn",
+      "field": "general",
+      "uk_ipa": "ˈbrʊklɪn",
+      "uk_ar": "برُكلِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "bass",
+      "field": "general",
+      "uk_ipa": "ˈbæs",
+      "uk_ar": "بَاس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "denise",
+      "field": "general",
+      "uk_ipa": "dɪˈniːs",
+      "uk_ar": "دِنِيس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "vera",
+      "field": "general",
+      "uk_ipa": "ˈvɪərə",
+      "uk_ar": "ڤِيَرَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "cafe",
+      "field": "general",
+      "uk_ipa": "ˈkæfeɪ",
+      "uk_ar": "كَافِيْ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "val",
+      "field": "general",
+      "uk_ipa": "ˈvæl",
+      "uk_ar": "ڤَال",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "pace",
+      "field": "general",
+      "uk_ipa": "ˈpeɪs",
+      "uk_ar": "پِيْس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "allah",
+      "field": "general",
+      "uk_ipa": "ˈælə",
+      "uk_ar": "أَلَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "marvelous",
+      "field": "general",
+      "uk_ipa": "ˈmɑːvələs",
+      "uk_ar": "مَاڤَلَس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "brenda",
+      "field": "general",
+      "uk_ipa": "ˈbrɛndə",
+      "uk_ar": "برِندَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "nicholas",
+      "field": "general",
+      "uk_ipa": "ˈnɪkləs",
+      "uk_ar": "نِكلَس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "airplane",
+      "field": "general",
+      "uk_ipa": "ˈɛəˌpleɪn",
+      "uk_ar": "إَِپلِيْن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "winds",
+      "field": "general",
+      "uk_ipa": "ˈwɪndz",
+      "uk_ar": "وِندز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "instinct",
+      "field": "general",
+      "uk_ipa": "ˈɪnstɪŋkt",
+      "uk_ar": "إِنستِنكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "maurice",
+      "field": "general",
+      "uk_ipa": "ˈmɒrɪs",
+      "uk_ar": "مُرِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "finn",
+      "field": "general",
+      "uk_ipa": "ˈfɪn",
+      "uk_ar": "فِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "bernard",
+      "field": "general",
+      "uk_ipa": "ˈbɜːnəd",
+      "uk_ar": "بِينَد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "jessie",
+      "field": "general",
+      "uk_ipa": "ˈdʒɛsi",
+      "uk_ar": "دجِسِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "harrison",
+      "field": "general",
+      "uk_ipa": "ˈhærɪsən",
+      "uk_ar": "هَارِسَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "wallace",
+      "field": "general",
+      "uk_ipa": "ˈwɒlɪs",
+      "uk_ar": "وُلِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "associate",
+      "field": "general",
+      "uk_ipa": "əˈsəʊʃɪˌeɪt",
+      "uk_ar": "أَسُوشِِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "katherine",
+      "field": "general",
+      "uk_ipa": "ˈkæθrɪn",
+      "uk_ar": "كَاثرِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "kay",
+      "field": "general",
+      "uk_ipa": "ˈkeɪ",
+      "uk_ar": "كِيْ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "adams",
+      "field": "general",
+      "uk_ipa": "ˈædəmz",
+      "uk_ar": "أَدَمز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "mole",
+      "field": "general",
+      "uk_ipa": "ˈməʊl",
+      "uk_ar": "مُول",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "georgia",
+      "field": "general",
+      "uk_ipa": "ˈdʒɔːdʒə",
+      "uk_ar": "دجُودجَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "alfred",
+      "field": "general",
+      "uk_ipa": "ˈælfrɪd",
+      "uk_ar": "أَلفرِد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "ana",
+      "field": "general",
+      "uk_ipa": "ˈænə",
+      "uk_ar": "أَنَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "civilization",
+      "field": "general",
+      "uk_ipa": "ˌsɪvɪlaɪˈzeɪʃən",
+      "uk_ar": "سِڤِلَايزِيْشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "bart",
+      "field": "general",
+      "uk_ipa": "ˈbɑːt",
+      "uk_ar": "بَات",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "kirk",
+      "field": "general",
+      "uk_ipa": "ˈkɜːk",
+      "uk_ar": "كِيك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "hawaii",
+      "field": "general",
+      "uk_ipa": "həˈwaɪi",
+      "uk_ar": "هَوَايِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "murray",
+      "field": "general",
+      "uk_ipa": "ˈməri",
+      "uk_ar": "مَرِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "jan",
+      "field": "general",
+      "uk_ipa": "ˈdʒæn",
+      "uk_ar": "دجَان",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "arnold",
+      "field": "general",
+      "uk_ipa": "ˈɑːnəld",
+      "uk_ar": "آنَلد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "muslim",
+      "field": "general",
+      "uk_ipa": "ˈməzlɪm",
+      "uk_ar": "مَزلِم",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "glenn",
+      "field": "general",
+      "uk_ipa": "ˈglɛn",
+      "uk_ar": "جلِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "rebel",
+      "field": "general",
+      "uk_ipa": "ˈrɛbəl",
+      "uk_ar": "رِبَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "expose",
+      "field": "general",
+      "uk_ipa": "ɪkˈspəʊz",
+      "uk_ar": "إِكسپُوز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "austin",
+      "field": "general",
+      "uk_ipa": "ˈɒstɪn",
+      "uk_ar": "أُستِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "intel",
+      "field": "general",
+      "uk_ipa": "ˈɪntɛl",
+      "uk_ar": "إِنتِل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tales",
+      "field": "general",
+      "uk_ipa": "ˈteɪlz",
+      "uk_ar": "تِيْلز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "brat",
+      "field": "general",
+      "uk_ipa": "ˈbræt",
+      "uk_ar": "برَات",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "burt",
+      "field": "general",
+      "uk_ipa": "ˈbɜːt",
+      "uk_ar": "بِيت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "hamilton",
+      "field": "general",
+      "uk_ipa": "ˈhæmɪltən",
+      "uk_ar": "هَامِلتَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "douglas",
+      "field": "general",
+      "uk_ipa": "ˈdəgləs",
+      "uk_ar": "دَجلَس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "february",
+      "field": "general",
+      "uk_ipa": "ˈfɛbjʊəri",
+      "uk_ar": "فِبيُوَرِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "elvis",
+      "field": "general",
+      "uk_ipa": "ˈɛlvɪs",
+      "uk_ar": "إِلڤِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "email",
+      "field": "it",
+      "uk_ipa": "ˈiːmeɪl",
+      "uk_ar": "إيمِيْل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "irene",
+      "field": "general",
+      "uk_ipa": "aɪˈriːn",
+      "uk_ar": "آيرِين",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "dee",
+      "field": "general",
+      "uk_ipa": "ˈdiː",
+      "uk_ar": "دِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "subjects",
+      "field": "general",
+      "uk_ipa": "səbˈdʒɛkts",
+      "uk_ar": "سَبدجِكتس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "shakespeare",
+      "field": "general",
+      "uk_ipa": "ˈʃeɪkspɪə",
+      "uk_ar": "شِيْكسپِيَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "intimate",
+      "field": "general",
+      "uk_ipa": "ˈɪntɪmɪt",
+      "uk_ar": "إِنتِمِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "cathy",
+      "field": "general",
+      "uk_ipa": "ˈkæθi",
+      "uk_ar": "كَاثِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "atlantic",
+      "field": "general",
+      "uk_ipa": "ətˈlæntɪk",
+      "uk_ar": "أَتلَانتِك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "thompson",
+      "field": "general",
+      "uk_ipa": "ˈtɒmpsən",
+      "uk_ar": "تُمپسَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "shirley",
+      "field": "general",
+      "uk_ipa": "ˈʃɜːli",
+      "uk_ar": "شِيلِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "afghanistan",
+      "field": "general",
+      "uk_ipa": "æfˈgænɪˌstɑːn",
+      "uk_ar": "أَفجَانِستَان",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "campbell",
+      "field": "general",
+      "uk_ipa": "ˈkæmbəl",
+      "uk_ar": "كَامبَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "teresa",
+      "field": "general",
+      "uk_ipa": "təˈriːsə",
+      "uk_ar": "تَرِيسَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "resort",
+      "field": "general",
+      "uk_ipa": "rɪˈzɔːt",
+      "uk_ar": "رِزُوت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "buddha",
+      "field": "general",
+      "uk_ipa": "ˈbuːdə",
+      "uk_ar": "بُودَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "angie",
+      "field": "general",
+      "uk_ipa": "ˈændʒi",
+      "uk_ar": "أَندجِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "seattle",
+      "field": "general",
+      "uk_ipa": "sɪˈætəl",
+      "uk_ar": "سَِاتَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "madison",
+      "field": "general",
+      "uk_ipa": "ˈmædɪsən",
+      "uk_ar": "مَادِسَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "vicky",
+      "field": "general",
+      "uk_ipa": "ˈvɪki",
+      "uk_ar": "ڤِكِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "allies",
+      "field": "general",
+      "uk_ipa": "əˈlaɪz",
+      "uk_ar": "أَلَايز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "florence",
+      "field": "general",
+      "uk_ipa": "ˈflɒrəns",
+      "uk_ar": "فلُرَنس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "juliet",
+      "field": "general",
+      "uk_ipa": "ˈdʒuːlɪˌɛt",
+      "uk_ar": "دجُولِِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "isaac",
+      "field": "general",
+      "uk_ipa": "ˈaɪzək",
+      "uk_ar": "آيزَك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "corps",
+      "field": "general",
+      "uk_ipa": "ˈkɔː",
+      "uk_ar": "كُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "rudy",
+      "field": "general",
+      "uk_ipa": "ˈruːdi",
+      "uk_ar": "رُودِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "simpson",
+      "field": "general",
+      "uk_ipa": "ˈsɪmpsən",
+      "uk_ar": "سِمپسَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lindsay",
+      "field": "general",
+      "uk_ipa": "ˈlɪndzi",
+      "uk_ar": "لِندزِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "stewart",
+      "field": "general",
+      "uk_ipa": "ˈstjʊət",
+      "uk_ar": "ستيُوَت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "armor",
+      "field": "general",
+      "uk_ipa": "ˈɑːmə",
+      "uk_ar": "آمَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "hugh",
+      "field": "general",
+      "uk_ipa": "ˈhjuː",
+      "uk_ar": "هيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "blair",
+      "field": "general",
+      "uk_ipa": "ˈblɛə",
+      "uk_ar": "بلَِه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "coordinates",
+      "field": "general",
+      "uk_ipa": "kəʊˈɔːdɪnɪts",
+      "uk_ar": "كُوُودِنِتس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "reserve",
+      "field": "general",
+      "uk_ipa": "rɪˈzɜːv",
+      "uk_ar": "رِزِيڤ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "jeffrey",
+      "field": "general",
+      "uk_ipa": "ˈdʒɛfri",
+      "uk_ar": "دجِفرِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "beverly",
+      "field": "general",
+      "uk_ipa": "ˈbɛvəli",
+      "uk_ar": "بِڤَلِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "asian",
+      "field": "general",
+      "uk_ipa": "ˈeɪʃən",
+      "uk_ar": "إيْشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "represents",
+      "field": "general",
+      "uk_ipa": "ˌrɛprɪˈzɛnts",
+      "uk_ar": "رِپرِزِنتس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "houston",
+      "field": "general",
+      "uk_ipa": "ˈhjuːstən",
+      "uk_ar": "هيُوستَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "asia",
+      "field": "general",
+      "uk_ipa": "ˈeɪʃə",
+      "uk_ar": "إيْشَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "compound",
+      "field": "general",
+      "uk_ipa": "ˈkɒmpaʊnd",
+      "uk_ar": "كُمپَاوند",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "cleveland",
+      "field": "general",
+      "uk_ipa": "ˈkliːvlənd",
+      "uk_ar": "كلِيڤلَند",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "elaine",
+      "field": "general",
+      "uk_ipa": "əˈleɪn",
+      "uk_ar": "أَلِيْن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "kathy",
+      "field": "general",
+      "uk_ipa": "ˈkæθi",
+      "uk_ar": "كَاثِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "dallas",
+      "field": "general",
+      "uk_ipa": "ˈdæləs",
+      "uk_ar": "دَالَس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "resting",
+      "field": "general",
+      "uk_ipa": "ˈrɛstɪŋ",
+      "uk_ar": "رِستِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "clyde",
+      "field": "general",
+      "uk_ipa": "ˈklaɪd",
+      "uk_ar": "كلَايد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "samuel",
+      "field": "general",
+      "uk_ipa": "ˈsæmjʊəl",
+      "uk_ar": "سَاميُوَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "orleans",
+      "field": "general",
+      "uk_ipa": "ˈɔːlɪənz",
+      "uk_ar": "أُولِيَنز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "agnes",
+      "field": "general",
+      "uk_ipa": "ˈægnɪs",
+      "uk_ar": "أَجنِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "update",
+      "field": "it",
+      "uk_ipa": "ˈəpˌdeɪt",
+      "uk_ar": "أَپدِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "marilyn",
+      "field": "general",
+      "uk_ipa": "ˈmærɪlɪn",
+      "uk_ar": "مَارِلِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "cuba",
+      "field": "general",
+      "uk_ipa": "ˈkjuːbə",
+      "uk_ar": "كيُوبَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "broadway",
+      "field": "general",
+      "uk_ipa": "ˈbrɔːdˌweɪ",
+      "uk_ar": "برُودوِيْ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "barnes",
+      "field": "general",
+      "uk_ipa": "ˈbɑːnz",
+      "uk_ar": "بَانز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "evans",
+      "field": "general",
+      "uk_ipa": "ˈɛvənz",
+      "uk_ar": "إِڤَنز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "edgar",
+      "field": "general",
+      "uk_ipa": "ˈɛdgə",
+      "uk_ar": "إِدجَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "venus",
+      "field": "general",
+      "uk_ipa": "ˈviːnəs",
+      "uk_ar": "ڤِينَس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "robinson",
+      "field": "general",
+      "uk_ipa": "ˈrɒbɪnsən",
+      "uk_ar": "رُبِنسَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "switzerland",
+      "field": "general",
+      "uk_ipa": "ˈswɪtsələnd",
+      "uk_ar": "سوِتسَلَند",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "projects",
+      "field": "business",
+      "uk_ipa": "ˈprɒdʒɛkts",
+      "uk_ar": "پرُدجِكتس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "pad",
+      "field": "general",
+      "uk_ipa": "ˈpæd",
+      "uk_ar": "پَاد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "swiss",
+      "field": "general",
+      "uk_ipa": "ˈswɪs",
+      "uk_ar": "سوِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "harvard",
+      "field": "general",
+      "uk_ipa": "ˈhɑːvəd",
+      "uk_ar": "هَاڤَد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "restore",
+      "field": "general",
+      "uk_ipa": "rɪˈstɔː",
+      "uk_ar": "رِستُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "hudson",
+      "field": "general",
+      "uk_ipa": "ˈhədsən",
+      "uk_ar": "هَدسَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "venice",
+      "field": "general",
+      "uk_ipa": "ˈvɛnɪs",
+      "uk_ar": "ڤِنِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "resign",
+      "field": "hr",
+      "uk_ipa": "rɪˈzaɪn",
+      "uk_ar": "رِزَاين",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "legitimate",
+      "field": "general",
+      "uk_ipa": "lɪˈdʒɪtɪmɪt",
+      "uk_ar": "لِدجِتِمِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "milan",
+      "field": "general",
+      "uk_ipa": "mɪˈlæn",
+      "uk_ar": "مِلَان",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "anesthesia",
+      "field": "medical",
+      "uk_ipa": "ˌænɪsˈθiːzɪə",
+      "uk_ar": "أَنِسثِيزِيَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "refill",
+      "field": "medical",
+      "uk_ipa": "ˈriːfɪl",
+      "uk_ar": "رِيفِل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "discharge",
+      "field": "medical",
+      "uk_ipa": "ˈdɪsˌtʃɑːdʒ",
+      "uk_ar": "دِستشَادج",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "conflict",
+      "field": "it",
+      "uk_ipa": "ˈkɒnflɪkt",
+      "uk_ar": "كُنفلِكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "authorization",
+      "field": "it",
+      "uk_ipa": "ˌɔːθəraɪˈzeɪʃən",
+      "uk_ar": "أُوثَرَايزِيْشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "exploit",
+      "field": "it",
+      "uk_ipa": "ɪkˈsplɔɪt",
+      "uk_ar": "إِكسپلُويت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "certificate",
+      "field": "it",
+      "uk_ipa": "səˈtɪfɪkɪt",
+      "uk_ar": "سَتِفِكِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "object",
+      "field": "it",
+      "uk_ipa": "ˈɒbdʒɛkt",
+      "uk_ar": "أُبدجِكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "ethernet",
+      "field": "it",
+      "uk_ipa": "ˈiːθəˌnɛt",
+      "uk_ar": "إيثَنِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "duplicate",
+      "field": "customer-service",
+      "uk_ipa": "ˈdjuːplɪkɪt",
+      "uk_ar": "ديُوپلِكِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "processing",
+      "field": "customer-service",
+      "uk_ipa": "ˈprəʊsɛsɪŋ",
+      "uk_ar": "پرُوسِسِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "unauthorized",
+      "field": "customer-service",
+      "uk_ipa": "əˈnɔːθəˌraɪzd",
+      "uk_ar": "أَنُوثَرَايزد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "survey",
+      "field": "customer-service",
+      "uk_ipa": "səˈveɪ",
+      "uk_ar": "سَڤِيْ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "address",
+      "field": "customer-service",
+      "uk_ipa": "əˈdrɛs",
+      "uk_ar": "أَدرِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "outreach",
+      "field": "sales",
+      "uk_ipa": "ˈaʊˌtriːtʃ",
+      "uk_ar": "آوترِيتش",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "optimization",
+      "field": "marketing",
+      "uk_ipa": "ˌɒptɪmaɪˈzeɪʃən",
+      "uk_ar": "أُپتِمَايزِيْشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "overhead",
+      "field": "business",
+      "uk_ipa": "ˈəʊvəˌhɛd",
+      "uk_ar": "أُوڤَهِد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "articulate",
+      "field": "interviews",
+      "uk_ipa": "ɑːˈtɪkjʊlɪt",
+      "uk_ar": "آتِكيُلِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "detail",
+      "field": "interviews",
+      "uk_ipa": "ˈdiːteɪl",
+      "uk_ar": "دِيتِيْل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "boolean",
+      "field": "it",
+      "uk_ipa": "ˈbuːlɪən",
+      "uk_ar": "بُولِيَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "routing",
+      "field": "it",
+      "uk_ipa": "ˈruːtɪŋ",
+      "uk_ar": "رُوتِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "process",
+      "field": "it",
+      "uk_ipa": "ˈprəʊˌsɛs",
+      "uk_ar": "پرُوسِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "nat",
+      "field": "it",
+      "uk_ipa": "ˈnæt",
+      "uk_ar": "نَات",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "fiber",
+      "field": "it",
+      "uk_ipa": "ˈfaɪbə",
+      "uk_ar": "فَايبَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "recall",
+      "field": "it",
+      "uk_ipa": "rɪˈkɔːl",
+      "uk_ar": "رِكُول",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "outreach",
+      "field": "customer-service",
+      "uk_ipa": "ˈaʊˌtriːtʃ",
+      "uk_ar": "آوترِيتش",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "transfer",
+      "field": "customer-service",
+      "uk_ipa": "trænsˈfɜː",
+      "uk_ar": "ترَانسفِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "faq",
+      "field": "customer-service",
+      "uk_ipa": "ˈfæk",
+      "uk_ar": "فَاك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "screenshot",
+      "field": "customer-service",
+      "uk_ipa": "ˈskriːnˌʃɒt",
+      "uk_ar": "سكرِينشُت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tier",
+      "field": "customer-service",
+      "uk_ipa": "ˈtɪə",
+      "uk_ar": "تِيَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "impact",
+      "field": "interviews",
+      "uk_ipa": "ˈɪmpækt",
+      "uk_ar": "إِمپَاكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "conflict",
+      "field": "interviews",
+      "uk_ipa": "ˈkɒnflɪkt",
+      "uk_ar": "كُنفلِكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "meta",
+      "field": "marketing",
+      "uk_ipa": "ˈmɛtə",
+      "uk_ar": "مِتَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "contrast",
+      "field": "marketing",
+      "uk_ipa": "kənˈtrɑːst",
+      "uk_ar": "كَنترَاست",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "affiliate",
+      "field": "marketing",
+      "uk_ipa": "əˈfɪlɪˌeɪt",
+      "uk_ar": "أَفِلِِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "sow",
+      "field": "business",
+      "uk_ipa": "ˈsəʊ",
+      "uk_ar": "سُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "workflow",
+      "field": "business",
+      "uk_ipa": "ˈwɜːkˌfləʊ",
+      "uk_ar": "وِيكفلُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "pension",
+      "field": "hr",
+      "uk_ipa": "ˈpɛnʃən",
+      "uk_ar": "پِنشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tumor",
+      "field": "medical",
+      "uk_ipa": "ˈtjuːmə",
+      "uk_ar": "تيُومَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "contrast",
+      "field": "medical",
+      "uk_ipa": "kənˈtrɑːst",
+      "uk_ar": "كَنترَاست",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "artifact",
+      "field": "medical",
+      "uk_ipa": "ˈɑːtɪˌfækt",
+      "uk_ar": "آتِفَاكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "affiliate",
+      "field": "sales",
+      "uk_ipa": "əˈfɪlɪˌeɪt",
+      "uk_ar": "أَفِلِِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "metadata",
+      "field": "marketing",
+      "uk_ipa": "ˈmɛtəˌdeɪtə",
+      "uk_ar": "مِتَدِيْتَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "prospects",
+      "field": "marketing",
+      "uk_ipa": "ˈprɒspɛkts",
+      "uk_ar": "پرُسپِكتس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "advocate",
+      "field": "marketing",
+      "uk_ipa": "ˈædvəˌkeɪt",
+      "uk_ar": "أَدڤَكِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "organizer",
+      "field": "interviews",
+      "uk_ipa": "ˈɔːgəˌnaɪzə",
+      "uk_ar": "أُوجَنَايزَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "research",
+      "field": "interviews",
+      "uk_ipa": "rɪˈsɜːtʃ",
+      "uk_ar": "رِسِيتش",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "thankyou",
+      "field": "interviews",
+      "uk_ipa": "ˈθæŋkjuː",
+      "uk_ar": "ثَانكيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "nonprofit",
+      "field": "business",
+      "uk_ipa": "nɒnˈprɒfɪt",
+      "uk_ar": "نُنپرُفِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "impact",
+      "field": "business",
+      "uk_ipa": "ˈɪmpækt",
+      "uk_ar": "إِمپَاكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "review",
+      "field": "business",
+      "uk_ipa": "rɪˈvjuː",
+      "uk_ar": "رِڤيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "progress",
+      "field": "business",
+      "uk_ipa": "ˈprəʊˌgrɛs",
+      "uk_ar": "پرُوجرِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "code review",
+      "field": "it",
+      "uk_ipa": "ˈkəʊd rɪˈvjuː",
+      "uk_ar": "كُود رِڤيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "mouse",
+      "field": "it",
+      "uk_ipa": "ˈmaʊs",
+      "uk_ar": "مَاوس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "router",
+      "field": "it",
+      "uk_ipa": "ˈruːtə",
+      "uk_ar": "رُوتَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "row",
+      "field": "it",
+      "uk_ipa": "ˈrəʊ",
+      "uk_ar": "رُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "record",
+      "field": "it",
+      "uk_ipa": "ˈrɛkɔːd",
+      "uk_ar": "رِكُود",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "return value",
+      "field": "it",
+      "uk_ipa": "rɪˈtɜːn ˈvæljuː",
+      "uk_ar": "رِتِين ڤَاليُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "abstract",
+      "field": "it",
+      "uk_ipa": "æbˈstrækt",
+      "uk_ar": "أَبسترَاكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "spyware",
+      "field": "it",
+      "uk_ipa": "ˈspaɪˌwɛə",
+      "uk_ar": "سپَايوَِه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "fine tuning",
+      "field": "it",
+      "uk_ipa": "ˈfaɪn ˈtjuːnɪŋ",
+      "uk_ar": "فَاين تيُونِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "live chat",
+      "field": "customer-service",
+      "uk_ipa": "ˈlɪv ˈtʃæt",
+      "uk_ar": "لِڤ تشَات",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "first contact",
+      "field": "customer-service",
+      "uk_ipa": "ˈfɜːst kənˈtækt",
+      "uk_ar": "فِيست كَنتَاكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "warm transfer",
+      "field": "customer-service",
+      "uk_ipa": "ˈwɔːm trænsˈfɜː",
+      "uk_ar": "وُوم ترَانسفِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "cold transfer",
+      "field": "customer-service",
+      "uk_ipa": "ˈkəʊld trænsˈfɜː",
+      "uk_ar": "كُولد ترَانسفِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "double charge",
+      "field": "customer-service",
+      "uk_ipa": "ˈdʌbəl ˈtʃɑːdʒ",
+      "uk_ar": "دَبَل تشَادج",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "partial refund",
+      "field": "customer-service",
+      "uk_ipa": "ˈpɑːʃəl ˈriːˌfənd",
+      "uk_ar": "پَاشَل رِيفَند",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "full refund",
+      "field": "customer-service",
+      "uk_ipa": "ˈfʊl ˈriːˌfənd",
+      "uk_ar": "فُل رِيفَند",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tier upgrade",
+      "field": "customer-service",
+      "uk_ipa": "ˈtɪə ˈəpˌgreɪd",
+      "uk_ar": "تِيَه أَپجرِيْد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tracking number",
+      "field": "customer-service",
+      "uk_ipa": "ˈtrækɪŋ ˈnəmbə",
+      "uk_ar": "ترَاكِن نَمبَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "return label",
+      "field": "customer-service",
+      "uk_ipa": "rɪˈtɜːn ˈleɪbəl",
+      "uk_ar": "رِتِين لِيْبَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "return window",
+      "field": "customer-service",
+      "uk_ipa": "rɪˈtɜːn ˈwɪndəʊ",
+      "uk_ar": "رِتِين وِندُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "refund policy",
+      "field": "customer-service",
+      "uk_ipa": "ˈriːˌfənd ˈpɒlɪsi",
+      "uk_ar": "رِيفَند پُلِسِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "serial number",
+      "field": "customer-service",
+      "uk_ipa": "ˈsiərɪəl ˈnəmbə",
+      "uk_ar": "سِيَرِيَل نَمبَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "bug report",
+      "field": "customer-service",
+      "uk_ipa": "ˈbʌɡ rɪˈpɔːt",
+      "uk_ar": "بَج رِپُوت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "survey link",
+      "field": "customer-service",
+      "uk_ipa": "səˈveɪ ˈlɪŋk",
+      "uk_ar": "سَڤِيْ لِنك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "follow up email",
+      "field": "customer-service",
+      "uk_ipa": "ˈfɒləʊ ˈʌp ˈiːmeɪl",
+      "uk_ar": "فُلُو أَپ إيمِيْل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lead generation",
+      "field": "sales",
+      "uk_ipa": "ˈliːd ˌdʒɛnəˈreɪʃən",
+      "uk_ar": "لِيد دجِنَرِيْشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "qualified lead",
+      "field": "sales",
+      "uk_ipa": "ˈkwɒlɪˌfaɪd ˈliːd",
+      "uk_ar": "كوُلِفَايد لِيد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "cold email",
+      "field": "sales",
+      "uk_ipa": "ˈkəʊld ˈiːmeɪl",
+      "uk_ar": "كُولد إيمِيْل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "annual contract",
+      "field": "sales",
+      "uk_ipa": "ˈænjuːəl ˈkɒnˌtrækt",
+      "uk_ar": "أَنيُوَل كُنترَاكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "bulk discount",
+      "field": "sales",
+      "uk_ipa": "ˈbʌlk ˈdɪskaʊnt",
+      "uk_ar": "بَلك دِسكَاونت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "contract renewal",
+      "field": "sales",
+      "uk_ipa": "ˈkɒnˌtrækt rɪˈnjuːəl",
+      "uk_ar": "كُنترَاكت رِنيُوَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "decision path",
+      "field": "sales",
+      "uk_ipa": "dɪˈsɪʒən ˈpɑːθ",
+      "uk_ar": "دِسِچَن پَاث",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "pipeline review",
+      "field": "sales",
+      "uk_ipa": "ˈpaɪplaɪn rɪˈvjuː",
+      "uk_ar": "پَايپلَاين رِڤيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lead score",
+      "field": "sales",
+      "uk_ipa": "ˈliːd ˈskɔː",
+      "uk_ar": "لِيد سكُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "content strategy",
+      "field": "marketing",
+      "uk_ipa": "ˈkɒntɛnt ˈstrætədʒi",
+      "uk_ar": "كُنتِنت سترَاتَدجِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "customer segment",
+      "field": "marketing",
+      "uk_ipa": "ˈkʌstəmə ˈsɛgmənt",
+      "uk_ar": "كَستَمَه سِجمَنت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "market research",
+      "field": "marketing",
+      "uk_ipa": "ˈmɑːkɪt rɪˈsɜːtʃ",
+      "uk_ar": "مَاكِت رِسِيتش",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "meta description",
+      "field": "marketing",
+      "uk_ipa": "ˈmɛtə dɪˈskrɪpʃən",
+      "uk_ar": "مِتَه دِسكرِپشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lead form",
+      "field": "marketing",
+      "uk_ipa": "ˈliːd ˈfɔːm",
+      "uk_ar": "لِيد فُوم",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "email campaign",
+      "field": "marketing",
+      "uk_ipa": "ˈiːmeɪl kæmˈpeɪn",
+      "uk_ar": "إيمِيْل كَامپِيْن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "subject line",
+      "field": "marketing",
+      "uk_ipa": "ˈsəbdʒɪkt ˈlaɪn",
+      "uk_ar": "سَبدجِكت لَاين",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "cost per lead",
+      "field": "marketing",
+      "uk_ipa": "ˈkɒst ˈpɜː ˈliːd",
+      "uk_ar": "كُست پِي لِيد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "content calendar",
+      "field": "marketing",
+      "uk_ipa": "ˈkɒntɛnt ˈkæləndə",
+      "uk_ar": "كُنتِنت كَالَندَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "press release",
+      "field": "marketing",
+      "uk_ipa": "ˈprɛs rɪˈliːs",
+      "uk_ar": "پرِس رِلِيس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "word of mouth",
+      "field": "marketing",
+      "uk_ipa": "ˈwɜːd ˈɒv ˈmaʊθ",
+      "uk_ar": "وِيد أُڤ مَاوث",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "color palette",
+      "field": "marketing",
+      "uk_ipa": "ˈkələ ˈpælət",
+      "uk_ar": "كَلَه پَالَت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "review rating",
+      "field": "marketing",
+      "uk_ipa": "rɪˈvjuː ˈreɪtɪŋ",
+      "uk_ar": "رِڤيُو رِيْتِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "user review",
+      "field": "marketing",
+      "uk_ipa": "ˈjuːzə rɪˈvjuː",
+      "uk_ar": "يُوزَه رِڤيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "hemorrhage",
+      "field": "medical",
+      "uk_ipa": "ˈhɛmərɪdʒ",
+      "uk_ar": "هِمَرِدج",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "inlay",
+      "field": "medical",
+      "uk_ipa": "ɪnˈleɪ",
+      "uk_ar": "إِنلِيْ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "prescription pad",
+      "field": "medical",
+      "uk_ipa": "prɪˈskrɪpʃən ˈpæd",
+      "uk_ar": "پرِسكرِپشَن پَاد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "foot and mouth",
+      "field": "medical",
+      "uk_ipa": "ˈfʊt ˈænd ˈmaʊθ",
+      "uk_ar": "فُت أَند مَاوث",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "newcastle",
+      "field": "medical",
+      "uk_ipa": "ˈnjuːˌkɑːsəl",
+      "uk_ar": "نيُوكَاسَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "bow legs",
+      "field": "medical",
+      "uk_ipa": "ˈbəʊ ˈlɛɡz",
+      "uk_ar": "بُو لِجز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "cerebral palsy",
+      "field": "medical",
+      "uk_ipa": "səˈriːbrəl ˈpɔːlzi",
+      "uk_ar": "سَرِيبرَل پُولزِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "transfer training",
+      "field": "medical",
+      "uk_ipa": "trænsˈfɜː ˈtreɪnɪŋ",
+      "uk_ar": "ترَانسفِي ترِيْنِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "wound care",
+      "field": "medical",
+      "uk_ipa": "ˈwuːnd ˈkeə",
+      "uk_ar": "وُوند كِيَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "shift report",
+      "field": "medical",
+      "uk_ipa": "ˈʃɪft rɪˈpɔːt",
+      "uk_ar": "شِفت رِپُوت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lead apron",
+      "field": "medical",
+      "uk_ipa": "ˈliːd ˈeɪprən",
+      "uk_ar": "لِيد إيْپرَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "read replica",
+      "field": "it",
+      "uk_ipa": "ˈriːd ˈrɛplɪkə",
+      "uk_ar": "رِيد رِپلِكَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "document store",
+      "field": "it",
+      "uk_ipa": "ˈdɒkjʊmɛnt ˈstɔː",
+      "uk_ar": "دُكيُمِنت ستُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "object storage",
+      "field": "it",
+      "uk_ipa": "ˈɒbdʒɛkt ˈstɔːrɪdʒ",
+      "uk_ar": "أُبدجِكت ستُورِدج",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "refresh token",
+      "field": "it",
+      "uk_ipa": "rɪˈfrɛʃ ˈtəʊkən",
+      "uk_ar": "رِفرِش تُوكَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "secret manager",
+      "field": "it",
+      "uk_ipa": "ˈsiːkrɪt ˈmænɪdʒə",
+      "uk_ar": "سِيكرِت مَانِدجَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "canary release",
+      "field": "it",
+      "uk_ipa": "kəˈneəri rɪˈliːs",
+      "uk_ar": "كَنِيَرِي رِلِيس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "infrastructure as code",
+      "field": "it",
+      "uk_ipa": "ˈɪnfrəˌstrʌktʃə ˈæz ˈkəʊd",
+      "uk_ar": "إِنفرَسترَكتشَه أَز كُود",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "build artifact",
+      "field": "it",
+      "uk_ipa": "ˈbɪld ˈɑːtɪˌfækt",
+      "uk_ar": "بِلد آتِفَاكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "merge conflict",
+      "field": "it",
+      "uk_ipa": "ˈmɜːdʒ ˈkɒnflɪkt",
+      "uk_ar": "مِيدج كُنفلِكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "stream processing",
+      "field": "it",
+      "uk_ipa": "ˈstriːm ˈprəʊsɛsɪŋ",
+      "uk_ar": "سترِيم پرُوسِسِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "batch job",
+      "field": "it",
+      "uk_ipa": "ˈbætʃ ˈdʒɒb",
+      "uk_ar": "بَاتش دجُب",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "ticket number",
+      "field": "customer-service",
+      "uk_ipa": "ˈtɪkɪt ˈnəmbə",
+      "uk_ar": "تِكِت نَمبَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "incident report",
+      "field": "customer-service",
+      "uk_ipa": "ˈɪnsɪdənt rɪˈpɔːt",
+      "uk_ar": "إِنسِدَنت رِپُوت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "shift lead",
+      "field": "customer-service",
+      "uk_ipa": "ˈʃɪft ˈliːd",
+      "uk_ar": "شِفت لِيد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "email confirmation",
+      "field": "customer-service",
+      "uk_ipa": "ˈiːmeɪl kɒnfəˈmeɪʃən",
+      "uk_ar": "إيمِيْل كُنفَمِيْشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tier one support",
+      "field": "customer-service",
+      "uk_ipa": "ˈtɪə ˈwɒn səˈpɔːt",
+      "uk_ar": "تِيَه وُن سَپُوت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tier two support",
+      "field": "customer-service",
+      "uk_ipa": "ˈtɪə ˈtuː səˈpɔːt",
+      "uk_ar": "تِيَه تُو سَپُوت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tier three support",
+      "field": "customer-service",
+      "uk_ipa": "ˈtɪə ˈθriː səˈpɔːt",
+      "uk_ar": "تِيَه ثرِي سَپُوت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "refund request",
+      "field": "customer-service",
+      "uk_ipa": "ˈriːˌfənd rɪˈkwɛst",
+      "uk_ar": "رِيفَند رِكوِست",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "billing address",
+      "field": "customer-service",
+      "uk_ipa": "ˈbɪlɪŋ əˈdrɛs",
+      "uk_ar": "بِلِن أَدرِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "shipping address",
+      "field": "customer-service",
+      "uk_ipa": "ˈʃɪpɪŋ əˈdrɛs",
+      "uk_ar": "شِپِن أَدرِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "address change",
+      "field": "customer-service",
+      "uk_ipa": "əˈdrɛs ˈtʃeɪndʒ",
+      "uk_ar": "أَدرِس تشِيْندج",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "wrong color",
+      "field": "customer-service",
+      "uk_ipa": "ˈrɒŋ ˈkələ",
+      "uk_ar": "رُن كَلَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "recall notice",
+      "field": "customer-service",
+      "uk_ipa": "rɪˈkɔːl ˈnəʊtɪs",
+      "uk_ar": "رِكُول نُوتِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "repair center",
+      "field": "customer-service",
+      "uk_ipa": "rɪˈpɛə ˈsɛntə",
+      "uk_ar": "رِپَِه سِنتَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "app crash",
+      "field": "customer-service",
+      "uk_ipa": "ˈæp ˈkræʃ",
+      "uk_ar": "أَپ كرَاش",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "faq page",
+      "field": "customer-service",
+      "uk_ipa": "ˈfæk ˈpeɪdʒ",
+      "uk_ar": "فَاك پِيْدج",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "apology email",
+      "field": "customer-service",
+      "uk_ipa": "əˈpɒlədʒi ˈiːmeɪl",
+      "uk_ar": "أَپُلَدجِي إيمِيْل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "recap statement",
+      "field": "customer-service",
+      "uk_ipa": "ˈriːkæp ˈsteɪtmənt",
+      "uk_ar": "رِيكَاپ ستِيْتمَنت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "account review",
+      "field": "customer-service",
+      "uk_ipa": "əˈkaʊnt rɪˈvjuː",
+      "uk_ar": "أَكَاونت رِڤيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "survey score",
+      "field": "customer-service",
+      "uk_ipa": "səˈveɪ ˈskɔː",
+      "uk_ar": "سَڤِيْ سكُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "hold refresh",
+      "field": "customer-service",
+      "uk_ipa": "ˈhəʊld rɪˈfrɛʃ",
+      "uk_ar": "هُولد رِفرِش",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "inside sales",
+      "field": "sales",
+      "uk_ipa": "ɪnˈsaɪd ˈseɪlz",
+      "uk_ar": "إِنسَايد سِيْلز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "legal review",
+      "field": "sales",
+      "uk_ipa": "ˈliːɡəl rɪˈvjuː",
+      "uk_ar": "لِيجَل رِڤيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "security review",
+      "field": "sales",
+      "uk_ipa": "sɪˈkjɔːrɪti rɪˈvjuː",
+      "uk_ar": "سِكيُورِتِي رِڤيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "cold outreach",
+      "field": "sales",
+      "uk_ipa": "ˈkəʊld ˈaʊˌtriːtʃ",
+      "uk_ar": "كُولد آوترِيتش",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "inbound lead",
+      "field": "sales",
+      "uk_ipa": "ˈɪnbaʊnd ˈliːd",
+      "uk_ar": "إِنبَاوند لِيد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "calendar invite",
+      "field": "sales",
+      "uk_ipa": "ˈkæləndə ɪnˈvaɪt",
+      "uk_ar": "كَالَندَه إِنڤَايت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "no show",
+      "field": "sales",
+      "uk_ipa": "ˈnəʊ ˈʃəʊ",
+      "uk_ar": "نُو شُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "live demo",
+      "field": "sales",
+      "uk_ipa": "ˈlɪv ˈdɛməʊ",
+      "uk_ar": "لِڤ دِمُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "scope document",
+      "field": "sales",
+      "uk_ipa": "ˈskəʊp ˈdɒkjʊmɛnt",
+      "uk_ar": "سكُوپ دُكيُمِنت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tier pricing",
+      "field": "sales",
+      "uk_ipa": "ˈtɪə ˈpraɪsɪŋ",
+      "uk_ar": "تِيَه پرَايسِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "volume discount",
+      "field": "sales",
+      "uk_ipa": "ˈvɒljuːm ˈdɪskaʊnt",
+      "uk_ar": "ڤُليُوم دِسكَاونت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "wire transfer",
+      "field": "sales",
+      "uk_ipa": "ˈwaɪə trænsˈfɜː",
+      "uk_ar": "وَايَه ترَانسفِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "contract value",
+      "field": "sales",
+      "uk_ipa": "ˈkɒnˌtrækt ˈvæljuː",
+      "uk_ar": "كُنترَاكت ڤَاليُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "sales contest",
+      "field": "sales",
+      "uk_ipa": "ˈseɪlz ˈkɒntɛst",
+      "uk_ar": "سِيْلز كُنتِست",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "ghosted lead",
+      "field": "sales",
+      "uk_ipa": "ˈɡəʊstɪd ˈliːd",
+      "uk_ar": "جُوستِد لِيد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "trial close",
+      "field": "sales",
+      "uk_ipa": "ˈtraɪəl ˈkləʊz",
+      "uk_ar": "ترَايَل كلُوز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "assumptive close",
+      "field": "sales",
+      "uk_ipa": "əˈsʌmptɪv ˈkləʊz",
+      "uk_ar": "أَسَمپتِڤ كلُوز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "summary close",
+      "field": "sales",
+      "uk_ipa": "ˈsʌməri ˈkləʊz",
+      "uk_ar": "سَمَرِي كلُوز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "urgency close",
+      "field": "sales",
+      "uk_ipa": "ˈɜːdʒənsi ˈkləʊz",
+      "uk_ar": "إيدجَنسِي كلُوز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "soft close",
+      "field": "sales",
+      "uk_ipa": "ˈsɒft ˈkləʊz",
+      "uk_ar": "سُفت كلُوز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "signed contract",
+      "field": "sales",
+      "uk_ipa": "ˈsaɪnd ˈkɒnˌtrækt",
+      "uk_ar": "سَايند كُنترَاكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "discount approval",
+      "field": "sales",
+      "uk_ipa": "ˈdɪskaʊnt əˈpruːvəl",
+      "uk_ar": "دِسكَاونت أَپرُوڤَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "price increase",
+      "field": "sales",
+      "uk_ipa": "ˈpraɪs ˈɪnˌkriːs",
+      "uk_ar": "پرَايس إِنكرِيس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "seat upgrade",
+      "field": "sales",
+      "uk_ipa": "ˈsiːt ˈəpˌgreɪd",
+      "uk_ar": "سِيت أَپجرِيْد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "affiliate link",
+      "field": "sales",
+      "uk_ipa": "əˈfɪlɪˌeɪt ˈlɪŋk",
+      "uk_ar": "أَفِلِِيْت لِنك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lead time",
+      "field": "sales",
+      "uk_ipa": "ˈliːd ˈtaɪm",
+      "uk_ar": "لِيد تَايم",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "warranty upgrade",
+      "field": "sales",
+      "uk_ipa": "ˈwɒrənti ˈəpˌgreɪd",
+      "uk_ar": "وُرَنتِي أَپجرِيْد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "weekly report",
+      "field": "sales",
+      "uk_ipa": "ˈwiːkli rɪˈpɔːt",
+      "uk_ar": "وِيكلِي رِپُوت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "monthly close",
+      "field": "sales",
+      "uk_ipa": "ˈmʌnθli ˈkləʊz",
+      "uk_ar": "مَنثلِي كلُوز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "call to close",
+      "field": "sales",
+      "uk_ipa": "ˈkɔːl ˈtuː ˈkləʊz",
+      "uk_ar": "كُول تُو كلُوز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tender document",
+      "field": "sales",
+      "uk_ipa": "ˈtɛndə ˈdɒkjʊmɛnt",
+      "uk_ar": "تِندَه دُكيُمِنت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "purchase contract",
+      "field": "sales",
+      "uk_ipa": "ˈpɜːtʃɪs ˈkɒnˌtrækt",
+      "uk_ar": "پِيتشِس كُنترَاكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "breakup email",
+      "field": "sales",
+      "uk_ipa": "ˈbreɪkʌp ˈiːmeɪl",
+      "uk_ar": "برِيْكَپ إيمِيْل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "reopen lead",
+      "field": "sales",
+      "uk_ipa": "rɪˈəʊpən ˈliːd",
+      "uk_ar": "رِيَُپَن لِيد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "rebate tier",
+      "field": "sales",
+      "uk_ipa": "ˈriːbeɪt ˈtɪə",
+      "uk_ar": "رِيبِيْت تِيَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "flash discount",
+      "field": "sales",
+      "uk_ipa": "ˈflæʃ ˈdɪskaʊnt",
+      "uk_ar": "فلَاش دِسكَاونت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "loyalty discount",
+      "field": "sales",
+      "uk_ipa": "ˈlɔɪəlti ˈdɪskaʊnt",
+      "uk_ar": "لُويَلتِي دِسكَاونت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "annual uplift",
+      "field": "sales",
+      "uk_ipa": "ˈænjuːəl ˈəˌplɪft",
+      "uk_ar": "أَنيُوَل أَپلِفت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "close rate",
+      "field": "sales",
+      "uk_ipa": "ˈkləʊz ˈreɪt",
+      "uk_ar": "كلُوز رِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lead response",
+      "field": "sales",
+      "uk_ipa": "ˈliːd rɪˈspɒns",
+      "uk_ar": "لِيد رِسپُنس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "close date",
+      "field": "sales",
+      "uk_ipa": "ˈkləʊz ˈdeɪt",
+      "uk_ar": "كلُوز دِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "content pillar",
+      "field": "marketing",
+      "uk_ipa": "ˈkɒntɛnt ˈpɪlə",
+      "uk_ar": "كُنتِنت پِلَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "long form content",
+      "field": "marketing",
+      "uk_ipa": "ˈlɒŋ ˈfɔːm ˈkɒntɛnt",
+      "uk_ar": "لُن فُوم كُنتِنت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "short form content",
+      "field": "marketing",
+      "uk_ipa": "ˈʃɔːt ˈfɔːm ˈkɒntɛnt",
+      "uk_ar": "شُوت فُوم كُنتِنت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "evergreen content",
+      "field": "marketing",
+      "uk_ipa": "ˈɛvəˌɡriːn ˈkɒntɛnt",
+      "uk_ar": "إِڤَجرِين كُنتِنت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "robots file",
+      "field": "marketing",
+      "uk_ipa": "ˈrəʊbɒts ˈfaɪl",
+      "uk_ar": "رُوبُتس فَايل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "mobile first",
+      "field": "marketing",
+      "uk_ipa": "ˈməʊbaɪl ˈfɜːst",
+      "uk_ar": "مُوبَايل فِيست",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "return on ad spend",
+      "field": "marketing",
+      "uk_ipa": "rɪˈtɜːn ˈɒn ˈæd ˈspɛnd",
+      "uk_ar": "رِتِين أُن أَد سپِند",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lead magnet",
+      "field": "marketing",
+      "uk_ipa": "ˈliːd ˈmæɡnɪt",
+      "uk_ar": "لِيد مَاجنِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "gated content",
+      "field": "marketing",
+      "uk_ipa": "ˈɡeɪtɪd ˈkɒntɛnt",
+      "uk_ar": "جِيْتِد كُنتِنت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "win back email",
+      "field": "marketing",
+      "uk_ipa": "ˈwɪn ˈbæk ˈiːmeɪl",
+      "uk_ar": "وِن بَاك إيمِيْل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "content creator",
+      "field": "marketing",
+      "uk_ipa": "ˈkɒntɛnt kriːˈeɪtə",
+      "uk_ar": "كُنتِنت كرِيِيْتَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "affiliate code",
+      "field": "marketing",
+      "uk_ipa": "əˈfɪlɪˌeɪt ˈkəʊd",
+      "uk_ar": "أَفِلِِيْت كُود",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "social contest",
+      "field": "marketing",
+      "uk_ipa": "ˈsəʊʃəl ˈkɒntɛst",
+      "uk_ar": "سُوشَل كُنتِست",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "live stream",
+      "field": "marketing",
+      "uk_ipa": "ˈlɪv ˈstriːm",
+      "uk_ar": "لِڤ سترِيم",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "brand recall",
+      "field": "marketing",
+      "uk_ipa": "ˈbrænd rɪˈkɔːl",
+      "uk_ar": "برَاند رِكُول",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "media outreach",
+      "field": "marketing",
+      "uk_ipa": "ˈmiːdiːə ˈaʊˌtriːtʃ",
+      "uk_ar": "مِيدِيَه آوترِيتش",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "go live date",
+      "field": "marketing",
+      "uk_ipa": "ˈɡəʊ ˈlɪv ˈdeɪt",
+      "uk_ar": "جُو لِڤ دِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "campaign recap",
+      "field": "marketing",
+      "uk_ipa": "kæmˈpeɪn ˈriːkæp",
+      "uk_ar": "كَامپِيْن رِيكَاپ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "brand advocate",
+      "field": "marketing",
+      "uk_ipa": "ˈbrænd ˈædvəˌkeɪt",
+      "uk_ar": "برَاند أَدڤَكِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "survey insight",
+      "field": "marketing",
+      "uk_ipa": "səˈveɪ ˈɪnsaɪt",
+      "uk_ar": "سَڤِيْ إِنسَايت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "launch recap",
+      "field": "marketing",
+      "uk_ipa": "ˈlɔːntʃ ˈriːkæp",
+      "uk_ar": "لُونتش رِيكَاپ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "brand refresh",
+      "field": "marketing",
+      "uk_ipa": "ˈbrænd rɪˈfrɛʃ",
+      "uk_ar": "برَاند رِفرِش",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lead routing",
+      "field": "marketing",
+      "uk_ipa": "ˈliːd ˈruːtɪŋ",
+      "uk_ar": "لِيد رُوتِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "job description",
+      "field": "hr",
+      "uk_ipa": "ˈdʒɒb dɪˈskrɪpʃən",
+      "uk_ar": "دجُب دِسكرِپشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "nice to have",
+      "field": "hr",
+      "uk_ipa": "ˈnaɪs ˈtuː ˈhæv",
+      "uk_ar": "نَايس تُو هَاڤ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "must have",
+      "field": "hr",
+      "uk_ipa": "ˈmʌst ˈhæv",
+      "uk_ar": "مَست هَاڤ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "job board",
+      "field": "hr",
+      "uk_ipa": "ˈdʒɒb ˈbɔːd",
+      "uk_ar": "دجُب بُود",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "job offer",
+      "field": "hr",
+      "uk_ipa": "ˈdʒɒb ˈɒfə",
+      "uk_ar": "دجُب أُفَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "employment contract",
+      "field": "hr",
+      "uk_ipa": "ɛmˈplɔɪmənt ˈkɒnˌtrækt",
+      "uk_ar": "إِمپلُويمَنت كُنترَاكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "freelance contract",
+      "field": "hr",
+      "uk_ipa": "ˈfriːlɑːns ˈkɒnˌtrækt",
+      "uk_ar": "فرِيلَانس كُنترَاكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "transport allowance",
+      "field": "hr",
+      "uk_ipa": "trænˈspɔːt əˈlaʊəns",
+      "uk_ar": "ترَانسپُوت أَلَاوَنس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "code of conduct",
+      "field": "hr",
+      "uk_ipa": "ˈkəʊd ˈɒv ˈkɒndəkt",
+      "uk_ar": "كُود أُڤ كُندَكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "conflict of interest",
+      "field": "hr",
+      "uk_ipa": "ˈkɒnflɪkt ˈɒv ˈɪntrəst",
+      "uk_ar": "كُنفلِكت أُڤ إِنترَست",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "org chart",
+      "field": "hr",
+      "uk_ipa": "ˈɔːg ˈtʃɑːt",
+      "uk_ar": "أُوج تشَات",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "job title",
+      "field": "hr",
+      "uk_ipa": "ˈdʒɒb ˈtaɪtəl",
+      "uk_ar": "دجُب تَايتَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "job grade",
+      "field": "hr",
+      "uk_ipa": "ˈdʒɒb ˈɡreɪd",
+      "uk_ar": "دجُب جرِيْد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "career path",
+      "field": "hr",
+      "uk_ipa": "kəˈriə ˈpɑːθ",
+      "uk_ar": "كَرِيَه پَاث",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "internal transfer",
+      "field": "hr",
+      "uk_ipa": "ɪnˈtɜːnəl trænsˈfɜː",
+      "uk_ar": "إِنتِينَل ترَانسفِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "performance review",
+      "field": "hr",
+      "uk_ipa": "pəˈfɔːməns rɪˈvjuː",
+      "uk_ar": "پَفُومَنس رِڤيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "peer feedback",
+      "field": "hr",
+      "uk_ipa": "ˈpɪə ˈfiːdbæk",
+      "uk_ar": "پِيَه فِيدبَاك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "grievance process",
+      "field": "hr",
+      "uk_ipa": "ˈɡriːvəns ˈprəʊˌsɛs",
+      "uk_ar": "جرِيڤَنس پرُوسِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "pulse survey",
+      "field": "hr",
+      "uk_ipa": "ˈpʌls səˈveɪ",
+      "uk_ar": "پَلس سَڤِيْ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "work permit",
+      "field": "hr",
+      "uk_ipa": "ˈwɜːk ˈpɜːˌmɪt",
+      "uk_ar": "وِيك پِيمِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "job shadowing",
+      "field": "hr",
+      "uk_ipa": "ˈdʒɒb ˈʃædəʊɪŋ",
+      "uk_ar": "دجُب شَادُوِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "attendance record",
+      "field": "hr",
+      "uk_ipa": "əˈtɛndəns ˈrɛkɔːd",
+      "uk_ar": "أَتِندَنس رِكُود",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "equipment return",
+      "field": "hr",
+      "uk_ipa": "ɪˈkwɪpmənt rɪˈtɜːn",
+      "uk_ar": "إِكوِپمَنت رِتِين",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "knowledge transfer",
+      "field": "hr",
+      "uk_ipa": "ˈnɒlɪdʒ trænsˈfɜː",
+      "uk_ar": "نُلِدج ترَانسفِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "salary review",
+      "field": "hr",
+      "uk_ipa": "ˈsæləri rɪˈvjuː",
+      "uk_ar": "سَالَرِي رِڤيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "merit increase",
+      "field": "hr",
+      "uk_ipa": "ˈmɛrɪt ˈɪnˌkriːs",
+      "uk_ar": "مِرِت إِنكرِيس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "pension plan",
+      "field": "hr",
+      "uk_ipa": "ˈpɛnʃən ˈplæn",
+      "uk_ar": "پِنشَن پلَان",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "supply chain",
+      "field": "business",
+      "uk_ipa": "səˈplaɪ ˈtʃeɪn",
+      "uk_ar": "سَپلَاي تشِيْن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "quarter close",
+      "field": "business",
+      "uk_ipa": "ˈkwɔːtə ˈkləʊz",
+      "uk_ar": "كوُوتَه كلُوز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "return on equity",
+      "field": "business",
+      "uk_ipa": "rɪˈtɜːn ˈɒn ˈɛkwɪti",
+      "uk_ar": "رِتِين أُن إِكوِتِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "audit report",
+      "field": "business",
+      "uk_ipa": "ˈɔːdɪt rɪˈpɔːt",
+      "uk_ar": "أُودِت رِپُوت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "service contract",
+      "field": "business",
+      "uk_ipa": "ˈsɜːvɪs ˈkɒnˌtrækt",
+      "uk_ar": "سِيڤِس كُنترَاكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "patent filing",
+      "field": "business",
+      "uk_ipa": "ˈpætənt ˈfaɪlɪŋ",
+      "uk_ar": "پَاتَنت فَايلِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "steering committee",
+      "field": "business",
+      "uk_ipa": "ˈstiərɪŋ kəˈmɪti",
+      "uk_ar": "ستِيَرِن كَمِتِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "project charter",
+      "field": "business",
+      "uk_ipa": "ˈprɒdʒɛkt ˈtʃɑːtə",
+      "uk_ar": "پرُدجِكت تشَاتَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "project scope",
+      "field": "business",
+      "uk_ipa": "ˈprɒdʒɛkt ˈskəʊp",
+      "uk_ar": "پرُدجِكت سكُوپ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "critical path",
+      "field": "business",
+      "uk_ipa": "ˈkrɪtɪkəl ˈpɑːθ",
+      "uk_ar": "كرِتِكَل پَاث",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "status update",
+      "field": "business",
+      "uk_ipa": "ˈsteɪtəs ˈəpˌdeɪt",
+      "uk_ar": "ستِيْتَس أَپدِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "monthly review",
+      "field": "business",
+      "uk_ipa": "ˈmʌnθli rɪˈvjuː",
+      "uk_ar": "مَنثلِي رِڤيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "process mapping",
+      "field": "business",
+      "uk_ipa": "ˈprəʊˌsɛs ˈmæpɪŋ",
+      "uk_ar": "پرُوسِس مَاپِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "digital transform",
+      "field": "business",
+      "uk_ipa": "ˈdɪdʒɪtəl trænsˈfɔːm",
+      "uk_ar": "دِدجِتَل ترَانسفُوم",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "peer company",
+      "field": "business",
+      "uk_ipa": "ˈpɪə ˈkʌmpəni",
+      "uk_ar": "پِيَه كَمپَنِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lesson learned",
+      "field": "business",
+      "uk_ipa": "ˈlɛsən ˈlɜːnd",
+      "uk_ar": "لِسَن لِيند",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "post project",
+      "field": "business",
+      "uk_ipa": "ˈpəʊst ˈprɒdʒɛkt",
+      "uk_ar": "پُوست پرُدجِكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "inflation impact",
+      "field": "business",
+      "uk_ipa": "ɪnˈfleɪʃən ˈɪmpækt",
+      "uk_ar": "إِنفلِيْشَن إِمپَاكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "expense report",
+      "field": "business",
+      "uk_ipa": "ɛkˈspɛns rɪˈpɔːt",
+      "uk_ar": "إِكسپِنس رِپُوت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "elevator intro",
+      "field": "interviews",
+      "uk_ipa": "ˈɛlɪˌveɪtə ˈɪntrəʊ",
+      "uk_ar": "إِلِڤِيْتَه إِنترُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "live coding",
+      "field": "interviews",
+      "uk_ipa": "ˈlɪv ˈkəʊdɪŋ",
+      "uk_ar": "لِڤ كُودِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "portfolio review",
+      "field": "interviews",
+      "uk_ipa": "pɔːtˈfəʊlɪˌəʊ rɪˈvjuː",
+      "uk_ar": "پُوتفُولِيَُ رِڤيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "company research",
+      "field": "interviews",
+      "uk_ipa": "ˈkʌmpəni rɪˈsɜːtʃ",
+      "uk_ar": "كَمپَنِي رِسِيتش",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "conflict resolution",
+      "field": "interviews",
+      "uk_ipa": "ˈkɒnflɪkt ˌrɛzəˈluːʃən",
+      "uk_ar": "كُنفلِكت رِزَلُوشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "measurable impact",
+      "field": "interviews",
+      "uk_ipa": "ˈmɛʒərəbəl ˈɪmpækt",
+      "uk_ar": "مِچَرَبَل إِمپَاكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lesson learned",
+      "field": "interviews",
+      "uk_ipa": "ˈlɛsən ˈlɜːnd",
+      "uk_ar": "لِسَن لِيند",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "job hopping",
+      "field": "interviews",
+      "uk_ipa": "ˈdʒɒb ˈhɒpɪŋ",
+      "uk_ar": "دجُب هُپِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "follow up email",
+      "field": "interviews",
+      "uk_ipa": "ˈfɒləʊ ˈʌp ˈiːmeɪl",
+      "uk_ar": "فُلُو أَپ إيمِيْل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "rejection email",
+      "field": "interviews",
+      "uk_ipa": "rɪˈdʒɛkʃən ˈiːmeɪl",
+      "uk_ar": "رِدجِكشَن إيمِيْل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "eye contact",
+      "field": "interviews",
+      "uk_ipa": "ˈaɪ kənˈtækt",
+      "uk_ar": "آي كَنتَاكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "speaking pace",
+      "field": "interviews",
+      "uk_ipa": "ˈspiːkɪŋ ˈpeɪs",
+      "uk_ar": "سپِيكِن پِيْس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "growth path",
+      "field": "interviews",
+      "uk_ipa": "ˈɡrəʊθ ˈpɑːθ",
+      "uk_ar": "جرُوث پَاث",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "resume copy",
+      "field": "interviews",
+      "uk_ipa": "ˈrɛzəˌmeɪ ˈkɒpi",
+      "uk_ar": "رِزَمِيْ كُپِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "project link",
+      "field": "interviews",
+      "uk_ipa": "ˈprɒdʒɛkt ˈlɪŋk",
+      "uk_ar": "پرُدجِكت لِنك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "time zone overlap",
+      "field": "interviews",
+      "uk_ipa": "ˈtaɪm ˈzəʊn ˈəʊvəˌlæp",
+      "uk_ar": "تَايم زُون أُوڤَلَاپ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "detail oriented",
+      "field": "interviews",
+      "uk_ipa": "ˈdiːteɪl ˈɔːriəntɪd",
+      "uk_ar": "دِيتِيْل أُورِيَنتِد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "graceful close",
+      "field": "interviews",
+      "uk_ipa": "ˈɡreɪsfəl ˈkləʊz",
+      "uk_ar": "جرِيْسفَل كلُوز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "job posting",
+      "field": "hr",
+      "uk_ipa": "ˈdʒɒb ˈpəʊstɪŋ",
+      "uk_ar": "دجُب پُوستِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "resume screen",
+      "field": "hr",
+      "uk_ipa": "ˈrɛzəˌmeɪ ˈskriːn",
+      "uk_ar": "رِزَمِيْ سكرِين",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "welcome email",
+      "field": "hr",
+      "uk_ipa": "ˈwɛlkʌm ˈiːmeɪl",
+      "uk_ar": "وِلكَم إيمِيْل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "probation review",
+      "field": "hr",
+      "uk_ipa": "prəʊˈbeɪʃən rɪˈvjuː",
+      "uk_ar": "پرُوبِيْشَن رِڤيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "employee file",
+      "field": "hr",
+      "uk_ipa": "ɛmˈplɔɪiː ˈfaɪl",
+      "uk_ar": "إِمپلُويِي فَايل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "policy update",
+      "field": "hr",
+      "uk_ipa": "ˈpɒlɪsi ˈəpˌdeɪt",
+      "uk_ar": "پُلِسِي أَپدِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "training certificate",
+      "field": "hr",
+      "uk_ipa": "ˈtreɪnɪŋ səˈtɪfɪkɪt",
+      "uk_ar": "ترِيْنِن سَتِفِكِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "workshop invite",
+      "field": "hr",
+      "uk_ipa": "ˈwɜːkʃɒp ɪnˈvaɪt",
+      "uk_ar": "وِيكشُپ إِنڤَايت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "proud project",
+      "field": "interviews",
+      "uk_ipa": "ˈpraʊd ˈprɒdʒɛkt",
+      "uk_ar": "پرَاود پرُدجِكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "process shortcut",
+      "field": "interviews",
+      "uk_ipa": "ˈprəʊˌsɛs ˈʃɔːtkʌt",
+      "uk_ar": "پرُوسِس شُوتكَت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "side project",
+      "field": "interviews",
+      "uk_ipa": "ˈsaɪd ˈprɒdʒɛkt",
+      "uk_ar": "سَايد پرُدجِكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "work authorization",
+      "field": "interviews",
+      "uk_ipa": "ˈwɜːk ˌɔːθəraɪˈzeɪʃən",
+      "uk_ar": "وِيك أُوثَرَايزِيْشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "review cycle",
+      "field": "interviews",
+      "uk_ipa": "rɪˈvjuː ˈsaɪkəl",
+      "uk_ar": "رِڤيُو سَايكَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "second interview",
+      "field": "interviews",
+      "uk_ipa": "ˈsɛkənd ˈɪntəˌvjuː",
+      "uk_ar": "سِكَند إِنتَڤيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "job fit confidence",
+      "field": "interviews",
+      "uk_ipa": "ˈdʒɒb ˈfɪt ˈkɒnfɪdəns",
+      "uk_ar": "دجُب فِت كُنفِدَنس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "sustained release",
+      "field": "medical",
+      "uk_ipa": "səˈsteɪnd rɪˈliːs",
+      "uk_ar": "سَستِيْند رِلِيس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "heel pad",
+      "field": "medical",
+      "uk_ipa": "ˈhiːl ˈpæd",
+      "uk_ar": "هِيل پَاد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "patient transfer",
+      "field": "medical",
+      "uk_ipa": "ˈpeɪʃənt trænsˈfɜː",
+      "uk_ar": "پِيْشَنت ترَانسفِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "wound irrigation",
+      "field": "medical",
+      "uk_ipa": "ˈwuːnd ˌɪrɪˈɡeɪʃən",
+      "uk_ar": "وُوند إِرِجِيْشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tumor marker",
+      "field": "medical",
+      "uk_ipa": "ˈtjuːmə ˈmɑːkə",
+      "uk_ar": "تيُومَه مَاكَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "read back",
+      "field": "customer-service",
+      "uk_ipa": "ˈriːd ˈbæk",
+      "uk_ar": "رِيد بَاك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "recovery email",
+      "field": "customer-service",
+      "uk_ipa": "rɪˈkʌvəri ˈiːmeɪl",
+      "uk_ar": "رِكَڤَرِي إيمِيْل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "force refresh",
+      "field": "customer-service",
+      "uk_ipa": "ˈfɔːs rɪˈfrɛʃ",
+      "uk_ar": "فُوس رِفرِش",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "app reinstall",
+      "field": "customer-service",
+      "uk_ipa": "ˈæp ˌriːɪnˈstɔːl",
+      "uk_ar": "أَپ رِيِنستُول",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "airplane mode",
+      "field": "customer-service",
+      "uk_ipa": "ˈɛəˌpleɪn ˈməʊd",
+      "uk_ar": "إَِپلِيْن مُود",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "sim card",
+      "field": "customer-service",
+      "uk_ipa": "ˈsɪm ˈkɑːd",
+      "uk_ar": "سِم كَاد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "wifi router",
+      "field": "customer-service",
+      "uk_ipa": "ˈwaɪfaɪ ˈruːtə",
+      "uk_ar": "وَايفَاي رُوتَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "invalid card",
+      "field": "customer-service",
+      "uk_ipa": "ɪnˈvælɪd ˈkɑːd",
+      "uk_ar": "إِنڤَالِد كَاد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "pending charge",
+      "field": "customer-service",
+      "uk_ipa": "ˈpɛndɪŋ ˈtʃɑːdʒ",
+      "uk_ar": "پِندِن تشَادج",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "refund receipt",
+      "field": "customer-service",
+      "uk_ipa": "ˈriːˌfənd rɪˈsiːt",
+      "uk_ar": "رِيفَند رِسِيت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "charge reversal",
+      "field": "customer-service",
+      "uk_ipa": "ˈtʃɑːdʒ rɪˈvɜːsəl",
+      "uk_ar": "تشَادج رِڤِيسَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "resume subscription",
+      "field": "customer-service",
+      "uk_ipa": "ˈrɛzəˌmeɪ sʌbˈskrɪpʃən",
+      "uk_ar": "رِزَمِيْ سَبسكرِپشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "upgrade plan",
+      "field": "customer-service",
+      "uk_ipa": "ˈəpˌgreɪd ˈplæn",
+      "uk_ar": "أَپجرِيْد پلَان",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "return fee",
+      "field": "customer-service",
+      "uk_ipa": "rɪˈtɜːn ˈfiː",
+      "uk_ar": "رِتِين فِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "order number",
+      "field": "customer-service",
+      "uk_ipa": "ˈɔːdə ˈnəmbə",
+      "uk_ar": "أُودَه نَمبَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "wrong address",
+      "field": "customer-service",
+      "uk_ipa": "ˈrɒŋ əˈdrɛs",
+      "uk_ar": "رُن أَدرِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "return portal",
+      "field": "customer-service",
+      "uk_ipa": "rɪˈtɜːn ˈpɔːtəl",
+      "uk_ar": "رِتِين پُوتَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "unused condition",
+      "field": "customer-service",
+      "uk_ipa": "əˈnjuːzd kənˈdɪʃən",
+      "uk_ar": "أَنيُوزد كَندِشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "refund approved",
+      "field": "customer-service",
+      "uk_ipa": "ˈriːˌfənd əˈpruːvd",
+      "uk_ar": "رِيفَند أَپرُوڤد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "refund rejected",
+      "field": "customer-service",
+      "uk_ipa": "ˈriːˌfənd rɪˈdʒɛktɪd",
+      "uk_ar": "رِيفَند رِدجِكتِد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "manufacturer defect",
+      "field": "customer-service",
+      "uk_ipa": "ˌmænjuːˈfæktʃərə ˈdiːfɛkt",
+      "uk_ar": "مَانيُوفَاكتشَرَه دِيفِكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "repair ticket",
+      "field": "customer-service",
+      "uk_ipa": "rɪˈpɛə ˈtɪkɪt",
+      "uk_ar": "رِپَِه تِكِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "repair estimate",
+      "field": "customer-service",
+      "uk_ipa": "rɪˈpɛə ˈɛstɪmɪt",
+      "uk_ar": "رِپَِه إِستِمِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "email etiquette",
+      "field": "customer-service",
+      "uk_ipa": "ˈiːmeɪl ˈɛtɪˌkɛt",
+      "uk_ar": "إيمِيْل إِتِكِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "clear subject",
+      "field": "customer-service",
+      "uk_ipa": "ˈkliə ˈsəbdʒɪkt",
+      "uk_ar": "كلِيَه سَبدجِكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "email signature",
+      "field": "customer-service",
+      "uk_ipa": "ˈiːmeɪl ˈsɪɡnɪtʃə",
+      "uk_ar": "إيمِيْل سِجنِتشَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "review reply",
+      "field": "customer-service",
+      "uk_ipa": "rɪˈvjuː rɪˈplaɪ",
+      "uk_ar": "رِڤيُو رِپلَاي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "warm intro",
+      "field": "customer-service",
+      "uk_ipa": "ˈwɔːm ˈɪntrəʊ",
+      "uk_ar": "وُوم إِنترُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "product update",
+      "field": "customer-service",
+      "uk_ipa": "ˈprɒdʌkt ˈəpˌdeɪt",
+      "uk_ar": "پرُدَكت أَپدِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "incident update",
+      "field": "customer-service",
+      "uk_ipa": "ˈɪnsɪdənt ˈəpˌdeɪt",
+      "uk_ar": "إِنسِدَنت أَپدِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "peer review",
+      "field": "customer-service",
+      "uk_ipa": "ˈpɪə rɪˈvjuː",
+      "uk_ar": "پِيَه رِڤيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "go live ready",
+      "field": "customer-service",
+      "uk_ipa": "ˈɡəʊ ˈlɪv ˈrɛdi",
+      "uk_ar": "جُو لِڤ رِدِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "repeat contact",
+      "field": "customer-service",
+      "uk_ipa": "rɪˈpiːt kənˈtækt",
+      "uk_ar": "رِپِيت كَنتَاكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "positive review",
+      "field": "customer-service",
+      "uk_ipa": "ˈpɒzɪˌtɪv rɪˈvjuː",
+      "uk_ar": "پُزِتِڤ رِڤيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "word of mouth",
+      "field": "customer-service",
+      "uk_ipa": "ˈwɜːd ˈɒv ˈmaʊθ",
+      "uk_ar": "وِيد أُڤ مَاوث",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "no blame tone",
+      "field": "customer-service",
+      "uk_ipa": "ˈnəʊ ˈbleɪm ˈtəʊn",
+      "uk_ar": "نُو بلِيْم تُون",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tips email",
+      "field": "customer-service",
+      "uk_ipa": "ˈtɪps ˈiːmeɪl",
+      "uk_ar": "تِپس إيمِيْل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "trend report",
+      "field": "customer-service",
+      "uk_ipa": "ˈtrɛnd rɪˈpɔːt",
+      "uk_ar": "ترِند رِپُوت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "resolve goal",
+      "field": "customer-service",
+      "uk_ipa": "rɪˈzɒlv ˈɡəʊl",
+      "uk_ar": "رِزُلڤ جُول",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "masked number",
+      "field": "customer-service",
+      "uk_ipa": "ˈmɑːskt ˈnəmbə",
+      "uk_ar": "مَاسكت نَمبَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "consent record",
+      "field": "customer-service",
+      "uk_ipa": "kənˈsɛnt ˈrɛkɔːd",
+      "uk_ar": "كَنسِنت رِكُود",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "data export",
+      "field": "customer-service",
+      "uk_ipa": "ˈdeɪtə ˈɛkˌspɔːt",
+      "uk_ar": "دِيْتَه إِكسپُوت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "refund confirmation",
+      "field": "customer-service",
+      "uk_ipa": "ˈriːˌfənd kɒnfəˈmeɪʃən",
+      "uk_ar": "رِيفَند كُنفَمِيْشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lead list",
+      "field": "sales",
+      "uk_ipa": "ˈliːd ˈlɪst",
+      "uk_ar": "لِيد لِست",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "account tier",
+      "field": "sales",
+      "uk_ipa": "əˈkaʊnt ˈtɪə",
+      "uk_ar": "أَكَاونت تِيَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lead assignment",
+      "field": "sales",
+      "uk_ipa": "ˈliːd əˈsaɪnmənt",
+      "uk_ar": "لِيد أَسَاينمَنت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "speed to lead",
+      "field": "sales",
+      "uk_ipa": "ˈspiːd ˈtuː ˈliːd",
+      "uk_ar": "سپِيد تُو لِيد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "buying committee",
+      "field": "sales",
+      "uk_ipa": "ˈbaɪɪŋ kəˈmɪti",
+      "uk_ar": "بَايِن كَمِتِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "coach inside",
+      "field": "sales",
+      "uk_ipa": "ˈkəʊtʃ ɪnˈsaɪd",
+      "uk_ar": "كُوتش إِنسَايد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "business impact",
+      "field": "sales",
+      "uk_ipa": "ˈbɪznəs ˈɪmpækt",
+      "uk_ar": "بِزنَس إِمپَاكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "trial recap",
+      "field": "sales",
+      "uk_ipa": "ˈtraɪəl ˈriːkæp",
+      "uk_ar": "ترَايَل رِيكَاپ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tax certificate",
+      "field": "sales",
+      "uk_ipa": "ˈtæks səˈtɪfɪkɪt",
+      "uk_ar": "تَاكس سَتِفِكِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "discount cap",
+      "field": "sales",
+      "uk_ipa": "ˈdɪskaʊnt ˈkæp",
+      "uk_ar": "دِسكَاونت كَاپ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "launch discount",
+      "field": "sales",
+      "uk_ipa": "ˈlɔːntʃ ˈdɪskaʊnt",
+      "uk_ar": "لُونتش دِسكَاونت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "intro offer",
+      "field": "sales",
+      "uk_ipa": "ˈɪntrəʊ ˈɒfə",
+      "uk_ar": "إِنترُو أُفَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "contract term",
+      "field": "sales",
+      "uk_ipa": "ˈkɒnˌtrækt ˈtɜːm",
+      "uk_ar": "كُنترَاكت تِيم",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "refund clause",
+      "field": "sales",
+      "uk_ipa": "ˈriːˌfənd ˈklɔːz",
+      "uk_ar": "رِيفَند كلُوز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "exec review",
+      "field": "sales",
+      "uk_ipa": "ɛɡˈzɛk rɪˈvjuː",
+      "uk_ar": "إِجزِك رِڤيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "co selling",
+      "field": "sales",
+      "uk_ipa": "ˈkəʊ ˈsɛlɪŋ",
+      "uk_ar": "كُو سِلِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lead registration",
+      "field": "sales",
+      "uk_ipa": "ˈliːd ˌrɛdʒɪˈstreɪʃən",
+      "uk_ar": "لِيد رِدجِسترِيْشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "accelerator tier",
+      "field": "sales",
+      "uk_ipa": "əkˈsɛləˌreɪtə ˈtɪə",
+      "uk_ar": "أَكسِلَرِيْتَه تِيَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "clean close",
+      "field": "sales",
+      "uk_ipa": "ˈkliːn ˈkləʊz",
+      "uk_ar": "كلِين كلُوز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "return rate",
+      "field": "sales",
+      "uk_ipa": "rɪˈtɜːn ˈreɪt",
+      "uk_ar": "رِتِين رِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "cash drawer",
+      "field": "sales",
+      "uk_ipa": "ˈkæʃ ˈdrɔːə",
+      "uk_ar": "كَاش درُوَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "post show email",
+      "field": "sales",
+      "uk_ipa": "ˈpəʊst ˈʃəʊ ˈiːmeɪl",
+      "uk_ar": "پُوست شُو إيمِيْل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "deal review",
+      "field": "sales",
+      "uk_ipa": "ˈdiːl rɪˈvjuː",
+      "uk_ar": "دِيل رِڤيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "ethical close",
+      "field": "sales",
+      "uk_ipa": "ˈɛθɪkəl ˈkləʊz",
+      "uk_ar": "إِثِكَل كلُوز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "recap email",
+      "field": "sales",
+      "uk_ipa": "ˈriːkæp ˈiːmeɪl",
+      "uk_ar": "رِيكَاپ إيمِيْل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "contract renew",
+      "field": "sales",
+      "uk_ipa": "ˈkɒnˌtrækt rɪˈnjuː",
+      "uk_ar": "كُنترَاكت رِنيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "deal won",
+      "field": "sales",
+      "uk_ipa": "ˈdiːl ˈwən",
+      "uk_ar": "دِيل وَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "messaging house",
+      "field": "marketing",
+      "uk_ipa": "ˈmɛsɪdʒɪŋ ˈhaʊs",
+      "uk_ar": "مِسِدجِن هَاوس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "color psychology",
+      "field": "marketing",
+      "uk_ipa": "ˈkələ saɪˈkɒlədʒi",
+      "uk_ar": "كَلَه سَايكُلَدجِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "finish rate",
+      "field": "marketing",
+      "uk_ipa": "ˈfɪnɪʃ ˈreɪt",
+      "uk_ar": "فِنِش رِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "story poll",
+      "field": "marketing",
+      "uk_ipa": "ˈstɔːri ˈpəʊl",
+      "uk_ar": "ستُورِي پُول",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "content batching",
+      "field": "marketing",
+      "uk_ipa": "ˈkɒntɛnt ˈbætʃɪŋ",
+      "uk_ar": "كُنتِنت بَاتشِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "content audit",
+      "field": "marketing",
+      "uk_ipa": "ˈkɒntɛnt ˈɔːdɪt",
+      "uk_ar": "كُنتِنت أُودِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "content brief",
+      "field": "marketing",
+      "uk_ipa": "ˈkɒntɛnt ˈbriːf",
+      "uk_ar": "كُنتِنت برِيف",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "meta title",
+      "field": "marketing",
+      "uk_ipa": "ˈmɛtə ˈtaɪtəl",
+      "uk_ar": "مِتَه تَايتَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "faq schema",
+      "field": "marketing",
+      "uk_ipa": "ˈfæk ˈskiːmə",
+      "uk_ar": "فَاك سكِيمَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "duplicate page",
+      "field": "marketing",
+      "uk_ipa": "ˈdjuːplɪkɪt ˈpeɪdʒ",
+      "uk_ar": "ديُوپلِكِت پِيْدج",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "thin content",
+      "field": "marketing",
+      "uk_ipa": "ˈθɪn ˈkɒntɛnt",
+      "uk_ar": "ثِن كُنتِنت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "outreach email",
+      "field": "marketing",
+      "uk_ipa": "ˈaʊˌtriːtʃ ˈiːmeɪl",
+      "uk_ar": "آوترِيتش إيمِيْل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "google profile",
+      "field": "marketing",
+      "uk_ipa": "ˈguːgəl ˈprəʊfaɪl",
+      "uk_ar": "جُوجَل پرُوفَايل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "review request",
+      "field": "marketing",
+      "uk_ipa": "rɪˈvjuː rɪˈkwɛst",
+      "uk_ar": "رِڤيُو رِكوِست",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "content gap",
+      "field": "marketing",
+      "uk_ipa": "ˈkɒntɛnt ˈɡæp",
+      "uk_ar": "كُنتِنت جَاپ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "progress step",
+      "field": "marketing",
+      "uk_ipa": "ˈprəʊˌgrɛs ˈstɛp",
+      "uk_ar": "پرُوجرِس ستِپ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "email sequence",
+      "field": "marketing",
+      "uk_ipa": "ˈiːmeɪl ˈsiːkwəns",
+      "uk_ar": "إيمِيْل سِيكوَنس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "re engage flow",
+      "field": "marketing",
+      "uk_ipa": "ˈreɪ ɛnˈɡeɪdʒ ˈfləʊ",
+      "uk_ar": "رِيْ إِنجِيْدج فلُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "birthday email",
+      "field": "marketing",
+      "uk_ipa": "ˈbɜːθdeɪ ˈiːmeɪl",
+      "uk_ar": "بِيثدِيْ إيمِيْل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "milestone email",
+      "field": "marketing",
+      "uk_ipa": "ˈmaɪlstəʊn ˈiːmeɪl",
+      "uk_ar": "مَايلستُون إيمِيْل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "digest email",
+      "field": "marketing",
+      "uk_ipa": "daɪˈdʒɛst ˈiːmeɪl",
+      "uk_ar": "دَايدجِست إيمِيْل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "segment filter",
+      "field": "marketing",
+      "uk_ipa": "ˈsɛgmənt ˈfɪltə",
+      "uk_ar": "سِجمَنت فِلتَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "affiliate portal",
+      "field": "marketing",
+      "uk_ipa": "əˈfɪlɪˌeɪt ˈpɔːtəl",
+      "uk_ar": "أَفِلِِيْت پُوتَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "co brand event",
+      "field": "marketing",
+      "uk_ipa": "ˈkəʊ ˈbrænd ɪˈvɛnt",
+      "uk_ar": "كُو برَاند إِڤِنت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "community poll",
+      "field": "marketing",
+      "uk_ipa": "kəˈmjuːnɪˌti ˈpəʊl",
+      "uk_ar": "كَميُونِتِي پُول",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "review widget",
+      "field": "marketing",
+      "uk_ipa": "rɪˈvjuː ˈwɪdʒɪt",
+      "uk_ar": "رِڤيُو وِدجِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "loss survey",
+      "field": "marketing",
+      "uk_ipa": "ˈlɒs səˈveɪ",
+      "uk_ar": "لُس سَڤِيْ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "arabic copy",
+      "field": "marketing",
+      "uk_ipa": "ˈærəbɪk ˈkɒpi",
+      "uk_ar": "أَرَبِك كُپِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "color contrast",
+      "field": "marketing",
+      "uk_ipa": "ˈkələ kənˈtrɑːst",
+      "uk_ar": "كَلَه كَنترَاست",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "mobile layout",
+      "field": "marketing",
+      "uk_ipa": "ˈməʊbaɪl ˈleɪaʊt",
+      "uk_ar": "مُوبَايل لِيَْاوت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "leading metric",
+      "field": "marketing",
+      "uk_ipa": "ˈliːdɪŋ ˈmɛtrɪk",
+      "uk_ar": "لِيدِن مِترِك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "creative refresh",
+      "field": "marketing",
+      "uk_ipa": "kriːˈeɪtɪv rɪˈfrɛʃ",
+      "uk_ar": "كرِيِيْتِڤ رِفرِش",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "reach overlap",
+      "field": "marketing",
+      "uk_ipa": "ˈriːtʃ ˈəʊvəˌlæp",
+      "uk_ar": "رِيتش أُوڤَلَاپ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "email traffic",
+      "field": "marketing",
+      "uk_ipa": "ˈiːmeɪl ˈtræfɪk",
+      "uk_ar": "إيمِيْل ترَافِك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "color token",
+      "field": "it",
+      "uk_ipa": "ˈkələ ˈtəʊkən",
+      "uk_ar": "كَلَه تُوكَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "progressive app",
+      "field": "it",
+      "uk_ipa": "prəˈɡrɛsɪv ˈæp",
+      "uk_ar": "پرَجرِسِڤ أَپ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "console log",
+      "field": "it",
+      "uk_ipa": "ˈkɒnsəʊl ˈlɒɡ",
+      "uk_ar": "كُنسُول لُج",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "magic number",
+      "field": "it",
+      "uk_ipa": "ˈmædʒɪk ˈnəmbə",
+      "uk_ar": "مَادجِك نَمبَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "repository layer",
+      "field": "it",
+      "uk_ipa": "rɪˈpɒsɪtəˌri ˈleɪə",
+      "uk_ar": "رِپُسِتَرِي لِيَْه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "service layer",
+      "field": "it",
+      "uk_ipa": "ˈsɜːvɪs ˈleɪə",
+      "uk_ar": "سِيڤِس لِيَْه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "controller layer",
+      "field": "it",
+      "uk_ipa": "kənˈtrəʊlə ˈleɪə",
+      "uk_ar": "كَنترُولَه لِيَْه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "data transfer",
+      "field": "it",
+      "uk_ipa": "ˈdeɪtə trænsˈfɜː",
+      "uk_ar": "دِيْتَه ترَانسفِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "monolith app",
+      "field": "it",
+      "uk_ipa": "ˈmɒnəʊˌlɪθ ˈæp",
+      "uk_ar": "مُنُولِث أَپ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "unauthorized error",
+      "field": "it",
+      "uk_ipa": "əˈnɔːθəˌraɪzd ˈɛrə",
+      "uk_ar": "أَنُوثَرَايزد إِرَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "content type",
+      "field": "it",
+      "uk_ipa": "ˈkɒntɛnt ˈtaɪp",
+      "uk_ar": "كُنتِنت تَايپ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "linux shell",
+      "field": "it",
+      "uk_ipa": "ˈlɪnəks ˈʃɛl",
+      "uk_ar": "لِنَكس شِل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "file permission",
+      "field": "it",
+      "uk_ipa": "ˈfaɪl pəˈmɪʃən",
+      "uk_ar": "فَايل پَمِشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "process id",
+      "field": "it",
+      "uk_ipa": "ˈprəʊˌsɛs ˌaɪˈdiː",
+      "uk_ar": "پرُوسِس آيدِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "container layer",
+      "field": "it",
+      "uk_ipa": "kənˈteɪnə ˈleɪə",
+      "uk_ar": "كَنتِيْنَه لِيَْه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "k8s secret",
+      "field": "it",
+      "uk_ipa": "ˈkeɪ ˈɛs ˈsiːkrɪt",
+      "uk_ar": "كِيْ إِس سِيكرِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "terraform apply",
+      "field": "it",
+      "uk_ipa": "ˈtɛrəˌfɔːm əˈplaɪ",
+      "uk_ar": "تِرَفُوم أَپلَاي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "nat gateway",
+      "field": "it",
+      "uk_ipa": "ˈnæt ˈɡeɪtweɪ",
+      "uk_ar": "نَات جِيْتوِيْ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "supply chain risk",
+      "field": "it",
+      "uk_ipa": "səˈplaɪ ˈtʃeɪn ˈrɪsk",
+      "uk_ar": "سَپلَاي تشِيْن رِسك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "secret scan",
+      "field": "it",
+      "uk_ipa": "ˈsiːkrɪt ˈskæn",
+      "uk_ar": "سِيكرِت سكَان",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "reserved capacity",
+      "field": "it",
+      "uk_ipa": "rɪˈzɜːvd kəˈpæsɪti",
+      "uk_ar": "رِزِيڤد كَپَاسِتِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "mono repo",
+      "field": "it",
+      "uk_ipa": "ˈmɒnəʊ ˈriːpəʊ",
+      "uk_ar": "مُنُو رِيپُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "poly repo",
+      "field": "it",
+      "uk_ipa": "ˈpɒli ˈriːpəʊ",
+      "uk_ar": "پُلِي رِيپُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "release branch",
+      "field": "it",
+      "uk_ipa": "rɪˈliːs ˈbrɑːntʃ",
+      "uk_ar": "رِلِيس برَانتش",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "release notes",
+      "field": "it",
+      "uk_ipa": "rɪˈliːs ˈnəʊts",
+      "uk_ar": "رِلِيس نُوتس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "artifact cache",
+      "field": "it",
+      "uk_ipa": "ˈɑːtɪˌfækt ˈkæʃ",
+      "uk_ar": "آتِفَاكت كَاش",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "parallel job",
+      "field": "it",
+      "uk_ipa": "ˈpærəˌlɛl ˈdʒɒb",
+      "uk_ar": "پَارَلِل دجُب",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "contract test",
+      "field": "it",
+      "uk_ipa": "ˈkɒnˌtrækt ˈtɛst",
+      "uk_ar": "كُنترَاكت تِست",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "incident lead",
+      "field": "it",
+      "uk_ipa": "ˈɪnsɪdənt ˈliːd",
+      "uk_ar": "إِنسِدَنت لِيد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "status update note",
+      "field": "it",
+      "uk_ipa": "ˈsteɪtəs ˈəpˌdeɪt ˈnəʊt",
+      "uk_ar": "ستِيْتَس أَپدِيْت نُوت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "shortest path",
+      "field": "it",
+      "uk_ipa": "ˈʃɔːtəst ˈpɑːθ",
+      "uk_ar": "شُوتَست پَاث",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "mac address",
+      "field": "it",
+      "uk_ipa": "ˈmæk əˈdrɛs",
+      "uk_ar": "مَاك أَدرِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "a record",
+      "field": "it",
+      "uk_ipa": "ˈeɪ ˈrɛkɔːd",
+      "uk_ar": "إيْ رِكُود",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "wifi channel",
+      "field": "it",
+      "uk_ipa": "ˈwaɪfaɪ ˈtʃænəl",
+      "uk_ar": "وَايفَاي تشَانَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "mobile build",
+      "field": "it",
+      "uk_ipa": "ˈməʊbaɪl ˈbɪld",
+      "uk_ar": "مُوبَايل بِلد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "app store review",
+      "field": "it",
+      "uk_ipa": "ˈæp ˈstɔː rɪˈvjuː",
+      "uk_ar": "أَپ ستُو رِڤيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "crash report",
+      "field": "it",
+      "uk_ipa": "ˈkræʃ rɪˈpɔːt",
+      "uk_ar": "كرَاش رِپُوت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tech spec",
+      "field": "it",
+      "uk_ipa": "ˈtɛk ˈspɛk",
+      "uk_ar": "تِك سپِك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "blameless review",
+      "field": "it",
+      "uk_ipa": "ˈbleɪmləs rɪˈvjuː",
+      "uk_ar": "بلِيْملَس رِڤيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "dev container",
+      "field": "it",
+      "uk_ipa": "ˈdɛv kənˈteɪnə",
+      "uk_ar": "دِڤ كَنتِيْنَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lock file",
+      "field": "it",
+      "uk_ipa": "ˈlɒk ˈfaɪl",
+      "uk_ar": "لُك فَايل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "cost optimize",
+      "field": "it",
+      "uk_ipa": "ˈkɒst ˈɒptɪˌmaɪz",
+      "uk_ar": "كُست أُپتِمَايز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "benchmark suite",
+      "field": "it",
+      "uk_ipa": "ˈbɛntʃmɑːk ˈswiːt",
+      "uk_ar": "بِنتشمَاك سوِيت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "garbage collect",
+      "field": "it",
+      "uk_ipa": "ˈɡɑːbɪdʒ kəˈlɛkt",
+      "uk_ar": "جَابِدج كَلِكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "aggregate root",
+      "field": "it",
+      "uk_ipa": "ˈægrɪˌgeɪt ˈruːt",
+      "uk_ar": "أَجرِجِيْت رُوت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "value object",
+      "field": "it",
+      "uk_ipa": "ˈvæljuː ˈɒbdʒɛkt",
+      "uk_ar": "ڤَاليُو أُبدجِكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "anti-corruption layer",
+      "field": "it",
+      "uk_ipa": "ˈænti kəˈrʌpʃən ˈleɪə",
+      "uk_ar": "أَنتِي كَرَپشَن لِيَْه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "abstract factory",
+      "field": "it",
+      "uk_ipa": "æbˈstrækt ˈfæktəˌri",
+      "uk_ar": "أَبسترَاكت فَاكتَرِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "data transfer object",
+      "field": "it",
+      "uk_ipa": "ˈdeɪtə trænsˈfɜː ˈɒbdʒɛkt",
+      "uk_ar": "دِيْتَه ترَانسفِي أُبدجِكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "read amplification",
+      "field": "it",
+      "uk_ipa": "ˈriːd ˌæmplɪfɪˈkeɪʃən",
+      "uk_ar": "رِيد أَمپلِفِكِيْشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "batch processing",
+      "field": "it",
+      "uk_ipa": "ˈbætʃ ˈprəʊsɛsɪŋ",
+      "uk_ar": "بَاتش پرُوسِسِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "tombstone record",
+      "field": "it",
+      "uk_ipa": "ˈtuːmstəʊn ˈrɛkɔːd",
+      "uk_ar": "تُومستُون رِكُود",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "read through",
+      "field": "it",
+      "uk_ipa": "ˈriːd ˈθruː",
+      "uk_ar": "رِيد ثرُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "time to live",
+      "field": "it",
+      "uk_ipa": "ˈtaɪm ˈtuː ˈlɪv",
+      "uk_ar": "تَايم تُو لِڤ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "content negotiation",
+      "field": "it",
+      "uk_ipa": "ˈkɒntɛnt nɪˈɡəʊʃɪˈeɪʃən",
+      "uk_ar": "كُنتِنت نِجُوشِِيْشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "read uncommitted",
+      "field": "it",
+      "uk_ipa": "ˈriːd ʌnkəˈmɪtɪd",
+      "uk_ar": "رِيد أَنكَمِتِد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "read committed",
+      "field": "it",
+      "uk_ipa": "ˈriːd kəˈmɪtɪd",
+      "uk_ar": "رِيد كَمِتِد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "repeatable read",
+      "field": "it",
+      "uk_ipa": "rɪˈpiːtəbəl ˈriːd",
+      "uk_ar": "رِپِيتَبَل رِيد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "dirty read",
+      "field": "it",
+      "uk_ipa": "ˈdɜːti ˈriːd",
+      "uk_ar": "دِيتِي رِيد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "phantom read",
+      "field": "it",
+      "uk_ipa": "ˈfɑːntəm ˈriːd",
+      "uk_ar": "فَانتَم رِيد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lost update",
+      "field": "it",
+      "uk_ipa": "ˈlɒst ˈəpˌdeɪt",
+      "uk_ar": "لُست أَپدِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "row-level locking",
+      "field": "it",
+      "uk_ipa": "ˈrəʊ ˈlɛvəl ˈlɒkɪŋ",
+      "uk_ar": "رُو لِڤَل لُكِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "mean time to recover",
+      "field": "it",
+      "uk_ipa": "ˈmiːn ˈtaɪm ˈtuː rɪˈkəvə",
+      "uk_ar": "مِين تَايم تُو رِكَڤَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "lead time for changes",
+      "field": "it",
+      "uk_ipa": "ˈliːd ˈtaɪm ˈfɔː ˈtʃeɪndʒɪz",
+      "uk_ar": "لِيد تَايم فُو تشِيْندجِز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "rolling update",
+      "field": "it",
+      "uk_ipa": "ˈrəʊlɪŋ ˈəpˌdeɪt",
+      "uk_ar": "رُولِن أَپدِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "artifact repository",
+      "field": "it",
+      "uk_ipa": "ˈɑːtɪˌfækt rɪˈpɒsɪtəˌri",
+      "uk_ar": "آتِفَاكت رِپُسِتَرِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "defense in depth",
+      "field": "it",
+      "uk_ipa": "dɪˈfɛns ˈɪn ˈdɛpθ",
+      "uk_ar": "دِفِنس إِن دِپث",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "threat modeling",
+      "field": "it",
+      "uk_ipa": "ˈθrɛt ˈmɒdəlɪŋ",
+      "uk_ar": "ثرِت مُدَلِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "supply chain attack",
+      "field": "it",
+      "uk_ipa": "səˈplaɪ ˈtʃeɪn əˈtæk",
+      "uk_ar": "سَپلَاي تشِيْن أَتَاك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "secret scanning",
+      "field": "it",
+      "uk_ipa": "ˈsiːkrɪt ˈskænɪŋ",
+      "uk_ar": "سِيكرِت سكَانِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "certificate authority",
+      "field": "it",
+      "uk_ipa": "səˈtɪfɪkɪt əˈθɒrɪˌti",
+      "uk_ar": "سَتِفِكِت أَثُرِتِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "attribute-based access control",
+      "field": "it",
+      "uk_ipa": "ˈætrɪˌbjuːt ˈbeɪst ˈæksɛs kənˈtrəʊl",
+      "uk_ar": "أَترِبيُوت بِيْست أَكسِس كَنترُول",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "content security policy",
+      "field": "it",
+      "uk_ipa": "ˈkɒntɛnt sɪˈkjɔːrɪti ˈpɒlɪsi",
+      "uk_ar": "كُنتِنت سِكيُورِتِي پُلِسِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "dynamic import",
+      "field": "it",
+      "uk_ipa": "daɪˈnæmɪk ˈɪmˌpɔːt",
+      "uk_ar": "دَاينَامِك إِمپُوت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "optimistic update",
+      "field": "it",
+      "uk_ipa": "ˌɒptɪˈmɪstɪk ˈəpˌdeɪt",
+      "uk_ar": "أُپتِمِستِك أَپدِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "color contrast",
+      "field": "it",
+      "uk_ipa": "ˈkələ kənˈtrɑːst",
+      "uk_ar": "كَلَه كَنترَاست",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "native app",
+      "field": "it",
+      "uk_ipa": "ˈneɪtɪv ˈæp",
+      "uk_ar": "نِيْتِڤ أَپ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "cross-platform app",
+      "field": "it",
+      "uk_ipa": "ˈkrɒs ˈplætfɔːm ˈæp",
+      "uk_ar": "كرُس پلَاتفُوم أَپ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "hybrid app",
+      "field": "it",
+      "uk_ipa": "ˈhaɪbrɪd ˈæp",
+      "uk_ar": "هَايبرِد أَپ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "app bundle",
+      "field": "it",
+      "uk_ipa": "ˈæp ˈbʌndəl",
+      "uk_ar": "أَپ بَندَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "over-the-air update",
+      "field": "it",
+      "uk_ipa": "ˈəʊvə ðə ˈeə ˈəpˌdeɪt",
+      "uk_ar": "أُوڤَه ذَه إيَه أَپدِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "fine-tuning",
+      "field": "it",
+      "uk_ipa": "ˈfaɪn ˈtjuːnɪŋ",
+      "uk_ar": "فَاين تيُونِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "transfer learning",
+      "field": "it",
+      "uk_ipa": "trænsˈfɜː ˈlɜːnɪŋ",
+      "uk_ar": "ترَانسفِي لِينِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "recall metric",
+      "field": "it",
+      "uk_ipa": "rɪˈkɔːl ˈmɛtrɪk",
+      "uk_ar": "رِكُول مِترِك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "code review checklist",
+      "field": "it",
+      "uk_ipa": "ˈkəʊd rɪˈvjuː ˈtʃɛklɪst",
+      "uk_ar": "كُود رِڤيُو تشِكلِست",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "file descriptor",
+      "field": "it",
+      "uk_ipa": "ˈfaɪl dɪˈskrɪptə",
+      "uk_ar": "فَايل دِسكرِپتَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "daemon process",
+      "field": "it",
+      "uk_ipa": "ˈdiːmən ˈprəʊˌsɛs",
+      "uk_ar": "دِيمَن پرُوسِس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "architecture decision record",
+      "field": "it",
+      "uk_ipa": "ˈɑːkɪˌtɛktʃə dɪˈsɪʒən ˈrɛkɔːd",
+      "uk_ar": "آكِتِكتشَه دِسِچَن رِكُود",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "shadow read",
+      "field": "it",
+      "uk_ipa": "ˈʃædəʊ ˈriːd",
+      "uk_ar": "شَادُو رِيد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "service catalog",
+      "field": "it",
+      "uk_ipa": "ˈsɜːvɪs ˈkætəˌlɒg",
+      "uk_ar": "سِيڤِس كَاتَلُج",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "golden path",
+      "field": "it",
+      "uk_ipa": "ˈɡəʊldən ˈpɑːθ",
+      "uk_ar": "جُولدَن پَاث",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "schema diff",
+      "field": "it",
+      "uk_ipa": "ˈskiːmə ˈdɪf",
+      "uk_ar": "سكِيمَه دِف",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "contract registry",
+      "field": "it",
+      "uk_ipa": "ˈkɒnˌtrækt ˈrɛdʒɪstri",
+      "uk_ar": "كُنترَاكت رِدجِسترِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "policy as code",
+      "field": "it",
+      "uk_ipa": "ˈpɒlɪsi ˈæz ˈkəʊd",
+      "uk_ar": "پُلِسِي أَز كُود",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "secret injection",
+      "field": "it",
+      "uk_ipa": "ˈsiːkrɪt ɪnˈdʒɛkʃən",
+      "uk_ar": "سِيكرِت إِندجِكشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "refresh token rotation",
+      "field": "it",
+      "uk_ipa": "rɪˈfrɛʃ ˈtəʊkən rəʊˈteɪʃən",
+      "uk_ar": "رِفرِش تُوكَن رُوتِيْشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "envelope encryption",
+      "field": "it",
+      "uk_ipa": "ˈɛnvəˌləʊp ɛnˈkrɪpʃən",
+      "uk_ar": "إِنڤَلُوپ إِنكرِپشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "peer dependency",
+      "field": "it",
+      "uk_ipa": "ˈpɪə dɪˈpɛndənsi",
+      "uk_ar": "پِيَه دِپِندَنسِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "transactional email",
+      "field": "it",
+      "uk_ipa": "trænˈsækʃənəl ˈiːmeɪl",
+      "uk_ar": "ترَانسَاكشَنَل إيمِيْل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "read-after-write consistency",
+      "field": "it",
+      "uk_ipa": "ˈriːd ˈɑːftə ˈraɪt kənˈsɪstənsi",
+      "uk_ar": "رِيد آفتَه رَايت كَنسِستَنسِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "explain analyze",
+      "field": "it",
+      "uk_ipa": "ɛkˈspleɪn ˈænəˌlaɪz",
+      "uk_ar": "إِكسپلِيْن أَنَلَايز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "batch insert",
+      "field": "it",
+      "uk_ipa": "ˈbætʃ ɪnˈsɜːt",
+      "uk_ar": "بَاتش إِنسِيت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "adjacency list",
+      "field": "it",
+      "uk_ipa": "əˈdʒeɪsənsi ˈlɪst",
+      "uk_ar": "أَدجِيْسَنسِي لِست",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "read locality",
+      "field": "it",
+      "uk_ipa": "ˈriːd ləʊˈkælɪti",
+      "uk_ar": "رِيد لُوكَالِتِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "dual-read validation",
+      "field": "it",
+      "uk_ipa": "ˈdjuːəl ˈriːd ˌvælɪˈdeɪʃən",
+      "uk_ar": "ديُوَل رِيد ڤَالِدِيْشَن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "real user monitoring",
+      "field": "it",
+      "uk_ipa": "ˈrɪəl ˈjuːzə ˈmɒnɪtərɪŋ",
+      "uk_ar": "رِيَل يُوزَه مُنِتَرِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "production readiness review",
+      "field": "it",
+      "uk_ipa": "prəˈdʌkʃən ˈrɛdɪnəs rɪˈvjuː",
+      "uk_ar": "پرَدَكشَن رِدِنَس رِڤيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "reserved instance",
+      "field": "it",
+      "uk_ipa": "rɪˈzɜːvd ˈɪnstəns",
+      "uk_ar": "رِزِيڤد إِنستَنس",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "data transfer fee",
+      "field": "it",
+      "uk_ipa": "ˈdeɪtə trænsˈfɜː ˈfiː",
+      "uk_ar": "دِيْتَه ترَانسفِي فِي",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "cold tier archival",
+      "field": "it",
+      "uk_ipa": "ˈkəʊld ˈtɪə ˈɑːkaɪvəl",
+      "uk_ar": "كُولد تِيَه آكَايڤَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "release candidate",
+      "field": "it",
+      "uk_ipa": "rɪˈliːs ˈkændɪˌdeɪt",
+      "uk_ar": "رِلِيس كَاندِدِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "live reload",
+      "field": "it",
+      "uk_ipa": "ˈlɪv rɪˈləʊd",
+      "uk_ar": "لِڤ رِلُود",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "twelve-factor app",
+      "field": "it",
+      "uk_ipa": "ˈtwɛlv ˈfæktə ˈæp",
+      "uk_ar": "توِلڤ فَاكتَه أَپ",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "migration path",
+      "field": "it",
+      "uk_ipa": "maɪˈɡreɪʃən ˈpɑːθ",
+      "uk_ar": "مَايجرِيْشَن پَاث",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "post-incident review",
+      "field": "it",
+      "uk_ipa": "ˈpəʊst ˈɪnsɪdənt rɪˈvjuː",
+      "uk_ar": "پُوست إِنسِدَنت رِڤيُو",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "diagram as code",
+      "field": "it",
+      "uk_ipa": "ˈdaɪəˌɡræm ˈæz ˈkəʊd",
+      "uk_ar": "دَايَجرَام أَز كُود",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "data contract",
+      "field": "it",
+      "uk_ipa": "ˈdeɪtə ˈkɒnˌtrækt",
+      "uk_ar": "دِيْتَه كُنترَاكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "context switch overhead",
+      "field": "it",
+      "uk_ipa": "ˈkɒntɛkst ˈswɪtʃ ˈəʊvəˌhɛd",
+      "uk_ar": "كُنتِكست سوِتش أُوڤَهِد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "robots file",
+      "field": "it",
+      "uk_ipa": "ˈrəʊbɒts ˈfaɪl",
+      "uk_ar": "رُوبُتس فَايل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "metadata filtering",
+      "field": "it",
+      "uk_ipa": "ˈmɛtəˌdeɪtə ˈfɪltərɪŋ",
+      "uk_ar": "مِتَدِيْتَه فِلتَرِن",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "approximate nearest neighbor",
+      "field": "it",
+      "uk_ipa": "əˈprɒksɪˌmeɪt ˈniərəst ˈneɪbə",
+      "uk_ar": "أَپرُكسِمِيْت نِيَرَست نِيْبَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "analyze",
+      "field": "general",
+      "uk_ipa": "ˈænəˌlaɪz",
+      "uk_ar": "أَنَلَايز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "approximate",
+      "field": "general",
+      "uk_ipa": "əˈprɒksɪˌmeɪt",
+      "uk_ar": "أَپرُكسِمِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "confine",
+      "field": "general",
+      "uk_ipa": "kənˈfaɪn",
+      "uk_ar": "كَنفَاين",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "construct",
+      "field": "general",
+      "uk_ipa": "ˈkɒnstrəkt",
+      "uk_ar": "كُنسترَكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "consult",
+      "field": "general",
+      "uk_ipa": "kənˈsəlt",
+      "uk_ar": "كَنسَلت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "coordinate",
+      "field": "general",
+      "uk_ipa": "kəʊˈɔːdɪˌneɪt",
+      "uk_ar": "كُوُودِنِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "deliberate",
+      "field": "general",
+      "uk_ipa": "dɪˈlɪbrɪt",
+      "uk_ar": "دِلِبرِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "elaborate",
+      "field": "general",
+      "uk_ipa": "ɪˈlæbərɪt",
+      "uk_ar": "إِلَابَرِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "emphasize",
+      "field": "general",
+      "uk_ipa": "ˈɛmfəˌsaɪz",
+      "uk_ar": "إِمفَسَايز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "estimate",
+      "field": "general",
+      "uk_ipa": "ˈɛstɪmɪt",
+      "uk_ar": "إِستِمِت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "extract",
+      "field": "general",
+      "uk_ipa": "ˈɛkˌstrækt",
+      "uk_ar": "إِكسترَاكت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "frequent",
+      "field": "general",
+      "uk_ipa": "ˈfriːkwənt",
+      "uk_ar": "فرِيكوَنت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "hinder",
+      "field": "general",
+      "uk_ipa": "ˈhɪndə",
+      "uk_ar": "هِندَه",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "incorporate",
+      "field": "general",
+      "uk_ipa": "ɪnˈkɔːpəˌreɪt",
+      "uk_ar": "إِنكُوپَرِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "integral",
+      "field": "general",
+      "uk_ipa": "ˈɪntɪgrəl",
+      "uk_ar": "إِنتِجرَل",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "isolate",
+      "field": "general",
+      "uk_ipa": "ˈaɪsəˌleɪt",
+      "uk_ar": "آيسَلِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "maximize",
+      "field": "general",
+      "uk_ipa": "ˈmæksɪˌmaɪz",
+      "uk_ar": "مَاكسِمَايز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "minimize",
+      "field": "general",
+      "uk_ipa": "ˈmɪnɪˌmaɪz",
+      "uk_ar": "مِنِمَايز",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "moderate",
+      "field": "general",
+      "uk_ipa": "ˈmɒdəˌreɪt",
+      "uk_ar": "مُدَرِيْت",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "overlook",
+      "field": "general",
+      "uk_ipa": "əʊvəˈlʊk",
+      "uk_ar": "أُوڤَلُك",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "refresh",
+      "field": "general",
+      "uk_ipa": "rɪˈfrɛʃ",
+      "uk_ar": "رِفرِش",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "reside",
+      "field": "general",
+      "uk_ipa": "rɪˈzaɪd",
+      "uk_ar": "رِزَايد",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "transform",
+      "field": "general",
+      "uk_ipa": "trænsˈfɔːm",
+      "uk_ar": "ترَانسفُوم",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "underline",
+      "field": "general",
+      "uk_ipa": "ˌəndəˈlaɪn",
+      "uk_ar": "أَندَلَاين",
+      "source": "britfone-mit"
+    },
+    {
+      "word": "utilize",
+      "field": "general",
+      "uk_ipa": "ˈjuːtɪˌlaɪz",
+      "uk_ar": "يُوتِلَايز",
+      "source": "britfone-mit"
+    }
+  ]
+}

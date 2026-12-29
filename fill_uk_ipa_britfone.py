@@ -1,0 +1,205 @@
+"""Fill missing UK (RP/Standard Southern British) IPA + Arabic pronunciations
+using JoseLlarena/Britfone (MIT license) as a fallback to open-dict-data/ipa-dict.
+
+Only populates entries where `uk` is currently null/missing, never inventing IPAs.
+"""
+import json
+import os
+import re
+import urllib.request
+
+WORDS_PUBLIC = "public/data/words.json"
+WORDS_ROOT = "words.json"
+TRACKS_DIR = "public/data/tracks"
+MED_DIR = os.path.join(TRACKS_DIR, "medical")
+REPORT_PATH = "reports/uk_ipa_britfone_fill.json"
+
+IPA_DICT_UK_URL = "https://raw.githubusercontent.com/open-dict-data/ipa-dict/master/data/en_UK.txt"
+BRITFONE_URL = "https://raw.githubusercontent.com/JoseLlarena/Britfone/master/britfone.main.3.0.1.csv"
+
+# Context-appropriate verified Britfone variants for common workplace/medical heteronyms.
+BRITFONE_OVERRIDES = {
+    "resume": "ɹˈɛzəmˌeɪ",    # CV / السيرة الذاتية (HR noun)
+    "contract": "kˈɒntɹˌækt",  # agreement / عقد (Sales/Business noun)
+    "content": "kˈɒntɛnt",     # material / محتوى (Marketing noun)
+    "subject": "sˈɐbdʒɪkt",    # topic / موضوع (noun)
+    "object": "ˈɒbdʒɛkt",      # item / شيء (noun)
+    "conduct": "kˈɒndɐkt",     # behavior / سلوك (noun)
+    "use": "jˈuːz",            # verb (most frequent in work English)
+    "close": "klˈəʊz",         # verb (close a deal / ticket)
+    "excuse": "ɪkskjˈuːz",     # excuse me
+    "wound": "wˈuːnd",         # injury / جرح (medical)
+    "live": "lˈɪv",            # verb (primary common form)
+    "read": "ɹˈiːd",           # base verb form
+    "lead": "lˈiːd",           # verb / sales lead
+}
+
+
+def load_build_helpers():
+    with open("build.py", encoding="utf-8") as f:
+        src = f.read().split('us, uk = load("en_US.txt")')[0]
+    ns = {}
+    exec(src, ns)
+    return ns["clean"], ns["arabic"]
+
+
+def load_ipadict_uk():
+    text = urllib.request.urlopen(IPA_DICT_UK_URL, timeout=20).read().decode("utf-8")
+    out = {}
+    for line in text.splitlines():
+        if "\t" in line:
+            w, ipa = line.split("\t", 1)
+            out[w.lower()] = ipa.split(",")[0].strip(" /")
+    return out
+
+
+def load_britfone():
+    text = urllib.request.urlopen(BRITFONE_URL, timeout=20).read().decode("utf-8")
+    variants = {}
+    for line in text.splitlines():
+        if "," not in line:
+            continue
+        k, ipa = line.split(",", 1)
+        k = re.sub(r"\(\d+\)$", "", k.strip().lower())
+        ipa = ipa.strip().replace(" ", "")
+        variants.setdefault(k, []).append(ipa)
+
+    out = {}
+    for k, vs in variants.items():
+        if k in BRITFONE_OVERRIDES and BRITFONE_OVERRIDES[k] in vs:
+            out[k] = BRITFONE_OVERRIDES[k]
+        else:
+            # Prefer dictionary citation form with primary stress over weak forms (e.g. HAVE=həv)
+            stressed = [v for v in vs if "ˈ" in v]
+            out[k] = stressed[0] if stressed else vs[0]
+    return out
+
+
+def lookup_uk(term, uk_ipa, bf, clean, arabic):
+    parts = re.findall(r"[a-z']+", term.lower())
+    if not parts:
+        return None, None
+    ipas = []
+    sources = set()
+    for p in parts:
+        if p in uk_ipa:
+            ipas.append(clean(uk_ipa[p]))
+            sources.add("ipa-dict")
+        elif p in bf:
+            ipas.append(clean(bf[p]))
+            sources.add("britfone-mit")
+        else:
+            return None, None
+    ar_parts = [arabic(x, False) for x in ipas]
+    if any("؟" in a for a in ar_parts):
+        return None, None
+    src_label = "britfone-mit" if "britfone-mit" in sources else "ipa-dict"
+    return {"ipa": " ".join(ipas), "ar": " ".join(ar_parts)}, src_label
+
+
+def main():
+    clean, arabic = load_build_helpers()
+    uk_ipa = load_ipadict_uk()
+    bf = load_britfone()
+    print(f"Loaded ipa-dict en_UK ({len(uk_ipa)}) + Britfone MIT ({len(bf)})")
+
+    with open(WORDS_PUBLIC, encoding="utf-8") as f:
+        master = json.load(f)
+
+    filled = []
+    for entry in master:
+        if entry.get("uk"):
+            continue
+        res, src_label = lookup_uk(entry["word"], uk_ipa, bf, clean, arabic)
+        if res is None:
+            continue
+        entry["uk"] = res
+        entry["uk_source"] = src_label
+        entry["needs_review"] = any(
+            x is None or "؟" in x["ar"] for x in (entry.get("us"), entry.get("uk"))
+        )
+        filled.append({
+            "word": entry["word"],
+            "field": entry.get("field"),
+            "uk_ipa": res["ipa"],
+            "uk_ar": res["ar"],
+            "source": src_label,
+        })
+
+    for p in (WORDS_PUBLIC, WORDS_ROOT):
+        with open(p, "w", encoding="utf-8") as f:
+            json.dump(master, f, ensure_ascii=False, indent=2)
+
+    # Re-sync all track JSON files and index.json
+    idx_path = os.path.join(TRACKS_DIR, "index.json")
+    with open(idx_path, encoding="utf-8") as f:
+        manifest = json.load(f)
+
+    by_field = {}
+    for w in master:
+        by_field.setdefault(w["field"], []).append(w)
+
+    for t in manifest["tracks"]:
+        items = by_field.get(t["id"], [])
+        tpath = os.path.join(TRACKS_DIR, os.path.basename(t["file"]))
+        with open(tpath, "w", encoding="utf-8") as f:
+            json.dump(items, f, ensure_ascii=False, separators=(",", ":"))
+        t["count"] = len(items)
+        t["needs_review"] = sum(1 for x in items if x.get("needs_review"))
+        t["unreviewed_meanings"] = sum(1 for x in items if x.get("meaning_reviewed") is False)
+        t["bytes"] = os.path.getsize(tpath)
+
+    manifest["total_words"] = len(master)
+    with open(idx_path, "w", encoding="utf-8") as f:
+        json.dump(manifest, f, ensure_ascii=False, indent=2)
+
+    # Re-sync medical subspecialty JSON files + medical/index.json
+    med_idx_path = os.path.join(MED_DIR, "index.json")
+    if os.path.exists(med_idx_path):
+        with open(med_idx_path, encoding="utf-8") as f:
+            med_idx = json.load(f)
+        med_items = by_field.get("medical", [])
+        by_sub = {}
+        for w in med_items:
+            by_sub.setdefault(w.get("subspecialty", ""), []).append(w)
+        for s in med_idx["specialties"]:
+            s_items = by_sub.get(s["id"], [])
+            spath = os.path.join(MED_DIR, os.path.basename(s["file"]))
+            with open(spath, "w", encoding="utf-8") as f:
+                json.dump(s_items, f, ensure_ascii=False, separators=(",", ":"))
+            s["count"] = len(s_items)
+            s["needs_review"] = sum(1 for x in s_items if x.get("needs_review"))
+            s["bytes"] = os.path.getsize(spath)
+        med_idx["total_words"] = len(med_items)
+        with open(med_idx_path, "w", encoding="utf-8") as f:
+            json.dump(med_idx, f, ensure_ascii=False, indent=2)
+
+    remaining_uk = sum(1 for w in master if not w.get("uk"))
+    remaining_us = sum(1 for w in master if not w.get("us"))
+    remaining_nr = sum(1 for w in master if w.get("needs_review"))
+
+    os.makedirs("reports", exist_ok=True)
+    report = {
+        "sources": {
+            "primary_uk": "open-dict-data/ipa-dict (en_UK.txt)",
+            "fallback_uk": "JoseLlarena/Britfone (britfone.main.3.0.1.csv, MIT License)",
+        },
+        "filled_count": len(filled),
+        "remaining_uk_null": remaining_uk,
+        "remaining_us_null": remaining_us,
+        "remaining_needs_review": remaining_nr,
+        "sample_filled": filled[:40],
+        "filled": filled,
+    }
+    with open(REPORT_PATH, "w", encoding="utf-8") as f:
+        json.dump(report, f, ensure_ascii=False, indent=2)
+
+    print(
+        f"Filled {len(filled)} UK pronunciations! | "
+        f"remaining UK null: {remaining_uk} | remaining US null: {remaining_us} | "
+        f"needs_review: {remaining_nr}"
+    )
+
+
+if __name__ == "__main__":
+    main()

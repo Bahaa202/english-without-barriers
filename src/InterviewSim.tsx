@@ -142,7 +142,7 @@ const QUESTIONS: InterviewQ[] = [
     keyPhrases: ["first ninety days", "biggest challenge", "feedback and growth"],
   },
 
-  // --- IT / Software (6) ---
+  // --- IT / Software (10) ---
   {
     id: "it-1",
     track: "it",
@@ -210,7 +210,52 @@ const QUESTIONS: InterviewQ[] = [
     keyPhrases: ["never store secrets", "least-privilege access", "known vulnerabilities"],
   },
 
-  // --- Customer Service (6) ---
+  {
+    id: "it-7",
+    track: "it",
+    level: "B2",
+    questionEn: "How do you conduct a constructive code review?",
+    questionAr: "إزاي بتعمل مراجعة كود (Code Review) بنّاءة ومفيدة؟",
+    tipAr: "انتقد الكود مش الشخص، ركّز على المنطق والأمان وسهولة القراءة، ووضّح الفرق بين الضروري والمقترح.",
+    sampleEn: "I focus on correctness, security, maintainability, and edge cases rather than personal style. I comment on the code, explain the reasoning behind each suggestion, and clearly mark what is blocking versus what is optional. I also highlight clean solutions so reviews encourage learning across the team.",
+    sampleAr: "بركّز على صحة المنطق والأمان وسهولة الصيانة والحالات الخاصة بدل الأسلوب الشخصي. بعلّق على الكود مش الشخص، وبشرح السبب ورا كل اقتراح، وبوضّح إيه الضروري وإيه الاختياري. وكمان بمدح الحلول النضيفة عشان المراجعة تشجّع التعلّم.",
+    keyPhrases: ["edge cases", "comment on the code", "blocking versus optional"],
+  },
+  {
+    id: "it-8",
+    track: "it",
+    level: "B2",
+    questionEn: "How do you balance shipping quickly with keeping technical debt low?",
+    questionAr: "إزاي بتوازن بين سرعة التسليم وتقليل الديون التقنية (Technical Debt)؟",
+    tipAr: "فرّق بين اختصار مؤقت موثّق ومدروس وبين فوضى هتكسّر المشروع بعدين.",
+    sampleEn: "I look at the business urgency alongside long-term risk. If we take a deliberate shortcut to hit a critical launch, I document it clearly, keep the code modular so it is easy to replace, and schedule a concrete follow-up ticket in the next sprint rather than forgetting about it.",
+    sampleAr: "بقارن بين أولوية البيزنس والمخاطر على المدى الطويل. لو اضطررنا ناخد اختصار مؤقت لإطلاق مهم، بوثّقه بوضوح وبخلّي الكود منفصل يسهل تعديله، وبحجز تذكرة متابعة محددة في السبرينت اللي جاي عشان ميتنسيش.",
+    keyPhrases: ["deliberate shortcut", "long-term risk", "concrete follow-up ticket"],
+  },
+  {
+    id: "it-9",
+    track: "it",
+    level: "B2",
+    questionEn: "What do you do when you inherit legacy code with no documentation?",
+    questionAr: "بتعمل إيه لو استلمت كود قديم (Legacy Code) من غير أي توثيق؟",
+    tipAr: "متهدش كل حاجة فورًا! ابدأ بالتشغيل والاختبارات والخريطة العامة، ووثّق وأنت ماشي.",
+    sampleEn: "I never rewrite blindly. First, I trace the critical user flows and read recent commits to understand why key decisions were made. I add lightweight characterization tests around risky areas before changing anything, and I write concise notes for the next developer as I go.",
+    sampleAr: "مبعيدش الكتابة على عمياني أبدًا. الأول بتتبّع المسارات الأساسية وأقرأ آخر الـ commits عشان أفهم سبب القرارات المهمة. بضيف اختبارات بسيطة حول الأجزاء الحساسة قبل أي تعديل، وبكتب ملاحظات مختصرة لأي مطوّر يجي بعدي.",
+    keyPhrases: ["never rewrite blindly", "critical user flows", "characterization tests"],
+  },
+  {
+    id: "it-10",
+    track: "it",
+    level: "C1",
+    questionEn: "Walk me through how you handle a production outage step by step.",
+    questionAr: "اشرحلي خطوة بخطوة إزاي بتتصرف لو حصل عطل كامل في الإنتاج (Production Outage).",
+    tipAr: "الاستقرار أولًا (Rollback/Mitigate)، التواصل الشفاف، وبعدين تحليل السبب الجذري بدون لوم (Blameless Postmortem).",
+    sampleEn: "First, I confirm the scope and user impact, and notify stakeholders immediately. My top priority is restoring service safely—usually by rolling back the latest change or isolating the failing component. Once stable, I collect logs and run a blameless postmortem so we add monitoring and prevent the same failure from recurring.",
+    sampleAr: "أولًا بتأكد من حجم العطل وأثره على المستخدمين وببلّغ المعنيين فورًا. أولويتي الأولى رجوع الخدمة بأمان — غالبًا بالرجوع لآخر نسخة سليمة أو عزل الجزء المتأثر. وبعد الاستقرار بجمع الـ logs وبعمل مراجعة بدون لوم عشان نضيف تنبيهات تمنع تكرار المشكلة.",
+    keyPhrases: ["restoring service safely", "rolling back", "blameless postmortem"],
+  },
+
+  // --- Customer Service (10) ---
   {
     id: "cs-1",
     track: "customer-service",
@@ -278,7 +323,52 @@ const QUESTIONS: InterviewQ[] = [
     keyPhrases: ["never guess", "double-checking with the right specialist", "keep that promise"],
   },
 
-  // --- Sales & Marketing (6) ---
+  {
+    id: "cs-7",
+    track: "customer-service",
+    level: "B2",
+    questionEn: "How do you handle a customer who asks for something against company policy?",
+    questionAr: "بتتصرف إزاي لو عميل طلب حاجة مخالفة لسياسة الشركة؟",
+    tipAr: "تجنب كلمة «لأ» الجافة — قدّر رغبته، اشرح السبب ببساطة، وقدّم أقرب بديل مسموح بيه.",
+    sampleEn: "I avoid saying a blunt 'no' and stay empathetic. I acknowledge why they are asking, explain the policy briefly and neutrally, and immediately focus on what I can do instead—such as offering store credit, an exchange, or escalating politely if there is a special exception.",
+    sampleAr: "بتجنّب كلمة «لأ» الجافة وبفضل متعاطف. بقدّر سبب طلبه، وبشرح السياسة باختصار ومن غير تعالي، وبركّز فورًا على البدائل اللي أقدر أعملها زي رصيد بديل أو استبدال أو تصعيد الطلب بلباقة لو في استثناء.",
+    keyPhrases: ["avoid saying a blunt 'no'", "what I can do instead", "special exception"],
+  },
+  {
+    id: "cs-8",
+    track: "customer-service",
+    level: "B2",
+    questionEn: "How do you manage high ticket volume without hurting response quality?",
+    questionAr: "إزاي بتتعامل مع ضغط تذاكر أو مكالمات كتير من غير ما الجودة تقل؟",
+    tipAr: "استخدم قوالب ذكية لكن خصّصها لكل عميل، ركّز على الأولوية، واطلب مساعدة بدري لو الطابور زاد.",
+    sampleEn: "I stay organized by tagging urgent cases first and using clear templates for common questions—always personalizing the opening and specific solution so it never feels robotic. When volume spikes, I communicate early with my team lead so we rebalance the queue smoothly.",
+    sampleAr: "بحافظ على التنظيم بتصنيف الحالات العاجلة الأول، واستخدام قوالب جاهزة للأسئلة المتكررة مع تخصيص المقدمة والحل لكل عميل عشان الرد ميبقاش آلي. ولما الضغط يزيد، ببلّغ القائد بدري عشان نوزّع الطابور بسلاسة.",
+    keyPhrases: ["urgent cases first", "never feels robotic", "rebalance the queue"],
+  },
+  {
+    id: "cs-9",
+    track: "customer-service",
+    level: "B2",
+    questionEn: "Tell me about a time you turned an unhappy customer into a satisfied one.",
+    questionAr: "احكيلي عن موقف حوّلت فيه عميل غاضب لعميل راضي ومبسوط.",
+    tipAr: "اعتذار واضح بدون أعذار ← خطوة إصلاح عملية ← متابعة تأكد الرضا.",
+    sampleEn: "A customer received the wrong order right before an event and was understandably upset. I apologized sincerely, arranged urgent replacement shipping the same day, and followed up personally the next morning to confirm it arrived. The customer later left us a five-star review thanking our team.",
+    sampleAr: "عميل وصله طلب غلط قبل مناسبة مهمة وكان متضايق جدًا. اعتذرتله بصدق، ورتّبت شحن بديل عاجل في نفس اليوم، وتابعته بنفسي تاني يوم الصبح أتأكد إنه وصل. بعدها سابلنا تقييم 5 نجوم وشكر الفريق.",
+    keyPhrases: ["apologized sincerely", "same day", "five-star review"],
+  },
+  {
+    id: "cs-10",
+    track: "customer-service",
+    level: "B2",
+    questionEn: "How do you decide when to escalate a ticket to a supervisor or specialist?",
+    questionAr: "إمتى بتقرر تصعّد مشكلة العميل للمشرف أو لقسم متخصص؟",
+    tipAr: "التصعيد الصح بيحمي وقت العميل — وضّح إنك بتبعت ملخص كامل عشان العميل ميعيدش كلامه.",
+    sampleEn: "I escalate whenever an issue requires permissions beyond my role, involves legal or security risk, or risks delaying the customer further. Before transferring, I write a concise summary of what I already checked so the customer never has to repeat their story.",
+    sampleAr: "بصعّد المشكلة لما تكون محتاجة صلاحيات أعلى من دوري، أو فيها مخاطر قانونية أو أمنية، أو هتعطّل العميل أكتر. وقبل التحويل بكتب ملخص واضح بكل اللي اتعمل عشان العميل ميضطرش يعيد قصته تاني.",
+    keyPhrases: ["permissions beyond my role", "concise summary", "never has to repeat"],
+  },
+
+  // --- Sales & Marketing (10) ---
   {
     id: "sm-1",
     track: "sales-marketing",
@@ -346,7 +436,52 @@ const QUESTIONS: InterviewQ[] = [
     keyPhrases: ["short discovery call", "realistic budget", "keeps the pipeline healthy"],
   },
 
-  // --- Medical & Healthcare (5) ---
+  {
+    id: "sm-7",
+    track: "sales-marketing",
+    level: "B2",
+    questionEn: "How do you handle a prospect who says your price is too high?",
+    questionAr: "بتتصرف إزاي لو عميل محتمل قالك إن سعركم غالي؟",
+    tipAr: "متعملش خصم فورًا — اسمع الأول هو بيقارن بإيه، ووضّح العائد والتكلفة الحقيقية لعدم حل المشكلة.",
+    sampleEn: "I never jump straight to a discount. First, I ask calmly what they are comparing us with and which budget range they expected. Then I refocus the conversation on the value and measurable cost of leaving the problem unsolved. If budget is truly fixed, I explore a smaller starter scope instead.",
+    sampleAr: "عمري ما أجري أعمل خصم فورًا. الأول بسأل بهدوء هو بيقارن بإيه وإيه الميزانية المتوقعة. بعدين برجّع الكلام للقيمة والعائد والتكلفة الحقيقية لو المشكلة فضلت من غير حل. ولو الميزانية ثابتة فعلًا، بعرض باقة بداية أصغر.",
+    keyPhrases: ["never jump straight to a discount", "measurable cost", "smaller starter scope"],
+  },
+  {
+    id: "sm-8",
+    track: "sales-marketing",
+    level: "B2",
+    questionEn: "How do you measure whether a marketing campaign was truly successful?",
+    questionAr: "إزاي بتقيس نجاح حملة تسويقية بشكل حقيقي مش مجرد لايكات؟",
+    tipAr: "اربط المقياس بهدف الحملة: الوعي، العملاء المحتملين (CPL)، التحويل، أو العائد على الصرف (ROAS).",
+    sampleEn: "I tie metrics directly to the campaign goal rather than vanity likes. For acquisition campaigns, I track cost per qualified lead, conversion rate, and return on ad spend. I compare results against the baseline, review which channel drove the best retention, and document concrete takeaways for the next test.",
+    sampleAr: "بربط الأرقام بهدف الحملة مش بمجرد اللايكات. في حملات جذب العملاء بتابع تكلفة العميل المؤهّل ومعدل التحويل والعائد على الإنفاق الإعلاني (ROAS). وبقارن بالأداء السابق وأشوف أنهي قناة جابت أفضل ولاء وأكتب دروس عملية للتجربة الجاية.",
+    keyPhrases: ["vanity likes", "cost per qualified lead", "return on ad spend"],
+  },
+  {
+    id: "sm-9",
+    track: "sales-marketing",
+    level: "B2",
+    questionEn: "How do you keep a long sales deal moving without sounding pushy?",
+    questionAr: "إزاي بتتابع صفقة طويلة وتخلّيها ماشية من غير ما تبان مُلِح ومزعج؟",
+    tipAr: "كل متابعة لازم يكون فيها قيمة جديدة (إجابة سؤال، دراسة حالة، ميعاد واضح) مش مجرّد 'Just checking in'.",
+    sampleEn: "I avoid empty 'just checking in' emails. Every follow-up adds something useful—such as a relevant case study, a quick answer to an earlier concern, or a clear timeline step—and ends with a simple low-friction next action agreed upon in the previous call.",
+    sampleAr: "بتجنّب إيميلات المتابعة الفاضية زي 'بس بطمّن'. كل متابعة بتضيف قيمة حقيقية زي دراسة حالة قريبة لمجاله أو إجابة عن قلق سابق أو خطوة واضحة بالجدول الزمني، وبتنتهي بطلب بسيط متفق عليه من المكالمة اللي فاتت.",
+    keyPhrases: ["empty 'just checking in'", "relevant case study", "low-friction next action"],
+  },
+  {
+    id: "sm-10",
+    track: "sales-marketing",
+    level: "B2",
+    questionEn: "How do sales and marketing teams collaborate best in your experience?",
+    questionAr: "من خبرتك، إزاي فريق المبيعات وفريق التسويق يشتغلوا سوا بأفضل شكل؟",
+    tipAr: "توحيد تعريف العميل المؤهّل + جلسات مراجعة أسبوعية لتعليقات العملاء الحقيقية.",
+    sampleEn: "The best results come from shared goals and tight feedback loops. Both teams should agree on what defines a qualified lead, meet briefly each week to share real objections from calls, and adjust messaging and targeting together based on closed deals rather than guessing.",
+    sampleAr: "أحسن نتائج بتيجي من أهداف مشتركة وحلقة ملاحظات سريعة. الفريقين لازم يتفقوا على تعريف العميل المؤهّل، ويجتمعوا اجتماع قصير أسبوعيًا لمشاركة اعتراضات العملاء الحقيقية وتعديل الرسائل والاستهداف بناءً على الصفقات الفعلية.",
+    keyPhrases: ["tight feedback loops", "qualified lead", "real objections"],
+  },
+
+  // --- Medical & Healthcare (12 — all 7 specialties!) ---
   {
     id: "med-1",
     track: "medical",
@@ -480,7 +615,7 @@ const QUESTIONS: InterviewQ[] = [
     keyPhrases: ["strict quality control", "critical range", "read-back confirmation"],
   },
 
-  // --- Business & Management (5) ---
+  // --- Business & Management (10) ---
   {
     id: "biz-1",
     track: "business",
@@ -535,6 +670,61 @@ const QUESTIONS: InterviewQ[] = [
     sampleEn: "I track a balanced set of indicators: milestone completion against the timeline, budget burn rate, quality metrics such as defects or rework, and real stakeholder or customer satisfaction. Watching only speed without quality can hide problems until it is too late.",
     sampleAr: "بتابع مجموعة متوازنة من المؤشرات: إنجاز المراحل مقابل الجدول، صرف الميزانية، مؤشرات الجودة زي الأخطاء أو إعادة الشغل، ورضا العملاء أو أصحاب المصلحة. مراقبة السرعة لوحدها بدون جودة بتخبّي المشاكل.",
     keyPhrases: ["budget burn rate", "defects or rework", "customer satisfaction"],
+  },
+  {
+    id: "biz-6",
+    track: "business",
+    level: "B2",
+    questionEn: "Tell me about a process you improved to save time or reduce errors.",
+    questionAr: "احكيلي عن إجراء أو طريقة شغل حسّنتها فوفّرت وقت أو قلّلت أخطاء.",
+    tipAr: "اذكر المشكلة بالأرقام قبل التعديل ← الخطوة اللي عملتها ← النتيجة القابلة للقياس بعد التعديل.",
+    sampleEn: "Our weekly reporting used to take five hours of manual copy-pasting and often contained formula mistakes. I standardized the input template, automated the summary sheet, and documented a ten-minute checklist. That cut preparation time to under an hour and eliminated recurring data errors.",
+    sampleAr: "التقرير الأسبوعي كان بياخد خمس ساعات نقل يدوي وكان دايمًا فيه أخطاء في المعادلات. وحّدت نموذج الإدخال وأتمتّت شيت الملخص وعملت قائمة فحص سريعة. ده قلّل الوقت لأقل من ساعة وقضى على الأخطاء المتكررة.",
+    keyPhrases: ["standardized the input", "cut preparation time", "eliminated recurring data errors"],
+  },
+  {
+    id: "biz-7",
+    track: "business",
+    level: "B2",
+    questionEn: "How do you manage competing requests from different stakeholders?",
+    questionAr: "إزاي بتتعامل لو أكتر من قسم أو مدير طلبوا منك أولويات متعارضة في نفس الوقت؟",
+    tipAr: "خلي الترتيب شفاف ومبني على أهداف الشركة المشتركة مش على مين صوته أعلى.",
+    sampleEn: "I bring the trade-offs out into the open calmly. I outline each request's effort, deadline, and business impact, share what would be delayed if we say yes to both, and align with decision-makers on the clearest priority order tied to company goals.",
+    sampleAr: "بعرض المفاضلات بصراحة وهدوء. بوضّح الجهد والموعد وأثر كل طلب على الشغل، وإيه اللي هيتأجل لو وافقنا على الاتنين، وبتفق مع أصحاب القرار على ترتيب أولويات واضح مرتبط بأهداف الشركة.",
+    keyPhrases: ["trade-offs out into the open", "business impact", "clearest priority order"],
+  },
+  {
+    id: "biz-8",
+    track: "business",
+    level: "B2",
+    questionEn: "How do you give constructive feedback to a colleague who missed a target?",
+    questionAr: "إزاي بتدي ملاحظة بنّاءة لزميل ما حققش الهدف المطلوب؟",
+    tipAr: "في الخاص مش قدام الفريق، ركّز على السلوك والنتيجة مش الشخصية، واقترح خطة دعم واضحة.",
+    sampleEn: "I speak privately and promptly using specific facts rather than blame. I explain the impact clearly, ask open questions to understand any blockers they faced, and agree on one concrete adjustment plus a supportive check-in date to help them succeed next time.",
+    sampleAr: "بتكلم في الخاص وبسرعة وبحقائق محددة بدون لوم. بشرح الأثر بوضوح، وبسأل أسئلة مفتوحة عشان أفهم العوائق اللي واجهته، وبنتفق على خطوة تعديل واحدة واضحة وميعاد متابعة عشان ينجح المرة الجاية.",
+    keyPhrases: ["privately and promptly", "specific facts rather than blame", "supportive check-in"],
+  },
+  {
+    id: "biz-9",
+    track: "business",
+    level: "B2",
+    questionEn: "How do you identify and manage risks before starting a new initiative?",
+    questionAr: "إزاي بتكتشف وتدير المخاطر قبل ما تبدأ مشروع أو مبادرة جديدة؟",
+    tipAr: "قيّم الاحتمالية والأثر وجهّز خطة بديلة خفيفة لأكبر 3 مخاطر بس بدل التعقيد.",
+    sampleEn: "Before kickoff, I run a short risk review with the team covering timeline, budget, vendor dependencies, and adoption risks. I prioritize the top three by likelihood and impact, assign an owner to each, and prepare a simple mitigation plan so we respond fast if something slips.",
+    sampleAr: "قبل البداية بعمل مراجعة سريعة للمخاطر مع الفريق تشمل الجدول والميزانية واعتمادنا على موردين ومخاطر قبول المستخدمين. بركّز على أهم 3 حسب الاحتمال والأثر، وبحدد مسؤول لكل خطر وخطة تعامل بسيطة.",
+    keyPhrases: ["likelihood and impact", "vendor dependencies", "mitigation plan"],
+  },
+  {
+    id: "biz-10",
+    track: "business",
+    level: "C1",
+    questionEn: "Tell me about a business mistake you made and what you changed afterward.",
+    questionAr: "احكيلي عن غلطة شغل حصلت منك وإيه اللي غيّرته بعدها عشان متتكررش.",
+    tipAr: "تحمّل المسؤولية كاملة بسرعة، وركّز الجزء الأكبر من إجابتك على النظام أو العادة اللي بنيتها بعد كده.",
+    sampleEn: "Early in my career, I approved a vendor deliverable based on a summary instead of checking the detailed spec, which forced last-minute rework. I took full responsibility, fixed the gap with the team over the weekend, and introduced a short sign-off checklist that has prevented similar misses ever since.",
+    sampleAr: "في بداية شغلي وافقت على تسليم مورد بناءً على ملخص بدل ما أراجع المواصفات التفصيلية، وده خلانا نعيد الشغل في آخر لحظة. تحمّلت المسؤولية كاملة وصلّحنا المشكلة مع الفريق، وعملت قائمة مراجعة سريعة منعت تكرار الغلطة تمامًا بعدها.",
+    keyPhrases: ["took full responsibility", "last-minute rework", "sign-off checklist"],
   },
 ];
 
