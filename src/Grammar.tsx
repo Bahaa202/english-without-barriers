@@ -61,7 +61,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       channel: "ZAmericanEnglish — إبراهيم عادل",
       url: "https://www.youtube.com/watch?v=E2xhJmIuL2s",
     },
-    quiz: "He ___ in IT.|works|work|working;They ___ in Cairo.|live|lives|living;She ___ like coffee.|doesn't|don't|isn't;___ you speak English?|Do|Does|Are;___ he work here?|Does|Do|Is;We ___ a meeting every Monday.|have|has|having;The server ___ at night.|restarts|restart|restarting;I ___ know.|don't|doesn't|am not;My manager ___ emails daily.|sends|send|sending;He doesn't ___ here.|work|works|working",
+    quiz: "He ___ in IT.|works|work|working;They ___ in Cairo.|live|lives|living;She ___ like coffee.|doesn't|don't|isn't;___ you speak English?|Do|Does|Are;___ he work here?|Does|Do|Is;We ___ a meeting every Monday.|have|has|having;The server ___ at night.|restarts|restart|restarting;I ___ know.|don't|doesn't|am not;My manager ___ emails daily.|sends|send|sending;He doesn't ___ here.|work|works|working;Our support team ___ tickets from 9 AM to 5 PM.|handles|handle|handling;How often ___ your team hold sprint reviews?|does|do|is;Water ___ at 100 degrees Celsius.|boils|boil|boiling;Sarah rarely ___ late for client calls.|arrives|arrive|arriving;They ___ not accept cash payments here.|do|does|are",
   },
   {
     id: "present-continuous",
@@ -93,7 +93,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       channel: "ZAmericanEnglish — إبراهيم عادل",
       url: "https://www.youtube.com/watch?v=ssp4xahm824",
     },
-    quiz: "I ___ an email right now.|am writing|write|writes;Look! The server ___ again.|is restarting|restarts|restart;They ___ from home this week.|are working|work|working;___ she speaking with the client?|Is|Does|Do;We ___ studying French now.|aren't|don't|doesn't;I ___ your help right now.|need|am needing|needs;He is ___ a meeting.|joining|join|joins;___ you watching the video?|Are|Do|Is;My colleague ___ the bug at the moment.|is fixing|fix|fixed;She isn't ___ today.|coming|come|comes",
+    quiz: "I ___ an email right now.|am writing|write|writes;Look! The server ___ again.|is restarting|restarts|restart;They ___ from home this week.|are working|work|working;___ she speaking with the client?|Is|Does|Do;We ___ studying French now.|aren't|don't|doesn't;I ___ your help right now.|need|am needing|needs;He is ___ a meeting.|joining|join|joins;___ you watching the video?|Are|Do|Is;My colleague ___ the bug at the moment.|is fixing|fix|fixed;She isn't ___ today.|coming|come|comes;Please be quiet — the candidates ___ a live test right now.|are taking|take|takes;These days, I ___ how to automate reports in Python.|am learning|learn|learns;Why ___ you standing outside the meeting room?|are|do|is;This feature ___ properly right now.|seems to work|is seeming to work|work;Our developer ___ the database schema this afternoon.|is migrating|migrates|migrate",
   },
   {
     id: "auxiliary-verbs",
@@ -127,7 +127,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       channel: "ZAmericanEnglish — إبراهيم عادل",
       url: "https://www.youtube.com/watch?v=EA77V_aLwM0",
     },
-    quiz: "___ you ready for the call?|Are|Do|Have;___ she work in marketing?|Does|Is|Has;I ___ agree with that point.|don't|am not|haven't;___ you ever used Linux?|Have|Do|Are;They ___ happy with the result.|are|do|have;___ he call the client yesterday?|Did|Was|Has;We ___ finished the report yet.|haven't|don't|aren't;___ you like working in a team?|Do|Are|Have;The manager ___ not at the office.|is|does|has;___ she finished her shift?|Has|Does|Is",
+    quiz: "___ you ready for the call?|Are|Do|Have;___ she work in marketing?|Does|Is|Has;I ___ agree with that point.|don't|am not|haven't;___ you ever used Linux?|Have|Do|Are;They ___ happy with the result.|are|do|have;___ he call the client yesterday?|Did|Was|Has;We ___ finished the report yet.|haven't|don't|aren't;___ you like working in a team?|Do|Are|Have;The manager ___ not at the office.|is|does|has;___ she finished her shift?|Has|Does|Is;___ he ever led a remote project before?|Has|Does|Is;We ___ waiting for the client's final signature.|are|do|have;Why ___ you miss the stand-up yesterday?|did|were|have;She ___ not seen the updated contract yet.|has|does|is;___ your laptop support two external monitors?|Does|Is|Has",
   },
   {
     id: "articles",
@@ -157,7 +157,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       { wrong: "It takes a hour to deploy.", right: "It takes an hour to deploy.", why: "القرار بالصوت مش الحرف؛ h في hour صامتة فنبدأ بصوت متحرك." },
     ],
     searchQuery: "شرح a an the ادوات التعريف والتنكير بالعربي",
-    quiz: "She is ___ experienced developer.|an|a|the;I sent you ___ email five minutes ago.|an|a|—;___ meeting we booked is at 3 PM.|The|A|An;He works as ___ sales manager.|a|an|—;It takes ___ hour to reach the office.|an|a|the;___ internet is down right now.|The|A|An;I like ___ coffee in the morning (general).|—|a|an;She works at ___ university in Cairo.|a|an|—;We need to hire ___ honest candidate.|an|a|—;___ customers always value fast support.|—|A|An",
+    quiz: "She is ___ experienced developer.|an|a|the;I sent you ___ email five minutes ago.|an|a|—;___ meeting we booked is at 3 PM.|The|A|An;He works as ___ sales manager.|a|an|—;It takes ___ hour to reach the office.|an|a|the;___ internet is down right now.|The|A|An;I like ___ coffee in the morning (general).|—|a|an;She works at ___ university in Cairo.|a|an|—;We need to hire ___ honest candidate.|an|a|—;___ customers always value fast support.|—|A|An;He gave ___ very clear explanation during the demo.|a|an|—;___ Nile is the longest river in Egypt.|The|A|An;Could you share ___ PDF you mentioned earlier?|the|a|an;I usually eat ___ breakfast before checking emails.|—|a|the;That was ___ unforgettable presentation by the intern.|an|a|the",
   },
   {
     id: "past-simple",
@@ -189,7 +189,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       channel: "دروس أونلاين — أحمد أبو زيد",
       url: "https://www.youtube.com/watch?v=5TjpEcrNbCc",
     },
-    quiz: "I ___ the bug yesterday.|fixed|fix|fixing;She ___ the email last night.|sent|send|sends;We ___ to Alex last year.|went|go|gone;Did you ___ him?|call|called|calls;He didn't ___.|come|came|comes;They ___ the app last week.|launched|launch|launching;I ___ busy yesterday.|was|were|am;You ___ late yesterday.|were|was|be;___ she finish?|Did|Does|Was;The client ___ a refund yesterday.|requested|request|requesting",
+    quiz: "I ___ the bug yesterday.|fixed|fix|fixing;She ___ the email last night.|sent|send|sends;We ___ to Alex last year.|went|go|gone;Did you ___ him?|call|called|calls;He didn't ___.|come|came|comes;They ___ the app last week.|launched|launch|launching;I ___ busy yesterday.|was|were|am;You ___ late yesterday.|were|was|be;___ she finish?|Did|Does|Was;The client ___ a refund yesterday.|requested|request|requesting;Where ___ you work before joining this company?|did|were|do;The team ___ three critical bugs during QA.|found|find|finds;He ___ satisfied with the first draft.|wasn't|didn't|weren't;We ___ our monthly sales target two days early.|hit|hitted|hitting;Why didn't they ___ to our proposal?|respond|responded|responds",
   },
   {
     id: "future-forms",
@@ -221,7 +221,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       channel: "ZAmericanEnglish — إبراهيم عادل",
       url: "https://www.youtube.com/watch?v=PRp7qezu02A",
     },
-    quiz: "I ___ send you the quote right now.|will|am going|going;She ___ study programming next month (planned).|is going to|will to|goes to;We ___ forget your support.|won't|don't|aren't;___ you help me with this ticket?|Will|Do|Are;They ___ to launch next week.|are going|will|going;I promise I ___ be on time.|will|am|go;He ___ take the exam soon.|is going to|will to|are going;The phone is ringing! I ___ answer it.|will|am going to|going to;Are you ___ apply for that role?|going to|will|go;She will ___ the report tomorrow.|finish|finishes|to finish",
+    quiz: "I ___ send you the quote right now.|will|am going|going;She ___ study programming next month (planned).|is going to|will to|goes to;We ___ forget your support.|won't|don't|aren't;___ you help me with this ticket?|Will|Do|Are;They ___ to launch next week.|are going|will|going;I promise I ___ be on time.|will|am|go;He ___ take the exam soon.|is going to|will to|are going;The phone is ringing! I ___ answer it.|will|am going to|going to;Are you ___ apply for that role?|going to|will|go;She will ___ the report tomorrow.|finish|finishes|to finish;Look at those dark clouds — it ___ rain soon.|is going to|will be|go to;Don't worry, I ___ double-check the numbers for you.|will|am going|going;We ___ hire two more designers next quarter (already decided).|are going to|will be|go to;___ you be available for a quick call at 4 PM?|Will|Do|Are;I'm sure your interview ___ go really well.|will|is going|going",
   },
   {
     id: "prepositions-time-place",
@@ -251,7 +251,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       { wrong: "I will arrive in 5 o'clock.", right: "I will arrive at 5 o'clock.", why: "الساعات المحددة دايمًا بتاخد at." },
     ],
     searchQuery: "شرح حروف الجر in on at بالعربي",
-    quiz: "The interview is ___ 10 AM.|at|on|in;We launch the campaign ___ Monday.|on|at|in;She joined the company ___ 2024.|in|on|at;Let's meet ___ Zoom tomorrow.|on|in|at;I usually study English ___ night.|at|in|on;He lives ___ Alexandria.|in|on|at;My birthday is ___ July 12th.|on|in|at;Are you free ___ the morning?|in|on|at;Please call me ___ your earliest convenience.|at|on|in;The file is saved ___ the desktop.|on|in|at",
+    quiz: "The interview is ___ 10 AM.|at|on|in;We launch the campaign ___ Monday.|on|at|in;She joined the company ___ 2024.|in|on|at;Let's meet ___ Zoom tomorrow.|on|in|at;I usually study English ___ night.|at|in|on;He lives ___ Alexandria.|in|on|at;My birthday is ___ July 12th.|on|in|at;Are you free ___ the morning?|in|on|at;Please call me ___ your earliest convenience.|at|on|in;The file is saved ___ the desktop.|on|in|at;The quarterly report is due ___ Friday.|on|at|in;She prefers working ___ silence when coding.|in|at|on;Our office is located ___ the third floor.|on|at|in;He usually takes a short break ___ noon.|at|on|in;We haven't met face to face ___ 2023.|since|in|on",
   },
   {
     id: "comparatives-superlatives",
@@ -281,7 +281,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       { wrong: "He is the most best developer here.", right: "He is the best developer here.", why: "التفضيل من good هو the best فقط بدون most." },
     ],
     searchQuery: "شرح comparatives and superlatives بالعربي",
-    quiz: "This phone is ___ than that one.|cheaper|more cheap|cheapest;It is the ___ laptop in the store.|fastest|faster|most fast;Customer satisfaction is ___ than last month.|better|gooder|best;This approach is ___ effective for large teams.|more|most|mucher;Today is the ___ day of the project.|busiest|busier|most busy;The new version isn't ___ slow as the old one.|as|than|so much;My commute is ___ than yours.|longer|more long|longest;That was the ___ outage we ever had.|worst|worse|baddest;She explained it ___ clearly than anyone else.|more|most|much;Which candidate is the ___ qualified?|most|more|much",
+    quiz: "This phone is ___ than that one.|cheaper|more cheap|cheapest;It is the ___ laptop in the store.|fastest|faster|most fast;Customer satisfaction is ___ than last month.|better|gooder|best;This approach is ___ effective for large teams.|more|most|mucher;Today is the ___ day of the project.|busiest|busier|most busy;The new version isn't ___ slow as the old one.|as|than|so much;My commute is ___ than yours.|longer|more long|longest;That was the ___ outage we ever had.|worst|worse|baddest;She explained it ___ clearly than anyone else.|more|most|much;Which candidate is the ___ qualified?|most|more|much;This update is much ___ stable than the previous one.|more|most|much;Of all three candidates, Omar was the ___ prepared.|best|better|most well;Our response time is getting ___ and faster.|faster|fast|fastest;Remote work is ___ flexible for parents than office work.|more|most|very;The ticket queue isn't as ___ today as yesterday.|long|longer|longest",
   },
   {
     id: "quantifiers",
@@ -311,7 +311,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       { wrong: "I need some advices.", right: "I need some advice.", why: "advice غير معدود ومفيش منه جمع بـ s." },
     ],
     searchQuery: "شرح countable uncountable quantifiers بالعربي",
-    quiz: "How ___ candidates applied for the job?|many|much|a little;We don't have ___ time before the deadline.|much|many|a few;Do you have ___ questions for us?|any|a few of|much;She gave me ___ very helpful advice.|some|an|many;There are ___ bugs left to fix today.|a few|a little|much;He has ___ experience in digital marketing.|a little|a few|many;We need to spend ___ money on ads this month.|less|fewer|many;How ___ water should I drink daily?|much|many|few;There were ___ people at the conference.|a lot of|much|a little;I have ___ emails to answer before noon.|many|much|little",
+    quiz: "How ___ candidates applied for the job?|many|much|a little;We don't have ___ time before the deadline.|much|many|a few;Do you have ___ questions for us?|any|a few of|much;She gave me ___ very helpful advice.|some|an|many;There are ___ bugs left to fix today.|a few|a little|much;He has ___ experience in digital marketing.|a little|a few|many;We need to spend ___ money on ads this month.|less|fewer|many;How ___ water should I drink daily?|much|many|few;There were ___ people at the conference.|a lot of|much|a little;I have ___ emails to answer before noon.|many|much|little;We only have ___ seats left for the workshop.|a few|a little|much;There is very ___ information in this bug report.|little|few|many;Could I have ___ water before we begin?|some|a few|many;She made ___ mistakes on her first test, so she passed easily.|few|little|much;___ applicant must upload a valid CV.|Every|All|Many",
   },
   {
     id: "present-perfect",
@@ -343,7 +343,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       channel: "ZAmericanEnglish — إبراهيم عادل",
       url: "https://www.youtube.com/watch?v=RV1nAfoKM8s",
     },
-    quiz: "I have ___ the report.|finished|finish|finishing;She ___ worked here since 2024.|has|have|is;We have ___ the email.|sent|send|sending;I have lived here ___ three years.|for|since|from;He has worked here ___ May.|since|for|during;___ you ever used Linux?|Have|Has|Did;They ___ not replied yet.|have|has|are;She has ___ to Dubai twice.|been|be|being;I ___ him yesterday.|saw|have seen|seen;The team has ___ the issue.|fixed|fix|fixes",
+    quiz: "I have ___ the report.|finished|finish|finishing;She ___ worked here since 2024.|has|have|is;We have ___ the email.|sent|send|sending;I have lived here ___ three years.|for|since|from;He has worked here ___ May.|since|for|during;___ you ever deployed an app to the cloud?|Have|Has|Did;They ___ not replied yet.|have|has|are;She has ___ to Dubai twice.|been|be|being;I ___ him yesterday.|saw|have seen|seen;The team has ___ the issue.|fixed|fix|fixes;They have ___ launched the mobile app in three countries.|already|yesterday|ago;I ___ never worked in a multinational team before.|have|did|was;We ___ our pricing last quarter.|updated|have updated|updates;Have you finished the code review ___?|yet|since|for;How long ___ she managed the customer support team?|has|did|is",
   },
   {
     id: "modal-verbs",
@@ -375,7 +375,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       channel: "ZAmericanEnglish — إبراهيم عادل",
       url: "https://www.youtube.com/watch?v=2qceNc2222g",
     },
-    quiz: "___ you repeat the question, please?|Could|Are|Do;She ___ speak three languages.|can|cans|can to;You ___ check the logs first.|should|shoulds|should to;I ___ be a few minutes late.|might|am might|mights;___ I have your order number?|May|Do|Am;He must ___ on time.|arrive|arrives|to arrive;You ___ share your password with anyone.|shouldn't|don't should|aren't;___ you like to start next week?|Would|Do|Have;They ___ fix it without access.|can't|don't can|aren't;She might ___ the job offer.|accept|accepts|accepting",
+    quiz: "___ you repeat the question, please?|Could|Are|Do;She ___ speak three languages.|can|cans|can to;You ___ check the logs first.|should|shoulds|should to;I ___ be a few minutes late.|might|am might|mights;___ I have your order number?|May|Do|Am;He must ___ on time.|arrive|arrives|to arrive;You ___ share your password with anyone.|shouldn't|don't should|aren't;___ you like to start next week?|Would|Do|Have;They ___ fix it without access.|can't|don't can|aren't;She might ___ the job offer.|accept|accepts|accepting;Passengers ___ keep their seatbelts fastened during takeoff.|must|must to|can't to;You ___ stay late today — the deadline moved to Monday.|don't have to|mustn't|shouldn't to;He ___ have missed the bus — that's why he's late.|might|must to|can to;___ I borrow your charger for ten minutes?|May|Would to|Should to;Employees ___ disclose confidential client data.|mustn't|don't have to|haven't",
   },
   {
     id: "subject-verb-agreement",
@@ -405,7 +405,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       { wrong: "Everyone have their own laptop.", right: "Everyone has their own laptop.", why: "everyone يُعامل معاملة المفرد فيأخذ has." },
     ],
     searchQuery: "شرح subject verb agreement بالعربي",
-    quiz: "Everyone ___ ready for the sprint review.|is|are|were;The information you sent ___ very helpful.|is|are|have;Each of the managers ___ a clear target.|has|have|are;The list of bugs ___ getting shorter.|is|are|were;Neither the backend nor the frontend ___ down.|is|are|were;Good advice ___ hard to find.|is|are|be;My team ___ working well together this quarter.|is|are been|be;The files inside that folder ___ corrupted.|are|is|has;Nobody ___ allowed to skip security checks.|is|are|were;Several updates ___ scheduled for tonight.|are|is|has",
+    quiz: "Everyone ___ ready for the sprint review.|is|are|were;The information you sent ___ very helpful.|is|are|have;Each of the managers ___ a clear target.|has|have|are;The list of bugs ___ getting shorter.|is|are|were;Neither the backend nor the frontend ___ down.|is|are|were;Good advice ___ hard to find.|is|are|be;My team ___ working well together this quarter.|is|are been|be;The files inside that folder ___ corrupted.|are|is|has;Nobody ___ allowed to skip security checks.|is|are|were;Several updates ___ scheduled for tonight.|are|is|has;Ten thousand pounds ___ a fair starting salary.|is|are|were;Either the manager or the team leads ___ approving this.|are|is|has;The news about the merger ___ surprised everyone.|has|have|are;One of my colleagues ___ relocating to Berlin next month.|is|are|were;Mathematics ___ essential for data engineering.|is|are|be",
   },
   {
     id: "gerunds-infinitives",
@@ -435,7 +435,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       { wrong: "He suggested to postpone the call.", right: "He suggested postponing the call.", why: "الفعل suggest يتبعه Verb-ing (أو that + جملة)، مش to + المصدر." },
     ],
     searchQuery: "شرح gerunds and infinitives بالعربي",
-    quiz: "I enjoy ___ with international clients.|working|to work|work;She decided ___ the job offer.|to accept|accepting|accept;Thank you for ___ quickly.|replying|to reply|reply;I look forward to ___ you on Monday.|meeting|meet|to meet;He avoided ___ personal details.|sharing|to share|share;We promised ___ the bug by Friday.|to fix|fixing|fix;Do you mind ___ the link again?|sending|to send|send;She is good at ___ complex topics simply.|explaining|to explain|explain;They agreed ___ the launch until June.|to delay|delaying|delay;Before ___ the email, check the attachment.|sending|to send|send",
+    quiz: "I enjoy ___ with international clients.|working|to work|work;She decided ___ the job offer.|to accept|accepting|accept;Thank you for ___ quickly.|replying|to reply|reply;I look forward to ___ you on Monday.|meeting|meet|to meet;He avoided ___ personal details.|sharing|to share|share;We promised ___ the bug by Friday.|to fix|fixing|fix;Do you mind ___ the link again?|sending|to send|send;She is good at ___ complex topics simply.|explaining|to explain|explain;They agreed ___ the launch until June.|to delay|delaying|delay;Before ___ the email, check the attachment.|sending|to send|send;She offered ___ the new intern with onboarding.|to help|helping|help;We finished ___ the slides ten minutes early.|preparing|to prepare|prepare;It is important ___ your data before upgrading.|to back up|backing up|back up;He kept ___ during the entire call.|interrupting|to interrupt|interrupt;They managed ___ the client despite the delay.|to retain|retaining|retain",
   },
   {
     id: "first-conditional",
@@ -466,7 +466,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       channel: "ZAmericanEnglish — إبراهيم عادل",
       url: "https://www.youtube.com/watch?v=7_-J6-zNYF0",
     },
-    quiz: "If you ___ now, we will ship today.|order|will order|ordered;She will help if you ___ her.|ask|will ask|asked;If the server ___, we will restart it.|crashes|will crash|crashed;We ___ give a refund if it's damaged.|will|would|are;If he ___ study, he won't pass.|doesn't|won't|didn't;If you pay annually, you ___ 20%.|will save|saved|saving;What ___ happen if we delay?|will|does|is;If I get the job, I ___ move to Cairo.|will|would|am;Call me if you ___ any problem.|have|will have|had;If the client agrees, we ___ start Monday.|can|could|did",
+    quiz: "If you ___ now, we will ship today.|order|will order|ordered;She will help if you ___ her.|ask|will ask|asked;If the server ___, we will restart it.|crashes|will crash|crashed;We ___ give a refund if it's damaged.|will|would|are;If he ___ study, he won't pass.|doesn't|won't|didn't;If you pay annually, you ___ 20%.|will save|saved|saving;What ___ happen if we delay?|will|does|is;If I get the job, I ___ move to Cairo.|will|would|am;Call me if you ___ any problem.|have|will have|had;If the client agrees, we ___ start Monday.|can|could|did;Unless you ___ early, you'll miss the morning train.|leave|will leave|left;If she passes the technical test, we ___ invite her back.|will|would|had;Don't push to production unless all checks ___.|pass|will pass|passed;If traffic ___ bad, I might join the call online.|is|will be|was;You ___ get better results if you practice speaking daily.|will|would have|did",
   },
   {
     id: "passive-voice",
@@ -498,7 +498,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       channel: "ZAmericanEnglish — إبراهيم عادل",
       url: "https://www.youtube.com/watch?v=N5F-Q4PvfmQ",
     },
-    quiz: "Your refund has been ___.|processed|process|processing;The email ___ yesterday.|was sent|sent|is send;The server is ___ right now.|being updated|updating|update;English ___ around the world.|is spoken|speaks|spoken;The bug ___ by the senior team.|was fixed|fixed|is fix;The report will be ___ tomorrow.|shared|share|sharing;Has the order ___ yet?|been shipped|shipped|shipping;The error ___ yesterday (no passive!).|happened|was happened|is happened;Passwords must be ___ regularly.|changed|change|changing;All tickets are ___ within 24 hours.|answered|answer|answering",
+    quiz: "Your refund has been ___.|processed|process|processing;The email ___ yesterday.|was sent|sent|is send;The server is ___ right now.|being updated|updating|update;English ___ around the world.|is spoken|speaks|spoken;The bug ___ by the senior team.|was fixed|fixed|is fix;The report will be ___ tomorrow.|shared|share|sharing;Has the order ___ yet?|been shipped|shipped|shipping;The error ___ yesterday (no passive!).|happened|was happened|is happened;Passwords must be ___ regularly.|changed|change|changing;All tickets are ___ within 24 hours.|answered|answer|answering;The invoice ___ paid by the finance team last Tuesday.|was|is|has;New security patches ___ released every month.|are|is|were been;A new branch is ___ in Alexandria this year.|being opened|opening|opened;This issue can ___ solved in under five minutes.|be|been|being;The candidate ___ notified once the panel decides.|will be|is been|will",
   },
   {
     id: "causative",
@@ -530,7 +530,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       channel: "د. عمر أحمد عبد الفتاح",
       url: "https://www.youtube.com/watch?v=uH3JmoMhEZg",
     },
-    quiz: "I had my laptop ___ yesterday.|repaired|repair|repairing;We got the contract ___ by a lawyer.|reviewed|review|reviewing;She is ___ her office painted this week.|having|have|had;Did you ___ your CV checked?|have|had|having;They will have the server ___ tonight.|updated|update|updating;He got his passport ___ quickly.|renewed|renew|renewing;We need to have the invoice ___.|approved|approve|approving;I didn't ___ the design changed.|get|got|getting;She has her reports ___ every Friday.|printed|print|printing;You should get your eyes ___.|tested|test|testing",
+    quiz: "I had my laptop ___ yesterday.|repaired|repair|repairing;We got the contract ___ by a lawyer.|reviewed|review|reviewing;She is ___ her office painted this week.|having|have|had;Did you ___ your CV checked?|have|had|having;They will have the server ___ tonight.|updated|update|updating;He got his passport ___ quickly.|renewed|renew|renewing;We need to have the invoice ___.|approved|approve|approving;I didn't ___ the design changed.|get|got|getting;She has her reports ___ every Friday.|printed|print|printing;You should get your eyes ___.|tested|test|testing;We're going to have the roof ___ before winter.|fixed|fix|fixing;I need to get my laptop battery ___ soon.|replaced|replace|replacing;She ___ her assistant schedule all client calls.|has|gets|making;He got his CV ___ by a senior recruiter.|reviewed|review|reviewing;They had the whole app ___ by an external agency.|audited|audit|auditing",
   },
   {
     id: "relative-clauses",
@@ -560,7 +560,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       { wrong: "Cairo, that is the capital of Egypt, is huge.", right: "Cairo, which is the capital of Egypt, is huge.", why: "بين الفواصل (المعلومة الإضافية) نستخدم which وليس that." },
     ],
     searchQuery: "شرح relative clauses ضمائر الوصل بالعربي",
-    quiz: "The engineer ___ fixed the bug got promoted.|who|which|where;This is the report ___ I sent yesterday.|which|who|whose;That's the manager ___ team won the award.|whose|who|which;We visited the city ___ our branch opened.|where|which|who;The app, ___ is free, helps thousands of students.|which|that|who;She is the colleague ___ helped me onboard.|who|whose|where;Is there a time ___ you're free to talk?|when|where|whose;The laptop ___ I bought last week is fast.|that|who|where;Clients ___ pay annually get a 20% discount.|who|which|where;My friend, ___ brother works in IT, referred me.|whose|who|which",
+    quiz: "The engineer ___ fixed the bug got promoted.|who|which|where;This is the report ___ I sent yesterday.|which|who|whose;That's the manager ___ team won the award.|whose|who|which;We visited the city ___ our branch opened.|where|which|who;The app, ___ is free, helps thousands of students.|which|that|who;She is the colleague ___ helped me onboard.|who|whose|where;Is there a time ___ you're free to talk?|when|where|whose;The laptop ___ I bought last week is fast.|that|who|where;Clients ___ pay annually get a 20% discount.|who|which|where;My friend, ___ brother works in IT, referred me.|whose|who|which;The clinic ___ I usually visit opens at 8 AM.|that|who|whose;Mr. Hassan, ___ has twenty years of experience, leads the team.|who|that|which;That's the exact reason ___ I changed careers.|why|which|whose;We hired a designer ___ portfolio stood out immediately.|whose|who|which;She returned the laptop ___ stopped charging.|which|who|where",
   },
   {
     id: "reported-speech",
@@ -590,7 +590,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       { wrong: "She asked me where do I live.", right: "She asked me where I lived.", why: "السؤال المنقول بياخد ترتيب الجملة الخبرية العادية بدون do." },
     ],
     searchQuery: "شرح reported speech الكلام المنقول بالعربي",
-    quiz: "He said that he ___ busy then.|was|is|am;She ___ me that the meeting was canceled.|told|said|spoke;They said they ___ finish the task the next day.|would|will|are;He asked me if I ___ the email.|had sent|have sent|send;My boss told us ___ late for the demo.|not to be|don't be|to not;She asked where ___ from.|I worked|do I work|did I work;The manager ___ that we needed more time.|said|told|asked me;\"I can help\" → He said he ___ help.|could|can|will;\"Did you test it?\" → She asked ___ I had tested it.|if|did|do;\"We are deploying\" → They said they ___ deploying.|were|are|will be",
+    quiz: "He said that he ___ busy then.|was|is|am;She ___ me that the meeting was canceled.|told|said|spoke;They said they ___ finish the task the next day.|would|will|are;He asked me if I ___ the email.|had sent|have sent|send;My boss told us ___ late for the demo.|not to be|don't be|to not;She asked where ___ from.|I worked|do I work|did I work;The manager ___ that we needed more time.|said|told|asked me;\"I can help\" → He said he ___ help.|could|can|will;\"Did you test it?\" → She asked ___ I had tested it.|if|did|do;\"We are deploying\" → They said they ___ deploying.|were|are|will be;He promised that he ___ send the invoice by noon.|would|will|can;She asked me how long I ___ English.|had studied|have studied|study;My mentor advised me ___ nervous during interviews.|not to be|don't be|not be;They told us the office ___ closed the following day.|would be|will be|is;He reminded me ___ the client about the renewal.|to call|call|calling",
   },
   {
     id: "mixed-conditionals",
@@ -621,7 +621,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       channel: "Mixed Conditionals Guide",
       url: "https://www.youtube.com/watch?v=QQYBx4ZmMEE",
     },
-    quiz: "If I had learned Linux, I ___ a senior role now.|would have|would had|will have;If she weren't fluent, she ___ the job last week.|wouldn't have gotten|wouldn't get|won't get;We wouldn't be behind if they ___ earlier.|had replied|replied|reply;If I ___ more patient, I would have calmed him down.|were|am|will be;If you had taken that course, you ___ confident today.|would feel|would felt|felt;If he didn't live abroad, he ___ the wedding yesterday.|would have attended|would attend|attended;She ___ tired now if she had slept enough.|wouldn't be|wouldn't have been|isn't;If they had tested the code, it ___ working now.|would be|would been|is;I ___ that mistake if I knew more then.|wouldn't have made|wouldn't make|don't make;Where would you be now if you ___ earlier?|had started|started|start",
+    quiz: "If I had learned Linux, I ___ a senior role now.|would have|would had|will have;If she weren't fluent, she ___ the job last week.|wouldn't have gotten|wouldn't get|won't get;We wouldn't be behind if they ___ earlier.|had replied|replied|reply;If I ___ more patient, I would have calmed him down.|were|am|will be;If you had taken that course, you ___ confident today.|would feel|would felt|felt;If he didn't live abroad, he ___ the wedding yesterday.|would have attended|would attend|attended;She ___ tired now if she had slept enough.|wouldn't be|wouldn't have been|isn't;If they had tested the code, it ___ working now.|would be|would been|is;I ___ that mistake if I knew more then.|wouldn't have made|wouldn't make|don't make;Where would you be now if you ___ earlier?|had started|started|start;If I spoke German, I ___ that role in Munich last month.|would have applied for|would apply for|will apply for;She wouldn't need a tutor now if she ___ consistently last year.|had practiced|practiced|practices;If they hadn't ignored the alert, the site ___ down right now.|wouldn't be|wouldn't have been|isn't;He ___ so stressed today if he had delegated those tasks.|wouldn't be|wouldn't have been|wasn't;If we were better funded, we ___ the beta earlier.|would have launched|would launch|will launch",
   },
   {
     id: "inversion",
@@ -653,7 +653,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       channel: "Arabic Grammar Explanation",
       url: "https://www.youtube.com/watch?v=EadpbF7qGkA",
     },
-    quiz: "Never ___ seen such a dedicated team.|have I|I have|I did;Not only ___ late, but he also forgot the report.|was he|he was|is he;Rarely ___ such high accuracy.|do we see|we see|we did see;___ I known about the bug, I would have warned you.|Had|If had|Have;Little ___ realize how big the market was.|did she|she did|she had;Seldom ___ a second chance like this.|does one get|one gets|one get;Only after the review ___ deploy the update.|did we|we did|we;___ you to accept the offer, we would start Monday.|Were|Are|If were;Hardly ___ arrived when the call started.|had I|I had|did I;Under no circumstances ___ share your password.|should you|you should|you must",
+    quiz: "Never ___ seen such a dedicated team.|have I|I have|I did;Not only ___ late, but he also forgot the report.|was he|he was|is he;Rarely ___ such high accuracy.|do we see|we see|we did see;___ I known about the bug, I would have warned you.|Had|If had|Have;Little ___ realize how big the market was.|did she|she did|she had;Seldom ___ a second chance like this.|does one get|one gets|one get;Only after the review ___ deploy the update.|did we|we did|we;___ you to accept the offer, we would start Monday.|Were|Are|If were;Hardly ___ arrived when the call started.|had I|I had|did I;Under no circumstances ___ share your password.|should you|you should|you must;No sooner ___ sent the email than the client called.|had I|I had|did I;Only when you practice aloud ___ your accent truly improve.|does|is|your;At no time ___ the team compromise on safety.|did|was|had done;Not until yesterday ___ hear about the policy change.|did we|we did|we;___ I to win that contract, I would expand the team.|Were|If were|Am",
   },
   {
     id: "cleft-sentences",
@@ -684,7 +684,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       channel: "المعلمة آلاء الشريف",
       url: "https://www.youtube.com/watch?v=u9e6gcaIZOo",
     },
-    quiz: "___ I need most right now is practice.|What|It|That;It was the senior engineer ___ fixed the outage.|who|what|which;It ___ until Monday that we got approval.|wasn't|didn't|isn't;What ___ me is her calm tone with angry clients.|impresses|impress|are impressing;It is clear communication ___ builds trust.|that|what|whose;What we decided ___ to postpone the launch.|was|were|did;It was in Cairo ___ we opened our first branch.|that|who|what;All I want ___ a fair chance to prove myself.|is|are|be;It ___ the price that stopped them — it was timing.|wasn't|weren't|didn't;What really matters ___ how fast you learn.|is|are|be",
+    quiz: "___ I need most right now is practice.|What|It|That;It was the senior engineer ___ fixed the outage.|who|what|which;It ___ until Monday that we got approval.|wasn't|didn't|isn't;What ___ me is her calm tone with angry clients.|impresses|impress|are impressing;It is clear communication ___ builds trust.|that|what|whose;What we decided ___ to postpone the launch.|was|were|did;It was in Cairo ___ we opened our first branch.|that|who|what;All I want ___ a fair chance to prove myself.|is|are|be;It ___ the price that stopped them — it was timing.|wasn't|weren't|didn't;What really matters ___ how fast you learn.|is|are|be;It was the slow checkout ___ caused users to leave.|that|who|whose;What they didn't tell us ___ that the deadline had moved.|was|were|did;All we need right now ___ a clear specification.|is|are|be;It was my sister ___ encouraged me to apply abroad.|who|which|what;What ___ this app stand out is its offline support.|makes|make|are making",
   },
   {
     id: "subjunctive",
@@ -716,7 +716,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       channel: "Subjunctive Mood Arabic Guide",
       url: "https://www.youtube.com/watch?v=3kbx26S07eY",
     },
-    quiz: "The manager insisted that he ___ on time.|be|is|was;It is essential that she ___ the form today.|submit|submits|submitted;They recommended that we ___ the file publicly.|not share|don't share|not sharing;I suggest that he ___ more speaking practice.|do|does|did;It is crucial that every server ___ backed up.|be|is|are;She demanded that the error ___ fixed immediately.|be|is|was;HR requires that an applicant ___ fluent in English.|be|is|being;He proposed that the meeting ___ postponed.|be|is|were;It is important that you ___ calm during the interview.|stay|stays|stayed;The policy mandates that staff ___ badges at all times.|wear|wears|wearing",
+    quiz: "The manager insisted that he ___ on time.|be|is|was;It is essential that she ___ the form today.|submit|submits|submitted;They recommended that we ___ the file publicly.|not share|don't share|not sharing;I suggest that he ___ more speaking practice.|do|does|did;It is crucial that every server ___ backed up.|be|is|are;She demanded that the error ___ fixed immediately.|be|is|was;HR requires that an applicant ___ fluent in English.|be|is|being;He proposed that the meeting ___ postponed.|be|is|were;It is important that you ___ calm during the interview.|stay|stays|stayed;The policy mandates that staff ___ badges at all times.|wear|wears|wearing;They urged that the doctor ___ the patient immediately.|see|sees|saw;It is vital that every password ___ unique and strong.|be|is|are;She asked that he ___ the confidential draft before leaving.|delete|deletes|deleted;The committee recommended that the budget ___ increased.|be|is|was;It is advisable that a candidate ___ questions at the end.|prepare|prepares|prepared",
   },
   {
     id: "c2-participle-clauses",
@@ -746,7 +746,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       { wrong: "Finished the report, he left early.", right: "Having finished the report, he left early.", why: "للحدث المبني للمعلوم الذي اكتمل قبل الآخر نستخدم Having + V3." },
     ],
     searchQuery: "شرح participle clauses بالعربي",
-    quiz: "___ reviewed the metrics, we adjusted our pricing.|Having|Have|To have;___ in Cairo, the startup now serves five countries.|Founded|Founding|Found;___ knowing the client's budget, we asked first.|Not|Don't|No;The bug ___ yesterday is now fully resolved.|reported|reporting|report;___ the contract carefully, she noticed a missing clause.|Reading|Read|To read;___ worked in sales for four years, I handle objections calmly.|Having|Has|Was;___ properly, this tool saves hours every week.|Configured|Configuring|Configure;___ to miss the deadline, they split the task.|Not wanting|Don't wanting|Not want;The engineer ___ the outage received great praise.|resolving|resolved|resolve;___ finished the migration, the team ran smoke tests.|Having|Being|Had",
+    quiz: "___ reviewed the metrics, we adjusted our pricing.|Having|Have|To have;___ in Cairo, the startup now serves five countries.|Founded|Founding|Found;___ knowing the client's budget, we asked first.|Not|Don't|No;The bug ___ yesterday is now fully resolved.|reported|reporting|report;___ the contract carefully, she noticed a missing clause.|Reading|Read|To read;___ worked in sales for four years, I handle objections calmly.|Having|Has|Was;___ properly, this tool saves hours every week.|Configured|Configuring|Configure;___ to miss the deadline, they split the task.|Not wanting|Don't wanting|Not want;The engineer ___ the outage received great praise.|resolving|resolved|resolve;___ finished the migration, the team ran smoke tests.|Having|Being|Had;___ the feedback, the team rewrote the onboarding flow.|Having reviewed|Review|To reviewed;___ in 2020, the platform quickly gained regional traction.|Launched|Launching|Launch;The document ___ to the email contains the full schedule.|attached|attaching|attach;___ a medical background, she picked up the terms fast.|Having|Have|Had;___ clearly, complex grammar feels far less intimidating.|Explained|Explaining|Explain",
   },
   {
     id: "c2-unreal-past",
@@ -776,7 +776,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       { wrong: "I wish I can join the conference.", right: "I wish I could join the conference.", why: "بعد wish بنحوّل المضارع إلى صيغة الماضي (could بدل can)." },
     ],
     searchQuery: "شرح unreal past wish if only would rather بالعربي",
-    quiz: "I wish I ___ more fluent in spoken English.|were|am|will be;If only we ___ tested the backup earlier.|had|have|would;It's high time we ___ our password policy.|updated|update|updates;I'd rather you ___ this report before noon.|sent|send|sending;She wishes she ___ rushed the client call.|hadn't|didn't|won't;If only he ___ available to help us now.|were|is|will be;It's about time the team ___ a clear roadmap.|built|build|building;I wish I ___ attend the workshop tomorrow.|could|can|will;We'd rather the meeting ___ postponed until Monday.|were|is|be;He acts as if he ___ the entire codebase.|owned|owns|will own",
+    quiz: "I wish I ___ more fluent in spoken English.|were|am|will be;If only we ___ tested the backup earlier.|had|have|would;It's high time we ___ our password policy.|updated|update|updates;I'd rather you ___ this report before noon.|sent|send|sending;She wishes she ___ rushed the client call.|hadn't|didn't|won't;If only he ___ available to help us now.|were|is|will be;It's about time the team ___ a clear roadmap.|built|build|building;I wish I ___ attend the workshop tomorrow.|could|can|will;We'd rather the meeting ___ postponed until Monday.|were|is|be;He acts as if he ___ the entire codebase.|owned|owns|will own;I wish I ___ accepted that low offer without negotiating.|hadn't|didn't|won't;If only our team ___ a bit more time to test this.|had|has|would;It's high time you ___ updating your LinkedIn profile.|started|start|starting;I'd rather we ___ the release until Monday morning.|delayed|delay|delaying;She speaks as though she ___ the whole company.|ran|runs|will run",
   },
   {
     id: "c2-ellipsis-substitution",
@@ -806,7 +806,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       { wrong: "I need a reliable server, not a slow.", right: "I need a reliable server, not a slow one.", why: "ما نسيبش الصفة لوحدها كبديل لاسم مفرد معدود؛ نضيف one." },
     ],
     searchQuery: "شرح ellipsis and substitution بالعربي",
-    quiz: "Will the release ship today? I hope ___.|so|it|this;Is there a simpler option? I'm afraid ___.|not|no|don't;Users must verify their email before they can ___.|do so|make so|be so;The new API is faster than the old ___.|one|ones|it;Their uptime is higher than ___ of most rivals.|that|those|one;We wanted to join the call, but we ___ not.|could|do|did;Have you submitted your timesheet? Yes, I just ___.|have|did so|do;These laptops are heavier than the newer ___.|ones|one|them;Does she think we're ready? I ___ think so.|don't|am not|haven't;We were asked to test locally and we promptly ___.|did so|done so|made so",
+    quiz: "Will the release ship today? I hope ___.|so|it|this;Is there a simpler option? I'm afraid ___.|not|no|don't;Users must verify their email before they can ___.|do so|make so|be so;The new API is faster than the old ___.|one|ones|it;Their uptime is higher than ___ of most rivals.|that|those|one;We wanted to join the call, but we ___ not.|could|do|did;Have you submitted your timesheet? Yes, I just ___.|have|did so|do;These laptops are heavier than the newer ___.|ones|one|them;Does she think we're ready? I ___ think so.|don't|am not|haven't;We were asked to test locally and we promptly ___.|did so|done so|made so;Will they extend the free trial? I think ___.|so|it|that one;Has the fix been deployed? Not ___.|yet|so|do so;I prefer the dark theme to the light ___.|one|ones|it;They promised to follow up, and they actually ___.|did|are|do so;These test cases are clearer than the earlier ___.|ones|one|that",
   },
   {
     id: "c2-discourse-hedging",
@@ -836,7 +836,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       { wrong: "This always fixes the bug.", right: "This tends to resolve the bug in most scenarios.", why: "في التقارير التقنية نتجنب الجزم المطلق إلا بدليل شامل." },
     ],
     searchQuery: "hedging language business english شرح بالعربي",
-    quiz: "It would ___ that the delay came from the vendor.|appear|appears|appearing;Remote teams ___ to need clearer written updates.|tend|tends|tending;___, communication is the most critical soft skill.|Arguably|Argue|Argued;That timeline does not ___ to be feasible right now.|seem|seems|seeming;To some ___, both approaches solve the same problem.|extent|extend|extra;The drop in traffic may have ___ from the outage.|stemmed|stem|stemming;I'm ___ that option isn't covered under our current plan.|afraid|fear|scared;This approach is ___ less effective for very small teams.|somewhat|some|any;We might want to ___ the scope before committing.|reconsider|reconsidering|reconsidered;It is generally ___ that testing early reduces risk.|accepted|accept|accepting",
+    quiz: "It would ___ that the delay came from the vendor.|appear|appears|appearing;Remote teams ___ to need clearer written updates.|tend|tends|tending;___, communication is the most critical soft skill.|Arguably|Argue|Argued;That timeline does not ___ to be feasible right now.|seem|seems|seeming;To some ___, both approaches solve the same problem.|extent|extend|extra;The drop in traffic may have ___ from the outage.|stemmed|stem|stemming;I'm ___ that option isn't covered under our current plan.|afraid|fear|scared;This approach is ___ less effective for very small teams.|somewhat|some|any;We might want to ___ the scope before committing.|reconsider|reconsidering|reconsidered;It is generally ___ that testing early reduces risk.|accepted|accept|accepting;The new layout seems to ___ user retention slightly.|improve|improves|improving;___ speaking, shorter meetings keep teams sharper.|Broadly|Broad|Broader;That assumption may not ___ in every regional market.|hold|holds|holding;It could be ___ that clearer feedback speeds up growth.|argued|argue|arguing;In all ___, the server update will finish before dawn.|likelihood|likely|liking",
   },
 ];
 
@@ -962,7 +962,7 @@ export default function Grammar() {
       <main>
         <div className="page-intro">
           <h2>أكاديمية القواعد المتدرّجة (<span dir="ltr" style={{ display: "inline-block", unicodeBidi: "isolate" }}>A1 → C2</span>)</h2>
-          <p>{lessons.length} درسًا شاملًا من التأسيس حتى الاحتراف بدون فجوات! اقرأ الشرح العربي المبسّط ← علّم «خلصت القراءة» ← اجتز الكويز بـ 7 من 10 عشان يفتحلك الدرس اللي بعده. وبعدها اختبر نفسك في تبويب «اختبارات» باختبارات شاملة (30 أو 45 سؤال بدون وقت، نجاح من 85%).</p>
+          <p>{lessons.length} درسًا شاملًا من التأسيس حتى الاحتراف بدون فجوات! اقرأ الشرح العربي المبسّط ← علّم «خلصت القراءة» ← اجتز الكويز بـ 13 من 15 (85%+) عشان يفتحلك الدرس اللي بعده. وبعدها اختبر نفسك في تبويب «اختبارات» باختبارات شاملة (30 أو 45 سؤال بدون وقت، نجاح من 85%).</p>
           <p className="progress-line">التقدم: {passedIds.length} / {lessons.length} دروس مجتازة</p>
           <progress value={passedIds.length} max={lessons.length} />
         </div>
@@ -1150,13 +1150,16 @@ export default function Grammar() {
         </div>
       </article>
 
-      {hasRead ? (
+      {hasRead ? (() => {
+        const passMark = Math.ceil((qs.length * 85) / 100);
+        return (
         <form className="box quiz-form" onSubmit={e => {
           e.preventDefault();
           const s = qs.filter((x, n) => picks[n] === x.right).length;
+          const pct = Math.round((s / qs.length) * 100);
           setScore(s);
           const name = localStorage.getItem("name") || "بطل";
-          if (s >= 7) {
+          if (s >= passMark) {
             if (!passedSet.has(lesson.id)) {
               const next = [...passedIds, lesson.id];
               setPassedIds(next);
@@ -1164,15 +1167,15 @@ export default function Grammar() {
               localStorage.setItem("grammar", String(next.length));
             }
             setToastMsg(
-              s === 10
-                ? `🎉 علامة كاملة 10/10 يا ${name}! مستوى أسطوري في ${lesson.title}.`
-                : `🎉 مبروك يا ${name}! جبت ${s}/10 وفتحت الدرس اللي بعده.`
+              s === qs.length
+                ? `🎉 علامة كاملة ${s}/${qs.length} (100%) يا ${name}! مستوى أسطوري في ${lesson.title}.`
+                : `🎉 مبروك يا ${name}! جبت ${s}/${qs.length} (${pct}%) وفتحت الدرس اللي بعده.`
             );
           } else {
-            setToastMsg(`ولا يهمك يا ${name}! جبت ${s}/10 — شوف الفيديو العربي المرشّح تحت الكويز وارجع جرّب تاني.`);
+            setToastMsg(`ولا يهمك يا ${name}! جبت ${s}/${qs.length} (${pct}%) — راجع الشرح أو شوف فيديو عربي وارجع جرّب تاني (المطلوب ${passMark}/${qs.length} = 85%+).`);
           }
         }}>
-          <h3>تطبيق سريع (10 أسئلة — النجاح من 7)</h3>
+          <h3>تطبيق شامل على الدرس ({qs.length} سؤال — النجاح من {passMark} بنسبة 85%+)</h3>
           {qs.map((x, n) => (
             <fieldset key={x.q} dir="ltr">
               <legend>{n + 1}. {x.q}</legend>
@@ -1188,9 +1191,9 @@ export default function Grammar() {
           ))}
           <button type="submit" className="primary">صحّح الاختبار</button>
 
-          {score !== null && score >= 7 && (
+          {score !== null && score >= passMark && (
             <div className="result-box ok">
-              <p><b>{score} من 10</b> — ممتاز! الدرس اللي بعده اتفتح لك 🎉</p>
+              <p><b>{score} من {qs.length} ({Math.round((score / qs.length) * 100)}%)</b> — ممتاز! الدرس اللي بعده اتفتح لك 🎉</p>
               {(() => {
                 const target = lessons.findIndex(l => l.id !== lesson.id && !passedSet.has(l.id));
                 const nextIdx = target !== -1 ? target : open < lessons.length - 1 ? open + 1 : -1;
@@ -1203,9 +1206,9 @@ export default function Grammar() {
             </div>
           )}
 
-          {score !== null && score < 7 && (
+          {score !== null && score < passMark && (
             <div className="result-box warn">
-              <p><b>{score} من 10</b> — محتاج 7 عشان تعدّي. راجع الشرح فوق أو استعين بشرح عربي وبعدين جرّب تاني:</p>
+              <p><b>{score} من {qs.length} ({Math.round((score / qs.length) * 100)}%)</b> — محتاج {passMark} (85%+) عشان تعدّي. راجع الشرح فوق أو استعين بشرح عربي وبعدين جرّب تاني:</p>
               {lesson.youtube ? (
                 <VideoEmbed video={lesson.youtube} open={videoOpen} onToggle={() => setVideoOpen(v => !v)} />
               ) : (
@@ -1222,9 +1225,10 @@ export default function Grammar() {
             </div>
           )}
         </form>
-      ) : (
+        );
+      })() : (
         <div className="box" style={{ textAlign: "center" }}>
-          <p>اقرأ الشرح اللي فوق واضغط <b>«علّم إنك خلّصت قراءة الشرح»</b> عشان يفتحلك كويز التطبيق (10 أسئلة).</p>
+          <p>اقرأ الشرح اللي فوق واضغط <b>«علّم إنك خلّصت قراءة الشرح»</b> عشان يفتحلك كويز التطبيق ({qs.length} سؤالًا — النجاح من {Math.ceil((qs.length * 85) / 100)} بنسبة 85%+).</p>
         </div>
       )}
 

@@ -56666,23 +56666,6 @@
     "auto_classified": false
   },
   {
-    "word": "moron",
-    "meaning": "أحمق / بليد (مهينة عاميًا)",
-    "pos": "noun",
-    "field": "general",
-    "us": {
-      "ipa": "ˈmɔˌrɑn",
-      "ar": "مُورَان"
-    },
-    "uk": {
-      "ipa": "ˈmɔːrɒn",
-      "ar": "مُورُن"
-    },
-    "needs_review": false,
-    "meaning_reviewed": true,
-    "auto_classified": false
-  },
-  {
     "word": "latin",
     "meaning": "لاتيني / اللغة اللاتينية",
     "pos": "adjective",
@@ -57874,23 +57857,6 @@
     "uk": {
       "ipa": "ˈɡɛsɪŋ",
       "ar": "جِسِن"
-    },
-    "needs_review": false,
-    "meaning_reviewed": true,
-    "auto_classified": false
-  },
-  {
-    "word": "whiskey",
-    "meaning": "ويسكي (مشروب كحولي)",
-    "pos": "noun",
-    "field": "general",
-    "us": {
-      "ipa": "ˈhwɪski",
-      "ar": "هوِسكِي"
-    },
-    "uk": {
-      "ipa": "ˈwɪski",
-      "ar": "وِسكِي"
     },
     "needs_review": false,
     "meaning_reviewed": true,
@@ -83176,23 +83142,6 @@
     "auto_classified": false
   },
   {
-    "word": "lust",
-    "meaning": "شهوة / رغبة جامحة",
-    "pos": "noun",
-    "field": "general",
-    "us": {
-      "ipa": "ˈləst",
-      "ar": "لَست"
-    },
-    "uk": {
-      "ipa": "ˈlʌst",
-      "ar": "لَست"
-    },
-    "needs_review": false,
-    "meaning_reviewed": true,
-    "auto_classified": false
-  },
-  {
     "word": "label",
     "meaning": "ملصق / بطاقة تعريف / علامة تجارية / يصنّف",
     "pos": "noun",
@@ -83421,20 +83370,6 @@
       "ar": "ترَمِندَس"
     },
     "needs_review": false,
-    "meaning_reviewed": true,
-    "auto_classified": false
-  },
-  {
-    "word": "pervert",
-    "meaning": "منحرف / يحرّف أو يسيء استخدام",
-    "pos": "noun",
-    "field": "general",
-    "us": {
-      "ipa": "ˈpɝvɝt",
-      "ar": "پِرڤِرت"
-    },
-    "uk": null,
-    "needs_review": true,
     "meaning_reviewed": true,
     "auto_classified": false
   },
@@ -86382,23 +86317,6 @@
     "uk": {
       "ipa": "ˈswiːts",
       "ar": "سوِيتس"
-    },
-    "needs_review": false,
-    "meaning_reviewed": true,
-    "auto_classified": false
-  },
-  {
-    "word": "panties",
-    "meaning": "ملابس داخلية نسائية",
-    "pos": "noun",
-    "field": "general",
-    "us": {
-      "ipa": "ˈpæntiz",
-      "ar": "پَانتِيز"
-    },
-    "uk": {
-      "ipa": "ˈpɑːntɪz",
-      "ar": "پَانتِز"
     },
     "needs_review": false,
     "meaning_reviewed": true,
