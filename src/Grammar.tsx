@@ -1,6 +1,17 @@
 import { useState } from "react";
 import Toast from "./Toast";
 
+function speakGrammar(text: string, lang: "en-GB" | "en-US") {
+  if (!("speechSynthesis" in window)) return;
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = lang;
+  u.rate = 0.88;
+  const voice = speechSynthesis.getVoices().find(v => v.lang.replace("_", "-") === lang);
+  if (voice) u.voice = voice;
+  speechSynthesis.cancel();
+  speechSynthesis.speak(u);
+}
+
 export type Lesson = {
   id: string;
   level: "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
@@ -1046,11 +1057,29 @@ export default function Grammar() {
         </section>
 
         <section className="lesson-sec">
-          <h3>أمثلة عملية من الشغل والحياة</h3>
+          <h3>أمثلة عملية من الشغل والحياة (مع نطق بريطاني وأمريكي)</h3>
           {lesson.examples.map(ex => (
             <div className="example-card" key={ex.en}>
               <b dir="ltr">{ex.en}</b>
               <span>{ex.ar}</span>
+              <div className="inline-audio" dir="ltr">
+                <button
+                  type="button"
+                  className="mini-audio uk"
+                  onClick={() => speakGrammar(ex.en, "en-GB")}
+                  aria-label={`Listen British: ${ex.en}`}
+                >
+                  UK ▶
+                </button>
+                <button
+                  type="button"
+                  className="mini-audio us"
+                  onClick={() => speakGrammar(ex.en, "en-US")}
+                  aria-label={`Listen American: ${ex.en}`}
+                >
+                  US ▶
+                </button>
+              </div>
             </div>
           ))}
         </section>
@@ -1062,6 +1091,24 @@ export default function Grammar() {
               <div className="w" dir="ltr">✗ {m.wrong}</div>
               <div className="r" dir="ltr">✓ {m.right}</div>
               <small>{m.why}</small>
+              <div className="inline-audio" dir="ltr">
+                <button
+                  type="button"
+                  className="mini-audio uk"
+                  onClick={() => speakGrammar(m.right, "en-GB")}
+                  aria-label={`Listen correct British: ${m.right}`}
+                >
+                  UK ▶
+                </button>
+                <button
+                  type="button"
+                  className="mini-audio us"
+                  onClick={() => speakGrammar(m.right, "en-US")}
+                  aria-label={`Listen correct American: ${m.right}`}
+                >
+                  US ▶
+                </button>
+              </div>
             </div>
           ))}
         </section>

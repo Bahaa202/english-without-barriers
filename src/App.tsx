@@ -76,6 +76,7 @@ export default function App() {
   const [loadedMedSubs, setLoadedMedSubs] = useState<Record<string, Word[]>>({});
   const loadingMedRef = useRef<Set<string>>(new Set());
   const [slow, setSlow] = useState(false);
+  const [reviewedOnly, setReviewedOnly] = useState(false);
   const [saved, setSaved] = useState(loadSaved);
   const [limit, setLimit] = useState(60);
 
@@ -188,6 +189,7 @@ export default function App() {
         : field === "all" ||
           (field === "all-specialist" ? w.field !== "general" : w.field === field);
     if (!matchField) return false;
+    if (reviewedOnly && w.meaning_reviewed === false) return false;
     if (!query.trim()) return true;
     const q = query.toLowerCase();
     return w.word.toLowerCase().includes(q) || w.meaning.includes(query);
@@ -305,6 +307,14 @@ export default function App() {
         <label className="slow-toggle">
           <input type="checkbox" checked={slow} onChange={e => setSlow(e.target.checked)} />
           نطق بطيء
+        </label>
+        <label className="slow-toggle" title="إخفاء المعاني الآلية من FreeDict التي لم تُراجع بعد">
+          <input
+            type="checkbox"
+            checked={reviewedOnly}
+            onChange={e => { setReviewedOnly(e.target.checked); setLimit(60); }}
+          />
+          المراجَعة فقط
         </label>
       </div>
 

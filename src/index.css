@@ -854,6 +854,25 @@ footer label:has(input:checked) {
 .mistake-card .w { color: var(--bad-ink); font-weight: 600; }
 .mistake-card .r { color: var(--ok-ink); font-weight: 700; }
 .mistake-card small { color: var(--muted); }
+.inline-audio {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.35rem;
+}
+.mini-audio {
+  width: auto;
+  margin: 0;
+  padding: 0.28rem 0.68rem;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  justify-content: center;
+  border: 1px solid var(--line);
+}
+.mini-audio.uk { background: var(--uk); color: var(--uk-ink); }
+.mini-audio.us { background: var(--us); color: var(--us-ink); }
+.mini-audio:hover:not(:disabled) { border-color: var(--brand); filter: brightness(0.97); }
 .read-check { padding-top: 1rem; border-top: 1px solid var(--line); }
 .read-check .checked { background: var(--ok-bg); color: var(--ok-ink); border-color: var(--ok-line); justify-content: center; font-weight: 700; }
 
