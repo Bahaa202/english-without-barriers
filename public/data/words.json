@@ -224777,5 +224777,1094 @@
     },
     "needs_review": false,
     "meaning_reviewed": true
+  },
+  {
+    "word": "background verification",
+    "meaning": "التحقق من الخلفية والخبرات السابقة",
+    "pos": "noun",
+    "field": "hr",
+    "uk": {
+      "ipa": "ˈbækɡraʊnd ˌvɛrɪfɪˈkeɪʃən",
+      "ar": "بَاكجرَاوند ڤِرِفِكِيْشَن"
+    },
+    "us": {
+      "ipa": "ˈbækˌɡraʊnd ˌvɛrəfəˈkeɪʃən",
+      "ar": "بَاكجرَاوند ڤِرَفَكِيْشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "job requisition",
+    "meaning": "طلب تعيين وظيفة جديدة معتمد",
+    "pos": "noun",
+    "field": "hr",
+    "uk": {
+      "ipa": "ˈdʒɒb ˌrɛkwɪˈsɪʃən",
+      "ar": "دجُب رِكوِسِشَن"
+    },
+    "us": {
+      "ipa": "ˈdʒɑb ˌrɛkwəˈzɪʃən",
+      "ar": "دجَاب رِكوَزِشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "headcount plan",
+    "meaning": "خطة أعداد الموظفين المطلوبة",
+    "pos": "noun",
+    "field": "hr",
+    "uk": {
+      "ipa": "ˈhɛdkaʊnt ˈplæn",
+      "ar": "هِدكَاونت پلَان"
+    },
+    "us": {
+      "ipa": "ˈhɛdˌkaʊnt ˈplæn",
+      "ar": "هِدكَاونت پلَان"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "talent pipeline",
+    "meaning": "مخزون الكفاءات والمرشحين المحتملين",
+    "pos": "noun",
+    "field": "hr",
+    "uk": {
+      "ipa": "ˈtælənt ˈpaɪplaɪn",
+      "ar": "تَالَنت پَايپلَاين"
+    },
+    "us": {
+      "ipa": "ˈtælənt ˈpaɪˌplaɪn",
+      "ar": "تَالَنت پَايپلَاين"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "role clarity",
+    "meaning": "وضوح مهام ومسؤوليات الدور الوظيفي",
+    "pos": "noun",
+    "field": "hr",
+    "uk": {
+      "ipa": "ˈrəʊl ˈklærɪti",
+      "ar": "رُول كلَارِتِي"
+    },
+    "us": {
+      "ipa": "ˈroʊl ˈklɛrəti",
+      "ar": "رُول كلِرَتِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "span of control",
+    "meaning": "نطاق الإشراف (عدد المرؤوسين للمدير)",
+    "pos": "noun",
+    "field": "hr",
+    "uk": {
+      "ipa": "ˈspæn ˈɒv kənˈtrəʊl",
+      "ar": "سپَان أُڤ كَنترُول"
+    },
+    "us": {
+      "ipa": "ˈspæn ˈəv kənˈtroʊl",
+      "ar": "سپَان أَڤ كَنترُول"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "compensation package",
+    "meaning": "حزمة الراتب والمزايا الكاملة",
+    "pos": "noun",
+    "field": "hr",
+    "uk": {
+      "ipa": "ˌkɒmpənˈseɪʃən ˈpækɪdʒ",
+      "ar": "كُمپَنسِيْشَن پَاكِدج"
+    },
+    "us": {
+      "ipa": "ˌkɑmpənˈseɪʃən ˈpækədʒ",
+      "ar": "كَامپَنسِيْشَن پَاكَدج"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "allowances",
+    "meaning": "بدلات مالية (مواصلات أو سكن)",
+    "pos": "noun",
+    "field": "hr",
+    "uk": {
+      "ipa": "əˈlaʊənsɪz",
+      "ar": "أَلَاوَنسِز"
+    },
+    "us": {
+      "ipa": "əˈlaʊənsɪz",
+      "ar": "أَلَاوَنسِز"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "direct deposit",
+    "meaning": "تحويل الراتب مباشرة للحساب البنكي",
+    "pos": "noun",
+    "field": "hr",
+    "uk": {
+      "ipa": "daɪˈrɛkt dɪˈpɒsɪt",
+      "ar": "دَايرِكت دِپُسِت"
+    },
+    "us": {
+      "ipa": "daɪˈrɛkt dəˈpɑzɪt",
+      "ar": "دَايرِكت دَپَازِت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "performance appraisal",
+    "meaning": "تقييم أداء سنوي أو نصف سنوي",
+    "pos": "noun",
+    "field": "hr",
+    "uk": {
+      "ipa": "pəˈfɔːməns əˈpreɪsəl",
+      "ar": "پَفُومَنس أَپرِيْسَل"
+    },
+    "us": {
+      "ipa": "pɝˈfɔrməns əˈpreɪzəl",
+      "ar": "پِرفُورمَنس أَپرِيْزَل"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "self evaluation",
+    "meaning": "تقييم ذاتي يكتبه الموظف",
+    "pos": "noun",
+    "field": "hr",
+    "uk": {
+      "ipa": "ˈsɛlf ɪˌvæljuːˈeɪʃən",
+      "ar": "سِلف إِڤَاليُوِيْشَن"
+    },
+    "us": {
+      "ipa": "ˈsɛlf iˌvæljuˈeɪʃən",
+      "ar": "سِلف إيڤَاليُوِيْشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "probationary period",
+    "meaning": "فترة تجربة واختبار للموظف الجديد",
+    "pos": "noun",
+    "field": "hr",
+    "uk": {
+      "ipa": "prəʊˈbeɪʃənəri ˈpiərɪəd",
+      "ar": "پرُوبِيْشَنَرِي پِيَرِيَد"
+    },
+    "us": {
+      "ipa": "proʊˈbeɪʃəˌnɛˌri ˈpɪriəd",
+      "ar": "پرُوبِيْشَنِرِي پِرِيَد"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "harassment policy",
+    "meaning": "سياسة منع التحرش والمضايقات",
+    "pos": "noun",
+    "field": "hr",
+    "uk": {
+      "ipa": "həˈræsmənt ˈpɒlɪsi",
+      "ar": "هَرَاسمَنت پُلِسِي"
+    },
+    "us": {
+      "ipa": "hɝˈæsmənt ˈpɑləsi",
+      "ar": "هِرَاسمَنت پَالَسِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "onboarding buddy",
+    "meaning": "زميل موجّه لمساعدة الموظف الجديد",
+    "pos": "noun",
+    "field": "hr",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "employee engagement",
+    "meaning": "ارتباط وتحفيز الموظفين بالعمل",
+    "pos": "noun",
+    "field": "hr",
+    "uk": {
+      "ipa": "ɛmˈplɔɪiː ɛnˈɡeɪdʒmənt",
+      "ar": "إِمپلُويِي إِنجِيْدجمَنت"
+    },
+    "us": {
+      "ipa": "ɛmˈplɔɪi ɛnˈɡeɪdʒmənt",
+      "ar": "إِمپلُويِي إِنجِيْدجمَنت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "retention rate",
+    "meaning": "معدل الاحتفاظ بالموظفين",
+    "pos": "noun",
+    "field": "hr",
+    "uk": {
+      "ipa": "rɪˈtɛnʃən ˈreɪt",
+      "ar": "رِتِنشَن رِيْت"
+    },
+    "us": {
+      "ipa": "riˈtɛnʃən ˈreɪt",
+      "ar": "رِيتِنشَن رِيْت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "turnover cost",
+    "meaning": "تكلفة دوران واستقالة الموظفين",
+    "pos": "noun",
+    "field": "hr",
+    "uk": {
+      "ipa": "ˈtɜːnəʊvə ˈkɒst",
+      "ar": "تِينُوڤَه كُست"
+    },
+    "us": {
+      "ipa": "ˈtɝˌnoʊvɝ ˈkɑst",
+      "ar": "تِرنُوڤِر كَاست"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "garden leave",
+    "meaning": "فترة إخطار مدفوعة بدون حضور",
+    "pos": "noun",
+    "field": "hr",
+    "uk": {
+      "ipa": "ˈɡɑːdən ˈliːv",
+      "ar": "جَادَن لِيڤ"
+    },
+    "us": {
+      "ipa": "ˈɡɑrdən ˈliv",
+      "ar": "جَاردَن لِيڤ"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "clearance form",
+    "meaning": "استمارة إخلاء طرف",
+    "pos": "noun",
+    "field": "hr",
+    "uk": {
+      "ipa": "ˈkliərəns ˈfɔːm",
+      "ar": "كلِيَرَنس فُوم"
+    },
+    "us": {
+      "ipa": "ˈklɪrəns ˈfɔrm",
+      "ar": "كلِرَنس فُورم"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "icebreaker",
+    "meaning": "سؤال تمهيدي خفيف لكسر التوتر",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "ˈaɪsbreɪkə",
+      "ar": "آيسبرِيْكَه"
+    },
+    "us": {
+      "ipa": "ˈaɪsˌbreɪkɝ",
+      "ar": "آيسبرِيْكِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "opening statement",
+    "meaning": "جملة افتتاحية قوية في المقابلة",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "ˈəʊpənɪŋ ˈsteɪtmənt",
+      "ar": "أُوپَنِن ستِيْتمَنت"
+    },
+    "us": {
+      "ipa": "ˈoʊpənɪŋ ˈsteɪtmənt",
+      "ar": "أُوپَنِن ستِيْتمَنت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "transition story",
+    "meaning": "سبب مقنع لانتقالك من وظيفة لأخرى",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "trænˈsɪʃən ˈstɔːri",
+      "ar": "ترَانسِشَن ستُورِي"
+    },
+    "us": {
+      "ipa": "trænˈzɪʃən ˈstɔri",
+      "ar": "ترَانزِشَن ستُورِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "employment gap",
+    "meaning": "فجوة زمنية بدون عمل في السيرة",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "ɛmˈplɔɪmənt ˈɡæp",
+      "ar": "إِمپلُويمَنت جَاپ"
+    },
+    "us": {
+      "ipa": "ɛmˈplɔɪmənt ˈɡæp",
+      "ar": "إِمپلُويمَنت جَاپ"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "greatest achievement",
+    "meaning": "أبرز إنجاز تفخر به في شغلك",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "ˈɡreɪtəst əˈtʃiːvmənt",
+      "ar": "جرِيْتَست أَتشِيڤمَنت"
+    },
+    "us": {
+      "ipa": "ˈɡreɪtəst əˈtʃivmənt",
+      "ar": "جرِيْدَست أَتشِيڤمَنت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "measurable outcome",
+    "meaning": "نتيجة رقمية قابلة للقياس",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "ˈmɛʒərəbəl ˈaʊtkʌm",
+      "ar": "مِچَرَبَل آوتكَم"
+    },
+    "us": {
+      "ipa": "ˈmɛʒɝəbəl ˈaʊtˌkəm",
+      "ar": "مِچِرَبَل آوتكَم"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "star framework",
+    "meaning": "أسلوب الإجابة (موقف–مهمة–إجراء–نتيجة)",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "ˈstɑː ˈfreɪmwɜːk",
+      "ar": "ستَا فرِيْموِيك"
+    },
+    "us": {
+      "ipa": "ˈstɑr ˈfreɪmˌwɝk",
+      "ar": "ستَار فرِيْموِرك"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "situational prompt",
+    "meaning": "سؤال افتراضي (لو حصل كذا هتعمل إيه؟)",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "ˌsɪtʃuːˈeɪʃənəl ˈprɒmpt",
+      "ar": "سِتشُوِيْشَنَل پرُمپت"
+    },
+    "us": {
+      "ipa": "ˌsɪtʃuˈeɪʃənəl ˈprɑmpt",
+      "ar": "سِتشُوِيْشَنَل پرَامپت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "behavioral prompt",
+    "meaning": "سؤال عن موقف حقيقي عدّى عليك",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "bɪˈheɪvjərəl ˈprɒmpt",
+      "ar": "بِهِيْڤيَرَل پرُمپت"
+    },
+    "us": {
+      "ipa": "biˈheɪvjɝəl ˈprɑmpt",
+      "ar": "بِيهِيْڤيِرَل پرَامپت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "curveball question",
+    "meaning": "سؤال مفاجئ غير متوقع",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "follow up probe",
+    "meaning": "سؤال استكمالي للتأكد من العمق",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "ˈfɒləʊ ˈʌp ˈprəʊb",
+      "ar": "فُلُو أَپ پرُوب"
+    },
+    "us": {
+      "ipa": "ˈfɑloʊ ˈəp ˈproʊb",
+      "ar": "فَالُو أَپ پرُوب"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "vocal clarity",
+    "meaning": "وضوح مخارج الحروف ونبرة الصوت",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "ˈvəʊkəl ˈklærɪti",
+      "ar": "ڤُوكَل كلَارِتِي"
+    },
+    "us": {
+      "ipa": "ˈvoʊkəl ˈklɛrəti",
+      "ar": "ڤُوكَل كلِرَتِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "rambling",
+    "meaning": "الاسترسال والإطالة المملة في الكلام",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "ˈræmblɪŋ",
+      "ar": "رَامبلِن"
+    },
+    "us": {
+      "ipa": "ˈræmbəlɪŋ",
+      "ar": "رَامبَلِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "ownership mentality",
+    "meaning": "عقلية المبادرة وحل المشكلة كأنها شغلك",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "ˈəʊnəˌʃɪp mɛnˈtælɪti",
+      "ar": "أُونَشِپ مِنتَالِتِي"
+    },
+    "us": {
+      "ipa": "ˈoʊnɝˌʃɪp mɛnˈtæləti",
+      "ar": "أُونِرشِپ مِنتَالَتِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "cross functional work",
+    "meaning": "شغل مشترك بين أقسام مختلفة",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "ˈkrɒs ˈfʌŋkʃənəl ˈwɜːk",
+      "ar": "كرُس فَنكشَنَل وِيك"
+    },
+    "us": {
+      "ipa": "ˈkrɔs ˈfəŋkʃənəl ˈwɝk",
+      "ar": "كرُوس فَنكشَنَل وِرك"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "cultural alignment",
+    "meaning": "توافق قيمك مع ثقافة الشركة",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "ˈkʌltʃərəl əˈlaɪnmənt",
+      "ar": "كَلتشَرَل أَلَاينمَنت"
+    },
+    "us": {
+      "ipa": "ˈkəltʃɝəl əˈlaɪnmənt",
+      "ar": "كَلتشِرَل أَلَاينمَنت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "take home assignment",
+    "meaning": "مهمة عملية منزلية لتقييم مستواك",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "ˈteɪk ˈhəʊm əˈsaɪnmənt",
+      "ar": "تِيْك هُوم أَسَاينمَنت"
+    },
+    "us": {
+      "ipa": "ˈteɪk ˈhoʊm əˈsaɪnmənt",
+      "ar": "تِيْك هُوم أَسَاينمَنت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "whiteboard round",
+    "meaning": "جولة تصميم وحل مشكلات على السبورة",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "ˈwaɪtbɔːd ˈraʊnd",
+      "ar": "وَايتبُود رَاوند"
+    },
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "panel evaluation",
+    "meaning": "تقييم مشترك من عدة محاورين",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "ˈpænəl ɪˌvæljuːˈeɪʃən",
+      "ar": "پَانَل إِڤَاليُوِيْشَن"
+    },
+    "us": {
+      "ipa": "ˈpænəl iˌvæljuˈeɪʃən",
+      "ar": "پَانَل إيڤَاليُوِيْشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "hiring manager call",
+    "meaning": "مكالمة مدير القسم المباشر",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "ˈhaɪərɪŋ ˈmænɪdʒə ˈkɔːl",
+      "ar": "هَايَرِن مَانِدجَه كُول"
+    },
+    "us": {
+      "ipa": "ˈhaɪrɪŋ ˈmænədʒɝ ˈkɔl",
+      "ar": "هَايرِن مَانَدجِر كُول"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "salary expectations",
+    "meaning": "توقعاتك للراتب عند السؤال",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "ˈsæləri ɛkspɪkˈteɪʃənz",
+      "ar": "سَالَرِي إِكسپِكتِيْشَنز"
+    },
+    "us": {
+      "ipa": "ˈsælɝi ˌɛkspɛkˈteɪʃənz",
+      "ar": "سَالِرِي إِكسپِكتِيْشَنز"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "reference contact",
+    "meaning": "بيانات شخص مرجعي للتوصية",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "ˈrɛfrəns kənˈtækt",
+      "ar": "رِفرَنس كَنتَاكت"
+    },
+    "us": {
+      "ipa": "ˈrɛfɝəns ˈkɑnˌtækt",
+      "ar": "رِفِرَنس كَانتَاكت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "thank you email",
+    "meaning": "إيميل شكر مهذب بعد المقابلة",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "ˈθæŋk ˈjuː ˈiːmeɪl",
+      "ar": "ثَانك يُو إيمِيْل"
+    },
+    "us": {
+      "ipa": "ˈθæŋk ˈju iˈmeɪl",
+      "ar": "ثَانك يُو إيمِيْل"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "verbal offer",
+    "meaning": "عرض عمل شفهي مبدئي",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "ˈvɜːbəl ˈɒfə",
+      "ar": "ڤِيبَل أُفَه"
+    },
+    "us": {
+      "ipa": "ˈvɝbəl ˈɔfɝ",
+      "ar": "ڤِربَل أُوفِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "written offer",
+    "meaning": "عرض عمل مكتوب ورسمي",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "ˈrɪtən ˈɒfə",
+      "ar": "رِتَن أُفَه"
+    },
+    "us": {
+      "ipa": "ˈrɪtən ˈɔfɝ",
+      "ar": "رِدَن أُوفِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "negotiation leverage",
+    "meaning": "نقاط قوة تفاوضية (خبرة أو عرض آخر)",
+    "pos": "noun",
+    "field": "interviews",
+    "uk": {
+      "ipa": "nɪˈɡəʊʃɪˈeɪʃən ˈliːvərɪdʒ",
+      "ar": "نِجُوشِِيْشَن لِيڤَرِدج"
+    },
+    "us": {
+      "ipa": "nɪˌɡoʊʃiˈeɪʃən ˈlɛvɝɪdʒ",
+      "ar": "نِجُوشِيِيْشَن لِڤِرِدج"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "revenue stream",
+    "meaning": "مصدر دخل / إيراد للشركة",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "ˈrɛvəˌnjuː ˈstriːm",
+      "ar": "رِڤَنيُو سترِيم"
+    },
+    "us": {
+      "ipa": "ˈrɛvəˌnu ˈstrim",
+      "ar": "رِڤَنُو سترِيم"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "cost structure",
+    "meaning": "هيكل التكاليف الأساسية والمتغيرة",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "ˈkɒst ˈstrʌktʃə",
+      "ar": "كُست سترَكتشَه"
+    },
+    "us": {
+      "ipa": "ˈkɑst ˈstrəktʃɝ",
+      "ar": "كَاست سترَكتشِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "fixed costs",
+    "meaning": "تكاليف ثابتة لا تتغير مع الإنتاج",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "ˈfɪkst ˈkɒsts",
+      "ar": "فِكست كُستس"
+    },
+    "us": {
+      "ipa": "ˈfɪkst ˈkɑsts",
+      "ar": "فِكست كَاستس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "variable costs",
+    "meaning": "تكاليف متغيرة ترتبط بحجم المبيعات",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "ˈveərɪəbəl ˈkɒsts",
+      "ar": "ڤِيَرِيَبَل كُستس"
+    },
+    "us": {
+      "ipa": "ˈvɛriəbəl ˈkɑsts",
+      "ar": "ڤِرِيَبَل كَاستس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "break even point",
+    "meaning": "نقطة التعادل (لا ربح ولا خسارة)",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "ˈbreɪk ˈiːvən ˈpɔɪnt",
+      "ar": "برِيْك إيڤَن پُوينت"
+    },
+    "us": {
+      "ipa": "ˈbreɪk ˈivɪn ˈpɔɪnt",
+      "ar": "برِيْك إيڤِن پُوينت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "operating income",
+    "meaning": "الدخل التشغيلي قبل الضرائب والفوائد",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "ˈɒpəˌreɪtɪŋ ˈɪnkʌm",
+      "ar": "أُپَرِيْتِن إِنكَم"
+    },
+    "us": {
+      "ipa": "ˈɑpɝˌeɪtɪŋ ˈɪnˌkəm",
+      "ar": "آپِرِيْتِن إِنكَم"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "cash runway",
+    "meaning": "المدة التي يكفيها السيولة لتشغيل الشركة",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "ˈkæʃ ˈrʌnweɪ",
+      "ar": "كَاش رَنوِيْ"
+    },
+    "us": {
+      "ipa": "ˈkæʃ ˈrənˌweɪ",
+      "ar": "كَاش رَنوِيْ"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "accounts payable",
+    "meaning": "حسابات الموردين المستحقة الدفع",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "əˈkaʊnts ˈpeɪəbəl",
+      "ar": "أَكَاونتس پِيَْبَل"
+    },
+    "us": {
+      "ipa": "əˈkaʊnts ˈpeɪəbəl",
+      "ar": "أَكَاونتس پِيَْبَل"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "accounts receivable",
+    "meaning": "مستحقات العملاء لدى الشركة",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "əˈkaʊnts rɪˈsiːvəbəl",
+      "ar": "أَكَاونتس رِسِيڤَبَل"
+    },
+    "us": {
+      "ipa": "əˈkaʊnts rɪˈsivəbəl",
+      "ar": "أَكَاونتس رِسِيڤَبَل"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "cash flow forecast",
+    "meaning": "توقعات التدفقات النقدية القادمة",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "ˈkæʃ ˈfləʊ ˈfɔːkɑːst",
+      "ar": "كَاش فلُو فُوكَاست"
+    },
+    "us": {
+      "ipa": "ˈkæʃ ˈfloʊ ˈfɔrˌkæst",
+      "ar": "كَاش فلُو فُوركَاست"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "quarterly review",
+    "meaning": "مراجعة أداء ربع سنوية",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "ˈkwɔːtəli rɪˈvjuː",
+      "ar": "كوُوتَلِي رِڤيُو"
+    },
+    "us": {
+      "ipa": "ˈkwɔrtɝli ˌrivˈju",
+      "ar": "كوُورتِرلِي رِيڤيُو"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "competitive advantage",
+    "meaning": "ميزة تنافسية صعبة التقليد",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "kəmˈpɛtɪˌtɪv ədˈvɑːntɪdʒ",
+      "ar": "كَمپِتِتِڤ أَدڤَانتِدج"
+    },
+    "us": {
+      "ipa": "kəmˈpɛtətɪv ædˈvæntɪdʒ",
+      "ar": "كَمپِدَتِڤ أَدڤَانتِدج"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "non disclosure agreement",
+    "meaning": "اتفاقية عدم إفشاء وسرية (NDA)",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "ˈnɒn dɪsˈkləʊʒə əˈɡriːmənt",
+      "ar": "نُن دِسكلُوچَه أَجرِيمَنت"
+    },
+    "us": {
+      "ipa": "ˈnɑn dɪˈskloʊʒɝ əˈɡrimənt",
+      "ar": "نَان دِسكلُوچِر أَجرِيمَنت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "memorandum of understanding",
+    "meaning": "مذكرة تفاهم مبدئية (MOU)",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "ˌmɛməˈrændəm ˈɒv ˌʌndəˈstændɪŋ",
+      "ar": "مِمَرَاندَم أُڤ أَندَستَاندِن"
+    },
+    "us": {
+      "ipa": "ˌmɛmɝˈændəm ˈəv ˌəndɝˈstændɪŋ",
+      "ar": "مِمِرَاندَم أَڤ أَندِرستَاندِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "milestone sign off",
+    "meaning": "اعتماد رسمي لإتمام مرحلة",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "ˈmaɪlstəʊn ˈsaɪn ˈɒf",
+      "ar": "مَايلستُون سَاين أُف"
+    },
+    "us": {
+      "ipa": "ˈmaɪlˌstoʊn ˈsaɪn ˈɔf",
+      "ar": "مَايلستُون سَاين أُوف"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "stakeholder mapping",
+    "meaning": "تحديد وتحليل أصحاب المصلحة",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "ˈsteɪkhəʊldə ˈmæpɪŋ",
+      "ar": "ستِيْكهُولدَه مَاپِن"
+    },
+    "us": {
+      "ipa": "ˈsteɪkˌhoʊldɝ ˈmæpɪŋ",
+      "ar": "ستِيْكهُولدِر مَاپِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "action items",
+    "meaning": "مهام تنفيذية محددة بمسؤول وموعد",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "ˈækʃən ˈaɪtəmz",
+      "ar": "أَكشَن آيتَمز"
+    },
+    "us": {
+      "ipa": "ˈækʃən ˈaɪtəmz",
+      "ar": "أَكشَن آيدَمز"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "escalation path",
+    "meaning": "مسار تصعيد المشكلات للإدارة العليا",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "ˌɛskəˈleɪʃən ˈpɑːθ",
+      "ar": "إِسكَلِيْشَن پَاث"
+    },
+    "us": {
+      "ipa": "ˌɛskəˈleɪʃən ˈpæθ",
+      "ar": "إِسكَلِيْشَن پَاث"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "mitigation plan",
+    "meaning": "خطة تخفيف وتفادي المخاطر",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "ˌmɪtɪˈɡeɪʃən ˈplæn",
+      "ar": "مِتِجِيْشَن پلَان"
+    },
+    "us": {
+      "ipa": "ˌmɪtɪˈɡeɪʃən ˈplæn",
+      "ar": "مِتِجِيْشَن پلَان"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "contingency budget",
+    "meaning": "ميزانية احتياطية للطوارئ",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "kənˈtɪndʒənsi ˈbʌdʒɪt",
+      "ar": "كَنتِندجَنسِي بَدجِت"
+    },
+    "us": {
+      "ipa": "kənˈtɪndʒənsi ˈbədʒɪt",
+      "ar": "كَنتِندجَنسِي بَدجِت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "cost benefit analysis",
+    "meaning": "تحليل التكلفة مقابل العائد",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "ˈkɒst ˈbɛnɪˌfɪt əˈnæləˌsɪs",
+      "ar": "كُست بِنِفِت أَنَالَسِس"
+    },
+    "us": {
+      "ipa": "ˈkɑst ˈbɛnəfɪt əˈnæləsəs",
+      "ar": "كَاست بِنَفِت أَنَالَسَس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "bottleneck removal",
+    "meaning": "إزالة المعوّقات التي تبطّئ الشغل",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "ˈbɒtəlˌnɛk rɪˈmuːvəl",
+      "ar": "بُتَلنِك رِمُوڤَل"
+    },
+    "us": {
+      "ipa": "ˈbɑtəlˌnɛk rɪˈmuvəl",
+      "ar": "بَادَلنِك رِمُوڤَل"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "process standardization",
+    "meaning": "توحيد إجراءات العمل لتقليل الأخطاء",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "ˈprəʊˌsɛs ˌstændədaɪˈzeɪʃən",
+      "ar": "پرُوسِس ستَاندَدَايزِيْشَن"
+    },
+    "us": {
+      "ipa": "ˈprɑˌsɛs stændɝdɪˈzeɪʃən",
+      "ar": "پرَاسِس ستَاندِردِزِيْشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "customer retention",
+    "meaning": "الحفاظ على العملاء الحاليين وتكرار شرائهم",
+    "pos": "noun",
+    "field": "business",
+    "uk": {
+      "ipa": "ˈkʌstəmə rɪˈtɛnʃən",
+      "ar": "كَستَمَه رِتِنشَن"
+    },
+    "us": {
+      "ipa": "ˈkəstəmɝ riˈtɛnʃən",
+      "ar": "كَستَمِر رِيتِنشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "total_words": 13326,
+  "total_words": 13395,
   "total_goal": 12050,
   "tracks": [
     {
@@ -56,31 +56,31 @@
       "id": "business",
       "name": "البيزنس",
       "goal": 500,
-      "count": 505,
+      "count": 529,
       "needs_review": 35,
       "unreviewed_meanings": 0,
       "file": "data/tracks/business.json",
-      "bytes": 148889
+      "bytes": 157291
     },
     {
       "id": "hr",
       "name": "الوظيفة والـ HR",
       "goal": 400,
-      "count": 402,
-      "needs_review": 42,
+      "count": 421,
+      "needs_review": 43,
       "unreviewed_meanings": 0,
       "file": "data/tracks/hr.json",
-      "bytes": 120100
+      "bytes": 126270
     },
     {
       "id": "interviews",
       "name": "المقابلات",
       "goal": 400,
-      "count": 403,
-      "needs_review": 23,
+      "count": 429,
+      "needs_review": 25,
       "unreviewed_meanings": 0,
       "file": "data/tracks/interviews.json",
-      "bytes": 130145
+      "bytes": 138823
     },
     {
       "id": "medical",

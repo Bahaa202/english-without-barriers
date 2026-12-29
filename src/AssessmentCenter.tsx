@@ -198,7 +198,7 @@ function generateExam(mode: "quick" | "mini" | "comprehensive", words: TrackWord
   ]);
 }
 
-export default function AssessmentCenter() {
+export default function AssessmentCenter({ onOpenGrammarLesson }: { onOpenGrammarLesson?: (lessonId: string) => void } = {}) {
   const [selectedTrack, setSelectedTrack] = useState("all");
   const [loading, setLoading] = useState(false);
   const [loadError, setLoadError] = useState<string | null>(null);
@@ -414,12 +414,29 @@ export default function AssessmentCenter() {
             <div className="assess-weak">
               <h3>الموضوعات التي تحتاج مراجعة</h3>
               <ul>
-                {last.weakTopics.map(w => (
-                  <li key={w.topic}>
-                    <span>{w.topic}</span>
-                    <span className="pill warn-pill">أخطأت في {w.missed} من {w.total}</span>
-                  </li>
-                ))}
+                {last.weakTopics.map(w => {
+                  const lessonMatch = w.topic.startsWith("قاعدة: ")
+                    ? GRAMMAR_LESSONS.find(l => `قاعدة: ${l.title}` === w.topic)
+                    : undefined;
+                  return (
+                    <li key={w.topic}>
+                      <span>{w.topic}</span>
+                      <div style={{ display: "inline-flex", flexWrap: "wrap", alignItems: "center", gap: "0.4rem" }}>
+                        <span className="pill warn-pill">أخطأت في {w.missed} من {w.total}</span>
+                        {lessonMatch && onOpenGrammarLesson && (
+                          <button
+                            type="button"
+                            className="btn-ghost"
+                            style={{ width: "auto", margin: 0, padding: "0.26rem 0.65rem", fontSize: "0.78rem" }}
+                            onClick={() => onOpenGrammarLesson(lessonMatch.id)}
+                          >
+                            راجع الدرس ←
+                          </button>
+                        )}
+                      </div>
+                    </li>
+                  );
+                })}
               </ul>
             </div>
           )}
@@ -431,12 +448,12 @@ export default function AssessmentCenter() {
             <button type="button" className="btn-ghost" onClick={() => setMode(null)}>
               رجوع لمركز الاختبارات
             </button>
-            <button type="button" className="btn-ghost" onClick={() => { setShowReview(r => !r); setOnlyWrong(false); }}>
-              {showReview && !onlyWrong ? "إخفاء مراجعة الإجابات" : "عرض مراجعة كل الإجابات"}
+            <button type="button" className="btn-ghost" onClick={() => { setShowReview(r => (onlyWrong ? true : !r)); setOnlyWrong(false); }}>
+              {showReview && !onlyWrong ? "إخفاء المراجعة" : "عرض كل الإجابات"}
             </button>
             {score < questions.length && (
-              <button type="button" className="btn-ghost" onClick={() => { setShowReview(true); setOnlyWrong(w => !w); }}>
-                {showReview && onlyWrong ? "عرض الكل" : `راجع أخطاءك فقط (${questions.length - score})`}
+              <button type="button" className="btn-ghost" onClick={() => { setShowReview(r => (onlyWrong ? !r : true)); setOnlyWrong(true); }}>
+                {showReview && onlyWrong ? "إخفاء الأخطاء" : `راجع أخطاءك فقط (${questions.length - score})`}
               </button>
             )}
           </div>

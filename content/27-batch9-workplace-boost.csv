@@ -1,0 +1,70 @@
+word,meaning,pos,field
+background verification,التحقق من الخلفية والخبرات السابقة,noun,hr
+job requisition,طلب تعيين وظيفة جديدة معتمد,noun,hr
+headcount plan,خطة أعداد الموظفين المطلوبة,noun,hr
+talent pipeline,مخزون الكفاءات والمرشحين المحتملين,noun,hr
+role clarity,وضوح مهام ومسؤوليات الدور الوظيفي,noun,hr
+span of control,نطاق الإشراف (عدد المرؤوسين للمدير),noun,hr
+compensation package,حزمة الراتب والمزايا الكاملة,noun,hr
+allowances,بدلات مالية (مواصلات أو سكن),noun,hr
+direct deposit,تحويل الراتب مباشرة للحساب البنكي,noun,hr
+performance appraisal,تقييم أداء سنوي أو نصف سنوي,noun,hr
+self evaluation,تقييم ذاتي يكتبه الموظف,noun,hr
+probationary period,فترة تجربة واختبار للموظف الجديد,noun,hr
+harassment policy,سياسة منع التحرش والمضايقات,noun,hr
+onboarding buddy,زميل موجّه لمساعدة الموظف الجديد,noun,hr
+employee engagement,ارتباط وتحفيز الموظفين بالعمل,noun,hr
+retention rate,معدل الاحتفاظ بالموظفين,noun,hr
+turnover cost,تكلفة دوران واستقالة الموظفين,noun,hr
+garden leave,فترة إخطار مدفوعة بدون حضور,noun,hr
+clearance form,استمارة إخلاء طرف,noun,hr
+icebreaker,سؤال تمهيدي خفيف لكسر التوتر,noun,interviews
+opening statement,جملة افتتاحية قوية في المقابلة,noun,interviews
+transition story,سبب مقنع لانتقالك من وظيفة لأخرى,noun,interviews
+employment gap,فجوة زمنية بدون عمل في السيرة,noun,interviews
+greatest achievement,أبرز إنجاز تفخر به في شغلك,noun,interviews
+measurable outcome,نتيجة رقمية قابلة للقياس,noun,interviews
+star framework,أسلوب الإجابة (موقف–مهمة–إجراء–نتيجة),noun,interviews
+situational prompt,سؤال افتراضي (لو حصل كذا هتعمل إيه؟),noun,interviews
+behavioral prompt,سؤال عن موقف حقيقي عدّى عليك,noun,interviews
+curveball question,سؤال مفاجئ غير متوقع,noun,interviews
+follow up probe,سؤال استكمالي للتأكد من العمق,noun,interviews
+vocal clarity,وضوح مخارج الحروف ونبرة الصوت,noun,interviews
+rambling,الاسترسال والإطالة المملة في الكلام,noun,interviews
+ownership mentality,عقلية المبادرة وحل المشكلة كأنها شغلك,noun,interviews
+cross functional work,شغل مشترك بين أقسام مختلفة,noun,interviews
+cultural alignment,توافق قيمك مع ثقافة الشركة,noun,interviews
+take home assignment,مهمة عملية منزلية لتقييم مستواك,noun,interviews
+whiteboard round,جولة تصميم وحل مشكلات على السبورة,noun,interviews
+panel evaluation,تقييم مشترك من عدة محاورين,noun,interviews
+hiring manager call,مكالمة مدير القسم المباشر,noun,interviews
+salary expectations,توقعاتك للراتب عند السؤال,noun,interviews
+reference contact,بيانات شخص مرجعي للتوصية,noun,interviews
+thank you email,إيميل شكر مهذب بعد المقابلة,noun,interviews
+verbal offer,عرض عمل شفهي مبدئي,noun,interviews
+written offer,عرض عمل مكتوب ورسمي,noun,interviews
+negotiation leverage,نقاط قوة تفاوضية (خبرة أو عرض آخر),noun,interviews
+revenue stream,مصدر دخل / إيراد للشركة,noun,business
+cost structure,هيكل التكاليف الأساسية والمتغيرة,noun,business
+fixed costs,تكاليف ثابتة لا تتغير مع الإنتاج,noun,business
+variable costs,تكاليف متغيرة ترتبط بحجم المبيعات,noun,business
+break even point,نقطة التعادل (لا ربح ولا خسارة),noun,business
+operating income,الدخل التشغيلي قبل الضرائب والفوائد,noun,business
+cash runway,المدة التي يكفيها السيولة لتشغيل الشركة,noun,business
+accounts payable,حسابات الموردين المستحقة الدفع,noun,business
+accounts receivable,مستحقات العملاء لدى الشركة,noun,business
+cash flow forecast,توقعات التدفقات النقدية القادمة,noun,business
+quarterly review,مراجعة أداء ربع سنوية,noun,business
+competitive advantage,ميزة تنافسية صعبة التقليد,noun,business
+non disclosure agreement,اتفاقية عدم إفشاء وسرية (NDA),noun,business
+memorandum of understanding,مذكرة تفاهم مبدئية (MOU),noun,business
+milestone sign off,اعتماد رسمي لإتمام مرحلة,noun,business
+stakeholder mapping,تحديد وتحليل أصحاب المصلحة,noun,business
+action items,مهام تنفيذية محددة بمسؤول وموعد,noun,business
+escalation path,مسار تصعيد المشكلات للإدارة العليا,noun,business
+mitigation plan,خطة تخفيف وتفادي المخاطر,noun,business
+contingency budget,ميزانية احتياطية للطوارئ,noun,business
+cost benefit analysis,تحليل التكلفة مقابل العائد,noun,business
+bottleneck removal,إزالة المعوّقات التي تبطّئ الشغل,noun,business
+process standardization,توحيد إجراءات العمل لتقليل الأخطاء,noun,business
+customer retention,الحفاظ على العملاء الحاليين وتكرار شرائهم,noun,business

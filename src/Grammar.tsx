@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Toast from "./Toast";
 import { SpeedToggle, speakOnce, speakTwice, useSpeechRate } from "./speechRate";
 
@@ -922,18 +922,39 @@ function loadPassedIds(): string[] {
   return [];
 }
 
-export default function Grammar() {
+type GrammarProps = {
+  initialLessonId?: string | null;
+  onConsumeInitial?: () => void;
+};
+
+export default function Grammar({ initialLessonId, onConsumeInitial }: GrammarProps = {}) {
   const [passedIds, setPassedIds] = useState<string[]>(loadPassedIds);
   const [readDone, setReadDone] = useState<string[]>(() => {
     try { return JSON.parse(localStorage.getItem("grammar_read") ?? "[]"); }
     catch { return []; }
   });
-  const [open, setOpen] = useState<number | null>(null);
+  const [open, setOpen] = useState<number | null>(() => {
+    if (!initialLessonId) return null;
+    const idx = lessons.findIndex(l => l.id === initialLessonId);
+    return idx >= 0 ? idx : null;
+  });
   const [picks, setPicks] = useState<Record<number, string>>({});
   const [score, setScore] = useState<number | null>(null);
   const [toastMsg, setToastMsg] = useState<string | null>(null);
   const [videoOpen, setVideoOpen] = useState(false);
   const [speed, setSpeed] = useSpeechRate();
+
+  useEffect(() => {
+    if (!initialLessonId) return;
+    const idx = lessons.findIndex(l => l.id === initialLessonId);
+    if (idx >= 0) {
+      setOpen(idx);
+      setPicks({});
+      setScore(null);
+      setVideoOpen(false);
+    }
+    onConsumeInitial?.();
+  }, [initialLessonId, onConsumeInitial]);
 
   const levels = ["A1", "A2", "B1", "B2", "C1", "C2"] as const;
   const passedSet = new Set(passedIds);

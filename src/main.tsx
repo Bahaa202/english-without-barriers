@@ -129,6 +129,7 @@ function getInitialTheme(): "light" | "dark" {
 
 function Root() {
   const [tab, setTab] = useState("words");
+  const [jumpLessonId, setJumpLessonId] = useState<string | null>(null);
   const [theme, setTheme] = useState<"light" | "dark">(getInitialTheme);
   const [showAbout, setShowAbout] = useState(false);
 
@@ -140,7 +141,14 @@ function Root() {
   }
 
   function open(id: string) {
+    setJumpLessonId(null);
     setTab(id);
+  }
+
+  function openGrammarLesson(lessonId: string) {
+    setJumpLessonId(lessonId);
+    setTab("grammar");
+    window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
   return (
@@ -193,11 +201,16 @@ function Root() {
 
       {tab === "pronunciation" && <Pronunciation />}
 
-      {tab === "grammar" && <Grammar />}
+      {tab === "grammar" && (
+        <Grammar
+          initialLessonId={jumpLessonId}
+          onConsumeInitial={() => setJumpLessonId(null)}
+        />
+      )}
 
       {tab === "interview" && <InterviewSim />}
 
-      {tab === "quiz" && <AssessmentCenter />}
+      {tab === "quiz" && <AssessmentCenter onOpenGrammarLesson={openGrammarLesson} />}
 
       <footer className="site-footer" aria-label="مصادر المنصة والتراخيص">
         <p>
