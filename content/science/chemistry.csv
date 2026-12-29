@@ -1,0 +1,70 @@
+word,meaning,pos,field,subspecialty
+molecule,جُزيء,noun,science,chemistry
+compound,مركّب كيميائي,noun,science,chemistry
+mixture,خليط / مزيج,noun,science,chemistry
+element,عنصر كيميائي,noun,science,chemistry
+periodic table,الجدول الدوري,noun,science,chemistry
+valence,تكافؤ العنصر,noun,science,chemistry
+covalent bond,رابطة تساهمية,noun,science,chemistry
+ionic bond,رابطة أيونية,noun,science,chemistry
+metallic bond,رابطة فلزية,noun,science,chemistry
+hydrogen bond,رابطة هيدروجينية,noun,science,chemistry
+oxidation,أكسدة,noun,science,chemistry
+reduction,اختزال,noun,science,chemistry
+redox,تفاعل أكسدة واختزال,noun,science,chemistry
+electrolysis,تحليل كهربائي,noun,science,chemistry
+electrolyte,إلكتروليت (محلول موصّل للكهرباء),noun,science,chemistry
+titration,معايرة كيميائية,noun,science,chemistry
+molarity,المولارية (تركيز بالمول/لتر),noun,science,chemistry
+mole,مول (وحدة كمية المادة),noun,science,chemistry
+ph,الأس الهيدروجيني (pH),noun,science,chemistry
+buffer,محلول منظّم (يحفظ ثبات الـ pH),noun,science,chemistry
+alkaline,قلوي / قاعدي,adjective,science,chemistry
+acidic,حمضي,adjective,science,chemistry
+neutralization,تعادل (حمض + قاعدة),noun,science,chemistry
+precipitate,راسب (يتكوّن في محلول),noun,science,chemistry
+solubility,ذوبانية / قابلية الذوبان,noun,science,chemistry
+saturation,تَشبّع المحلول,noun,science,chemistry
+concentration,تركيز,noun,science,chemistry
+dilution,تخفيف المحلول,noun,science,chemistry
+synthesis,تصنيع / تخليق كيميائي,noun,science,chemistry
+decomposition,تفكّك / تحلّل كيميائي,noun,science,chemistry
+reagent,كاشف كيميائي,noun,science,chemistry
+product,ناتج التفاعل,noun,science,chemistry
+reactant,مادة متفاعلة,noun,science,chemistry
+isomer,متشاكه (نفس الصيغة بترتيب مختلف),noun,science,chemistry
+monomer,مونومر (وحدة بناء البوليمر),noun,science,chemistry
+organic,عضوي (مركبات الكربون),adjective,science,chemistry
+inorganic,غير عضوي,adjective,science,chemistry
+aromatic,عطري / أروماتي (حلقة بنزين),adjective,science,chemistry
+hydrophilic,محب للماء,adjective,science,chemistry
+hydrophobic,كاره للماء,adjective,science,chemistry
+polar,قطبي (جزيء),adjective,science,chemistry
+nonpolar,غير قطبي,adjective,science,chemistry
+beaker,كأس مخبري (بيكر),noun,science,chemistry
+flask,دورق مخبري,noun,science,chemistry
+pipette,ماصّة معملية,noun,science,chemistry
+burette,سحّاحة (للمعايرة),noun,science,chemistry
+fume hood,خزانة أبخرة معملية,noun,science,chemistry
+chromatography,الكروماتوجرافي (فصل تحليلي),noun,science,chemistry
+spectroscopy,التحليل الطيفي,noun,science,chemistry
+mass spectrometry,مطيافية الكتلة,noun,science,chemistry
+activation energy,طاقة التنشيط,noun,science,chemistry
+reaction rate,سرعة التفاعل,noun,science,chemistry
+colloid,غروي / محلول غرواني,noun,science,chemistry
+suspension,معلّق (جزيئات غير ذائبة),noun,science,chemistry
+alloy,سبيكة,noun,science,chemistry
+noble gas,غاز خامل / نبيل,noun,science,chemistry
+halogen,هالوجين (مثل الكلور واليود),noun,science,chemistry
+cation,كاتيون (أيون موجب),noun,science,chemistry
+anion,أنيون (أيون سالب),noun,science,chemistry
+sublimation,تسامي (من صلب لغاز مباشرة),noun,science,chemistry
+condensation,تكثّف (من غاز لسائل),noun,science,chemistry
+freezing point,نقطة التجمّد,noun,science,chemistry
+melting point,نقطة الانصهار,noun,science,chemistry
+yield,ناتج / حصيلة التفاعل,noun,science,chemistry
+purity,نقاء المادة,noun,science,chemistry
+impurity,شائبة,noun,science,chemistry
+empirical formula,الصيغة الأولية,noun,science,chemistry
+molecular weight,الوزن الجزيئي,noun,science,chemistry
+avogadro,عدد أفوجادرو (ثابت كيميائي),noun,science,chemistry

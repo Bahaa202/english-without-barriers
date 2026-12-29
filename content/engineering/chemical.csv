@@ -1,0 +1,71 @@
+word,meaning,pos,field,subspecialty
+distillation,تقطير (فصل السوائل باختلاف الغليان),noun,engineering,chemical
+refinery,مصفاة بترول / معمل تكرير,noun,engineering,chemical
+reactor,مفاعل كيميائي,noun,engineering,chemical
+catalyst,عامل حفّاز (يسرّع التفاعل),noun,engineering,chemical
+polymer,بوليمر (جزيئات طويلة كالبلاستيك),noun,engineering,chemical
+polymerization,بلمرة (تكوين البوليمرات),noun,engineering,chemical
+cracking,تكسير حراري أو حفزي للهيدروكربونات,noun,engineering,chemical
+petrochemical,بتروكيماويات,adjective,engineering,chemical
+feedstock,مادة خام مغذية للعملية الصناعية,noun,engineering,chemical
+filtration,ترشيح / فلترة,noun,engineering,chemical
+absorption,امتصاص (غاز داخل سائل),noun,engineering,chemical
+adsorption,امتزاز (التصاق على السطح),noun,engineering,chemical
+desalination,تحلية المياه,noun,engineering,chemical
+reverse osmosis,التناضح العكسي (تحلية),noun,engineering,chemical
+centrifuge,جهاز طرد مركزي,noun,engineering,chemical
+evaporation,تبخير,noun,engineering,chemical
+crystallization,بلورة (تكوين بلورات صلبة),noun,engineering,chemical
+extraction,استخلاص (فصل مادة بمذيب),noun,engineering,chemical
+mass balance,موازنة الكتلة (الداخل = الخارج),noun,engineering,chemical
+energy balance,موازنة الطاقة,noun,engineering,chemical
+stoichiometry,حسابات النسب الكيميائية (ستوكيومتري),noun,engineering,chemical
+yield,مردود / ناتج التفاعل الفعلي,noun,engineering,chemical
+conversion,نسبة التحوّل في التفاعل,noun,engineering,chemical
+selectivity,انتقائية (تكوين الناتج المرغوب),noun,engineering,chemical
+kinetics,حركية التفاعلات الكيميائية,noun,engineering,chemical
+equilibrium,اتزان كيميائي أو حراري,noun,engineering,chemical
+exothermic,طارد للحرارة (تفاعل),adjective,engineering,chemical
+endothermic,ماصّ للحرارة (تفاعل),adjective,engineering,chemical
+corrosion,تآكل وصدأ كيميائي,noun,engineering,chemical
+inhibitor,مانع تآكل أو مثبّط تفاعل,noun,engineering,chemical
+slurry,معلّق كثيف (سائل مع مواد صلبة),noun,engineering,chemical
+emulsion,مستحلب (خليط سائلين غير ممتزجين),noun,engineering,chemical
+solute,المادة المذابة,noun,engineering,chemical
+solvent,المذيب,noun,engineering,chemical
+flammable,قابل للاشتعال,adjective,engineering,chemical
+volatile,متطاير (يتبخر بسرعة),adjective,engineering,chemical
+hazard,مصدر خطر صناعي أو كيميائي,noun,engineering,chemical
+msds,نشرة بيانات السلامة للمواد الكيميائية (SDS/MSDS),noun,engineering,chemical
+pipeline,خط أنابيب نقل النفط/الغاز,noun,engineering,chemical
+wellhead,رأس البئر (بترول أو غاز),noun,engineering,chemical
+drilling,حفر آبار البترول,noun,engineering,chemical
+reservoir,مكمن نفطي أو خزّان,noun,engineering,chemical
+crude oil,نفط خام,noun,engineering,chemical
+natural gas,غاز طبيعي,noun,engineering,chemical
+flaring,حرق الغاز الفائض بأمان في الشعلة,noun,engineering,chemical
+pressure drop,انخفاض الضغط عبر الأنبوب أو المعدة,noun,engineering,chemical
+relief valve,صمام تنفيس أمان للضغط,noun,engineering,chemical
+separator,فاصل (يفصل النفط والغاز والماء),noun,engineering,chemical
+scrubber,وحدة غسل وتنقية الغازات,noun,engineering,chemical
+effluent,مخلفات سائلة مصرفة (مياه صرف صناعي),noun,engineering,chemical
+emissions,انبعاثات غازية,noun,engineering,chemical
+batch process,عملية إنتاج بالدفعات,noun,engineering,chemical
+continuous process,عملية إنتاج مستمرة,noun,engineering,chemical
+scale up,تكبير العملية من المعمل للمصنع,verb,engineering,chemical
+pilot plant,محطة تجريبية مصغّرة,noun,engineering,chemical
+heat duty,الحمل الحراري المطلوب,noun,engineering,chemical
+flash point,نقطة الوميض (أدنى حرارة اشتعال أبخرة),noun,engineering,chemical
+boiling point,درجة الغليان,noun,engineering,chemical
+vapor pressure,ضغط البخار,noun,engineering,chemical
+pfd,مخطط تدفق العمليات (PFD),noun,engineering,chemical
+pid diagram,مخطط الأنابيب والأجهزة الدقيقة (P&ID),noun,engineering,chemical
+instrument,جهاز قياس وتحكم صناعي,noun,engineering,chemical
+flowmeter,مقياس معدل التدفق,noun,engineering,chemical
+thermocouple,مزدوج حراري (حساس حرارة),noun,engineering,chemical
+process safety,سلامة العمليات الصناعية,noun,engineering,chemical
+hazop,دراسة مخاطر التشغيل (HAZOP),noun,engineering,chemical
+catalyst bed,طبقة الحفّاز داخل المفاعل,noun,engineering,chemical
+fractionation,تقطير تجزيئي (فصل مشتقات البترول),noun,engineering,chemical
+hydrocarbon,هيدروكربون,noun,engineering,chemical
+desulfurization,إزالة الكبريت (من الوقود),noun,engineering,chemical

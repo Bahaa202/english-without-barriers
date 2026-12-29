@@ -53,6 +53,24 @@ function loadSaved(): string[] {
   catch { return []; }
 }
 
+const SUBTRACK_DESCRIPTIONS: Record<string, { title: string; note: string; aria: string }> = {
+  medical: {
+    title: "المجال الطبي (7 تخصصات):",
+    note: "(لأغراض تعليم اللغة الإنجليزية فقط وليس للاستشارة أو التشخيص الطبي.)",
+    aria: "التخصصات الطبية",
+  },
+  engineering: {
+    title: "المجال الهندسي (7 تخصصات):",
+    note: "(مرجع لتعلّم المصطلحات الهندسية بالإنجليزية فقط وليس استشارة هندسية أو كود تصميم.)",
+    aria: "التخصصات الهندسية",
+  },
+  science: {
+    title: "المجال العلمي (6 تخصصات):",
+    note: "(مرجع لتعلّم المصطلحات العلمية والأكاديمية لطلبة الكليات والباحثين.)",
+    aria: "التخصصات العلمية",
+  },
+};
+
 export default function App() {
   const [manifest, setManifest] = useState<TracksManifest | null>(null);
   const [loadedTracks, setLoadedTracks] = useState<Record<string, Word[]>>({});
@@ -61,10 +79,10 @@ export default function App() {
   const [error, setError] = useState(false);
   const [query, setQuery] = useState("");
   const [field, setField] = useState("all-specialist");
-  const [medIndex, setMedIndex] = useState<MedIndex | null>(null);
-  const [medSub, setMedSub] = useState("all");
-  const [loadedMedSubs, setLoadedMedSubs] = useState<Record<string, Word[]>>({});
-  const loadingMedRef = useRef<Set<string>>(new Set());
+  const [subIndexes, setSubIndexes] = useState<Record<string, MedIndex>>({});
+  const [activeSub, setActiveSub] = useState("all");
+  const [loadedSubs, setLoadedSubs] = useState<Record<string, Word[]>>({});
+  const loadingSubRef = useRef<Set<string>>(new Set());
   const [speed, setSpeed] = useSpeechRate();
   const [reviewedOnly, setReviewedOnly] = useState(false);
   const [saved, setSaved] = useState(loadSaved);
@@ -85,24 +103,25 @@ export default function App() {
     }
   }
 
-  async function ensureMedSub(sub: MedSubMeta) {
-    if (loadedMedSubs[sub.id] || loadingMedRef.current.has(sub.id)) return;
-    loadingMedRef.current.add(sub.id);
+  async function ensureSub(trackId: string, sub: MedSubMeta) {
+    const key = `${trackId}:${sub.id}`;
+    if (loadedSubs[key] || loadingSubRef.current.has(key)) return;
+    loadingSubRef.current.add(key);
     setLoadingTrack(true);
     try {
       const r = await fetch(`${import.meta.env.BASE_URL}${sub.file}`);
-      if (!r.ok) throw new Error("med sub fetch failed");
+      if (!r.ok) throw new Error("subtrack fetch failed");
       const data = (await r.json()) as Word[];
-      setLoadedMedSubs(prev => ({ ...prev, [sub.id]: data }));
+      setLoadedSubs(prev => ({ ...prev, [key]: data }));
     } catch {
       setError(true);
     } finally {
-      loadingMedRef.current.delete(sub.id);
+      loadingSubRef.current.delete(key);
       setLoadingTrack(false);
     }
   }
 
-  // Fast initial paint: fetch tiny index.json + compact specialist tracks (~270 KB total), lazy-load `general.json` (~1.2 MB) on demand.
+  // Fast initial paint: fetch tiny index.json + compact specialist tracks, lazy-load `general.json` on demand.
   useEffect(() => {
     let alive = true;
     (async () => {
@@ -124,28 +143,31 @@ export default function App() {
     return () => { alive = false; };
   }, []);
 
-  // Load the small medical sub-specialty index when entering the medical track
+  const currentTrackMeta = manifest?.tracks.find(t => t.id === field);
+  const hasSubtracks = Boolean(currentTrackMeta?.subtracks_index);
+
+  // Load the small sub-specialty index when entering medical, engineering, or science
   useEffect(() => {
-    if (field !== "medical") {
-      if (medSub !== "all") setMedSub("all");
+    if (!hasSubtracks || !currentTrackMeta?.subtracks_index) {
+      if (activeSub !== "all") setActiveSub("all");
       return;
     }
-    if (medIndex) return;
+    if (subIndexes[currentTrackMeta.id]) return;
     let alive = true;
-    const medTrack = manifest?.tracks.find(t => t.id === "medical");
-    const subUrl = medTrack?.subtracks_index ?? "data/tracks/medical/index.json";
+    const tid = currentTrackMeta.id;
+    const subUrl = currentTrackMeta.subtracks_index;
     (async () => {
       try {
         const r = await fetch(`${import.meta.env.BASE_URL}${subUrl}`);
         if (!r.ok) return;
         const mi = (await r.json()) as MedIndex;
-        if (alive) setMedIndex(mi);
+        if (alive) setSubIndexes(prev => ({ ...prev, [tid]: mi }));
       } catch {
-        // Fallback smoothly to combined medical track if sub-index fails
+        // Fallback smoothly to combined track if sub-index fails
       }
     })();
     return () => { alive = false; };
-  }, [field, manifest, medIndex, medSub]);
+  }, [hasSubtracks, currentTrackMeta, subIndexes, activeSub]);
 
   // Lazy-load `general.json` when the user explicitly selects General, All Words, or types a search query
   useEffect(() => {
@@ -165,16 +187,17 @@ export default function App() {
 
   const allLoadedWords = Object.values(loadedTracks).flat();
   const totalWords = manifest?.total_words ?? allLoadedWords.length;
-  const totalGoal = manifest?.total_goal ?? 10800;
+  const totalGoal = manifest?.total_goal ?? 12050;
+  const subKey = `${field}:${activeSub}`;
 
   const baseWords =
-    field === "medical" && medSub !== "all"
-      ? (loadedMedSubs[medSub] ?? (loadedTracks.medical ?? []).filter(w => w.subspecialty === medSub))
+    hasSubtracks && activeSub !== "all"
+      ? (loadedSubs[subKey] ?? (loadedTracks[field] ?? []).filter(w => w.subspecialty === activeSub))
       : allLoadedWords;
 
   const shown = baseWords.filter(w => {
     const matchField =
-      field === "medical" && medSub !== "all"
+      hasSubtracks && activeSub !== "all"
         ? true
         : field === "all" ||
           (field === "all-specialist" ? w.field !== "general" : w.field === field);
@@ -184,6 +207,9 @@ export default function App() {
     const q = query.toLowerCase();
     return w.word.toLowerCase().includes(q) || w.meaning.includes(query);
   });
+
+  const activeSubIndex = hasSubtracks ? subIndexes[field] : undefined;
+  const activeSubInfo = SUBTRACK_DESCRIPTIONS[field];
 
   return (
     <main dir="rtl">
@@ -198,12 +224,12 @@ export default function App() {
         <h1>إتقان أكاديمي</h1>
         <p className="hero-en" dir="ltr">English Without Barriers — Learn. Speak. Work. Succeed.</p>
         <p className="hero-sub">
-          منصة خيرية مجانية لتعلّم إنجليزي الشغل والمجال الطبي بنطق بريطاني وأمريكي واضح، مريحة للعين وسريعة على أي جهاز.
+          منصة خيرية مجانية لتعلّم إنجليزي الشغل والمجال الطبي والهندسي والعلمي بنطق بريطاني وأمريكي واضح، مريحة للعين وسريعة على أي جهاز.
         </p>
         <div className="hero-stats" aria-label="ملخص التقدم والمنصة">
           <span>حفظت <strong>{saved.length}</strong> / <strong>{totalWords}</strong> كلمة</span>
           <span className="hero-dot" aria-hidden="true" />
-          <span><strong>9</strong> مسارات (<strong>7</strong> تخصصات طبية)</span>
+          <span><strong>{manifest?.tracks.length ?? 11}</strong> مسارات (<strong>7</strong> طبية · <strong>7</strong> هندسية · <strong>6</strong> علمية)</span>
           <span className="hero-dot" aria-hidden="true" />
           <span>مجاني ويعمل أوفلاين</span>
         </div>
@@ -214,12 +240,12 @@ export default function App() {
         {(() => {
           const specialistTracks = manifest ? manifest.tracks.filter(t => t.id !== "general") : [];
           const specCount = specialistTracks.reduce((s, t) => s + t.count, 0);
-          const specGoal = specialistTracks.reduce((s, t) => s + t.goal, 0) || 5800;
+          const specGoal = specialistTracks.reduce((s, t) => s + t.goal, 0) || 6650;
           return (
             <button
               className={field === "all-specialist" ? "active" : ""}
-              title="يجمع كل كلمات الـ 8 مسارات المتخصصة (العمل + الطب) بدون الكلمات العامة"
-              onClick={() => { setField("all-specialist"); setLimit(60); }}
+              title="يجمع كل كلمات المسارات المتخصصة (العمل + الطب + الهندسة + العلوم) بدون الكلمات العامة"
+              onClick={() => { setField("all-specialist"); setActiveSub("all"); setLimit(60); }}
             >
               <b>كل المسارات المتخصصة</b>
               <small>
@@ -233,7 +259,7 @@ export default function App() {
         <button
           className={field === "all" ? "active" : ""}
           title="يعرض كل الكلمات المتخصصة بالإضافة إلى الكلمات العامة (general)"
-          onClick={() => { setField("all"); setLimit(60); }}
+          onClick={() => { setField("all"); setActiveSub("all"); setLimit(60); }}
         >
           <b>القاموس كامل (مع العام)</b>
           <small dir="ltr">{totalWords} / {totalGoal}</small>
@@ -244,7 +270,7 @@ export default function App() {
           <button
             key={t.id}
             className={field === t.id ? "active" : ""}
-            onClick={() => { setField(field === t.id ? "all-specialist" : t.id); setMedSub("all"); setLimit(60); }}
+            onClick={() => { setField(field === t.id ? "all-specialist" : t.id); setActiveSub("all"); setLimit(60); }}
           >
             <b>{t.name}</b>
             <small dir="ltr">{t.count} / {t.goal}</small>
@@ -253,29 +279,29 @@ export default function App() {
         ))}
       </nav>
 
-      {field === "medical" && (
+      {hasSubtracks && activeSubInfo && (
         <div className="med-panel">
           <p>
-            <strong>المجال الطبي:</strong> اختار تخصصك مباشرة من تحت لتصفية الكلمات (كل تخصص في ملف JSON وCSV مستقل).
-            {" "}<em>(لأغراض تعليم اللغة الإنجليزية فقط وليس للاستشارة أو التشخيص الطبي.)</em>
+            <strong>{activeSubInfo.title}</strong> اختار تخصصك مباشرة من تحت لتصفية الكلمات (كل تخصص في ملف JSON وCSV مستقل).
+            {" "}<em>{activeSubInfo.note}</em>
           </p>
-          {medIndex && (
-            <nav className="subtrack-chips" aria-label="التخصصات الطبية">
+          {activeSubIndex && (
+            <nav className="subtrack-chips" aria-label={activeSubInfo.aria}>
               <button
-                className={medSub === "all" ? "active" : ""}
-                onClick={() => { setMedSub("all"); setLimit(60); }}
+                className={activeSub === "all" ? "active" : ""}
+                onClick={() => { setActiveSub("all"); setLimit(60); }}
               >
                 <span>الكل</span>
-                <small dir="ltr">{medIndex.total_words}</small>
+                <small dir="ltr">{activeSubIndex.total_words}</small>
               </button>
-              {medIndex.specialties.map(s => (
+              {activeSubIndex.specialties.map(s => (
                 <button
                   key={s.id}
-                  className={medSub === s.id ? "active" : ""}
+                  className={activeSub === s.id ? "active" : ""}
                   onClick={() => {
-                    setMedSub(s.id);
+                    setActiveSub(s.id);
                     setLimit(60);
-                    void ensureMedSub(s);
+                    void ensureSub(field, s);
                   }}
                 >
                   <span>{s.name}</span>

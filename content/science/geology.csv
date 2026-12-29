@@ -1,0 +1,71 @@
+word,meaning,pos,field,subspecialty
+crust,القشرة الأرضية,noun,science,geology
+mantle,وشاح الأرض (الستار),noun,science,geology
+core,لبّ الأرض,noun,science,geology
+lithosphere,الغلاف الصخري,noun,science,geology
+tectonic plate,صفيحة تكتونية,noun,science,geology
+seismic,زلزالي,adjective,science,geology
+epicenter,المركز السطحي للزلزال,noun,science,geology
+fault,صدع / فالق أرضي,noun,science,geology
+fold,طيّة صخرية,noun,science,geology
+stratum,طبقة صخرية (جمعها strata),noun,science,geology
+stratigraphy,علم الطبقات الصخرية,noun,science,geology
+sedimentary,رسوبي (صخر),adjective,science,geology
+igneous,ناري (صخر بركاني/جوفي),adjective,science,geology
+metamorphic,متحوّل (صخر),adjective,science,geology
+magma,ماجما / صهارة تحت الأرض,noun,science,geology
+lava,حمم بركانية على السطح,noun,science,geology
+volcano,بركان,noun,science,geology
+basalt,بازلت (صخر ناري داكن),noun,science,geology
+granite,جرانيت,noun,science,geology
+limestone,حجر جيري,noun,science,geology
+sandstone,حجر رملي,noun,science,geology
+shale,طفل / صخر طيني,noun,science,geology
+quartz,كوارتز (معدن),noun,science,geology
+feldspar,فلسبار (معدن),noun,science,geology
+mineral,معدن طبيعي,noun,science,geology
+ore,خام معدني,noun,science,geology
+crystal,بلّورة,noun,science,geology
+hardness,صلادة المعدن (مقياس موهس),noun,science,geology
+cleavage,انفصام (طريقة انكسار المعدن),noun,science,geology
+luster,بريق المعدن,noun,science,geology
+fossil,أحفورة / حفرية,noun,science,geology
+paleontology,علم الحفريات,noun,science,geology
+erosion,تعرية ونحت الصخور,noun,science,geology
+weathering,تجوية (تفتّت الصخور بالعوامل الجوية),noun,science,geology
+deposition,ترسيب,noun,science,geology
+sediment,رواسب,noun,science,geology
+alluvial,غريني / طميي (رواسب الأنهار),adjective,science,geology
+delta,دلتا نهرية,noun,science,geology
+aquifer,خزان مياه جوفية,noun,science,geology
+water table,منسوب المياه الجوفية,noun,science,geology
+porosity,مسامية الصخر,noun,science,geology
+permeability,نفاذية الصخر للسوائل,noun,science,geology
+karst,تضاريس كارستية (مذابة من الحجر الجيري),noun,science,geology
+glacier,نهر جليدي,noun,science,geology
+dune,كثيب رملي,noun,science,geology
+canyon,وادي عميق / خانق,noun,science,geology
+cliff,جرف صخري,noun,science,geology
+landslide,انهيار أرضي,noun,science,geology
+subsidence,هبوط أرضي تدريجي,noun,science,geology
+geophysics,جيوفيزياء,noun,science,geology
+geochemistry,جيوكيمياء,noun,science,geology
+radiometric,تأريخ إشعاعي للصخور,adjective,science,geology
+outcrop,مكشف صخري على السطح,noun,science,geology
+core sample,عيّنة أسطوانية من باطن الأرض,noun,science,geology
+bedding,تطبّق الصخور,noun,science,geology
+unconformity,عدم توافق طبقي,noun,science,geology
+basin,حوض ترسيبي أو مائي,noun,science,geology
+rift,أخدود / صدع عظيم,noun,science,geology
+subduction,اندساس صفيحة تحت أخرى,noun,science,geology
+tremor,هزّة أرضية خفيفة,noun,science,geology
+seismograph,جهاز قياس الزلازل,noun,science,geology
+bedrock,صخر الأساس الصلب,noun,science,geology
+topography,طبوغرافيا (تضاريس الأرض),noun,science,geology
+contour map,خريطة كنتورية,noun,science,geology
+mineralogy,علم المعادن,noun,science,geology
+petrology,علم الصخور,noun,science,geology
+salinity,ملوحة,noun,science,geology
+geothermal,طاقة حرارية جوفية,adjective,science,geology
+sinkhole,حفرة خسف أرضية,noun,science,geology
+quarry,محجر,noun,science,geology

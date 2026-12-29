@@ -1,0 +1,71 @@
+word,meaning,pos,field,subspecialty
+algebra,علم الجبر,noun,science,mathematics
+calculus,التفاضل والتكامل,noun,science,mathematics
+geometry,الهندسة الرياضية,noun,science,mathematics
+trigonometry,حساب المثلثات,noun,science,mathematics
+probability,الاحتمالات,noun,science,mathematics
+statistics,علم الإحصاء,noun,science,mathematics
+equation,معادلة,noun,science,mathematics
+inequality,متباينة,noun,science,mathematics
+variable,متغيّر,noun,science,mathematics
+coefficient,معامل (العدد المضروب في المتغير),noun,science,mathematics
+polynomial,كثيرة حدود,noun,science,mathematics
+quadratic,تربيعي (من الدرجة الثانية),adjective,science,mathematics
+exponent,أُس / قوة,noun,science,mathematics
+logarithm,لوغاريتم,noun,science,mathematics
+derivative,مشتقة (تفاضل),noun,science,mathematics
+integral,تكامل,noun,science,mathematics
+limit,نهاية (في التفاضل),noun,science,mathematics
+matrix,مصفوفة رياضية,noun,science,mathematics
+determinant,محدّد المصفوفة,noun,science,mathematics
+eigenvalue,قيمة ذاتية (للمصفوفة),noun,science,mathematics
+vector space,فضاء متّجهي,noun,science,mathematics
+linear,خطي,adjective,science,mathematics
+theorem,نظرية مُبرهنة,noun,science,mathematics
+lemma,نظرية مساعدة,noun,science,mathematics
+proof,برهان رياضي,noun,science,mathematics
+axiom,مُسلّمة (بديهية),noun,science,mathematics
+numerator,البسط (أعلى الكسر),noun,science,mathematics
+denominator,المقام (أسفل الكسر),noun,science,mathematics
+fraction,كسر رياضي,noun,science,mathematics
+integer,عدد صحيح,noun,science,mathematics
+prime number,عدد أوّلي,noun,science,mathematics
+ratio,نسبة,noun,science,mathematics
+proportion,تناسب,noun,science,mathematics
+perimeter,محيط الشكل,noun,science,mathematics
+radius,نصف القطر,noun,science,mathematics
+diameter,القطر الكامل,noun,science,mathematics
+circumference,محيط الدائرة,noun,science,mathematics
+chord,وتر في دائرة,noun,science,mathematics
+tangent,مماس / ظل الزاوية (tan),noun,science,mathematics
+sine,جيب الزاوية (sin),noun,science,mathematics
+cosine,جيب تمام الزاوية (cos),noun,science,mathematics
+asymptote,خط مقارب (للمنحنى),noun,science,mathematics
+gradient,ميل / انحدار الدالة,noun,science,mathematics
+mean,المتوسط الحسابي,noun,science,mathematics
+median,الوسيط,noun,science,mathematics
+mode,المنوال (الأكثر تكرارًا),noun,science,mathematics
+variance,التباين الإحصائي,noun,science,mathematics
+standard deviation,الانحراف المعياري,noun,science,mathematics
+distribution,توزيع احتمالي,noun,science,mathematics
+normal distribution,التوزيع الطبيعي (الجرس),noun,science,mathematics
+correlation,ارتباط إحصائي,noun,science,mathematics
+regression,انحدار إحصائي (تحليل العلاقة),noun,science,mathematics
+hypothesis,فرضية إحصائية أو علمية,noun,science,mathematics
+p value,القيمة الاحتمالية (p-value),noun,science,mathematics
+confidence interval,فترة الثقة الإحصائية,noun,science,mathematics
+percentile,مئين / نسبة مئوية ترتيبية,noun,science,mathematics
+outlier,قيمة شاذة بعيدة عن البقية,noun,science,mathematics
+sample size,حجم العيّنة,noun,science,mathematics
+random,عشوائي,adjective,science,mathematics
+permutation,تبديل (مع اعتبار الترتيب),noun,science,mathematics
+combination,توفيق (بدون اعتبار الترتيب),noun,science,mathematics
+factorial,مضروب العدد (!n),noun,science,mathematics
+sequence,متتالية / تسلسل عددي,noun,science,mathematics
+series,متسلسلة (مجموع متتالية),noun,science,mathematics
+convergence,تقارب (لمتتالية أو خوارزمية),noun,science,mathematics
+divergence,تباعد,noun,science,mathematics
+infinity,لانهاية,noun,science,mathematics
+complex number,عدد مركّب (حقيقي + تخيلي),noun,science,mathematics
+differential,تفاضلي,adjective,science,mathematics
+discrete,متقطع / منفصل (رياضيات متقطعة),adjective,science,mathematics

@@ -1,0 +1,69 @@
+word,meaning,pos,field,subspecialty
+climate change,تغيّر المناخ,noun,science,environmental
+greenhouse gas,غاز دفيء (يسبّب الاحتباس الحراري),noun,science,environmental
+carbon footprint,البصمة الكربونية,noun,science,environmental
+deforestation,إزالة الغابات,noun,science,environmental
+desertification,تصحّر الأراضي,noun,science,environmental
+afforestation,تشجير أراضٍ جديدة,noun,science,environmental
+renewable,متجدّد (طاقة أو موارد),adjective,science,environmental
+sustainability,الاستدامة البيئية,noun,science,environmental
+pollutant,ملوّث بيئي,noun,science,environmental
+contamination,تلوّث (ماء أو تربة),noun,science,environmental
+acid rain,أمطار حمضية,noun,science,environmental
+smog,ضباب دخاني,noun,science,environmental
+ozone layer,طبقة الأوزون,noun,science,environmental
+particulate matter,جسيمات دقيقة عالقة بالهواء (PM),noun,science,environmental
+wastewater,مياه الصرف,noun,science,environmental
+sewage,مياه المجاري,noun,science,environmental
+biodegradable,قابل للتحلّل الحيوي,adjective,science,environmental
+compost,سماد عضوي طبيعي (كمبوست),noun,science,environmental
+landfill,مكبّ / مدفن نفايات صحي,noun,science,environmental
+recycling,إعادة تدوير,noun,science,environmental
+e waste,نفايات إلكترونية,noun,science,environmental
+circular economy,الاقتصاد الدائري,noun,science,environmental
+wetland,أرض رطبة / مستنقع بيئي,noun,science,environmental
+watershed,حوض تجميع مياه الأمطار,noun,science,environmental
+eutrophication,إثراء غذائي للمياه (تكاثر الطحالب الضارة),noun,science,environmental
+groundwater,مياه جوفية,noun,science,environmental
+irrigation,ري الأراضي الزراعية,noun,science,environmental
+drip irrigation,الري بالتنقيط,noun,science,environmental
+hydroponics,الزراعة المائية (بدون تربة),noun,science,environmental
+greenhouse,صوبة زراعية / بيت محمي,noun,science,environmental
+fertilizer,سماد زراعي,noun,science,environmental
+pesticide,مبيد آفات,noun,science,environmental
+herbicide,مبيد أعشاب ضارة,noun,science,environmental
+fungicide,مبيد فطريات,noun,science,environmental
+crop rotation,دورة زراعية (تبديل المحاصيل),noun,science,environmental
+soil fertility,خصوبة التربة,noun,science,environmental
+salinization,تمليح التربة,noun,science,environmental
+germination,إنبات البذور,noun,science,environmental
+pollination,تلقيح النباتات,noun,science,environmental
+canopy,الغطاء العلوي للأشجار,noun,science,environmental
+endangered,مهدّد بالانقراض,adjective,science,environmental
+extinction,انقراض,noun,science,environmental
+invasive species,أنواع غازية تضر بالبيئة المحلية,noun,science,environmental
+food security,الأمن الغذائي,noun,science,environmental
+organic farming,زراعة عضوية,noun,science,environmental
+livestock,ماشية / ثروة حيوانية,noun,science,environmental
+aquaculture,استزراع سمكي ومائي,noun,science,environmental
+agroforestry,زراعة حرجية (أشجار مع محاصيل),noun,science,environmental
+mulch,غطاء نباتي لحفظ رطوبة التربة,noun,science,environmental
+tillage,حراثة الأرض,noun,science,environmental
+harvesting,حصاد,noun,science,environmental
+drought,جفاف,noun,science,environmental
+floodplain,سهل فيضي (معرض للغمر),noun,science,environmental
+biosphere,المحيط الحيوي,noun,science,environmental
+biomass,كتلة حيوية (مصدر طاقة),noun,science,environmental
+biofuel,وقود حيوي,noun,science,environmental
+carbon neutral,محايد كربونيًا,adjective,science,environmental
+air quality,جودة الهواء,noun,science,environmental
+noise pollution,تلوث ضوضائي,noun,science,environmental
+environmental impact,الأثر البيئي (تقييم EIA),noun,science,environmental
+remediation,معالجة وتنظيف التربة أو المياه الملوّثة,noun,science,environmental
+ecology,علم البيئة,noun,science,environmental
+microplastic,لدائن دقيقة (ميكروبلاستيك),noun,science,environmental
+leachate,رشاحة نفايات (سائل ملوث من المكب),noun,science,environmental
+humidity,رطوبة الجو,noun,science,environmental
+evapotranspiration,البخر-نتح (فقد الماء من التربة والنبات),noun,science,environmental
+pruning,تقليم الأشجار,noun,science,environmental
+seedling,شتلة / بادرة نباتية,noun,science,environmental

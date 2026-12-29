@@ -1,0 +1,71 @@
+word,meaning,pos,field,subspecialty
+velocity,سرعة متّجهة (بمقدار واتجاه),noun,science,physics
+acceleration,تسارع / عجلة,noun,science,physics
+momentum,كمية الحركة (الزخم),noun,science,physics
+impulse,دَفْع (قوة × زمن),noun,science,physics
+inertia,قصور ذاتي,noun,science,physics
+friction,احتكاك,noun,science,physics
+gravitation,تجاذب / جاذبية كونية,noun,science,physics
+kinetic energy,طاقة حركية,noun,science,physics
+potential energy,طاقة وضع كامنة,noun,science,physics
+work,شغل ميكانيكي,noun,science,physics
+conservation,حفظ (مثل حفظ الطاقة أو الكتلة),noun,science,physics
+equilibrium,اتزان,noun,science,physics
+oscillation,تذبذب / اهتزاز دوري,noun,science,physics
+amplitude,سعة الموجة أو الاهتزاز,noun,science,physics
+wavelength,طول موجي,noun,science,physics
+resonance,رنين,noun,science,physics
+refraction,انكسار الضوء,noun,science,physics
+reflection,انعكاس,noun,science,physics
+diffraction,حيود الموجات,noun,science,physics
+polarization,استقطاب الضوء,noun,science,physics
+dispersion,تشتّت الضوء (تحلّله لألوان),noun,science,physics
+optics,علم البصريات,noun,science,physics
+concave,مقعّر (مرآة أو عدسة),adjective,science,physics
+convex,محدّب (مرآة أو عدسة),adjective,science,physics
+focal length,البعد البؤري,noun,science,physics
+photon,فوتون (كَمّ ضوئي),noun,science,physics
+quantum,كمّي (فيزياء الكم),noun,science,physics
+relativity,النسبية,noun,science,physics
+entropy,الإنتروبيا (مقياس العشوائية الحرارية),noun,science,physics
+enthalpy,المحتوى الحراري (إنثالبي),noun,science,physics
+conduction,توصيل حراري أو كهربائي,noun,science,physics
+convection,انتقال الحرارة بالحمل,noun,science,physics
+radiation,إشعاع,noun,science,physics
+specific heat,الحرارة النوعية,noun,science,physics
+buoyancy,طفو (قوة دفع المائع للأعلى),noun,science,physics
+density,كثافة,noun,science,physics
+viscosity,لزوجة,noun,science,physics
+surface tension,توتر سطحي,noun,science,physics
+magnetic field,مجال مغناطيسي,noun,science,physics
+electric field,مجال كهربائي,noun,science,physics
+flux,فيض (مغناطيسي أو كهربائي),noun,science,physics
+electromagnetism,الكهرومغناطيسية,noun,science,physics
+superconductor,موصل فائق,noun,science,physics
+plasma,بلازما (الحالة الرابعة للمادة),noun,science,physics
+isotope,نظير (ذرة بنفس البروتونات ومختلفة النيوترونات),noun,science,physics
+radioactivity,نشاط إشعاعي,noun,science,physics
+fission,انشطار نووي,noun,science,physics
+fusion,اندماج نووي,noun,science,physics
+proton,بروتون (جسيم موجب),noun,science,physics
+neutron,نيوترون (جسيم متعادل),noun,science,physics
+electron,إلكترون (جسيم سالب),noun,science,physics
+quark,كوارك (جسيم أوّلي),noun,science,physics
+scalar,كمية قياسية (بمقدار فقط),noun,science,physics
+vector,كمية متّجهة (بمقدار واتجاه),noun,science,physics
+trajectory,مسار مقذوف أو جسم متحرك,noun,science,physics
+centripetal,جاذب نحو المركز,adjective,science,physics
+doppler effect,تأثير دوبلر (تغير التردد مع الحركة),noun,science,physics
+angular momentum,كمية الحركة الزاوية,noun,science,physics
+harmonic,توافقي,adjective,science,physics
+vacuum,فراغ,noun,science,physics
+absolute zero,الصفر المطلق (-273.15°م),noun,science,physics
+kelvin,كلفن (وحدة حرارة مطلقة),noun,science,physics
+joule,جول (وحدة طاقة),noun,science,physics
+pascal,باسكال (وحدة ضغط),noun,science,physics
+newton,نيوتن (وحدة قوة),noun,science,physics
+decibel,ديسيبل (وحدة قياس شدة الصوت),noun,science,physics
+astrophysics,الفيزياء الفلكية,noun,science,physics
+mechanics,الميكانيكا,noun,science,physics
+elasticity,مرونة المادة,noun,science,physics
+hydrostatic,هيدروستاتيكي (سوائل ساكنة),adjective,science,physics

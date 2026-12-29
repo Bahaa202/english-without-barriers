@@ -1,0 +1,71 @@
+word,meaning,pos,field,subspecialty
+reinforcement,تسليح (حديد تسليح الخرسانة),noun,engineering,civil
+rebar,أسياخ حديد التسليح,noun,engineering,civil
+formwork,شِدّة خشبية أو معدنية لصب الخرسانة,noun,engineering,civil
+scaffolding,سقالة (لأعمال البناء والارتفاعات),noun,engineering,civil
+footing,قاعدة أساسات,noun,engineering,civil
+excavation,حفر (أعمال الحفر للأساسات),noun,engineering,civil
+backfill,ردم (إعادة ملء الحفر بالتربة),noun,engineering,civil
+compaction,دمك التربة (لزيادة تحملها),noun,engineering,civil
+bearing capacity,قدرة تحمل التربة,noun,engineering,civil
+settlement,هبوط التربة أو المبنى,noun,engineering,civil
+retaining wall,حائط ساند (لمنع انهيار التربة),noun,engineering,civil
+cantilever,كابولي (بروز إنشائي مثبّت من طرف واحد),noun,engineering,civil
+girder,كمرة رئيسية حاملة (معدنية أو خرسانية),noun,engineering,civil
+slab,بلاطة خرسانية (سقف أو أرضية),noun,engineering,civil
+column,عمود إنشائي,noun,engineering,civil
+truss,جملون (هيكل مثلثي خفيف للأسقف والكباري),noun,engineering,civil
+shear,قوة القص,noun,engineering,civil
+bending moment,عزم الانحناء,noun,engineering,civil
+deflection,ترخيم / انحناء تحت الحمل,noun,engineering,civil
+torsion,التواء / عزم الليّ,noun,engineering,civil
+tensile strength,مقاومة الشد,noun,engineering,civil
+compressive strength,مقاومة الضغط,noun,engineering,civil
+curing,معالجة الخرسانة (بالماء بعد الصب),noun,engineering,civil
+slump test,اختبار الهبوط (لقياس تشغيلية الخرسانة),noun,engineering,civil
+aggregate,ركام (رمل وزلط الخرسانة),noun,engineering,civil
+grout,مونة حقن رفيعة (للفراغات والفواصل),noun,engineering,civil
+waterproofing,عزل مائي,noun,engineering,civil
+culvert,بربخ / عبارة مياه تحت الطريق,noun,engineering,civil
+drainage,صرف مياه (سطحي أو جوفي),noun,engineering,civil
+sewerage,شبكة الصرف الصحي,noun,engineering,civil
+embankment,جسر ترابي / ردم مرتفع للطريق,noun,engineering,civil
+pavement,رصف الطريق (أسفلت أو خرسانة),noun,engineering,civil
+asphalt,أسفلت,noun,engineering,civil
+subgrade,طبقة التأسيس (أرضية الطريق),noun,engineering,civil
+subbase,طبقة ما تحت الأساس (للطرق),noun,engineering,civil
+curb,بردورة / حافة الرصيف,noun,engineering,civil
+surveying,مساحة (أعمال الرفع والتوقيع المساحي),noun,engineering,civil
+theodolite,ثيودوليت (جهاز قياس الزوايا المساحية),noun,engineering,civil
+benchmark,روبير / نقطة مرجعية للمناسيب,noun,engineering,civil
+contour,خط كنتور (خط تساوي الارتفاع),noun,engineering,civil
+elevation,منسوب / ارتفاع نقطة,noun,engineering,civil
+gradient,ميل طولي (انحدار طريق أو ماسورة),noun,engineering,civil
+load bearing,حامل للأحمال (حائط أو عنصر إنشائي),adjective,engineering,civil
+dead load,حمل ميت (وزن المنشأ نفسه),noun,engineering,civil
+live load,حمل حي (أشخاص وأثاث ومركبات),noun,engineering,civil
+buckling,انبعاج (التواء مفاجئ لعمود مضغوط),noun,engineering,civil
+pile foundation,أساسات عميقة بالخوازيق,noun,engineering,civil
+raft foundation,لبشة خرسانية (أساس حصيري),noun,engineering,civil
+prestressed,مسبق الإجهاد (خرسانة),adjective,engineering,civil
+expansion joint,فاصل تمدّد,noun,engineering,civil
+construction joint,فاصل صب / فاصل تنفيذ,noun,engineering,civil
+masonry,أعمال البناء بالطوب والحجر,noun,engineering,civil
+plastering,محارة / لياسة,noun,engineering,civil
+mortar,مونة بناء (أسمنت ورمل وماء),noun,engineering,civil
+quantity surveyor,مهندس حصر كميات وتكاليف,noun,engineering,civil
+bill of quantities,جدول الكميات والمواصفات (BOQ),noun,engineering,civil
+site engineer,مهندس موقع,noun,engineering,civil
+structural,إنشائي (متعلق بالهيكل),adjective,engineering,civil
+geotechnical,جيوتقني (هندسة التربة والأساسات),adjective,engineering,civil
+hydraulic,هيدروليكي (متعلق بسريان الموائع),adjective,engineering,civil
+hydrology,علم المياه والأمطار,noun,engineering,civil
+aqueduct,قناة لنقل المياه,noun,engineering,civil
+spillway,مفيض سد (لتصريف المياه الزائدة),noun,engineering,civil
+weir,هدّار (لقياس وتنظيم منسوب المياه),noun,engineering,civil
+soil boring,جَسّات التربة (للاختبار الجيوتقني),noun,engineering,civil
+liquefaction,تسيّل التربة (أثناء الزلازل),noun,engineering,civil
+reinforced concrete,خرسانة مسلّحة,noun,engineering,civil
+steel reinforcement,حديد تسليح,noun,engineering,civil
+crane,ونش رفع (في الموقع),noun,engineering,civil
+concrete mixer,خلّاطة خرسانة,noun,engineering,civil

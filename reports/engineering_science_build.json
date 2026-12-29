@@ -1,0 +1,122 @@
+{
+  "engineering": {
+    "total": 487,
+    "needs_review": 95,
+    "specialties": [
+      {
+        "id": "civil",
+        "name": "هندسة مدنية",
+        "count": 70,
+        "needs_review": 12,
+        "file": "data/tracks/engineering/civil.json",
+        "bytes": 23565
+      },
+      {
+        "id": "mechanical",
+        "name": "هندسة ميكانيكية",
+        "count": 70,
+        "needs_review": 8,
+        "file": "data/tracks/engineering/mechanical.json",
+        "bytes": 23408
+      },
+      {
+        "id": "electrical",
+        "name": "هندسة كهربائية وطاقة",
+        "count": 70,
+        "needs_review": 16,
+        "file": "data/tracks/engineering/electrical.json",
+        "bytes": 24549
+      },
+      {
+        "id": "architecture",
+        "name": "عمارة وتخطيط",
+        "count": 70,
+        "needs_review": 10,
+        "file": "data/tracks/engineering/architecture.json",
+        "bytes": 23646
+      },
+      {
+        "id": "electronics",
+        "name": "اتصالات وإلكترونيات",
+        "count": 69,
+        "needs_review": 23,
+        "file": "data/tracks/engineering/electronics.json",
+        "bytes": 23273
+      },
+      {
+        "id": "chemical",
+        "name": "هندسة كيميائية وبترول",
+        "count": 70,
+        "needs_review": 11,
+        "file": "data/tracks/engineering/chemical.json",
+        "bytes": 24820
+      },
+      {
+        "id": "industrial",
+        "name": "هندسة صناعية وإنتاج",
+        "count": 68,
+        "needs_review": 15,
+        "file": "data/tracks/engineering/industrial.json",
+        "bytes": 23909
+      }
+    ]
+  },
+  "science": {
+    "total": 417,
+    "needs_review": 58,
+    "specialties": [
+      {
+        "id": "physics",
+        "name": "فيزياء",
+        "count": 70,
+        "needs_review": 6,
+        "file": "data/tracks/science/physics.json",
+        "bytes": 22125
+      },
+      {
+        "id": "chemistry",
+        "name": "كيمياء",
+        "count": 69,
+        "needs_review": 13,
+        "file": "data/tracks/science/chemistry.json",
+        "bytes": 21543
+      },
+      {
+        "id": "biology",
+        "name": "أحياء وعلوم حياة",
+        "count": 70,
+        "needs_review": 9,
+        "file": "data/tracks/science/biology.json",
+        "bytes": 23022
+      },
+      {
+        "id": "mathematics",
+        "name": "رياضيات وإحصاء",
+        "count": 70,
+        "needs_review": 4,
+        "file": "data/tracks/science/mathematics.json",
+        "bytes": 23305
+      },
+      {
+        "id": "geology",
+        "name": "جيولوجيا وعلوم الأرض",
+        "count": 70,
+        "needs_review": 14,
+        "file": "data/tracks/science/geology.json",
+        "bytes": 22363
+      },
+      {
+        "id": "environmental",
+        "name": "علوم البيئة والزراعة",
+        "count": 68,
+        "needs_review": 12,
+        "file": "data/tracks/science/environmental.json",
+        "bytes": 24034
+      }
+    ]
+  },
+  "overall_total_words": 12556,
+  "overall_total_goal": 12050,
+  "overall_tracks_count": 11,
+  "overall_needs_review": 1236
+}

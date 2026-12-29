@@ -1,0 +1,70 @@
+word,meaning,pos,field,subspecialty
+semiconductor,شبه موصّل (أساس الإلكترونيات),noun,engineering,electronics
+transistor,ترانزستور (مكبّر أو مفتاح إلكتروني),noun,engineering,electronics
+resistor,مقاومة إلكترونية,noun,engineering,electronics
+capacitor,مكثّف إلكتروني,noun,engineering,electronics
+inductor,ملف حثّي,noun,engineering,electronics
+integrated circuit,دائرة متكاملة (IC / شريحة),noun,engineering,electronics
+microcontroller,متحكم دقيق (مثل Arduino / STM32),noun,engineering,electronics
+microprocessor,معالج دقيق,noun,engineering,electronics
+fpga,مصفوفة بوابات منطقية قابلة للبرمجة (FPGA),noun,engineering,electronics
+pcb,لوحة دوائر مطبوعة (PCB),noun,engineering,electronics
+schematic,مخطط الدائرة الإلكترونية,noun,engineering,electronics
+breadboard,لوحة تجارب إلكترونية (بدون لحام),noun,engineering,electronics
+amplifier,مكبّر إشارة,noun,engineering,electronics
+oscillator,مذبذب (مولّد إشارة ترددية),noun,engineering,electronics
+regulator,منظّم جهد,noun,engineering,electronics
+sensor,مستشعر / حساس,noun,engineering,electronics
+transducer,محوّل طاقة (من فيزيائية لكهربائية أو العكس),noun,engineering,electronics
+adc,محوّل إشارة تماثلية إلى رقمية (ADC),noun,engineering,electronics
+dac,محوّل إشارة رقمية إلى تماثلية (DAC),noun,engineering,electronics
+modulation,تضمين الإشارة (AM / FM / QAM),noun,engineering,electronics
+demodulation,فك تضمين الإشارة,noun,engineering,electronics
+multiplexing,تعدد الإرسال (دمج إشارات في قناة واحدة),noun,engineering,electronics
+attenuation,توهين / ضعف الإشارة مع المسافة,noun,engineering,electronics
+bandwidth,عرض النطاق الترددي,noun,engineering,electronics
+throughput,معدل نقل البيانات الفعلي,noun,engineering,electronics
+noise floor,مستوى الضوضاء الأساسي,noun,engineering,electronics
+snr,نسبة الإشارة إلى الضوضاء (SNR),noun,engineering,electronics
+interference,تداخل الإشارات,noun,engineering,electronics
+antenna,هوائي (إريال / أنتنا),noun,engineering,electronics
+transceiver,جهاز إرسال واستقبال,noun,engineering,electronics
+waveguide,دليل موجات (لنقل الترددات العالية),noun,engineering,electronics
+fiber optic,ألياف ضوئية (فايبر),noun,engineering,electronics
+coaxial,كابل محوري,adjective,engineering,electronics
+repeater,مكرر إشارة,noun,engineering,electronics
+spectrum,الطيف الترددي,noun,engineering,electronics
+carrier wave,الموجة الحاملة للإشارة,noun,engineering,electronics
+baseband,النطاق الأساسي للإشارة,noun,engineering,electronics
+filter,مرشح إشارات (فلتر ترددي),noun,engineering,electronics
+low pass,مرشح تمرير ترددات منخفضة,adjective,engineering,electronics
+high pass,مرشح تمرير ترددات عالية,adjective,engineering,electronics
+logic gate,بوابة منطقية (AND / OR / NOT),noun,engineering,electronics
+flip flop,قالب رقمي (ذاكرة بت واحد),noun,engineering,electronics
+firmware,برنامج ثابت مدمج داخل الشريحة,noun,engineering,electronics
+embedded system,نظام مدمج,noun,engineering,electronics
+pwm,تعديل عرض النبضة (PWM),noun,engineering,electronics
+uart,منفذ اتصال تسلسلي (UART),noun,engineering,electronics
+spi,بروتوكول اتصال شرائح سريع (SPI),noun,engineering,electronics
+i2c,بروتوكول اتصال ثنائي الأسلاك (I2C),noun,engineering,electronics
+soldering iron,كاوية لحام إلكترونيات,noun,engineering,electronics
+heat sink,مشتّت حراري,noun,engineering,electronics
+datasheet,نشرة البيانات الفنية للعنصر,noun,engineering,electronics
+pinout,توزيع أطراف الشريحة (Pinout),noun,engineering,electronics
+clock signal,إشارة الساعة (لتزامن الدوائر),noun,engineering,electronics
+pull up resistor,مقاومة رفع للجهد (Pull-up),noun,engineering,electronics
+op amp,مكبّر عمليات (Op-Amp),noun,engineering,electronics
+mosfet,ترانزستور MOSFET,noun,engineering,electronics
+bjt,ترانزستور ثنائي القطبية (BJT),noun,engineering,electronics
+relay module,وحدة ريلاي للتحكم,noun,engineering,electronics
+power supply,مزوّد طاقة / باور سبلاي,noun,engineering,electronics
+signal processing,معالجة الإشارات الرقمية (DSP),noun,engineering,electronics
+microwave,موجات دقيقة (ميكروويف / اتصالات),noun,engineering,electronics
+satellite,قمر صناعي,noun,engineering,electronics
+downlink,رابط الإرسال من القمر للأرض,noun,engineering,electronics
+uplink,رابط الإرسال من الأرض للقمر,noun,engineering,electronics
+cellular,خلوي (شبكات المحمول),adjective,engineering,electronics
+roaming,تجوال الشبكة,noun,engineering,electronics
+telemetry,قياس ونقل بيانات عن بُعد,noun,engineering,electronics
+radar,رادار,noun,engineering,electronics
+gain,كسب / معامل تكبير الإشارة,noun,engineering,electronics

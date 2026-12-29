@@ -1,0 +1,71 @@
+word,meaning,pos,field,subspecialty
+thermodynamics,الديناميكا الحرارية,noun,engineering,mechanical
+kinematics,علم الحركة (بدون النظر للقوى),noun,engineering,mechanical
+torque,عزم الدوران,noun,engineering,mechanical
+horsepower,قدرة حصانية (وحدة قدرة ميكانيكية),noun,engineering,mechanical
+shaft,عمود إدارة (دوران),noun,engineering,mechanical
+gearbox,صندوق تروس (فتيس),noun,engineering,mechanical
+bearing,رولمان بلي / كرسي تحميل,noun,engineering,mechanical
+bushing,جلبة (بطانة لتقليل الاحتكاك),noun,engineering,mechanical
+camshaft,عمود الكامات,noun,engineering,mechanical
+crankshaft,عمود المرفق (الكرنك),noun,engineering,mechanical
+piston,مكبس (بستم),noun,engineering,mechanical
+cylinder,أسطوانة (سلندر),noun,engineering,mechanical
+flywheel,حدافة (لتخزين طاقة الدوران),noun,engineering,mechanical
+clutch,قابض (دبرياج),noun,engineering,mechanical
+pulley,طنبورة / بكرة نقل حركة,noun,engineering,mechanical
+conveyor,سير ناقل (في المصانع),noun,engineering,mechanical
+compressor,ضاغط هواء أو غاز (كمبريسور),noun,engineering,mechanical
+turbine,توربينة (محرّك دوّار بالطاقة المائعة),noun,engineering,mechanical
+impeller,ريشة مضخة دوّارة,noun,engineering,mechanical
+boiler,غلّاية صناعية (للبخار),noun,engineering,mechanical
+condenser,مكثّف حراري,noun,engineering,mechanical
+evaporator,مبخّر (في أنظمة التبريد),noun,engineering,mechanical
+heat exchanger,مبادل حراري,noun,engineering,mechanical
+refrigerant,وسيط تبريد (فريون),noun,engineering,mechanical
+ventilation,تهوية,noun,engineering,mechanical
+chiller,مبرد مياه مركزي (تشيلر),noun,engineering,mechanical
+ductwork,مجاري هواء التكييف (الدكت),noun,engineering,mechanical
+valve,صمّام / محبس,noun,engineering,mechanical
+manifold,مجمّع أنابيب / مشعب,noun,engineering,mechanical
+nozzle,فوهة (لتوجيه وزيادة سرعة السائل/الغاز),noun,engineering,mechanical
+gasket,جوان مانع للتسريب,noun,engineering,mechanical
+seal,مانع تسريب ميكانيكي (أويل سيل),noun,engineering,mechanical
+fastener,مثبّت ميكانيكي (مسمار أو صامولة),noun,engineering,mechanical
+bolt,مسمار قلاووظ بصامولة,noun,engineering,mechanical
+nut,صامولة,noun,engineering,mechanical
+washer,وردة تثبيت (تحت المسمار),noun,engineering,mechanical
+rivet,برشام (للوصل الدائم),noun,engineering,mechanical
+welding,لحام المعادن,noun,engineering,mechanical
+soldering,لحام بالقصدير (درجة حرارة منخفضة),noun,engineering,mechanical
+brazing,لحام بالنحاس (لحام صلب),noun,engineering,mechanical
+machining,تشغيل المعادن (خراطة وتفريز),noun,engineering,mechanical
+lathe,مخرطة,noun,engineering,mechanical
+milling,تفريز (تشكيل المعدن بأداة دوارة),noun,engineering,mechanical
+grinding,تجليخ (تنعيم الأسطح المعدنية بدقة),noun,engineering,mechanical
+casting,سباكة المعادن (صب المعدن المنصهر),noun,engineering,mechanical
+forging,طرق وتشكيل المعادن بالحرارة,noun,engineering,mechanical
+extrusion,بثق (دفع المعدن/البلاستيك في قالب),noun,engineering,mechanical
+stamping,كبس وتشكيل الصاج,noun,engineering,mechanical
+tolerance,تفاوت مسموح به (في الأبعاد الهندسية),noun,engineering,mechanical
+clearance,خلوص (فراغ مقصود بين جزأين متحركين),noun,engineering,mechanical
+lubrication,تشحيم وتزييت,noun,engineering,mechanical
+viscosity,لزوجة (مقاومة المائع للتدفق),noun,engineering,mechanical
+fatigue,كلال المعدن (انهيار بعد أحمال متكررة),noun,engineering,mechanical
+vibration,اهتزاز ميكانيكي,noun,engineering,mechanical
+damping,تخميد الاهتزازات,noun,engineering,mechanical
+fluid mechanics,ميكانيكا الموائع,noun,engineering,mechanical
+cavitation,تكهّف (تكوّن فقاعات تضر المضخة),noun,engineering,mechanical
+laminar flow,سريان طبقي منتظم,noun,engineering,mechanical
+turbulent flow,سريان مضطرب,noun,engineering,mechanical
+pneumatics,الأنظمة الهوائية (النيوماتيك),noun,engineering,mechanical
+actuator,مشغّل ميكانيكي (يحوّل الطاقة لحركة),noun,engineering,mechanical
+coupling,قارنة / كوبلنج (لربط عمودين),noun,engineering,mechanical
+sprocket,ترس جنزير,noun,engineering,mechanical
+caliper,بُكلِيس (أداة قياس دقيقة),noun,engineering,mechanical
+micrometer,ميكرومتر (قياس أدق من البكليس),noun,engineering,mechanical
+drafting,رسم هندسي (يدوي أو CAD),noun,engineering,mechanical
+cad,التصميم بمساعدة الحاسوب (CAD),noun,engineering,mechanical
+cnc,التحكم الرقمي في ماكينات التشغيل (CNC),noun,engineering,mechanical
+metallurgy,علم المعادن والسبائك,noun,engineering,mechanical
+alloy,سبيكة معدنية,noun,engineering,mechanical

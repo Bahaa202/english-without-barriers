@@ -1,0 +1,71 @@
+word,meaning,pos,field,subspecialty
+cell membrane,غشاء خلوي,noun,science,biology
+nucleus,نواة الخلية,noun,science,biology
+cytoplasm,سيتوبلازم,noun,science,biology
+mitochondria,ميتوكوندريا (مصدر الطاقة بالخلية),noun,science,biology
+ribosome,ريبوسوم (بناء البروتين),noun,science,biology
+chloroplast,بلاستيدة خضراء,noun,science,biology
+organelle,عُضَيّة خلوية,noun,science,biology
+chromosome,كروموسوم (صبغي),noun,science,biology
+gene,جين (وحدة وراثية),noun,science,biology
+allele,أليل (صورة بديلة للجين),noun,science,biology
+genotype,التركيب الجيني,noun,science,biology
+phenotype,الصفات الظاهرية,noun,science,biology
+mutation,طفرة جينية,noun,science,biology
+replication,تضاعف الحمض النووي,noun,science,biology
+transcription,نسخ (DNA إلى RNA),noun,science,biology
+translation,ترجمة (RNA إلى بروتين),noun,science,biology
+enzyme,إنزيم (محفز حيوي),noun,science,biology
+substrate,المادة الهدف للإنزيم,noun,science,biology
+metabolism,الأيض / التمثيل الغذائي,noun,science,biology
+photosynthesis,البناء الضوئي,noun,science,biology
+respiration,التنفس الخلوي,noun,science,biology
+homeostasis,الاتزان الداخلي للجسم,noun,science,biology
+osmosis,الخاصية الأسموزية,noun,science,biology
+diffusion,الانتشار,noun,science,biology
+mitosis,انقسام متساوٍ (ميتوزي),noun,science,biology
+meiosis,انقسام اختزالي (ميوزي),noun,science,biology
+gamete,مشيج (خلية تناسلية),noun,science,biology
+zygote,بويضة مخصّبة (زيجوت),noun,science,biology
+prokaryote,بدائي النواة (كالبكتيريا),noun,science,biology
+eukaryote,حقيقي النواة,noun,science,biology
+bacterium,بكتيريا (مفرد),noun,science,biology
+fungus,فطر,noun,science,biology
+parasite,طفيل,noun,science,biology
+pathogen,مسبّب مرض,noun,science,biology
+symbiosis,تعايش / تكافل حيوي,noun,science,biology
+mutualism,تبادل منفعة (بين كائنين),noun,science,biology
+ecosystem,نظام بيئي,noun,science,biology
+biodiversity,تنوّع حيوي,noun,science,biology
+habitat,موطن طبيعي للكائن,noun,science,biology
+niche,الموقع/الدور البيئي للكائن,noun,science,biology
+food chain,سلسلة غذائية,noun,science,biology
+predator,كائن مفترس,noun,science,biology
+adaptation,تكيّف حيوي,noun,science,biology
+natural selection,الانتخاب الطبيعي,noun,science,biology
+taxonomy,علم التصنيف الحيوي,noun,science,biology
+genus,جنس (في التصنيف),noun,science,biology
+species,نوع حيوي,noun,science,biology
+vertebrate,فقاري (له عمود فقري),noun,science,biology
+invertebrate,لافقاري,noun,science,biology
+mammal,ثديي,noun,science,biology
+amphibian,برمائي,noun,science,biology
+reptile,زاحف,noun,science,biology
+tissue,نسيج حيوي,noun,science,biology
+stem cell,خلية جذعية,noun,science,biology
+antibody,جسم مضاد,noun,science,biology
+antigen,مستضد (مادة تحفز المناعة),noun,science,biology
+microscope,مجهر (ميكروسكوب),noun,science,biology
+petri dish,طبق بتري (لزراعة الكائنات الدقيقة),noun,science,biology
+agar,أجار (وسط غذائي للبكتيريا),noun,science,biology
+biotechnology,تقنية حيوية (بيوتكنولوجي),noun,science,biology
+cloning,استنساخ,noun,science,biology
+crispr,تقنية تعديل الجينات (CRISPR),noun,science,biology
+fermentation,تخمّر حيوي,noun,science,biology
+chlorophyll,كلوروفيل (صبغة خضراء),noun,science,biology
+hormone,هرمون,noun,science,biology
+amino acid,حمض أميني,noun,science,biology
+lipid,دهون حيوية (ليبيدات),noun,science,biology
+carbohydrate,كربوهيدرات,noun,science,biology
+nucleic acid,حمض نووي,noun,science,biology
+dormancy,سبات / كمون (للبذور أو الكائن),noun,science,biology

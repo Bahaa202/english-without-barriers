@@ -1,0 +1,71 @@
+word,meaning,pos,field,subspecialty
+voltage,جهد كهربائي (فولت),noun,engineering,electrical
+current,تيار كهربائي (أمبير),noun,engineering,electrical
+resistance,مقاومة كهربائية (أوم),noun,engineering,electrical
+impedance,معاوقة كهربائية (في التيار المتردد),noun,engineering,electrical
+capacitance,سعة كهربائية (فاراد),noun,engineering,electrical
+inductance,حثّ كهربائي (هنري),noun,engineering,electrical
+transformer,محوّل كهربائي,noun,engineering,electrical
+generator,مولّد كهربائي,noun,engineering,electrical
+alternator,مولّد تيار متردد (دينامو),noun,engineering,electrical
+substation,محطة محولات / محطة فرعية,noun,engineering,electrical
+switchgear,لوحات ومفاتيح فصل وتوصيل الجهد,noun,engineering,electrical
+circuit breaker,قاطع كهربائي (بريكر),noun,engineering,electrical
+fuse,فيوز / منصهر حماية,noun,engineering,electrical
+relay,ريلاي (مرحل كهربائي للحماية والتحكم),noun,engineering,electrical
+contactor,كونتاكتور (مفتاح تشغيل للأحمال العالية),noun,engineering,electrical
+inverter,إنفرتر (يحوّل DC إلى AC),noun,engineering,electrical
+rectifier,مقوّم (يحوّل AC إلى DC),noun,engineering,electrical
+converter,محوّل قدرة كهربائية,noun,engineering,electrical
+busbar,قضيب توزيع كهربائي (بسبار),noun,engineering,electrical
+conduit,ماسورة تمديد أسلاك كهربائية,noun,engineering,electrical
+grounding,تأريض (حماية كهربائية للأرض),noun,engineering,electrical
+earthing,تأريض (المصطلح البريطاني لـ grounding),noun,engineering,electrical
+short circuit,قِصَر الدائرة الكهربائية (شورت),noun,engineering,electrical
+overload,حمل زائد,noun,engineering,electrical
+insulation,عزل كهربائي,noun,engineering,electrical
+conductor,موصل كهربائي,noun,engineering,electrical
+cable tray,حامل كابلات معدني,noun,engineering,electrical
+distribution board,لوحة توزيع كهربائية,noun,engineering,electrical
+single phase,أحادي الطور (سنجل فاز),adjective,engineering,electrical
+three phase,ثلاثي الطور (ثري فاز),adjective,engineering,electrical
+power factor,معامل القدرة,noun,engineering,electrical
+reactive power,قدرة غير فعّالة (VAR),noun,engineering,electrical
+harmonics,توافقيات كهربائية (تشويه في الموجة),noun,engineering,electrical
+frequency,تردد (هرتز),noun,engineering,electrical
+grid,شبكة الكهرباء العامة,noun,engineering,electrical
+load flow,سريان الأحمال في الشبكة,noun,engineering,electrical
+voltage drop,هبوط الجهد,noun,engineering,electrical
+surge protector,واقي من ارتفاع الجهد المفاجئ,noun,engineering,electrical
+ups,مزوّد طاقة غير منقطع (UPS),noun,engineering,electrical
+photovoltaic,خلايا كهروضوئية (طاقة شمسية),adjective,engineering,electrical
+solar panel,لوح شمسي,noun,engineering,electrical
+wind turbine,توربينة رياح,noun,engineering,electrical
+smart grid,شبكة كهرباء ذكية,noun,engineering,electrical
+wiring,تمديد الأسلاك الكهربائية,noun,engineering,electrical
+terminal,طرف توصيل كهربائي (ترمينال),noun,engineering,electrical
+diode,ثنائي (دايود — يمرر التيار في اتجاه واحد),noun,engineering,electrical
+thyristor,ثايرستور (مفتاح قدرة شبه موصل),noun,engineering,electrical
+multimeter,أفوميتر / مقياس متعدد القياسات,noun,engineering,electrical
+oscilloscope,راسم إشارات (أوسيلوسكوب),noun,engineering,electrical
+megger,جهاز ميجر (قياس مقاومة العزل),noun,engineering,electrical
+winding,ملف كهربائي (في موتور أو محول),noun,engineering,electrical
+stator,العضو الثابت في المحرك,noun,engineering,electrical
+rotor,العضو الدوّار في المحرك,noun,engineering,electrical
+induction motor,محرك حثي (AC),noun,engineering,electrical
+vfd,مغيّر سرعة المحركات (VFD),noun,engineering,electrical
+plc,متحكم منطقي مبرمج (PLC),noun,engineering,electrical
+scada,نظام مراقبة وتحكم عن بُعد (SCADA),noun,engineering,electrical
+arc flash,وميض القوس الكهربائي (خطر صناعي),noun,engineering,electrical
+lockout tagout,إجراء عزل وقفل الطاقة الآمن (LOTO),noun,engineering,electrical
+amperage,شدة التيار بالأمبير,noun,engineering,electrical
+wattage,القدرة الكهربائية بالواط,noun,engineering,electrical
+kilowatt hour,كيلوواط ساعة (وحدة استهلاك الكهرباء),noun,engineering,electrical
+transmission line,خط نقل طاقة عالي الجهد,noun,engineering,electrical
+insulator,عازل كهربائي (صيني أو زجاجي),noun,engineering,electrical
+lightning arrester,مانعة صواعق,noun,engineering,electrical
+capacitor bank,بنك مكثفات (لتحسين معامل القدرة),noun,engineering,electrical
+blackout,انقطاع كامل للكهرباء,noun,engineering,electrical
+commissioning,اختبار وتشغيل استلام المشروع,noun,engineering,electrical
+single line diagram,مخطط أحادي الخط (SLD),noun,engineering,electrical
+earthing rod,حربة تأريض,noun,engineering,electrical

@@ -9,6 +9,7 @@ import App from "./App";
 import AssessmentCenter from "./AssessmentCenter";
 import { sentences } from "./content";
 import { SpeedToggle, speakOnce, speakTwice, useSpeechRate } from "./speechRate";
+import AboutModal from "./AboutModal";
 
 class ErrorBoundary extends Component<{ children: ReactNode }, { hasError: boolean; message: string }> {
   state = { hasError: false, message: "" };
@@ -127,6 +128,7 @@ function getInitialTheme(): "light" | "dark" {
 function Root() {
   const [tab, setTab] = useState("words");
   const [theme, setTheme] = useState<"light" | "dark">(getInitialTheme);
+  const [showAbout, setShowAbout] = useState(false);
 
   function toggleTheme() {
     const next = theme === "dark" ? "light" : "dark";
@@ -184,11 +186,6 @@ function Root() {
       </header>
 
       {tab === "words" && <App />}
-      {tab === "words" && (
-        <p className="credits">
-          Sources: FreeDict eng-ara (GPL), FrequencyWords (CC BY-SA 4.0), ipa-dict. Automatic meanings marked «غير مراجَع» are not reviewed yet.
-        </p>
-      )}
 
       {tab === "sentences" && <SentencesTab />}
 
@@ -199,6 +196,17 @@ function Root() {
       {tab === "interview" && <InterviewSim />}
 
       {tab === "quiz" && <AssessmentCenter />}
+
+      <footer className="site-footer" aria-label="مصادر المنصة والتراخيص">
+        <p>
+          <strong>إتقان أكاديمي</strong> — عمل خيري مجاني (صدقة جارية لوجه الله) · المصادر: FreeDict (GPL)، FrequencyWords (CC BY-SA 4.0)، ipa-dict، Britfone (MIT)، Wiktionary (CC BY-SA 4.0).
+        </p>
+        <button type="button" className="btn-ghost" onClick={() => setShowAbout(true)}>
+          ℹ عن المنصة والتراخيص
+        </button>
+      </footer>
+
+      {showAbout && <AboutModal onClose={() => setShowAbout(false)} />}
     </div>
   );
 }

@@ -1,0 +1,53 @@
+{
+  "total_words": 417,
+  "specialties": [
+    {
+      "id": "physics",
+      "name": "فيزياء",
+      "count": 70,
+      "needs_review": 6,
+      "file": "data/tracks/science/physics.json",
+      "bytes": 22125
+    },
+    {
+      "id": "chemistry",
+      "name": "كيمياء",
+      "count": 69,
+      "needs_review": 13,
+      "file": "data/tracks/science/chemistry.json",
+      "bytes": 21543
+    },
+    {
+      "id": "biology",
+      "name": "أحياء وعلوم حياة",
+      "count": 70,
+      "needs_review": 9,
+      "file": "data/tracks/science/biology.json",
+      "bytes": 23022
+    },
+    {
+      "id": "mathematics",
+      "name": "رياضيات وإحصاء",
+      "count": 70,
+      "needs_review": 4,
+      "file": "data/tracks/science/mathematics.json",
+      "bytes": 23305
+    },
+    {
+      "id": "geology",
+      "name": "جيولوجيا وعلوم الأرض",
+      "count": 70,
+      "needs_review": 14,
+      "file": "data/tracks/science/geology.json",
+      "bytes": 22363
+    },
+    {
+      "id": "environmental",
+      "name": "علوم البيئة والزراعة",
+      "count": 68,
+      "needs_review": 12,
+      "file": "data/tracks/science/environmental.json",
+      "bytes": 24034
+    }
+  ]
+}

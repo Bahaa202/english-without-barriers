@@ -44,6 +44,8 @@ const TRACK_LABELS: Record<string, string> = {
   sales: "المبيعات",
   marketing: "التسويق",
   medical: "المجال الطبي",
+  engineering: "المجال الهندسي",
+  science: "المجال العلمي",
   business: "البيزنس",
   hr: "الموارد البشرية (HR)",
   interviews: "المقابلات",

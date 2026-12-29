@@ -1,0 +1,71 @@
+word,meaning,pos,field,subspecialty
+facade,واجهة المبنى,noun,engineering,architecture
+floor plan,مسقط أفقي (مخطط توزيع الفراغات),noun,engineering,architecture
+blueprint,مخطط هندسي تنفيذي,noun,engineering,architecture
+section,قطاع رأسي (مقطع معماري),noun,engineering,architecture
+rendering,إظهار معماري ثلاثي الأبعاد (رندر),noun,engineering,architecture
+axonometric,منظور محوري (أكسونومتري),adjective,engineering,architecture
+perspective,منظور معماري,noun,engineering,architecture
+scale model,ماكيت / نموذج مصغّر,noun,engineering,architecture
+site plan,مخطط الموقع العام,noun,engineering,architecture
+zoning,تقسيم المناطق العمرانية واستخدامات الأراضي,noun,engineering,architecture
+setback,ارتداد (مسافة البناء عن حد الأرض),noun,engineering,architecture
+building code,كود البناء والمواصفات,noun,engineering,architecture
+footprint,المساحة الأرضية التي يشغلها المبنى,noun,engineering,architecture
+mezzanine,ميزانين / دور مسحور جزئي,noun,engineering,architecture
+atrium,بهو داخلي مرتفع مفتوح السقف أو زجاجي,noun,engineering,architecture
+courtyard,فناء داخلي مفتوح,noun,engineering,architecture
+lobby,ردهة استقبال رئيسية,noun,engineering,architecture
+corridor,ممرّ داخلي,noun,engineering,architecture
+balcony,شرفة / بلكونة,noun,engineering,architecture
+terrace,تراس / شرفة واسعة مكشوفة,noun,engineering,architecture
+parapet,دروة السطح (سور السقف),noun,engineering,architecture
+cornice,كورنيشة معمارية,noun,engineering,architecture
+gable,جملون الواجهة (مثلث السقف),noun,engineering,architecture
+skylight,منور / فتحة إضاءة علوية بالسقف,noun,engineering,architecture
+cladding,تكسيات خارجية للواجهات (كلادينج/حجر),noun,engineering,architecture
+curtain wall,واجهة زجاجية معلّقة,noun,engineering,architecture
+glazing,أعمال الزجاج في الواجهات والنوافذ,noun,engineering,architecture
+mullion,قائم معدني بين ألواح الزجاج,noun,engineering,architecture
+louver,كاسرات شمس / شرائح تهوية,noun,engineering,architecture
+daylighting,الاعتماد على الإضاءة الطبيعية,noun,engineering,architecture
+acoustics,الصوتيات المعمارية (عزل وتوزيع الصوت),noun,engineering,architecture
+thermal insulation,عزل حراري,noun,engineering,architecture
+sustainability,الاستدامة (تصميم صديق للبيئة),noun,engineering,architecture
+green building,مبنى أخضر مستدام,noun,engineering,architecture
+passive cooling,تبريد طبيعي بدون أجهزة,noun,engineering,architecture
+urban planning,تخطيط عمراني,noun,engineering,architecture
+landscaping,تنسيق الموقع والحدائق (لاندسكيب),noun,engineering,architecture
+circulation,حركة المستخدمين داخل المبنى,noun,engineering,architecture
+egress,مسار خروج الطوارئ,noun,engineering,architecture
+accessibility,إتاحة الاستخدام (لذوي الإعاقة),noun,engineering,architecture
+ergonomics,توافق التصميم مع راحة الإنسان,noun,engineering,architecture
+retrofit,تحديث وتطوير مبنى قائم,noun,engineering,architecture
+renovation,تجديد وترميم,noun,engineering,architecture
+restoration,ترميم أثري وتراثي,noun,engineering,architecture
+finishing,تشطيبات معمارية,noun,engineering,architecture
+drywall,حوائط جافة (جبس بورد),noun,engineering,architecture
+tile,بلاط / سيراميك,noun,engineering,architecture
+parquet,أرضية باركيه خشبية,noun,engineering,architecture
+handrail,درابزين / مقبض السلم,noun,engineering,architecture
+staircase,سلم / درج,noun,engineering,architecture
+riser,قائمة الدرجة (الجزء الرأسي),noun,engineering,architecture
+tread,نائمة الدرجة (مكان وضع القدم),noun,engineering,architecture
+ceiling height,ارتفاع السقف الصافي,noun,engineering,architecture
+suspended ceiling,سقف ساقط / معلّق,noun,engineering,architecture
+partition,قاطع داخلي (فاصل غير حامل),noun,engineering,architecture
+layout,توزيع الفراغات والتصميم العام,noun,engineering,architecture
+spatial,فراغي / مكاني,adjective,engineering,architecture
+proportion,نسبة وتناسب في التصميم,noun,engineering,architecture
+symmetry,تماثل معماري,noun,engineering,architecture
+elevation drawing,رسم الواجهة المعمارية,noun,engineering,architecture
+bim,نمذجة معلومات البناء (BIM),noun,engineering,architecture
+revit,برنامج Revit للنمذجة المعمارية,noun,engineering,architecture
+autocad,برنامج AutoCAD للرسم الهندسي,noun,engineering,architecture
+shop drawing,رسومات تنفيذية تفصيلية,noun,engineering,architecture
+as built,مخططات مطابق للواقع المنفّذ (As-Built),adjective,engineering,architecture
+snag list,قائمة الملاحظات قبل الاستلام,noun,engineering,architecture
+handover,تسليم المشروع,noun,engineering,architecture
+interior design,تصميم داخلي وديكور,noun,engineering,architecture
+lighting plan,مخطط توزيع الإضاءة,noun,engineering,architecture
+pedestrian,مشاة / مخصص للمشاة,adjective,engineering,architecture

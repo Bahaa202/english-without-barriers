@@ -1,0 +1,69 @@
+word,meaning,pos,field,subspecialty
+lean manufacturing,التصنيع الرشيق (تقليل الهدر),noun,engineering,industrial
+six sigma,سيكس سيجما (منهجية تحسين الجودة),noun,engineering,industrial
+kaizen,كايزن (التحسين المستمر),noun,engineering,industrial
+bottleneck,عنق الزجاجة (أبطأ نقطة في خط الإنتاج),noun,engineering,industrial
+cycle time,زمن الدورة (وقت إنتاج وحدة واحدة),noun,engineering,industrial
+lead time,مدة التنفيذ الكلية (من الطلب للتسليم),noun,engineering,industrial
+takt time,زمن التاكت (الإيقاع المطلوب لمواكبة الطلب),noun,engineering,industrial
+wip,مخزون تحت التشغيل (Work In Progress),noun,engineering,industrial
+inventory,مخزون,noun,engineering,industrial
+just in time,الإنتاج في الوقت المحدد (JIT),noun,engineering,industrial
+kanban,كانبان (نظام بطاقات لتنظيم الإنتاج),noun,engineering,industrial
+supply chain,سلسلة الإمداد,noun,engineering,industrial
+procurement,المشتريات والتوريد,noun,engineering,industrial
+logistics,اللوجستيات والنقل والتخزين,noun,engineering,industrial
+warehouse,مستودع / مخزن,noun,engineering,industrial
+forklift,كلارك / رافعة شوكية,noun,engineering,industrial
+pallet,طبلية خشبية لنقل البضائع (بالتة),noun,engineering,industrial
+quality control,مراقبة الجودة (QC),noun,engineering,industrial
+quality assurance,ضمان الجودة (QA),noun,engineering,industrial
+inspection,فحص وتفتيش,noun,engineering,industrial
+defect,عيب تصنيع,noun,engineering,industrial
+rework,إعادة تشغيل / إصلاح منتج معيب,noun,engineering,industrial
+scrap,هالك / خردة إنتاج,noun,engineering,industrial
+root cause,السبب الجذري للمشكلة,noun,engineering,industrial
+fishbone diagram,مخطط عظم السمكة (لتحليل الأسباب),noun,engineering,industrial
+pareto,تحليل باريتو (قاعدة 80/20),noun,engineering,industrial
+spc,التحكم الإحصائي في العمليات (SPC),noun,engineering,industrial
+iso,معايير الجودة العالمية (ISO),noun,engineering,industrial
+sop,إجراءات التشغيل القياسية (SOP),noun,engineering,industrial
+workstation,محطة عمل في خط الإنتاج,noun,engineering,industrial
+assembly line,خط تجميع,noun,engineering,industrial
+time study,دراسة الزمن والحركة,noun,engineering,industrial
+safety stock,مخزون الأمان (الاحتياطي),noun,engineering,industrial
+reorder point,نقطة إعادة الطلب,noun,engineering,industrial
+eoq,كمية الطلب الاقتصادية (EOQ),noun,engineering,industrial
+mrp,تخطيط احتياجات المواد (MRP),noun,engineering,industrial
+erp,نظام تخطيط موارد المؤسسة (ERP),noun,engineering,industrial
+capacity planning,تخطيط الطاقة الإنتاجية,noun,engineering,industrial
+scheduling,جدولة الإنتاج والمهام,noun,engineering,industrial
+dispatching,توزيع أوامر التشغيل,noun,engineering,industrial
+preventive maintenance,صيانة وقائية دورية,noun,engineering,industrial
+predictive maintenance,صيانة تنبؤية (قبل العطل),noun,engineering,industrial
+downtime,وقت التوقف عن الإنتاج,noun,engineering,industrial
+oee,الفاعلية الكلية للمعدات (OEE),noun,engineering,industrial
+utilization,معدل استغلال الموارد/الماكينات,noun,engineering,industrial
+operations research,بحوث العمليات (تحسين القرارات),noun,engineering,industrial
+optimization,التحسين الأمثل,noun,engineering,industrial
+simulation,محاكاة (تجربة نموذج قبل التنفيذ),noun,engineering,industrial
+linear programming,البرمجة الخطية,noun,engineering,industrial
+queuing theory,نظرية صفوف الانتظار,noun,engineering,industrial
+forecasting,التنبؤ بالطلب,noun,engineering,industrial
+vendor,مورّد,noun,engineering,industrial
+audit,تدقيق ومراجعة جودة,noun,engineering,industrial
+compliance,الالتزام بالمعايير واللوائح,noun,engineering,industrial
+calibration,معايرة أجهزة القياس,noun,engineering,industrial
+yield rate,نسبة الإنتاج السليم,noun,engineering,industrial
+waste reduction,تقليل الهدر (المواد والوقت),noun,engineering,industrial
+five s,منهجية 5S لتنظيم بيئة العمل,noun,engineering,industrial
+poka yoke,منع الخطأ البشري بالتصميم (Poka-Yoke),noun,engineering,industrial
+value stream,خريطة تدفق القيمة,noun,engineering,industrial
+changeover,وقت تبديل المنتج على خط الإنتاج,noun,engineering,industrial
+batch size,حجم الدفعة الإنتاجية,noun,engineering,industrial
+continuous improvement,التحسين المستمر,noun,engineering,industrial
+kpi,مؤشر أداء رئيسي (KPI),noun,engineering,industrial
+dashboard,لوحة متابعة المؤشرات,noun,engineering,industrial
+ppe,مهمات الوقاية الشخصية (PPE),noun,engineering,industrial
+risk assessment,تقييم المخاطر المهنية,noun,engineering,industrial
+work order,أمر شغل,noun,engineering,industrial
