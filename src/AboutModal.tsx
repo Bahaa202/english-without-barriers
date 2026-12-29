@@ -23,7 +23,7 @@ export default function AboutModal({ onClose }: { onClose: () => void }) {
           <h3>ماذا تضم المنصة الآن؟</h3>
           <ul className="about-list">
             <li><strong>13,326 كلمة مراجَعة بشريًا 100%</strong> عبر <strong>11 مسارًا</strong>: العمل والإنترفيو والعام + <strong>7 تخصصات طبية</strong> + <strong>7 تخصصات هندسية</strong> + <strong>6 تخصصات علمية</strong> (العدد مفتوح ويزيد تلقائيًا مع كل تحديث).</li>
-            <li><strong>712 جملة عملية فريدة</strong> مع تحكم سرعة (<code>0.75× / 1× / 1.25×</code>) وتكرار <code>×2</code> وتسجيل صوتي محلي.</li>
+            <li><strong>738 جملة عملية فريدة</strong> مع تحكم سرعة (<code>0.75× / 1× / 1.25×</code>) وتكرار <code>×2</code> وتسجيل صوتي محلي.</li>
             <li><strong>26 درس قواعد متدرّج</strong> (<span dir="ltr" style={{ display: "inline-block", unicodeBidi: "isolate" }}>A1 → C2</span>) مع <strong>390 سؤالًا</strong> فريدًا وعتبة نجاح <strong>85%</strong>.</li>
             <li><strong>12 درس نطق</strong> (<code>UK vs US</code> + وصل الكلام والـ Schwa) و<strong>82 سؤال إنترفيو</strong> (10 لكل مسار + 12 للطبي!) + محلّل CV محلي (PDF / Word / TXT).</li>
             <li><strong>لوحة تقدّم وشهادة تحفيزية من 5 مستويات</strong> (انطلاقة ← برونزي ← فضي ← ذهبي ← ماسي) قابلة للتحميل كصورة <code>PNG</code> والمشاركة والطباعة + 11 كأسًا ومركز اختبارات غير مؤقت (10 / 30 / 45 سؤالًا).</li>

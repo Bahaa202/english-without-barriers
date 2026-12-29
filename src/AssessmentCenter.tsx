@@ -208,6 +208,7 @@ export default function AssessmentCenter() {
   const [answers, setAnswers] = useState<Record<number, number>>({});
   const [submitted, setSubmitted] = useState(false);
   const [showReview, setShowReview] = useState(false);
+  const [onlyWrong, setOnlyWrong] = useState(false);
   const [history, setHistory] = useState<AttemptRecord[]>(loadHistory);
   const [toastMsg, setToastMsg] = useState<string | null>(null);
 
@@ -243,6 +244,7 @@ export default function AssessmentCenter() {
       setAnswers({});
       setSubmitted(false);
       setShowReview(false);
+      setOnlyWrong(false);
       window.scrollTo({ top: 0, behavior: "smooth" });
     } catch {
       setLoadError("تعذر تحميل أسئلة المسار حاليًا. اتأكد من الاتصال أو جرّب مسار تاني.");
@@ -415,7 +417,7 @@ export default function AssessmentCenter() {
                 {last.weakTopics.map(w => (
                   <li key={w.topic}>
                     <span>{w.topic}</span>
-                    <span className="pill warn-pill" dir="ltr">أخطأت في {w.missed} من {w.total}</span>
+                    <span className="pill warn-pill">أخطأت في {w.missed} من {w.total}</span>
                   </li>
                 ))}
               </ul>
@@ -429,18 +431,24 @@ export default function AssessmentCenter() {
             <button type="button" className="btn-ghost" onClick={() => setMode(null)}>
               رجوع لمركز الاختبارات
             </button>
-            <button type="button" className="btn-ghost" onClick={() => setShowReview(r => !r)}>
-              {showReview ? "إخفاء مراجعة الإجابات" : "عرض مراجعة كل الإجابات"}
+            <button type="button" className="btn-ghost" onClick={() => { setShowReview(r => !r); setOnlyWrong(false); }}>
+              {showReview && !onlyWrong ? "إخفاء مراجعة الإجابات" : "عرض مراجعة كل الإجابات"}
             </button>
+            {score < questions.length && (
+              <button type="button" className="btn-ghost" onClick={() => { setShowReview(true); setOnlyWrong(w => !w); }}>
+                {showReview && onlyWrong ? "عرض الكل" : `راجع أخطاءك فقط (${questions.length - score})`}
+              </button>
+            )}
           </div>
         </section>
 
         {showReview && (
           <section className="box assess-review-list">
-            <h3>مراجعة الإجابات سؤالًا بسؤال</h3>
+            <h3>{onlyWrong ? "مراجعة الأسئلة التي أخطأت فيها فقط" : "مراجعة الإجابات سؤالًا بسؤال"}</h3>
             {questions.map((q, i) => {
               const userPick = answers[i];
               const ok = userPick === q.answer;
+              if (onlyWrong && ok) return null;
               return (
                 <article key={q.id} className={`assess-review-item ${ok ? "is-ok" : "is-bad"}`}>
                   <div className="lesson-head">

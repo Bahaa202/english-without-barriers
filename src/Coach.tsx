@@ -186,7 +186,7 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
   if (weakTopics.length > 0) tip = `أكتر نقطة محتاجة مراجعة حاليًا: «${weakTopics[0][0]}» — ارجع لدرسها في تبويب القواعد وجرّب الكويز تاني.`;
   else if (n === 0) tip = "ابدأ بحفظ أول 5 كلمات في مجال شغلك عشان تفتح أول كأس برونزية 🥉.";
   else if (grammarPassed === 0) tip = "ممتاز في الكلمات! جرّب تبويب «القواعد» وابدأ بدرس Present Simple.";
-  else if (grammarPassed < 3) tip = `قطعت شوط حلو في القواعد (${grammarPassed}/${GRAMMAR_TOTAL}). كمّل درس جديد النهارده!`;
+  else if (grammarPassed < 3) tip = `قطعت شوط حلو في القواعد (${grammarPassed} من ${GRAMMAR_TOTAL}). كمّل درس جديد النهارده!`;
   else tip = `أداءك قوي جدًا! فاضلك ${nextMilestone - n} كلمة للوصول لـ ${nextMilestone} كلمة محفوظة.`;
 
   function exportProgress() {
@@ -204,6 +204,8 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
       ewb_seen_cups: readArray("ewb_seen_cups"),
       ewb_interview_done: readArray("ewb_interview_done"),
       ewb_test_history: readArray("ewb_test_history"),
+      ewb_theme: localStorage.getItem("ewb_theme") ?? "",
+      ewb_speech_rate: localStorage.getItem("ewb_speech_rate") ?? "",
     };
     const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
     const url = URL.createObjectURL(blob);
@@ -240,6 +242,8 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
       if (Array.isArray(parsed.ewb_seen_cups)) localStorage.setItem("ewb_seen_cups", JSON.stringify(parsed.ewb_seen_cups));
       if (Array.isArray(parsed.ewb_interview_done)) localStorage.setItem("ewb_interview_done", JSON.stringify(parsed.ewb_interview_done));
       if (Array.isArray(parsed.ewb_test_history)) localStorage.setItem("ewb_test_history", JSON.stringify(parsed.ewb_test_history));
+      if (parsed.ewb_theme === "light" || parsed.ewb_theme === "dark") localStorage.setItem("ewb_theme", parsed.ewb_theme);
+      if (typeof parsed.ewb_speech_rate === "string" && parsed.ewb_speech_rate) localStorage.setItem("ewb_speech_rate", parsed.ewb_speech_rate);
       window.location.reload();
     } catch {
       setPopup("حصل خطأ أثناء قراءة الملف. اتأكد إنه ملف JSON سليم.");

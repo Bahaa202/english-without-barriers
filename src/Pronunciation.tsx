@@ -250,7 +250,7 @@ export default function Pronunciation() {
         <p>{LESSONS.length} {LESSONS.length >= 11 ? "قاعدة" : "قواعد"} نطق عملية تعالج أشهر الأخطاء اللي بتوقع الشباب في الإنترفيو. اضغط <b>UK</b> أو <b>US</b>، اختار السرعة أو التكرار <b>×2</b>، وكرّر بصوت عالي ورا النطق.</p>
         <div className="tools" style={{ marginBlock: "0.75rem 0" }}>
           <SpeedToggle speed={speed} onChange={setSpeed} />
-          <span className="pill">مكتمل: {doneIds.length} / {LESSONS.length}</span>
+          <span className="pill">مكتمل: {doneIds.length} من {LESSONS.length}</span>
         </div>
         <progress value={doneIds.length} max={LESSONS.length} style={{ marginTop: "0.6rem" }} />
       </div>

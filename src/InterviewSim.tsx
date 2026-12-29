@@ -1113,7 +1113,7 @@ export default function InterviewSim() {
           اسمع سؤال المحاور باللهجة البريطانية أو الأمريكية، فكّر مع العداد، <strong>سجّل إجابتك محليًا بصوتك</strong>، وبعدين قارنها بإجابة نموذجية مكتوبة ومسموعة — <strong>مجاني 100% وبدون أي API مدفوع</strong>.
         </p>
         <p className="progress-line">
-          التدريب المكتمل: {doneInPool} / {pool.length} سؤال في القسم ده (إجمالي: {completed.length} / {QUESTIONS.length})
+          التدريب المكتمل: {doneInPool} من {pool.length} سؤال في القسم ده (إجمالي: {completed.length} من {QUESTIONS.length})
         </p>
         <progress value={doneInPool} max={pool.length} />
         <small className="int-honest">
