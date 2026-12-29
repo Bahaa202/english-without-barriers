@@ -6,7 +6,7 @@ import { Component, StrictMode, useState, type ReactNode } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
 import App from "./App";
-import Quiz, { type Q } from "./Quiz";
+import AssessmentCenter from "./AssessmentCenter";
 import { sentences } from "./content";
 
 class ErrorBoundary extends Component<{ children: ReactNode }, { hasError: boolean; message: string }> {
@@ -43,17 +43,6 @@ class ErrorBoundary extends Component<{ children: ReactNode }, { hasError: boole
     }
     return this.props.children;
   }
-}
-
-type W = { word: string; meaning: string };
-const mix = <T,>(a: T[]) => [...a].sort(() => Math.random() - 0.5);
-
-function makeQuiz(words: W[]): Q[] {
-  return mix(words).slice(0, 10).map(w => {
-    const others = mix([...new Set(words.map(x => x.meaning))].filter(m => m !== w.meaning));
-    const options = mix([w.meaning, ...others.slice(0, 3)]);
-    return { q: w.word, options, answer: options.indexOf(w.meaning) };
-  });
 }
 
 function say(text: string, lang: string, rate = 0.85) {
@@ -144,7 +133,6 @@ function getInitialTheme(): "light" | "dark" {
 
 function Root() {
   const [tab, setTab] = useState("words");
-  const [quiz, setQuiz] = useState<Q[]>([]);
   const [theme, setTheme] = useState<"light" | "dark">(getInitialTheme);
 
   function toggleTheme() {
@@ -154,17 +142,8 @@ function Root() {
     try { localStorage.setItem("ewb_theme", next); } catch {}
   }
 
-  async function open(id: string) {
+  function open(id: string) {
     setTab(id);
-    if (id === "quiz") {
-      const mRes = await fetch(`${import.meta.env.BASE_URL}data/tracks/index.json`);
-      const m = (await mRes.json()) as { tracks: { id: string; file: string }[] };
-      const chosen = m.tracks.filter(t => t.id !== "general");
-      const lists = await Promise.all(
-        chosen.map(t => fetch(`${import.meta.env.BASE_URL}${t.file}`).then(r => r.json() as Promise<W[]>))
-      );
-      setQuiz(makeQuiz(lists.flat()));
-    }
   }
 
   return (
@@ -183,7 +162,7 @@ function Root() {
               ["pronunciation", "النطق"],
               ["grammar", "القواعد"],
               ["interview", "إنترفيو"],
-              ["quiz", "كويز"],
+              ["quiz", "اختبارات"],
             ].map(([id, label]) => (
               <button key={id} className={tab === id ? "active" : ""} onClick={() => open(id)}>
                 {label}
@@ -226,7 +205,7 @@ function Root() {
 
       {tab === "interview" && <InterviewSim />}
 
-      {tab === "quiz" && <main>{quiz.length > 0 && <Quiz questions={quiz} />}</main>}
+      {tab === "quiz" && <AssessmentCenter />}
     </div>
   );
 }

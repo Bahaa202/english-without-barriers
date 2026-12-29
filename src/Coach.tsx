@@ -38,6 +38,11 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
 
   const n = saved.length;
   const grammarPassed = Number(localStorage.getItem("grammar") ?? 0);
+  let testPassed = false;
+  try {
+    const hist = JSON.parse(localStorage.getItem("ewb_test_history") ?? "[]") as { passed?: boolean; mode?: string }[];
+    testPassed = Array.isArray(hist) && hist.some(h => h.passed && (h.mode === "mini" || h.mode === "comprehensive"));
+  } catch {}
 
   const cups: Cup[] = [
     { id: "b1", emoji: "🥉", tier: "برونزية", title: "أول 5 كلمات", met: n >= 5 },
@@ -47,7 +52,9 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
     { id: "s3", emoji: "🥈", tier: "فضية", title: "سلسلة 7 أيام", met: streakInfo.streak >= 7 },
     { id: "g1", emoji: "🥇", tier: "ذهبية", title: "100 كلمة محفوظة", met: n >= 100 },
     { id: "g2", emoji: "🥇", tier: "ذهبية", title: "6 دروس قواعد", met: grammarPassed >= 6 },
-    { id: "d1", emoji: "💎", tier: "ماسية", title: "كل القواعد (14 درس)", met: grammarPassed >= 14 },
+    { id: "g3", emoji: "🥇", tier: "ذهبية", title: "اجتياز اختبار (85% فأعلى)", met: testPassed },
+    { id: "d1", emoji: "💎", tier: "ماسية", title: "إتمام 14 درس قواعد", met: grammarPassed >= 14 },
+    { id: "d2", emoji: "👑", tier: "إتقان", title: "إتمام 18 درس قواعد", met: grammarPassed >= 18 },
   ];
 
   const earned = cups.filter(c => c.met);
@@ -118,7 +125,7 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
   let tip = "";
   if (n === 0) tip = "ابدأ بحفظ أول 5 كلمات في مجال شغلك عشان تفتح أول كأس برونزية 🥉.";
   else if (grammarPassed === 0) tip = "ممتاز في الكلمات! جرّب تبويب «القواعد» وابدأ بدرس Present Simple.";
-  else if (grammarPassed < 3) tip = `قطعت شوط حلو في القواعد (${grammarPassed}/14). كمّل درس جديد النهارده!`;
+  else if (grammarPassed < 3) tip = `قطعت شوط حلو في القواعد (${grammarPassed}/18). كمّل درس جديد النهارده!`;
   else tip = `أداءك قوي جدًا! فاضلك ${nextMilestone - n} كلمة للوصول لـ ${nextMilestone} كلمة محفوظة.`;
 
   function exportProgress() {
@@ -134,6 +141,7 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
       ewb_last_day: localStorage.getItem("ewb_last_day") ?? "",
       ewb_seen_cups: JSON.parse(localStorage.getItem("ewb_seen_cups") ?? "[]"),
       ewb_interview_done: JSON.parse(localStorage.getItem("ewb_interview_done") ?? "[]"),
+      ewb_test_history: JSON.parse(localStorage.getItem("ewb_test_history") ?? "[]"),
     };
     const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
     const url = URL.createObjectURL(blob);
@@ -164,6 +172,7 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
       if (typeof parsed.ewb_last_day === "string" && parsed.ewb_last_day) localStorage.setItem("ewb_last_day", parsed.ewb_last_day);
       if (Array.isArray(parsed.ewb_seen_cups)) localStorage.setItem("ewb_seen_cups", JSON.stringify(parsed.ewb_seen_cups));
       if (Array.isArray(parsed.ewb_interview_done)) localStorage.setItem("ewb_interview_done", JSON.stringify(parsed.ewb_interview_done));
+      if (Array.isArray(parsed.ewb_test_history)) localStorage.setItem("ewb_test_history", JSON.stringify(parsed.ewb_test_history));
       window.location.reload();
     } catch {
       setPopup("حصل خطأ أثناء قراءة الملف. اتأكد إنه ملف JSON سليم.");

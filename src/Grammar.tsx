@@ -1,9 +1,9 @@
 import { useState } from "react";
 import Toast from "./Toast";
 
-type Lesson = {
+export type Lesson = {
   id: string;
-  level: "A1" | "A2" | "B1" | "B2" | "C1";
+  level: "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
   title: string;
   titleAr: string;
   formula: string;
@@ -12,11 +12,12 @@ type Lesson = {
   whenToUse: string[];
   examples: { en: string; ar: string }[];
   mistakes: { wrong: string; right: string; why: string }[];
-  youtube: { title: string; channel: string; url: string };
+  youtube?: { title: string; channel: string; url: string };
+  searchQuery?: string;
   quiz: string;
 };
 
-const lessons: Lesson[] = [
+export const GRAMMAR_LESSONS: Lesson[] = [
   {
     id: "present-simple",
     level: "A1",
@@ -466,7 +467,129 @@ const lessons: Lesson[] = [
     },
     quiz: "The manager insisted that he ___ on time.|be|is|was;It is essential that she ___ the form today.|submit|submits|submitted;They recommended that we ___ the file publicly.|not share|don't share|not sharing;I suggest that he ___ more speaking practice.|do|does|did;It is crucial that every server ___ backed up.|be|is|are;She demanded that the error ___ fixed immediately.|be|is|was;HR requires that an applicant ___ fluent in English.|be|is|being;He proposed that the meeting ___ postponed.|be|is|were;It is important that you ___ calm during the interview.|stay|stays|stayed;The policy mandates that staff ___ badges at all times.|wear|wears|wearing",
   },
+  {
+    id: "c2-participle-clauses",
+    level: "C2",
+    title: "Participle Clauses (Concise Executive Style)",
+    titleAr: "الجمل الوصفية المختصرة لأسلوب التقارير المحترف",
+    formula: "V-ing (active)   |   V3 (passive)   |   Having + V3 (earlier action)",
+    intro:
+      "في مستوى C2، بتبطّل تربط كل جملتين بـ because / after / which. الجمل الوصفية المختصرة بتخلي إيميلاتك وتقاريرك وملخصك في الإنترفيو أذكى وأكثر تركيزًا. القاعدة الذهبية: لازم الفاعل في الجزء المختصر يكون هو نفس الفاعل في الجملة الرئيسية، وإلا الجملة بتكون غلط ومُربكة!",
+    formation: {
+      pos: "Having reviewed the logs, we identified the root cause. / Built with TypeScript, the app is reliable.",
+      neg: "Not knowing the deadline, she asked for clarification.",
+      q: "Formal replacement: The candidate selected for the role starts Monday.",
+    },
+    whenToUse: [
+      "V-ing للحدث المتزامن أو السبب المبني للمعلوم (Seeing the drop in sales, we acted quickly).",
+      "V3 للمبني للمجهول (Written clearly, the report saved leadership time).",
+      "Having + V3 لما حدث أول خلص قبل الحدث التاني (Having finished the audit, we deployed the fix).",
+    ],
+    examples: [
+      { en: "Having led a team of five, I am ready for a senior role.", ar: "بعد قيادتي لفريق من خمسة أفراد، أنا مستعد لدور قيادي." },
+      { en: "Driven by strong feedback, we redesigned the onboarding flow.", ar: "بدافع من آراء المستخدمين القوية، أعدنا تصميم خطوات البدء." },
+      { en: "Not wanting to delay the launch, we shipped the core features first.", ar: "لعدم رغبتنا في تأخير الإطلاق، أطلقنا الميزات الأساسية أولًا." },
+    ],
+    mistakes: [
+      { wrong: "Walking into the office, the email was already sent.", right: "Walking into the office, I noticed the email had already been sent.", why: "الفاعل لازم يكون واحد (الإيميل مش بيمشي يدخل المكتب!)." },
+      { wrong: "Finished the report, he left early.", right: "Having finished the report, he left early.", why: "للحدث المبني للمعلوم الذي اكتمل قبل الآخر نستخدم Having + V3." },
+    ],
+    searchQuery: "شرح participle clauses بالعربي",
+    quiz: "___ reviewed the metrics, we adjusted our pricing.|Having|Have|To have;___ in Cairo, the startup now serves five countries.|Founded|Founding|Found;___ knowing the client's budget, we asked first.|Not|Don't|No;The bug ___ yesterday is now fully resolved.|reported|reporting|report;___ the contract carefully, she noticed a missing clause.|Reading|Read|To read;___ worked in sales for four years, I handle objections calmly.|Having|Has|Was;___ properly, this tool saves hours every week.|Configured|Configuring|Configure;___ to miss the deadline, they split the task.|Not wanting|Don't wanting|Not want;The engineer ___ the outage received great praise.|resolving|resolved|resolve;___ finished the migration, the team ran smoke tests.|Having|Being|Had",
+  },
+  {
+    id: "c2-unreal-past",
+    level: "C2",
+    title: "Unreal Past (wish / if only / would rather / it's time)",
+    titleAr: "الماضي غير الحقيقي للتمني والتفضيل المهني",
+    formula: "wish/if only + V2 (present) | + had V3 (past) | would rather + S + V2 | it's high time + S + V2",
+    intro:
+      "هنا الماضي ما بيعبّرش عن زمن ماضي فعلًا — ده بيعبّر عن واقع تخيّلي أو ندم أو طلب تغيير بأدب! لما تتكلم في الشغل عن حاجة تتمنى إنها تكون مختلفة دلوقتي استخدم الماضي البسيط، ولو بتتمنى قرار فات يتغيّر استخدم الماضي التام، وبعد It's high time نستخدم الماضي البسيط للتأكيد إن الحاجة اتأخرت.",
+    formation: {
+      pos: "I wish I spoke French. / I'd rather you sent it today. / It's high time we upgraded.",
+      neg: "I wish I hadn't rushed that release. / I'd rather he didn't skip testing.",
+      q: "If only we had backed up the database before the update!",
+    },
+    whenToUse: [
+      "wish / if only + V2 (أو were): لتمني عكس الواقع الحالي.",
+      "wish / if only + had + V3: للندم على شيء حصل أو ما حصلش في الماضي.",
+      "would rather + فاعل + V2 / It's high time + فاعل + V2: للتفضيل المهذب أو التأكيد إن الوقت فات لتأجيل قرار.",
+    ],
+    examples: [
+      { en: "It's high time we automated our deployment pipeline.", ar: "حان الوقت فعلًا إننا نأتمت خط نشر التطبيق." },
+      { en: "I'd rather you shared the agenda before the call.", ar: "أفضّل لو تبعت جدول الأعمال قبل المكالمة." },
+      { en: "If only we had caught that bug during staging!", ar: "يا ريتنا كنا اكتشفنا الخطأ ده في بيئة الاختبار!" },
+    ],
+    mistakes: [
+      { wrong: "It's high time we upgrade the servers.", right: "It's high time we upgraded the servers.", why: "بعد It's high time + فاعل لازم نستخدم الماضي البسيط للتأكيد على أن الفعل متأخر." },
+      { wrong: "I wish I can join the conference.", right: "I wish I could join the conference.", why: "بعد wish بنحوّل المضارع إلى صيغة الماضي (could بدل can)." },
+    ],
+    searchQuery: "شرح unreal past wish if only would rather بالعربي",
+    quiz: "I wish I ___ more fluent in spoken English.|were|am|will be;If only we ___ tested the backup earlier.|had|have|would;It's high time we ___ our password policy.|updated|update|updates;I'd rather you ___ this report before noon.|sent|send|sending;She wishes she ___ rushed the client call.|hadn't|didn't|won't;If only he ___ available to help us now.|were|is|will be;It's about time the team ___ a clear roadmap.|built|build|building;I wish I ___ attend the workshop tomorrow.|could|can|will;We'd rather the meeting ___ postponed until Monday.|were|is|be;He acts as if he ___ the entire codebase.|owned|owns|will own",
+  },
+  {
+    id: "c2-ellipsis-substitution",
+    level: "C2",
+    title: "Ellipsis & Substitution (Natural Fluency)",
+    titleAr: "الحذف والتعويض اللغوي لحديث طبيعي بدون تكرار",
+    formula: "so / not (clauses)   |   do so (actions)   |   one / ones / that of (nouns)",
+    intro:
+      "سر إن كلام المتحدث الأصلي يبان خفيف ومريح إنه ما بيعيدش نفس الجملة أو الفعل مرتين! بدل ما تقول «I hope the server doesn't fail again»، قول «I hope not!». وبدل «We asked him to update it and he updated it»، قول «and he did so». ده بيفرق جدًا في الطلاقة والكتابة الاحترافية.",
+    formation: {
+      pos: "Will we meet the deadline? I think so. / She asked us to reply, and we did so.",
+      neg: "Is the issue solved? I'm afraid not. / I wanted to join, but I couldn't.",
+      q: "The new laptop is much faster than the old one.",
+    },
+    whenToUse: [
+      "so / not بعد أفعال الرأي والتوقع: I think so, I hope not, I'm afraid so.",
+      "do so كبديل أنيق ورسمي لتكرار فعل سابق في الإيميلات والسياسات.",
+      "one / ones لتفادي تكرار الاسم المفرد أو الجمع، وthat / those للمقارنات الرسمية.",
+    ],
+    examples: [
+      { en: "Please review the policy and confirm you have done so.", ar: "يُرجى مراجعة السياسة وتأكيد قيامك بذلك." },
+      { en: "Our response time is faster than that of our competitors.", ar: "سرعة استجابتنا أسرع من سرعة منافسينا." },
+      { en: "We expected a delay, and unfortunately there was one.", ar: "توقعنا حدوث تأخير، وللأسف حدث بالفعل." },
+    ],
+    mistakes: [
+      { wrong: "I think that no.", right: "I don't think so.", why: "مع think ننفي الفعل (I don't think so) ولا نقول I think not غالبًا." },
+      { wrong: "I need a reliable server, not a slow.", right: "I need a reliable server, not a slow one.", why: "ما نسيبش الصفة لوحدها كبديل لاسم مفرد معدود؛ نضيف one." },
+    ],
+    searchQuery: "شرح ellipsis and substitution بالعربي",
+    quiz: "Will the release ship today? I hope ___.|so|it|this;Is there a simpler option? I'm afraid ___.|not|no|don't;Users must verify their email before they can ___.|do so|make so|be so;The new API is faster than the old ___.|one|ones|it;Their uptime is higher than ___ of most rivals.|that|those|one;We wanted to join the call, but we ___ not.|could|do|did;Have you submitted your timesheet? Yes, I just ___.|have|did so|do;These laptops are heavier than the newer ___.|ones|one|them;Does she think we're ready? I ___ think so.|don't|am not|haven't;We were asked to test locally and we promptly ___.|did so|done so|made so",
+  },
+  {
+    id: "c2-discourse-hedging",
+    level: "C2",
+    title: "Hedging & Diplomatic Nuance",
+    titleAr: "لغة التحفّظ واللباقة الدبلوماسية في الاجتماعات",
+    formula: "tend to / appear to / seem to / arguably / it would appear that / to some extent",
+    intro:
+      "في مستوى C2، التعبير المباشر الجاف زي «Your plan is wrong» بيقفل الحوار في الشغل! المحترفين بيستخدموا «Hedging» — عبارات ذكية بتخفّف حدة الاعتراض أو الرأي غير المؤكد وتحافظ على الاحترام والموضوعية العلمية، زي «It would appear that this approach may carry some risks».",
+    formation: {
+      pos: "Arguably, automation is the strongest lever for quality.",
+      neg: "That timeline does not appear to be realistic given our capacity.",
+      q: "To some extent, the delay seems to have stemmed from unclear requirements.",
+    },
+    whenToUse: [
+      "للاعتراض المهذب في الاجتماعات والـ Code Reviews ومناقشات الرواتب.",
+      "لتقديم استنتاجات أو توقعات علمية/إدارية بدون مبالغة أو جزم خاطئ.",
+      "لتجنّب الكلمات القطعية زي (always, never, obviously, definitely) عند وجود هامش شك.",
+    ],
+    examples: [
+      { en: "It would seem that the issue stems from a recent config change.", ar: "يبدو أن المشكلة ناتجة عن تعديل أخير في الإعدادات." },
+      { en: "While I understand your point, that approach may not scale well.", ar: "رغم تفهّمي لوجهة نظرك، قد لا يتحمّل هذا الأسلوب التوسع جيدًا." },
+      { en: "Arguably, clarity matters more than speed in early interviews.", ar: "يمكن القول إن الوضوح أهم من السرعة في المقابلات الأولى." },
+    ],
+    mistakes: [
+      { wrong: "Your estimate is completely wrong.", right: "Your estimate seems somewhat optimistic given our current workload.", why: "اللباقة المهنية تحافظ على العلاقة وتوصّل نفس الفكرة بدقة." },
+      { wrong: "This always fixes the bug.", right: "This tends to resolve the bug in most scenarios.", why: "في التقارير التقنية نتجنب الجزم المطلق إلا بدليل شامل." },
+    ],
+    searchQuery: "hedging language business english شرح بالعربي",
+    quiz: "It would ___ that the delay came from the vendor.|appear|appears|appearing;Remote teams ___ to need clearer written updates.|tend|tends|tending;___, communication is the most critical soft skill.|Arguably|Argue|Argued;That timeline does not ___ to be feasible right now.|seem|seems|seeming;To some ___, both approaches solve the same problem.|extent|extend|extra;The drop in traffic may have ___ from the outage.|stemmed|stem|stemming;I'm ___ that option isn't covered under our current plan.|afraid|fear|scared;This approach is ___ less effective for very small teams.|somewhat|some|any;We might want to ___ the scope before committing.|reconsider|reconsidering|reconsidered;It is generally ___ that testing early reduces risk.|accepted|accept|accepting",
+  },
 ];
+
+const lessons = GRAMMAR_LESSONS;
 
 function getYouTubeId(url: string): string | null {
   try {
@@ -532,7 +655,7 @@ export default function Grammar() {
   const [toastMsg, setToastMsg] = useState<string | null>(null);
   const [videoOpen, setVideoOpen] = useState(false);
 
-  const levels = ["A1", "A2", "B1", "B2", "C1"] as const;
+  const levels = ["A1", "A2", "B1", "B2", "C1", "C2"] as const;
 
   const markRead = (id: string) => {
     if (!readDone.includes(id)) {
@@ -547,8 +670,8 @@ export default function Grammar() {
     return (
       <main>
         <div className="page-intro">
-          <h2>أكاديمية القواعد المتدرّجة (<span dir="ltr">A1 → C1</span>)</h2>
-          <p>اقرأ الشرح العربي المبسّط ← علّم «خلصت القراءة» ← اجتز الكويز بـ 7 من 10 عشان يفتحلك الدرس اللي بعده. لو وقعت، الرفيق هيرشحلك فيديو عربي موثوق يشرحها لك.</p>
+          <h2>أكاديمية القواعد المتدرّجة (<span dir="ltr" style={{ display: "inline-block", unicodeBidi: "isolate" }}>A1 → C2</span>)</h2>
+          <p>18 درسًا من التأسيس حتى الاحتراف! اقرأ الشرح العربي المبسّط ← علّم «خلصت القراءة» ← اجتز الكويز بـ 7 من 10 عشان يفتحلك الدرس اللي بعده. وبعدها اختبر نفسك في تبويب «اختبارات» باختبارات شاملة (30 أو 45 سؤال بدون وقت، نجاح من 85%).</p>
           <p className="progress-line">التقدم: {Math.min(passed, lessons.length)} / {lessons.length} دروس مجتازة</p>
           <progress value={Math.min(passed, lessons.length)} max={lessons.length} />
         </div>
@@ -568,7 +691,9 @@ export default function Grammar() {
                     ? "المستوى المتوسط"
                     : lvl === "B2"
                     ? "فوق المتوسط (للشغل والإنترفيو)"
-                    : "المستوى المتقدم (C1 — احتراف الإيميلات والمقابلات)"}
+                    : lvl === "C1"
+                    ? "المستوى المتقدم (C1 — احتراف الإيميلات والمقابلات)"
+                    : "مستوى الإتقان (C2 — أسلوب تنفيذي ولباقة دبلوماسية)"}
                 </span>
               </h3>
               <div className="lesson-grid">
@@ -662,8 +787,30 @@ export default function Grammar() {
         </section>
 
         <section className="lesson-sec">
-          <h3>شرح بالفيديو (اختياري — جوه الموقع)</h3>
-          <VideoEmbed video={lesson.youtube} open={videoOpen} onToggle={() => setVideoOpen(v => !v)} />
+          <h3>شرح بالفيديو (اختياري)</h3>
+          {lesson.youtube ? (
+            <VideoEmbed video={lesson.youtube} open={videoOpen} onToggle={() => setVideoOpen(v => !v)} />
+          ) : (
+            <div className="yt-embed-shell">
+              <div className="yt-embed-poster">
+                <div className="yt-embed-meta">
+                  <b>🔎 ابحث عن شرح عربي للقاعدة دي على يوتيوب</b>
+                  <small>ما بنضيفش لينك فيديو قبل ما نتحقق منه — اضغط للبحث المباشر بأعلى نتائج عربية.</small>
+                </div>
+                <div className="yt-embed-actions">
+                  <a
+                    className="yt-play-btn"
+                    href={`https://www.youtube.com/results?search_query=${encodeURIComponent(lesson.searchQuery ?? `${lesson.title} شرح بالعربي`)}`}
+                    target="_blank"
+                    rel="noreferrer"
+                    style={{ textDecoration: "none", display: "inline-flex", alignItems: "center" }}
+                  >
+                    ابحث على يوتيوب ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+          )}
         </section>
 
         <div className="read-check">
@@ -725,8 +872,20 @@ export default function Grammar() {
 
           {score !== null && score < 7 && (
             <div className="result-box warn">
-              <p><b>{score} من 10</b> — محتاج 7 عشان تعدّي. راجع الشرح فوق أو شغّل الفيديو هنا بالعربي وبعدين جرّب تاني:</p>
-              <VideoEmbed video={lesson.youtube} open={videoOpen} onToggle={() => setVideoOpen(v => !v)} />
+              <p><b>{score} من 10</b> — محتاج 7 عشان تعدّي. راجع الشرح فوق أو استعين بشرح عربي وبعدين جرّب تاني:</p>
+              {lesson.youtube ? (
+                <VideoEmbed video={lesson.youtube} open={videoOpen} onToggle={() => setVideoOpen(v => !v)} />
+              ) : (
+                <a
+                  className="yt-play-btn"
+                  href={`https://www.youtube.com/results?search_query=${encodeURIComponent(lesson.searchQuery ?? `${lesson.title} شرح بالعربي`)}`}
+                  target="_blank"
+                  rel="noreferrer"
+                  style={{ textDecoration: "none", display: "inline-flex", alignItems: "center", marginTop: "0.4rem" }}
+                >
+                  🔎 ابحث عن شرح عربي على يوتيوب ↗
+                </a>
+              )}
             </div>
           )}
         </form>
