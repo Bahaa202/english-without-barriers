@@ -69,3 +69,23 @@ infinity,لانهاية,noun,science,mathematics
 complex number,عدد مركّب (حقيقي + تخيلي),noun,science,mathematics
 differential,تفاضلي,adjective,science,mathematics
 discrete,متقطع / منفصل (رياضيات متقطعة),adjective,science,mathematics
+subset,مجموعة جزئية,noun,science,mathematics
+union,اتحاد مجموعتين,noun,science,mathematics
+intersection,تقاطع مجموعتين,noun,science,mathematics
+cardinality,عدد عناصر المجموعة,noun,science,mathematics
+function,دالة رياضية,noun,science,mathematics
+domain,مجال الدالة,noun,science,mathematics
+range,مدى الدالة,noun,science,mathematics
+bijection,تقابل (دالة أحادية وشاملة),noun,science,mathematics
+inverse,معكوس (دالة أو مصفوفة),noun,science,mathematics
+transpose,مدوّر المصفوفة,noun,science,mathematics
+orthogonality,تعامد متجهات أو دوال,noun,science,mathematics
+topology,الطوبولوجيا (هندسة الأشكال المرنة),noun,science,mathematics
+number theory,نظرية الأعداد,noun,science,mathematics
+combinatorics,علم التركيبات والعد,noun,science,mathematics
+recursion,استدعاء ذاتي / تعريف تكراري,noun,science,mathematics
+induction,الاستقراء الرياضي,noun,science,mathematics
+contradiction,البرهان بالتناقض,noun,science,mathematics
+bayes theorem,نظرية بايز (الاحتمال الشرطي),noun,science,mathematics
+conditional probability,الاحتمال الشرطي,noun,science,mathematics
+expected value,القيمة المتوقعة,noun,science,mathematics

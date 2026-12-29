@@ -22,11 +22,11 @@ export default function AboutModal({ onClose }: { onClose: () => void }) {
         <section className="about-sec">
           <h3>ماذا تضم المنصة الآن؟</h3>
           <ul className="about-list">
-            <li><strong>12,556 كلمة مراجَعة بشريًا 100%</strong> عبر <strong>11 مسارًا</strong>: العمل والإنترفيو والعام + <strong>7 تخصصات طبية</strong> + <strong>7 تخصصات هندسية</strong> + <strong>6 تخصصات علمية</strong>.</li>
-            <li><strong>608 جملة عملية فريدة</strong> مع تحكم سرعة (<code>0.75× / 1× / 1.25×</code>) وتكرار <code>×2</code> وتسجيل صوتي محلي.</li>
+            <li><strong>12,816 كلمة مراجَعة بشريًا 100%</strong> عبر <strong>11 مسارًا</strong>: العمل والإنترفيو والعام + <strong>7 تخصصات طبية</strong> + <strong>7 تخصصات هندسية</strong> + <strong>6 تخصصات علمية</strong> (العدد مفتوح ويزيد تلقائيًا مع كل تحديث).</li>
+            <li><strong>686 جملة عملية فريدة</strong> مع تحكم سرعة (<code>0.75× / 1× / 1.25×</code>) وتكرار <code>×2</code> وتسجيل صوتي محلي.</li>
             <li><strong>26 درس قواعد متدرّج</strong> (<span dir="ltr" style={{ display: "inline-block", unicodeBidi: "isolate" }}>A1 → C2</span>) مع <strong>390 سؤالًا</strong> فريدًا وعتبة نجاح <strong>85%</strong>.</li>
-            <li><strong>8 دروس نطق</strong> (<code>UK vs US</code>) و<strong>62 سؤال إنترفيو</strong> (تشمل كل التخصصات الطبية السبعة) + محلّل CV محلي (PDF / Word / TXT).</li>
-            <li><strong>لوحة تقدّم وإنجازات محلية</strong> (11 كأسًا + مركز اختبارات غير مؤقت 10 / 30 / 45 سؤالًا).</li>
+            <li><strong>8 دروس نطق</strong> (<code>UK vs US</code>) و<strong>75 سؤال إنترفيو</strong> (تشمل كل التخصصات الطبية والهندسية والعلمية) + محلّل CV محلي (PDF / Word / TXT).</li>
+            <li><strong>لوحة تقدّم وشهادة إتمام ذاتية للطباعة (PDF)</strong> — 11 كأسًا ومركز اختبارات غير مؤقت (10 / 30 / 45 سؤالًا).</li>
           </ul>
         </section>
 

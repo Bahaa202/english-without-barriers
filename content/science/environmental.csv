@@ -67,3 +67,23 @@ humidity,رطوبة الجو,noun,science,environmental
 evapotranspiration,البخر-نتح (فقد الماء من التربة والنبات),noun,science,environmental
 pruning,تقليم الأشجار,noun,science,environmental
 seedling,شتلة / بادرة نباتية,noun,science,environmental
+watershed management,إدارة أحواض تجميع المياه,noun,science,environmental
+stormwater,مياه الأمطار والسيول,noun,science,environmental
+runoff,جريان سطحي للمياه,noun,science,environmental
+greywater,مياه رمادية (مياه غسيل معاد استخدامها),noun,science,environmental
+composting,تحويل المخلفات لسماد عضوي,noun,science,environmental
+incineration,حرق النفايات لإنتاج طاقة أو التخلص,noun,science,environmental
+bioremediation,معالجة بيئية حيوية بالميكروبات,noun,science,environmental
+phytoremediation,معالجة التربة الملوثة بالنباتات,noun,science,environmental
+carbon sink,بالوعة كربون (غابة أو محيط يمتص CO₂),noun,science,environmental
+carbon offset,تعويض الانبعاثات الكربونية,noun,science,environmental
+emissions trading,تجارة انبعاثات الكربون,noun,science,environmental
+biodiversity loss,فقدان التنوع الحيوي,noun,science,environmental
+habitat fragmentation,تجزؤ الموطن الطبيعي,noun,science,environmental
+overgrazing,الرعي الجائر,noun,science,environmental
+overfishing,الصيد الجائر للأسماك,noun,science,environmental
+soil erosion,تعرية وجرف التربة الزراعية,noun,science,environmental
+cover crop,محصول غطاء لحماية التربة,noun,science,environmental
+intercropping,الزراعة البينية (أكثر من محصول معًا),noun,science,environmental
+precision agriculture,الزراعة الدقيقة (بالحساسات والبيانات),noun,science,environmental
+drip tape,خراطيم الري بالتنقيط,noun,science,environmental

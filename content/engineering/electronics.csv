@@ -68,3 +68,23 @@ roaming,تجوال الشبكة,noun,engineering,electronics
 telemetry,قياس ونقل بيانات عن بُعد,noun,engineering,electronics
 radar,رادار,noun,engineering,electronics
 gain,كسب / معامل تكبير الإشارة,noun,engineering,electronics
+schmitt trigger,دائرة شمت تريجر (لتنظيف الإشارة),noun,engineering,electronics
+voltage divider,مقَسّم جهد بمقاومتين,noun,engineering,electronics
+current mirror,مرآة تيار (في الدوائر التماثلية),noun,engineering,electronics
+watchdog timer,مؤقت مراقبة لمنع تعليق النظام,noun,engineering,electronics
+interrupt,مقاطعة فورية للمعالج,noun,engineering,electronics
+debounce,إزالة ارتداد زر الضغط برمجيًا/كهربيًا,verb,engineering,electronics
+pull down resistor,مقاومة خفض للجهد (Pull-down),noun,engineering,electronics
+ground plane,طبقة تأريض على لوحة PCB,noun,engineering,electronics
+trace,مسار نحاسي على لوحة PCB,noun,engineering,electronics
+via,ثقب توصيل بين طبقات PCB,noun,engineering,electronics
+solder mask,طبقة حماية خضراء فوق الـ PCB,noun,engineering,electronics
+silkscreen,طباعة الأسماء والرموز على PCB,noun,engineering,electronics
+reflow,لحام مكونات SMD بالفرن الحراري,noun,engineering,electronics
+crystal oscillator,مذبذب كريستالي دقيق,noun,engineering,electronics
+baud rate,معدل نقل الإشارات التسلسلية (Baud),noun,engineering,electronics
+parity bit,بت تدقيق بسيط لكشف الأخطاء,noun,engineering,electronics
+checksum,مجموع تحقّق لكشف تلف البيانات,noun,engineering,electronics
+signal to noise,نسبة الإشارة إلى الضوضاء,noun,engineering,electronics
+phase shift,إزاحة طور الموجة,noun,engineering,electronics
+jitter,تذبذب طفيف في توقيت الإشارة,noun,engineering,electronics

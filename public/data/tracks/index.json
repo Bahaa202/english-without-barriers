@@ -1,5 +1,5 @@
 {
-  "total_words": 12556,
+  "total_words": 12816,
   "total_goal": 12050,
   "tracks": [
     {
@@ -97,22 +97,22 @@
       "id": "engineering",
       "name": "المجال الهندسي",
       "goal": 450,
-      "count": 487,
-      "needs_review": 95,
+      "count": 627,
+      "needs_review": 128,
       "unreviewed_meanings": 0,
       "file": "data/tracks/engineering.json",
-      "bytes": 167164,
+      "bytes": 215951,
       "subtracks_index": "data/tracks/engineering/index.json"
     },
     {
       "id": "science",
       "name": "المجال العلمي",
       "goal": 400,
-      "count": 417,
-      "needs_review": 58,
+      "count": 537,
+      "needs_review": 98,
       "unreviewed_meanings": 0,
       "file": "data/tracks/science.json",
-      "bytes": 136387,
+      "bytes": 175117,
       "subtracks_index": "data/tracks/science/index.json"
     }
   ]

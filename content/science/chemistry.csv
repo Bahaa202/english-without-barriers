@@ -68,3 +68,23 @@ impurity,شائبة,noun,science,chemistry
 empirical formula,الصيغة الأولية,noun,science,chemistry
 molecular weight,الوزن الجزيئي,noun,science,chemistry
 avogadro,عدد أفوجادرو (ثابت كيميائي),noun,science,chemistry
+catalyst,عامل حفّاز,noun,science,chemistry
+stoichiometry,حسابات النسب الكيميائية,noun,science,chemistry
+enthalpy change,التغير في المحتوى الحراري,noun,science,chemistry
+gibbs energy,طاقة جبس الحرة (تلقائية التفاعل),noun,science,chemistry
+rate constant,ثابت سرعة التفاعل,noun,science,chemistry
+equilibrium constant,ثابت الاتزان الكيميائي,noun,science,chemistry
+le chatelier,مبدأ لوشاتيليه (إزاحة الاتزان),noun,science,chemistry
+buffer capacity,سعة المحلول المنظم,noun,science,chemistry
+endpoint,نقطة نهاية المعايرة,noun,science,chemistry
+indicator,كاشف لوني لتغير الـ pH,noun,science,chemistry
+aliphatic,مركب أليفاتي (غير عطري),adjective,science,chemistry
+ester,إستر (مركب عضوي),noun,science,chemistry
+aldehyde,ألدهيد,noun,science,chemistry
+ketone,كيتون,noun,science,chemistry
+carboxylic acid,حمض كربوكسيلي,noun,science,chemistry
+functional group,مجموعة وظيفية في الجزيء,noun,science,chemistry
+electronegativity,السالبية الكهربائية,noun,science,chemistry
+ionization,تأين (فقد أو كسب إلكترون),noun,science,chemistry
+chelation,تكوين معقّد حلقي مع أيون معدني,noun,science,chemistry
+precipitant,مادة مرسبة,noun,science,chemistry

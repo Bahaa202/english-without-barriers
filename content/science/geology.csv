@@ -69,3 +69,23 @@ salinity,ملوحة,noun,science,geology
 geothermal,طاقة حرارية جوفية,adjective,science,geology
 sinkhole,حفرة خسف أرضية,noun,science,geology
 quarry,محجر,noun,science,geology
+plate boundary,حدّ فاصل بين صفيحتين تكتونيتين,noun,science,geology
+convergent,تقاربي (تصادم صفائح),adjective,science,geology
+divergent,تباعدي (انفصال صفائح),adjective,science,geology
+transform fault,صدع تحوّلي (انزلاق أفقي),noun,science,geology
+alluvium,رواسب نهرية غرينية,noun,science,geology
+moraine,ركام جليدي,noun,science,geology
+stalactite,صواعد وهوابط كهوف (هوابط),noun,science,geology
+stalagmite,صواعد كهوف,noun,science,geology
+geode,تجويف صخري مملوء بالبلورات,noun,science,geology
+obsidian,حجر السج (زجاج بركاني),noun,science,geology
+pumice,حجر خفاف بركاني,noun,science,geology
+marble,رخام (صخر متحول),noun,science,geology
+slate,إردواز (صخر متحول صفائحي),noun,science,geology
+dolomite,دولوميت (صخر ومعدن كربوناتي),noun,science,geology
+calcite,كالسيت (معدن كربونات الكالسيوم),noun,science,geology
+pyrite,بيريت (ذهب الحمقى),noun,science,geology
+halite,هاليت (ملح صخري),noun,science,geology
+gypsum,جبس طبيعي,noun,science,geology
+dip,زاوية ميل الطبقة الصخرية,noun,science,geology
+strike,اتجاه خط مضرب الطبقة,noun,science,geology

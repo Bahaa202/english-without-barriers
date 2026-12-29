@@ -69,3 +69,23 @@ cad,التصميم بمساعدة الحاسوب (CAD),noun,engineering,mechanic
 cnc,التحكم الرقمي في ماكينات التشغيل (CNC),noun,engineering,mechanical
 metallurgy,علم المعادن والسبائك,noun,engineering,mechanical
 alloy,سبيكة معدنية,noun,engineering,mechanical
+spindle,عمود دوران رئيسي بالماكينة,noun,engineering,mechanical
+rack and pinion,جريدة وترس (لتحويل الحركة),noun,engineering,mechanical
+worm gear,ترس دودي,noun,engineering,mechanical
+bevel gear,ترس مخروطي,noun,engineering,mechanical
+helical gear,ترس حلزوني,noun,engineering,mechanical
+keyway,مجرى خابور (لتثبيت الترس بالعمود),noun,engineering,mechanical
+shim,شريحة ضبط ارتفاع رفيعة,noun,engineering,mechanical
+collar,طوق تثبيت على عمود,noun,engineering,mechanical
+flange,شفة ربط مواسير (فلانشة),noun,engineering,mechanical
+baffle,حاجز توجيه داخل المبادل الحراري,noun,engineering,mechanical
+diffuser,ناشر هواء أو مائع (يقلل السرعة ويرفع الضغط),noun,engineering,mechanical
+solenoid valve,صمام كهربائي (سولينويد),noun,engineering,mechanical
+check valve,صمام عدم رجوع,noun,engineering,mechanical
+butterfly valve,محبس فراشة,noun,engineering,mechanical
+ball valve,محبس كروي,noun,engineering,mechanical
+pressure gauge,عدّاد قياس ضغط,noun,engineering,mechanical
+steam trap,مصيدة بخار,noun,engineering,mechanical
+cooling tower,برج تبريد مياه,noun,engineering,mechanical
+chilled water,مياه مثلجة (للتكييف المركزي),noun,engineering,mechanical
+air handling unit,وحدة مناولة هواء (AHU),noun,engineering,mechanical

@@ -69,3 +69,23 @@ blackout,انقطاع كامل للكهرباء,noun,engineering,electrical
 commissioning,اختبار وتشغيل استلام المشروع,noun,engineering,electrical
 single line diagram,مخطط أحادي الخط (SLD),noun,engineering,electrical
 earthing rod,حربة تأريض,noun,engineering,electrical
+feeder,مغذي رئيسي (كابل أو خط توزيع),noun,engineering,electrical
+riser cable,كابل صاعد رأسي بين الأدوار,noun,engineering,electrical
+splice,وصلة كابلات,noun,engineering,electrical
+lug,كوس / نهاية توصيل كابل (ترمينال لاج),noun,engineering,electrical
+crimping,كبس أطراف الأسلاك,noun,engineering,electrical
+load center,لوحة توزيع فرعية,noun,engineering,electrical
+metering,قياس استهلاك الكهرباء بالعدّاد,noun,engineering,electrical
+net metering,صافي القياس (ربط الطاقة الشمسية بالشبكة),noun,engineering,electrical
+phase sequence,ترتيب الأطوار (فازات),noun,engineering,electrical
+phase loss,فقدان أحد الأطوار,noun,engineering,electrical
+earth leakage,تسريب أرضي (حماية ELCB/RCD),noun,engineering,electrical
+isolation switch,مفتاح فصل وعزل (سكينة),noun,engineering,electrical
+soft starter,بادئ حركة ناعم للمحركات,noun,engineering,electrical
+star delta,توصيلة ستار-دلتا (لتشغيل المحرك),noun,engineering,electrical
+magnetic brake,فرامل مغناطيسية للموتور,noun,engineering,electrical
+power quality,جودة الطاقة الكهربائية,noun,engineering,electrical
+synchronous motor,محرك تزامني,noun,engineering,electrical
+brushless motor,محرك بدون فرش (BLDC),noun,engineering,electrical
+diesel generator,مولّد ديزل احتياطي,noun,engineering,electrical
+transfer switch,مفتاح تحويل تلقائي (ATS),noun,engineering,electrical

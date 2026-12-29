@@ -187,7 +187,6 @@ export default function App() {
 
   const allLoadedWords = Object.values(loadedTracks).flat();
   const totalWords = manifest?.total_words ?? allLoadedWords.length;
-  const totalGoal = manifest?.total_goal ?? 12050;
   const subKey = `${field}:${activeSub}`;
 
   const baseWords =
@@ -240,7 +239,6 @@ export default function App() {
         {(() => {
           const specialistTracks = manifest ? manifest.tracks.filter(t => t.id !== "general") : [];
           const specCount = specialistTracks.reduce((s, t) => s + t.count, 0);
-          const specGoal = specialistTracks.reduce((s, t) => s + t.goal, 0) || 6650;
           return (
             <button
               className={field === "all-specialist" ? "active" : ""}
@@ -249,9 +247,8 @@ export default function App() {
             >
               <b>كل المسارات المتخصصة</b>
               <small>
-                <span dir="ltr">{specCount} / {specGoal}</span> مراجَعة
+                <span dir="ltr">{specCount}</span> كلمة متخصصة
               </small>
-              <progress value={specCount} max={specGoal} />
             </button>
           );
         })()}
@@ -262,8 +259,9 @@ export default function App() {
           onClick={() => { setField("all"); setActiveSub("all"); setLimit(60); }}
         >
           <b>القاموس كامل (مع العام)</b>
-          <small dir="ltr">{totalWords} / {totalGoal}</small>
-          <progress value={totalWords} max={totalGoal} />
+          <small>
+            <span dir="ltr">{totalWords}</span> كلمة
+          </small>
         </button>
 
         {(manifest?.tracks ?? []).map(t => (
@@ -273,8 +271,9 @@ export default function App() {
             onClick={() => { setField(field === t.id ? "all-specialist" : t.id); setActiveSub("all"); setLimit(60); }}
           >
             <b>{t.name}</b>
-            <small dir="ltr">{t.count} / {t.goal}</small>
-            <progress value={t.count} max={t.goal} />
+            <small>
+              <span dir="ltr">{t.count}</span> كلمة
+            </small>
           </button>
         ))}
       </nav>

@@ -197090,6 +197090,339 @@
     "meaning_reviewed": true
   },
   {
+    "word": "pier",
+    "meaning": "ركيزة كوبري (دعامة وسطية)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "civil",
+    "subspecialty_name": "هندسة مدنية",
+    "uk": {
+      "ipa": "ˈpiə",
+      "ar": "پِيَه"
+    },
+    "us": {
+      "ipa": "ˈpɪr",
+      "ar": "پِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "abutment",
+    "meaning": "دعامة طرفية للكوبري",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "civil",
+    "subspecialty_name": "هندسة مدنية",
+    "uk": {
+      "ipa": "əˈbʌtmənt",
+      "ar": "أَبَتمَنت"
+    },
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "parapet wall",
+    "meaning": "حاجز جانبي للكوبري أو السطح",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "civil",
+    "subspecialty_name": "هندسة مدنية",
+    "uk": {
+      "ipa": "ˈpærəpɪt ˈwɔːl",
+      "ar": "پَارَپِت وُول"
+    },
+    "us": {
+      "ipa": "ˈpɛrəˌpɛt ˈwɔl",
+      "ar": "پِرَپِت وُول"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "manhole",
+    "meaning": "غرفة تفتيش (بالوعة صرف)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "civil",
+    "subspecialty_name": "هندسة مدنية",
+    "uk": {
+      "ipa": "ˈmænhəʊl",
+      "ar": "مَانهُول"
+    },
+    "us": {
+      "ipa": "ˈmænˌhoʊl",
+      "ar": "مَانهُول"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "catch basin",
+    "meaning": "مصفاة تصريف أمطار الشارع",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "civil",
+    "subspecialty_name": "هندسة مدنية",
+    "uk": {
+      "ipa": "ˈkætʃ ˈbeɪsən",
+      "ar": "كَاتش بِيْسَن"
+    },
+    "us": {
+      "ipa": "ˈkætʃ ˈbeɪsən",
+      "ar": "كَاتش بِيْسَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "subsoil",
+    "meaning": "تربة ما تحت السطح",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "civil",
+    "subspecialty_name": "هندسة مدنية",
+    "uk": {
+      "ipa": "ˈsʌbsɔɪl",
+      "ar": "سَبسُويل"
+    },
+    "us": {
+      "ipa": "ˈsəbˌsɔɪl",
+      "ar": "سَبسُويل"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "grouting",
+    "meaning": "حقن التربة أو الشروخ",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "civil",
+    "subspecialty_name": "هندسة مدنية",
+    "uk": {
+      "ipa": "ˈɡraʊtɪŋ",
+      "ar": "جرَاوتِن"
+    },
+    "us": {
+      "ipa": "ˈɡraʊtɪŋ",
+      "ar": "جرَاوتِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "shotcrete",
+    "meaning": "خرسانة مرشوشة بالضغط",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "civil",
+    "subspecialty_name": "هندسة مدنية",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "precast",
+    "meaning": "خرسانة مسبقة الصب",
+    "pos": "adjective",
+    "field": "engineering",
+    "subspecialty": "civil",
+    "subspecialty_name": "هندسة مدنية",
+    "uk": null,
+    "us": {
+      "ipa": "priˈkæst",
+      "ar": "پرِيكَاست"
+    },
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "curing compound",
+    "meaning": "مادة معالجة وحفظ رطوبة الخرسانة",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "civil",
+    "subspecialty_name": "هندسة مدنية",
+    "uk": {
+      "ipa": "ˈkjɔːrɪŋ ˈkɒmpaʊnd",
+      "ar": "كيُورِن كُمپَاوند"
+    },
+    "us": {
+      "ipa": "ˈkjʊrɪŋ ˈkɑmpaʊnd",
+      "ar": "كيُرِن كَامپَاوند"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "stirrup",
+    "meaning": "كانة حديد (لتسليح الأعمدة والكمرات)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "civil",
+    "subspecialty_name": "هندسة مدنية",
+    "uk": {
+      "ipa": "ˈstɪrʌp",
+      "ar": "ستِرَپ"
+    },
+    "us": {
+      "ipa": "ˈstɝəp",
+      "ar": "ستِرَپ"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "dowel bar",
+    "meaning": "سيخ ربط بين بلاطات الخرسانة",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "civil",
+    "subspecialty_name": "هندسة مدنية",
+    "uk": {
+      "ipa": "ˈdaʊəl ˈbɑː",
+      "ar": "دَاوَل بَا"
+    },
+    "us": {
+      "ipa": "ˈdaʊəl ˈbɑr",
+      "ar": "دَاوَل بَار"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "cover",
+    "meaning": "غطاء خرساني لحماية الحديد",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "civil",
+    "subspecialty_name": "هندسة مدنية",
+    "uk": {
+      "ipa": "ˈkʌvə",
+      "ar": "كَڤَه"
+    },
+    "us": {
+      "ipa": "ˈkəvɝ",
+      "ar": "كَڤِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "dewatering",
+    "meaning": "نزح المياه الجوفية من الموقع",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "civil",
+    "subspecialty_name": "هندسة مدنية",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "sheet pile",
+    "meaning": "ستائر خازوقية (لسند الحفر)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "civil",
+    "subspecialty_name": "هندسة مدنية",
+    "uk": {
+      "ipa": "ˈʃiːt ˈpaɪl",
+      "ar": "شِيت پَايل"
+    },
+    "us": {
+      "ipa": "ˈʃit ˈpaɪl",
+      "ar": "شِيت پَايل"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "grade beam",
+    "meaning": "سمل / ميدة رابطة للأساسات",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "civil",
+    "subspecialty_name": "هندسة مدنية",
+    "uk": {
+      "ipa": "ˈɡreɪd ˈbiːm",
+      "ar": "جرِيْد بِيم"
+    },
+    "us": {
+      "ipa": "ˈɡreɪd ˈbim",
+      "ar": "جرِيْد بِيم"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "plinth",
+    "meaning": "قاعدة / وزرة سفلية للمبنى",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "civil",
+    "subspecialty_name": "هندسة مدنية",
+    "uk": {
+      "ipa": "ˈplɪnθ",
+      "ar": "پلِنث"
+    },
+    "us": {
+      "ipa": "ˈplɪnθ",
+      "ar": "پلِنث"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "parabolic arch",
+    "meaning": "قوس إنشائي متكافئ",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "civil",
+    "subspecialty_name": "هندسة مدنية",
+    "uk": {
+      "ipa": "ˌpærəˈbɒlɪk ˈɑːtʃ",
+      "ar": "پَارَبُلِك آتش"
+    },
+    "us": {
+      "ipa": "ˌpɛrəˈbɑlɪk ˈɑrtʃ",
+      "ar": "پِرَبَالِك آرتش"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "cantilever bridge",
+    "meaning": "كوبري كابولي",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "civil",
+    "subspecialty_name": "هندسة مدنية",
+    "uk": {
+      "ipa": "ˈkæntɪˌliːvə ˈbrɪdʒ",
+      "ar": "كَانتِلِيڤَه برِدج"
+    },
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "roadbed",
+    "meaning": "جسم الطريق الترابي",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "civil",
+    "subspecialty_name": "هندسة مدنية",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
     "word": "thermodynamics",
     "meaning": "الديناميكا الحرارية",
     "pos": "noun",
@@ -198317,6 +198650,351 @@
     "meaning_reviewed": true
   },
   {
+    "word": "spindle",
+    "meaning": "عمود دوران رئيسي بالماكينة",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "mechanical",
+    "subspecialty_name": "هندسة ميكانيكية",
+    "uk": {
+      "ipa": "ˈspɪndəl",
+      "ar": "سپِندَل"
+    },
+    "us": {
+      "ipa": "ˈspɪndəl",
+      "ar": "سپِندَل"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "rack and pinion",
+    "meaning": "جريدة وترس (لتحويل الحركة)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "mechanical",
+    "subspecialty_name": "هندسة ميكانيكية",
+    "uk": null,
+    "us": {
+      "ipa": "ˈræk ˈænd ˈpɪnjən",
+      "ar": "رَاك أَند پِنيَن"
+    },
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "worm gear",
+    "meaning": "ترس دودي",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "mechanical",
+    "subspecialty_name": "هندسة ميكانيكية",
+    "uk": {
+      "ipa": "ˈwɜːm ˈɡiə",
+      "ar": "وِيم جِيَه"
+    },
+    "us": {
+      "ipa": "ˈwɝm ˈɡɪr",
+      "ar": "وِرم جِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "bevel gear",
+    "meaning": "ترس مخروطي",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "mechanical",
+    "subspecialty_name": "هندسة ميكانيكية",
+    "uk": {
+      "ipa": "ˈbɛvəl ˈɡiə",
+      "ar": "بِڤَل جِيَه"
+    },
+    "us": {
+      "ipa": "ˈbɛvəl ˈɡɪr",
+      "ar": "بِڤَل جِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "helical gear",
+    "meaning": "ترس حلزوني",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "mechanical",
+    "subspecialty_name": "هندسة ميكانيكية",
+    "uk": {
+      "ipa": "ˈhɛlɪkəl ˈɡiə",
+      "ar": "هِلِكَل جِيَه"
+    },
+    "us": {
+      "ipa": "ˈhɛlɪkəl ˈɡɪr",
+      "ar": "هِلِكَل جِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "keyway",
+    "meaning": "مجرى خابور (لتثبيت الترس بالعمود)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "mechanical",
+    "subspecialty_name": "هندسة ميكانيكية",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "shim",
+    "meaning": "شريحة ضبط ارتفاع رفيعة",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "mechanical",
+    "subspecialty_name": "هندسة ميكانيكية",
+    "uk": {
+      "ipa": "ˈʃɪm",
+      "ar": "شِم"
+    },
+    "us": {
+      "ipa": "ˈʃɪm",
+      "ar": "شِم"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "collar",
+    "meaning": "طوق تثبيت على عمود",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "mechanical",
+    "subspecialty_name": "هندسة ميكانيكية",
+    "uk": {
+      "ipa": "ˈkɒlə",
+      "ar": "كُلَه"
+    },
+    "us": {
+      "ipa": "ˈkɑlɝ",
+      "ar": "كَالِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "flange",
+    "meaning": "شفة ربط مواسير (فلانشة)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "mechanical",
+    "subspecialty_name": "هندسة ميكانيكية",
+    "uk": {
+      "ipa": "ˈflændʒ",
+      "ar": "فلَاندج"
+    },
+    "us": {
+      "ipa": "ˈflændʒ",
+      "ar": "فلَاندج"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "baffle",
+    "meaning": "حاجز توجيه داخل المبادل الحراري",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "mechanical",
+    "subspecialty_name": "هندسة ميكانيكية",
+    "uk": {
+      "ipa": "ˈbæfəl",
+      "ar": "بَافَل"
+    },
+    "us": {
+      "ipa": "ˈbæfəl",
+      "ar": "بَافَل"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "diffuser",
+    "meaning": "ناشر هواء أو مائع (يقلل السرعة ويرفع الضغط)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "mechanical",
+    "subspecialty_name": "هندسة ميكانيكية",
+    "uk": {
+      "ipa": "dɪˈfjuːsə",
+      "ar": "دِفيُوسَه"
+    },
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "solenoid valve",
+    "meaning": "صمام كهربائي (سولينويد)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "mechanical",
+    "subspecialty_name": "هندسة ميكانيكية",
+    "uk": {
+      "ipa": "ˈsəʊləˌnɔɪd ˈvælv",
+      "ar": "سُولَنُويد ڤَالڤ"
+    },
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "check valve",
+    "meaning": "صمام عدم رجوع",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "mechanical",
+    "subspecialty_name": "هندسة ميكانيكية",
+    "uk": {
+      "ipa": "ˈtʃɛk ˈvælv",
+      "ar": "تشِك ڤَالڤ"
+    },
+    "us": {
+      "ipa": "ˈtʃɛk ˈvælv",
+      "ar": "تشِك ڤَالڤ"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "butterfly valve",
+    "meaning": "محبس فراشة",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "mechanical",
+    "subspecialty_name": "هندسة ميكانيكية",
+    "uk": {
+      "ipa": "ˈbʌtəˌflaɪ ˈvælv",
+      "ar": "بَتَفلَاي ڤَالڤ"
+    },
+    "us": {
+      "ipa": "ˈbətɝˌflaɪ ˈvælv",
+      "ar": "بَدِرفلَاي ڤَالڤ"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "ball valve",
+    "meaning": "محبس كروي",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "mechanical",
+    "subspecialty_name": "هندسة ميكانيكية",
+    "uk": {
+      "ipa": "ˈbɔːl ˈvælv",
+      "ar": "بُول ڤَالڤ"
+    },
+    "us": {
+      "ipa": "ˈbɔl ˈvælv",
+      "ar": "بُول ڤَالڤ"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "pressure gauge",
+    "meaning": "عدّاد قياس ضغط",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "mechanical",
+    "subspecialty_name": "هندسة ميكانيكية",
+    "uk": {
+      "ipa": "ˈprɛʃə ˈɡeɪdʒ",
+      "ar": "پرِشَه جِيْدج"
+    },
+    "us": {
+      "ipa": "ˈprɛʃɝ ˈɡeɪdʒ",
+      "ar": "پرِشِر جِيْدج"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "steam trap",
+    "meaning": "مصيدة بخار",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "mechanical",
+    "subspecialty_name": "هندسة ميكانيكية",
+    "uk": {
+      "ipa": "ˈstiːm ˈtræp",
+      "ar": "ستِيم ترَاپ"
+    },
+    "us": {
+      "ipa": "ˈstim ˈtræp",
+      "ar": "ستِيم ترَاپ"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "cooling tower",
+    "meaning": "برج تبريد مياه",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "mechanical",
+    "subspecialty_name": "هندسة ميكانيكية",
+    "uk": {
+      "ipa": "ˈkuːlɪŋ ˈtaʊə",
+      "ar": "كُولِن تَاوَه"
+    },
+    "us": {
+      "ipa": "ˈkulɪŋ ˈtaʊɝ",
+      "ar": "كُولِن تَاوِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "chilled water",
+    "meaning": "مياه مثلجة (للتكييف المركزي)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "mechanical",
+    "subspecialty_name": "هندسة ميكانيكية",
+    "uk": {
+      "ipa": "ˈtʃɪld ˈwɔːtə",
+      "ar": "تشِلد وُوتَه"
+    },
+    "us": {
+      "ipa": "ˈtʃɪld ˈwɔtɝ",
+      "ar": "تشِلد وُودِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "air handling unit",
+    "meaning": "وحدة مناولة هواء (AHU)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "mechanical",
+    "subspecialty_name": "هندسة ميكانيكية",
+    "uk": {
+      "ipa": "ˈeə ˈhændlɪŋ ˈjuːnɪt",
+      "ar": "إيَه هَاندلِن يُونِت"
+    },
+    "us": {
+      "ipa": "ˈɛr ˈhændəlɪŋ ˈjunət",
+      "ar": "إِر هَاندَلِن يُونَت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
     "word": "voltage",
     "meaning": "جهد كهربائي (فولت)",
     "pos": "noun",
@@ -199499,6 +200177,360 @@
     },
     "us": null,
     "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "feeder",
+    "meaning": "مغذي رئيسي (كابل أو خط توزيع)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electrical",
+    "subspecialty_name": "هندسة كهربائية وطاقة",
+    "uk": {
+      "ipa": "ˈfiːdə",
+      "ar": "فِيدَه"
+    },
+    "us": {
+      "ipa": "ˈfidɝ",
+      "ar": "فِيدِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "riser cable",
+    "meaning": "كابل صاعد رأسي بين الأدوار",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electrical",
+    "subspecialty_name": "هندسة كهربائية وطاقة",
+    "uk": {
+      "ipa": "ˈraɪzə ˈkeɪbəl",
+      "ar": "رَايزَه كِيْبَل"
+    },
+    "us": {
+      "ipa": "ˈraɪzɝ ˈkeɪbəl",
+      "ar": "رَايزِر كِيْبَل"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "splice",
+    "meaning": "وصلة كابلات",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electrical",
+    "subspecialty_name": "هندسة كهربائية وطاقة",
+    "uk": {
+      "ipa": "ˈsplaɪs",
+      "ar": "سپلَايس"
+    },
+    "us": {
+      "ipa": "ˈsplaɪs",
+      "ar": "سپلَايس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "lug",
+    "meaning": "كوس / نهاية توصيل كابل (ترمينال لاج)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electrical",
+    "subspecialty_name": "هندسة كهربائية وطاقة",
+    "uk": {
+      "ipa": "ˈlʌɡ",
+      "ar": "لَج"
+    },
+    "us": {
+      "ipa": "ˈləɡ",
+      "ar": "لَج"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "crimping",
+    "meaning": "كبس أطراف الأسلاك",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electrical",
+    "subspecialty_name": "هندسة كهربائية وطاقة",
+    "uk": {
+      "ipa": "ˈkrɪmpɪŋ",
+      "ar": "كرِمپِن"
+    },
+    "us": {
+      "ipa": "ˈkrɪmpɪŋ",
+      "ar": "كرِمپِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "load center",
+    "meaning": "لوحة توزيع فرعية",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electrical",
+    "subspecialty_name": "هندسة كهربائية وطاقة",
+    "uk": {
+      "ipa": "ˈləʊd ˈsɛntə",
+      "ar": "لُود سِنتَه"
+    },
+    "us": {
+      "ipa": "ˈloʊd ˈsɛnɝ",
+      "ar": "لُود سِنِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "metering",
+    "meaning": "قياس استهلاك الكهرباء بالعدّاد",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electrical",
+    "subspecialty_name": "هندسة كهربائية وطاقة",
+    "uk": {
+      "ipa": "ˈmiːtərɪŋ",
+      "ar": "مِيتَرِن"
+    },
+    "us": {
+      "ipa": "ˈmitɝɪŋ",
+      "ar": "مِيدِرِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "net metering",
+    "meaning": "صافي القياس (ربط الطاقة الشمسية بالشبكة)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electrical",
+    "subspecialty_name": "هندسة كهربائية وطاقة",
+    "uk": {
+      "ipa": "ˈnɛt ˈmiːtərɪŋ",
+      "ar": "نِت مِيتَرِن"
+    },
+    "us": {
+      "ipa": "ˈnɛt ˈmitɝɪŋ",
+      "ar": "نِت مِيدِرِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "phase sequence",
+    "meaning": "ترتيب الأطوار (فازات)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electrical",
+    "subspecialty_name": "هندسة كهربائية وطاقة",
+    "uk": {
+      "ipa": "ˈfeɪz ˈsiːkwəns",
+      "ar": "فِيْز سِيكوَنس"
+    },
+    "us": {
+      "ipa": "ˈfeɪz ˈsikwəns",
+      "ar": "فِيْز سِيكوَنس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "phase loss",
+    "meaning": "فقدان أحد الأطوار",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electrical",
+    "subspecialty_name": "هندسة كهربائية وطاقة",
+    "uk": {
+      "ipa": "ˈfeɪz ˈlɒs",
+      "ar": "فِيْز لُس"
+    },
+    "us": {
+      "ipa": "ˈfeɪz ˈlɔs",
+      "ar": "فِيْز لُوس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "earth leakage",
+    "meaning": "تسريب أرضي (حماية ELCB/RCD)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electrical",
+    "subspecialty_name": "هندسة كهربائية وطاقة",
+    "uk": {
+      "ipa": "ˈɜːθ ˈliːkɪdʒ",
+      "ar": "إيث لِيكِدج"
+    },
+    "us": {
+      "ipa": "ˈɝθ ˈlikədʒ",
+      "ar": "إِرث لِيكَدج"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "isolation switch",
+    "meaning": "مفتاح فصل وعزل (سكينة)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electrical",
+    "subspecialty_name": "هندسة كهربائية وطاقة",
+    "uk": {
+      "ipa": "ˌaɪsəˈleɪʃən ˈswɪtʃ",
+      "ar": "آيسَلِيْشَن سوِتش"
+    },
+    "us": {
+      "ipa": "ˌaɪsəˈleɪʃən ˈswɪtʃ",
+      "ar": "آيسَلِيْشَن سوِتش"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "soft starter",
+    "meaning": "بادئ حركة ناعم للمحركات",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electrical",
+    "subspecialty_name": "هندسة كهربائية وطاقة",
+    "uk": {
+      "ipa": "ˈsɒft ˈstɑːtə",
+      "ar": "سُفت ستَاتَه"
+    },
+    "us": {
+      "ipa": "ˈsɑft ˈstɑrtɝ",
+      "ar": "سَافت ستَارتِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "star delta",
+    "meaning": "توصيلة ستار-دلتا (لتشغيل المحرك)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electrical",
+    "subspecialty_name": "هندسة كهربائية وطاقة",
+    "uk": {
+      "ipa": "ˈstɑː ˈdɛltə",
+      "ar": "ستَا دِلتَه"
+    },
+    "us": {
+      "ipa": "ˈstɑr ˈdɛltə",
+      "ar": "ستَار دِلتَه"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "magnetic brake",
+    "meaning": "فرامل مغناطيسية للموتور",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electrical",
+    "subspecialty_name": "هندسة كهربائية وطاقة",
+    "uk": {
+      "ipa": "mæɡˈnɛtɪk ˈbreɪk",
+      "ar": "مَاجنِتِك برِيْك"
+    },
+    "us": {
+      "ipa": "mæɡˈnɛtɪk ˈbreɪk",
+      "ar": "مَاجنِتِك برِيْك"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "power quality",
+    "meaning": "جودة الطاقة الكهربائية",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electrical",
+    "subspecialty_name": "هندسة كهربائية وطاقة",
+    "uk": {
+      "ipa": "ˈpaʊə ˈkwɒlɪti",
+      "ar": "پَاوَه كوُلِتِي"
+    },
+    "us": {
+      "ipa": "ˈpaʊɝ ˈkwɑləti",
+      "ar": "پَاوِر كوَالَتِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "synchronous motor",
+    "meaning": "محرك تزامني",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electrical",
+    "subspecialty_name": "هندسة كهربائية وطاقة",
+    "uk": {
+      "ipa": "ˈsɪnkrənəs ˈməʊtə",
+      "ar": "سِنكرَنَس مُوتَه"
+    },
+    "us": {
+      "ipa": "ˈsɪŋkrənəs ˈmoʊtɝ",
+      "ar": "سِنكرَنَس مُودِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "brushless motor",
+    "meaning": "محرك بدون فرش (BLDC)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electrical",
+    "subspecialty_name": "هندسة كهربائية وطاقة",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "diesel generator",
+    "meaning": "مولّد ديزل احتياطي",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electrical",
+    "subspecialty_name": "هندسة كهربائية وطاقة",
+    "uk": {
+      "ipa": "ˈdiːzəl ˈdʒɛnəˌreɪtə",
+      "ar": "دِيزَل دجِنَرِيْتَه"
+    },
+    "us": {
+      "ipa": "ˈdisəl ˈdʒɛnɝˌeɪtɝ",
+      "ar": "دِيسَل دجِنِرِيْدِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "transfer switch",
+    "meaning": "مفتاح تحويل تلقائي (ATS)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electrical",
+    "subspecialty_name": "هندسة كهربائية وطاقة",
+    "uk": {
+      "ipa": "trænsˈfɜː ˈswɪtʃ",
+      "ar": "ترَانسفِي سوِتش"
+    },
+    "us": {
+      "ipa": "ˈtrænsfɝ ˈswɪtʃ",
+      "ar": "ترَانسفِر سوِتش"
+    },
+    "needs_review": false,
     "meaning_reviewed": true
   },
   {
@@ -200714,6 +201746,342 @@
     "meaning_reviewed": true
   },
   {
+    "word": "cantilevered roof",
+    "meaning": "سقف بارز بدون أعمدة طرفية",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "architecture",
+    "subspecialty_name": "عمارة وتخطيط",
+    "uk": {
+      "ipa": "ˈkæntɪˌliːvəd ˈruːf",
+      "ar": "كَانتِلِيڤَد رُوف"
+    },
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "double height",
+    "meaning": "فراغ بارتفاع دورين",
+    "pos": "adjective",
+    "field": "engineering",
+    "subspecialty": "architecture",
+    "subspecialty_name": "عمارة وتخطيط",
+    "uk": {
+      "ipa": "ˈdʌbəl ˈhaɪt",
+      "ar": "دَبَل هَايت"
+    },
+    "us": {
+      "ipa": "ˈdəbəl ˈhaɪt",
+      "ar": "دَبَل هَايت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "vestibule",
+    "meaning": "مدخل انتقالي صغير",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "architecture",
+    "subspecialty_name": "عمارة وتخطيط",
+    "uk": {
+      "ipa": "ˈvɛstɪˌbjuːl",
+      "ar": "ڤِستِبيُول"
+    },
+    "us": {
+      "ipa": "ˈvɛstɪbˌjul",
+      "ar": "ڤِستِبيُول"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "foyer",
+    "meaning": "بهو مدخل",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "architecture",
+    "subspecialty_name": "عمارة وتخطيط",
+    "uk": {
+      "ipa": "ˈfɔɪeɪ",
+      "ar": "فُويِيْ"
+    },
+    "us": {
+      "ipa": "ˈfɔɪɝ",
+      "ar": "فُويِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "alcove",
+    "meaning": "تجويف أو ركن داخل الحائط",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "architecture",
+    "subspecialty_name": "عمارة وتخطيط",
+    "uk": {
+      "ipa": "ˈælkəʊv",
+      "ar": "أَلكُوڤ"
+    },
+    "us": {
+      "ipa": "ˈælˌkoʊv",
+      "ar": "أَلكُوڤ"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "pilaster",
+    "meaning": "عمود زخرفي بارز ملاصق للحائط",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "architecture",
+    "subspecialty_name": "عمارة وتخطيط",
+    "uk": {
+      "ipa": "ˈpɪlɑːstə",
+      "ar": "پِلَاستَه"
+    },
+    "us": {
+      "ipa": "pəˈlæstɝ",
+      "ar": "پَلَاستِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "colonnade",
+    "meaning": "صف أعمدة متتالية",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "architecture",
+    "subspecialty_name": "عمارة وتخطيط",
+    "uk": {
+      "ipa": "ˈkɒləˌneɪd",
+      "ar": "كُلَنِيْد"
+    },
+    "us": {
+      "ipa": "ˌkɑləˈneɪd",
+      "ar": "كَالَنِيْد"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "arcade",
+    "meaning": "ممر مظلّل بأقواس وأعمدة",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "architecture",
+    "subspecialty_name": "عمارة وتخطيط",
+    "uk": {
+      "ipa": "ɑːˈkeɪd",
+      "ar": "آكِيْد"
+    },
+    "us": {
+      "ipa": "ɑrˈkeɪd",
+      "ar": "آركِيْد"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "pergola",
+    "meaning": "برجولة (مظلة حدائق)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "architecture",
+    "subspecialty_name": "عمارة وتخطيط",
+    "uk": {
+      "ipa": "pɜːˈɡəʊlə",
+      "ar": "پِيجُولَه"
+    },
+    "us": {
+      "ipa": "ˈpɝɡələ",
+      "ar": "پِرجَلَه"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "canopy",
+    "meaning": "مظلة مدخل",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "architecture",
+    "subspecialty_name": "عمارة وتخطيط",
+    "uk": {
+      "ipa": "ˈkænəpi",
+      "ar": "كَانَپِي"
+    },
+    "us": {
+      "ipa": "ˈkænəpi",
+      "ar": "كَانَپِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "sunbreaker",
+    "meaning": "كاسر شمس للواجهة",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "architecture",
+    "subspecialty_name": "عمارة وتخطيط",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "acoustic panel",
+    "meaning": "لوح عازل وماص للصوت",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "architecture",
+    "subspecialty_name": "عمارة وتخطيط",
+    "uk": {
+      "ipa": "əˈkuːstɪk ˈpænəl",
+      "ar": "أَكُوستِك پَانَل"
+    },
+    "us": {
+      "ipa": "əˈkustɪk ˈpænəl",
+      "ar": "أَكُوستِك پَانَل"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "false ceiling",
+    "meaning": "سقف مستعار",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "architecture",
+    "subspecialty_name": "عمارة وتخطيط",
+    "uk": {
+      "ipa": "ˈfɒls ˈsiːlɪŋ",
+      "ar": "فُلس سِيلِن"
+    },
+    "us": {
+      "ipa": "ˈfɔls ˈsilɪŋ",
+      "ar": "فُولس سِيلِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "wainscoting",
+    "meaning": "تجليد خشبي أسفل الحائط",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "architecture",
+    "subspecialty_name": "عمارة وتخطيط",
+    "uk": {
+      "ipa": "ˈweɪnskəʊtɪŋ",
+      "ar": "وِيْنسكُوتِن"
+    },
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "baseboard",
+    "meaning": "وزرة أسفل الحائط (فوق الأرضية)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "architecture",
+    "subspecialty_name": "عمارة وتخطيط",
+    "uk": null,
+    "us": {
+      "ipa": "ˈbeɪsˌbɔrd",
+      "ar": "بِيْسبُورد"
+    },
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "threshold",
+    "meaning": "عتبة باب",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "architecture",
+    "subspecialty_name": "عمارة وتخطيط",
+    "uk": {
+      "ipa": "ˈθrɛʃəʊld",
+      "ar": "ثرِشُولد"
+    },
+    "us": {
+      "ipa": "ˈθrɛˌʃoʊld",
+      "ar": "ثرِشُولد"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "molding",
+    "meaning": "حلية زخرفية / بانوه",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "architecture",
+    "subspecialty_name": "عمارة وتخطيط",
+    "uk": {
+      "ipa": "ˈməʊldɪŋ",
+      "ar": "مُولدِن"
+    },
+    "us": {
+      "ipa": "ˈmoʊldɪŋ",
+      "ar": "مُولدِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "massing",
+    "meaning": "تشكيل الكتل المعمارية",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "architecture",
+    "subspecialty_name": "عمارة وتخطيط",
+    "uk": {
+      "ipa": "ˈmæsɪŋ",
+      "ar": "مَاسِن"
+    },
+    "us": {
+      "ipa": "ˈmæsɪŋ",
+      "ar": "مَاسِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "fenestration",
+    "meaning": "توزيع وتصميم الفتحات والنوافذ",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "architecture",
+    "subspecialty_name": "عمارة وتخطيط",
+    "uk": {
+      "ipa": "ˌfɛnɪˈstreɪʃən",
+      "ar": "فِنِسترِيْشَن"
+    },
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "wayfinding",
+    "meaning": "نظام اللوحات الإرشادية بالمبنى",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "architecture",
+    "subspecialty_name": "عمارة وتخطيط",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
     "word": "semiconductor",
     "meaning": "شبه موصّل (أساس الإلكترونيات)",
     "pos": "noun",
@@ -201839,6 +203207,339 @@
       "ar": "جِيْن"
     },
     "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "schmitt trigger",
+    "meaning": "دائرة شمت تريجر (لتنظيف الإشارة)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electronics",
+    "subspecialty_name": "اتصالات وإلكترونيات",
+    "uk": null,
+    "us": {
+      "ipa": "ˈʃmɪt ˈtrɪɡɝ",
+      "ar": "شمِت ترِجِر"
+    },
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "voltage divider",
+    "meaning": "مقَسّم جهد بمقاومتين",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electronics",
+    "subspecialty_name": "اتصالات وإلكترونيات",
+    "uk": {
+      "ipa": "ˈvəʊltɪdʒ dɪˈvaɪdə",
+      "ar": "ڤُولتِدج دِڤَايدَه"
+    },
+    "us": {
+      "ipa": "ˈvoʊltədʒ dɪˈvaɪdɝ",
+      "ar": "ڤُولتَدج دِڤَايدِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "current mirror",
+    "meaning": "مرآة تيار (في الدوائر التماثلية)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electronics",
+    "subspecialty_name": "اتصالات وإلكترونيات",
+    "uk": {
+      "ipa": "ˈkʌrənt ˈmɪrə",
+      "ar": "كَرَنت مِرَه"
+    },
+    "us": {
+      "ipa": "ˈkɑrənt ˈmɪrɝ",
+      "ar": "كَارَنت مِرِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "watchdog timer",
+    "meaning": "مؤقت مراقبة لمنع تعليق النظام",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electronics",
+    "subspecialty_name": "اتصالات وإلكترونيات",
+    "uk": {
+      "ipa": "ˈwɒtʃdɒɡ ˈtaɪmə",
+      "ar": "وُتشدُج تَايمَه"
+    },
+    "us": {
+      "ipa": "ˈwɑtʃˌdɔɡ ˈtaɪmɝ",
+      "ar": "وَاتشدُوج تَايمِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "interrupt",
+    "meaning": "مقاطعة فورية للمعالج",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electronics",
+    "subspecialty_name": "اتصالات وإلكترونيات",
+    "uk": {
+      "ipa": "ˈɪntəˌrʌpt",
+      "ar": "إِنتَرَپت"
+    },
+    "us": {
+      "ipa": "ˌɪntɝˈəpt",
+      "ar": "إِنتِرَپت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "debounce",
+    "meaning": "إزالة ارتداد زر الضغط برمجيًا/كهربيًا",
+    "pos": "verb",
+    "field": "engineering",
+    "subspecialty": "electronics",
+    "subspecialty_name": "اتصالات وإلكترونيات",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "pull down resistor",
+    "meaning": "مقاومة خفض للجهد (Pull-down)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electronics",
+    "subspecialty_name": "اتصالات وإلكترونيات",
+    "uk": {
+      "ipa": "ˈpʊl ˈdaʊn rɪˈsɪstə",
+      "ar": "پُل دَاون رِسِستَه"
+    },
+    "us": {
+      "ipa": "ˈpʊl ˈdaʊn rɪˈzɪstɝ",
+      "ar": "پُل دَاون رِزِستِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "ground plane",
+    "meaning": "طبقة تأريض على لوحة PCB",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electronics",
+    "subspecialty_name": "اتصالات وإلكترونيات",
+    "uk": {
+      "ipa": "ˈɡraʊnd ˈpleɪn",
+      "ar": "جرَاوند پلِيْن"
+    },
+    "us": {
+      "ipa": "ˈɡraʊnd ˈpleɪn",
+      "ar": "جرَاوند پلِيْن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "trace",
+    "meaning": "مسار نحاسي على لوحة PCB",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electronics",
+    "subspecialty_name": "اتصالات وإلكترونيات",
+    "uk": {
+      "ipa": "ˈtreɪs",
+      "ar": "ترِيْس"
+    },
+    "us": {
+      "ipa": "ˈtreɪs",
+      "ar": "ترِيْس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "via",
+    "meaning": "ثقب توصيل بين طبقات PCB",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electronics",
+    "subspecialty_name": "اتصالات وإلكترونيات",
+    "uk": {
+      "ipa": "ˈvaɪə",
+      "ar": "ڤَايَه"
+    },
+    "us": {
+      "ipa": "ˈvaɪə",
+      "ar": "ڤَايَه"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "solder mask",
+    "meaning": "طبقة حماية خضراء فوق الـ PCB",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electronics",
+    "subspecialty_name": "اتصالات وإلكترونيات",
+    "uk": {
+      "ipa": "ˈsɒldə ˈmɑːsk",
+      "ar": "سُلدَه مَاسك"
+    },
+    "us": {
+      "ipa": "ˈsɑdɝ ˈmæsk",
+      "ar": "سَادِر مَاسك"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "silkscreen",
+    "meaning": "طباعة الأسماء والرموز على PCB",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electronics",
+    "subspecialty_name": "اتصالات وإلكترونيات",
+    "uk": {
+      "ipa": "ˈsɪlkskriːn",
+      "ar": "سِلكسكرِين"
+    },
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "reflow",
+    "meaning": "لحام مكونات SMD بالفرن الحراري",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electronics",
+    "subspecialty_name": "اتصالات وإلكترونيات",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "crystal oscillator",
+    "meaning": "مذبذب كريستالي دقيق",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electronics",
+    "subspecialty_name": "اتصالات وإلكترونيات",
+    "uk": {
+      "ipa": "ˈkrɪstəl ˈɒsɪˌleɪtə",
+      "ar": "كرِستَل أُسِلِيْتَه"
+    },
+    "us": {
+      "ipa": "ˈkrɪstəl ˈɑsəˌleɪtɝ",
+      "ar": "كرِستَل آسَلِيْدِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "baud rate",
+    "meaning": "معدل نقل الإشارات التسلسلية (Baud)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electronics",
+    "subspecialty_name": "اتصالات وإلكترونيات",
+    "uk": {
+      "ipa": "ˈbɔːd ˈreɪt",
+      "ar": "بُود رِيْت"
+    },
+    "us": {
+      "ipa": "ˈbɔd ˈreɪt",
+      "ar": "بُود رِيْت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "parity bit",
+    "meaning": "بت تدقيق بسيط لكشف الأخطاء",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electronics",
+    "subspecialty_name": "اتصالات وإلكترونيات",
+    "uk": {
+      "ipa": "ˈpærɪti ˈbɪt",
+      "ar": "پَارِتِي بِت"
+    },
+    "us": {
+      "ipa": "ˈpɛrəti ˈbɪt",
+      "ar": "پِرَتِي بِت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "checksum",
+    "meaning": "مجموع تحقّق لكشف تلف البيانات",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electronics",
+    "subspecialty_name": "اتصالات وإلكترونيات",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "signal to noise",
+    "meaning": "نسبة الإشارة إلى الضوضاء",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electronics",
+    "subspecialty_name": "اتصالات وإلكترونيات",
+    "uk": {
+      "ipa": "ˈsɪɡnəl ˈtuː ˈnɔɪz",
+      "ar": "سِجنَل تُو نُويز"
+    },
+    "us": {
+      "ipa": "ˈsɪɡnəl ˈtu ˈnɔɪz",
+      "ar": "سِجنَل تُو نُويز"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "phase shift",
+    "meaning": "إزاحة طور الموجة",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electronics",
+    "subspecialty_name": "اتصالات وإلكترونيات",
+    "uk": {
+      "ipa": "ˈfeɪz ˈʃɪft",
+      "ar": "فِيْز شِفت"
+    },
+    "us": {
+      "ipa": "ˈfeɪz ˈʃɪft",
+      "ar": "فِيْز شِفت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "jitter",
+    "meaning": "تذبذب طفيف في توقيت الإشارة",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "electronics",
+    "subspecialty_name": "اتصالات وإلكترونيات",
+    "uk": {
+      "ipa": "ˈdʒɪtə",
+      "ar": "دجِتَه"
+    },
+    "us": null,
+    "needs_review": true,
     "meaning_reviewed": true
   },
   {
@@ -203042,6 +204743,342 @@
     "meaning_reviewed": true
   },
   {
+    "word": "reboiler",
+    "meaning": "غلاية إعادة تسخين أسفل برج التقطير",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "chemical",
+    "subspecialty_name": "هندسة كيميائية وبترول",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "reflux",
+    "meaning": "إرجاع جزء من المقطر لزيادة الكفاءة",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "chemical",
+    "subspecialty_name": "هندسة كيميائية وبترول",
+    "uk": {
+      "ipa": "ˈriːflʌks",
+      "ar": "رِيفلَكس"
+    },
+    "us": {
+      "ipa": "ˈriˌfləks",
+      "ar": "رِيفلَكس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "tray column",
+    "meaning": "برج تقطير بصوانٍ",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "chemical",
+    "subspecialty_name": "هندسة كيميائية وبترول",
+    "uk": {
+      "ipa": "ˈtreɪ ˈkɒlʌm",
+      "ar": "ترِيْ كُلَم"
+    },
+    "us": {
+      "ipa": "ˈtreɪ ˈkɑləm",
+      "ar": "ترِيْ كَالَم"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "packed column",
+    "meaning": "برج تقطير بحشو داخلي",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "chemical",
+    "subspecialty_name": "هندسة كيميائية وبترول",
+    "uk": {
+      "ipa": "ˈpækt ˈkɒlʌm",
+      "ar": "پَاكت كُلَم"
+    },
+    "us": {
+      "ipa": "ˈpækt ˈkɑləm",
+      "ar": "پَاكت كَالَم"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "stripping",
+    "meaning": "انتزاع غاز ذائب من سائل",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "chemical",
+    "subspecialty_name": "هندسة كيميائية وبترول",
+    "uk": {
+      "ipa": "ˈstrɪpɪŋ",
+      "ar": "سترِپِن"
+    },
+    "us": {
+      "ipa": "ˈstrɪpɪŋ",
+      "ar": "سترِپِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "leaching",
+    "meaning": "استخلاص مادة صلبة بمذيب",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "chemical",
+    "subspecialty_name": "هندسة كيميائية وبترول",
+    "uk": {
+      "ipa": "ˈliːtʃɪŋ",
+      "ar": "لِيتشِن"
+    },
+    "us": {
+      "ipa": "ˈlitʃɪŋ",
+      "ar": "لِيتشِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "flocculation",
+    "meaning": "تلبيد (تجميع الجزيئات الدقيقة لتترسب)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "chemical",
+    "subspecialty_name": "هندسة كيميائية وبترول",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "coagulation",
+    "meaning": "تخثير كيميائي في معالجة المياه",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "chemical",
+    "subspecialty_name": "هندسة كيميائية وبترول",
+    "uk": {
+      "ipa": "kəʊˌæɡjʊˈleɪʃən",
+      "ar": "كُوَاجيُلِيْشَن"
+    },
+    "us": {
+      "ipa": "koʊˈæɡjəˈleɪʃən",
+      "ar": "كُوَاجيَلِيْشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "sedimentation",
+    "meaning": "ترسيب الجزيئات الثقيلة",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "chemical",
+    "subspecialty_name": "هندسة كيميائية وبترول",
+    "uk": {
+      "ipa": "ˌsɛdɪmənˈteɪʃən",
+      "ar": "سِدِمَنتِيْشَن"
+    },
+    "us": {
+      "ipa": "ˌsɛdəmənˈteɪʃən",
+      "ar": "سِدَمَنتِيْشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "chlorination",
+    "meaning": "كلورة (تعقيم المياه بالكلور)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "chemical",
+    "subspecialty_name": "هندسة كيميائية وبترول",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "membrane",
+    "meaning": "غشاء فصل شبه نافذ",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "chemical",
+    "subspecialty_name": "هندسة كيميائية وبترول",
+    "uk": {
+      "ipa": "ˈmɛmbreɪn",
+      "ar": "مِمبرِيْن"
+    },
+    "us": {
+      "ipa": "ˈmɛmˌbreɪn",
+      "ar": "مِمبرِيْن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "fouling",
+    "meaning": "تراكم رواسب تقلل كفاءة المعدات",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "chemical",
+    "subspecialty_name": "هندسة كيميائية وبترول",
+    "uk": {
+      "ipa": "ˈfaʊlɪŋ",
+      "ar": "فَاولِن"
+    },
+    "us": {
+      "ipa": "ˈfaʊlɪŋ",
+      "ar": "فَاولِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "scaling",
+    "meaning": "تكوّن قشور أملاح صلبة داخل الأنابيب",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "chemical",
+    "subspecialty_name": "هندسة كيميائية وبترول",
+    "uk": {
+      "ipa": "ˈskeɪlɪŋ",
+      "ar": "سكِيْلِن"
+    },
+    "us": {
+      "ipa": "ˈskeɪlɪŋ",
+      "ar": "سكِيْلِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "purging",
+    "meaning": "كسح وتنظيف الأنابيب بغاز خامل",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "chemical",
+    "subspecialty_name": "هندسة كيميائية وبترول",
+    "uk": {
+      "ipa": "ˈpɜːdʒɪŋ",
+      "ar": "پِيدجِن"
+    },
+    "us": {
+      "ipa": "ˈpɝdʒɪŋ",
+      "ar": "پِردجِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "inert gas",
+    "meaning": "غاز خامل (مثل النيتروجين للأمان)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "chemical",
+    "subspecialty_name": "هندسة كيميائية وبترول",
+    "uk": {
+      "ipa": "ɪˈnɜːt ˈɡæs",
+      "ar": "إِنِيت جَاس"
+    },
+    "us": {
+      "ipa": "ˌɪˈnɝt ˈɡæs",
+      "ar": "إِنِرت جَاس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "viscosity index",
+    "meaning": "مؤشر ثبات اللزوجة مع الحرارة",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "chemical",
+    "subspecialty_name": "هندسة كيميائية وبترول",
+    "uk": {
+      "ipa": "vɪˈskɒsɪti ˈɪndɛks",
+      "ar": "ڤِسكُسِتِي إِندِكس"
+    },
+    "us": {
+      "ipa": "vɪˈskɑsəti ˈɪndɛks",
+      "ar": "ڤِسكَاسَتِي إِندِكس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "octane number",
+    "meaning": "رقم الأوكتان (جودة البنزين)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "chemical",
+    "subspecialty_name": "هندسة كيميائية وبترول",
+    "uk": {
+      "ipa": "ˈɒkteɪn ˈnəmbə",
+      "ar": "أُكتِيْن نَمبَه"
+    },
+    "us": {
+      "ipa": "ˈɑkteɪn ˈnəmbɝ",
+      "ar": "آكتِيْن نَمبِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "cetane number",
+    "meaning": "رقم السيتان (جودة السولار)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "chemical",
+    "subspecialty_name": "هندسة كيميائية وبترول",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "flare stack",
+    "meaning": "مدخنة شعلة حرق الغازات",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "chemical",
+    "subspecialty_name": "هندسة كيميائية وبترول",
+    "uk": {
+      "ipa": "ˈfleə ˈstæk",
+      "ar": "فلِيَه ستَاك"
+    },
+    "us": {
+      "ipa": "ˈflɛr ˈstæk",
+      "ar": "فلِر ستَاك"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "containment",
+    "meaning": "حوض احتواء لمنع تسرب الكيماويات",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "chemical",
+    "subspecialty_name": "هندسة كيميائية وبترول",
+    "uk": {
+      "ipa": "kənˈteɪnmənt",
+      "ar": "كَنتِيْنمَنت"
+    },
+    "us": {
+      "ipa": "kənˈteɪnmənt",
+      "ar": "كَنتِيْنمَنت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
     "word": "lean manufacturing",
     "meaning": "التصنيع الرشيق (تقليل الهدر)",
     "pos": "noun",
@@ -204174,6 +206211,330 @@
     "us": {
       "ipa": "ˈwɝk ˈɔrdɝ",
       "ar": "وِرك أُوردِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "value added",
+    "meaning": "قيمة مضافة (خطوة يدفع العميل لأجلها)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "industrial",
+    "subspecialty_name": "هندسة صناعية وإنتاج",
+    "uk": {
+      "ipa": "ˈvæljuː ˈædɪd",
+      "ar": "ڤَاليُو أَدِد"
+    },
+    "us": {
+      "ipa": "ˈvælju ˈædəd",
+      "ar": "ڤَاليُو أَدَد"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "non value added",
+    "meaning": "نشاط غير مضيف للقيمة (هدر)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "industrial",
+    "subspecialty_name": "هندسة صناعية وإنتاج",
+    "uk": {
+      "ipa": "ˈnɒn ˈvæljuː ˈædɪd",
+      "ar": "نُن ڤَاليُو أَدِد"
+    },
+    "us": {
+      "ipa": "ˈnɑn ˈvælju ˈædəd",
+      "ar": "نَان ڤَاليُو أَدَد"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "gemba",
+    "meaning": "موقع العمل الفعلي (Gemba)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "industrial",
+    "subspecialty_name": "هندسة صناعية وإنتاج",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "andon",
+    "meaning": "نظام إنذار بصري/صوتي في خط الإنتاج",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "industrial",
+    "subspecialty_name": "هندسة صناعية وإنتاج",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "heijunka",
+    "meaning": "تسوية وتوزيع حجم الإنتاج بثبات",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "industrial",
+    "subspecialty_name": "هندسة صناعية وإنتاج",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "smed",
+    "meaning": "تقليل وقت التبديل لدقائق (SMED)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "industrial",
+    "subspecialty_name": "هندسة صناعية وإنتاج",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "scrap rate",
+    "meaning": "نسبة الهالك من الإنتاج",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "industrial",
+    "subspecialty_name": "هندسة صناعية وإنتاج",
+    "uk": {
+      "ipa": "ˈskræp ˈreɪt",
+      "ar": "سكرَاپ رِيْت"
+    },
+    "us": {
+      "ipa": "ˈskræp ˈreɪt",
+      "ar": "سكرَاپ رِيْت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "first pass yield",
+    "meaning": "نسبة الإنتاج السليم من أول مرة",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "industrial",
+    "subspecialty_name": "هندسة صناعية وإنتاج",
+    "uk": {
+      "ipa": "ˈfɜːst ˈpɑːs ˈjiːld",
+      "ar": "فِيست پَاس يِيلد"
+    },
+    "us": {
+      "ipa": "ˈfɝst ˈpæs ˈjild",
+      "ar": "فِرست پَاس يِيلد"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "mean time to repair",
+    "meaning": "متوسط زمن الإصلاح (MTTR)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "industrial",
+    "subspecialty_name": "هندسة صناعية وإنتاج",
+    "uk": {
+      "ipa": "ˈmiːn ˈtaɪm ˈtuː rɪˈpɛə",
+      "ar": "مِين تَايم تُو رِپَِه"
+    },
+    "us": {
+      "ipa": "ˈmin ˈtaɪm ˈtu rɪˈpɛr",
+      "ar": "مِين تَايم تُو رِپِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "mean time between failures",
+    "meaning": "متوسط الزمن بين الأعطال (MTBF)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "industrial",
+    "subspecialty_name": "هندسة صناعية وإنتاج",
+    "uk": {
+      "ipa": "ˈmiːn ˈtaɪm bɪˈtwiːn ˈfeɪliəz",
+      "ar": "مِين تَايم بِتوِين فِيْلِيَز"
+    },
+    "us": {
+      "ipa": "ˈmin ˈtaɪm bitˈwin ˈfeɪljɝz",
+      "ar": "مِين تَايم بِيتوِين فِيْليِرز"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "work sampling",
+    "meaning": "أخذ عينات عشوائية لدراسة وقت العمل",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "industrial",
+    "subspecialty_name": "هندسة صناعية وإنتاج",
+    "uk": {
+      "ipa": "ˈwɜːk ˈsɑːmplɪŋ",
+      "ar": "وِيك سَامپلِن"
+    },
+    "us": {
+      "ipa": "ˈwɝk ˈsæmplɪŋ",
+      "ar": "وِرك سَامپلِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "line balancing",
+    "meaning": "موازنة أحمال محطات خط الإنتاج",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "industrial",
+    "subspecialty_name": "هندسة صناعية وإنتاج",
+    "uk": {
+      "ipa": "ˈlaɪn ˈbælənsɪŋ",
+      "ar": "لَاين بَالَنسِن"
+    },
+    "us": {
+      "ipa": "ˈlaɪn ˈbælənsɪŋ",
+      "ar": "لَاين بَالَنسِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "layout planning",
+    "meaning": "تخطيط وتوزيع آلات المصنع",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "industrial",
+    "subspecialty_name": "هندسة صناعية وإنتاج",
+    "uk": {
+      "ipa": "ˈleɪaʊt ˈplænɪŋ",
+      "ar": "لِيَْاوت پلَانِن"
+    },
+    "us": {
+      "ipa": "ˈleɪˌaʊt ˈplænɪŋ",
+      "ar": "لِيَْاوت پلَانِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "material handling",
+    "meaning": "مناولة ونقل المواد داخل المصنع",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "industrial",
+    "subspecialty_name": "هندسة صناعية وإنتاج",
+    "uk": {
+      "ipa": "məˈtiərɪəl ˈhændlɪŋ",
+      "ar": "مَتِيَرِيَل هَاندلِن"
+    },
+    "us": {
+      "ipa": "məˈtɪriəl ˈhændəlɪŋ",
+      "ar": "مَتِرِيَل هَاندَلِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "cross docking",
+    "meaning": "شحن مباشر من الاستلام للتوزيع بدون تخزين",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "industrial",
+    "subspecialty_name": "هندسة صناعية وإنتاج",
+    "uk": {
+      "ipa": "ˈkrɒs ˈdɒkɪŋ",
+      "ar": "كرُس دُكِن"
+    },
+    "us": {
+      "ipa": "ˈkrɔs ˈdɑkɪŋ",
+      "ar": "كرُوس دَاكِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "backorder",
+    "meaning": "طلب متأخر بانتظار توفر المخزون",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "industrial",
+    "subspecialty_name": "هندسة صناعية وإنتاج",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "fill rate",
+    "meaning": "نسبة تلبية الطلبات من المخزون المتاح",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "industrial",
+    "subspecialty_name": "هندسة صناعية وإنتاج",
+    "uk": {
+      "ipa": "ˈfɪl ˈreɪt",
+      "ar": "فِل رِيْت"
+    },
+    "us": {
+      "ipa": "ˈfɪl ˈreɪt",
+      "ar": "فِل رِيْت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "service level",
+    "meaning": "مستوى الخدمة وتوفر المنتج",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "industrial",
+    "subspecialty_name": "هندسة صناعية وإنتاج",
+    "uk": {
+      "ipa": "ˈsɜːvɪs ˈlɛvəl",
+      "ar": "سِيڤِس لِڤَل"
+    },
+    "us": {
+      "ipa": "ˈsɝvəs ˈlɛvəl",
+      "ar": "سِرڤَس لِڤَل"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "kpi target",
+    "meaning": "القيمة المستهدفة لمؤشر الأداء",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "industrial",
+    "subspecialty_name": "هندسة صناعية وإنتاج",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "corrective action",
+    "meaning": "إجراء تصحيحي لمنع تكرار العيب (CAPA)",
+    "pos": "noun",
+    "field": "engineering",
+    "subspecialty": "industrial",
+    "subspecialty_name": "هندسة صناعية وإنتاج",
+    "uk": {
+      "ipa": "kəˈrɛktɪv ˈækʃən",
+      "ar": "كَرِكتِڤ أَكشَن"
+    },
+    "us": {
+      "ipa": "kɝˈɛktɪv ˈækʃən",
+      "ar": "كِرِكتِڤ أَكشَن"
     },
     "needs_review": false,
     "meaning_reviewed": true
@@ -205418,6 +207779,342 @@
     "meaning_reviewed": true
   },
   {
+    "word": "capacitor",
+    "meaning": "مكثّف كهربائي",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "physics",
+    "subspecialty_name": "فيزياء",
+    "uk": {
+      "ipa": "kəˈpæsɪtə",
+      "ar": "كَپَاسِتَه"
+    },
+    "us": {
+      "ipa": "kəˈpæsətɝ",
+      "ar": "كَپَاسَدِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "capacitance",
+    "meaning": "سعة كهربائية",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "physics",
+    "subspecialty_name": "فيزياء",
+    "uk": {
+      "ipa": "kəˈpæsɪtəns",
+      "ar": "كَپَاسِتَنس"
+    },
+    "us": {
+      "ipa": "kəˈpæsətəns",
+      "ar": "كَپَاسَدَنس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "dielectric",
+    "meaning": "مادة عازلة كهربائيًا",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "physics",
+    "subspecialty_name": "فيزياء",
+    "uk": {
+      "ipa": "daɪəˈlɛktrɪk",
+      "ar": "دَايَلِكترِك"
+    },
+    "us": {
+      "ipa": "ˌdaɪəˈlɛktrɪk",
+      "ar": "دَايَلِكترِك"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "impedance",
+    "meaning": "معاوقة كهربائية",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "physics",
+    "subspecialty_name": "فيزياء",
+    "uk": {
+      "ipa": "ɪmˈpiːdəns",
+      "ar": "إِمپِيدَنس"
+    },
+    "us": {
+      "ipa": "ˌɪmˈpidəns",
+      "ar": "إِمپِيدَنس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "blackbody",
+    "meaning": "جسم أسود مثالي (في الإشعاع)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "physics",
+    "subspecialty_name": "فيزياء",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "photoelectric",
+    "meaning": "كهروضوئي (تأثير انبعاث الإلكترونات)",
+    "pos": "adjective",
+    "field": "science",
+    "subspecialty": "physics",
+    "subspecialty_name": "فيزياء",
+    "uk": {
+      "ipa": "ˌfəʊtəʊɪˈlɛktrɪk",
+      "ar": "فُوتُوِلِكترِك"
+    },
+    "us": {
+      "ipa": "ˌfoʊtoʊɪˈlɛktrɪk",
+      "ar": "فُوتُوِلِكترِك"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "interference",
+    "meaning": "تداخل الموجات",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "physics",
+    "subspecialty_name": "فيزياء",
+    "uk": {
+      "ipa": "ˌɪntəˈfiərəns",
+      "ar": "إِنتَفِيَرَنس"
+    },
+    "us": {
+      "ipa": "ˌɪnɝˈfɪrəns",
+      "ar": "إِنِرفِرَنس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "standing wave",
+    "meaning": "موجة موقوفة",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "physics",
+    "subspecialty_name": "فيزياء",
+    "uk": {
+      "ipa": "ˈstændɪŋ ˈweɪv",
+      "ar": "ستَاندِن وِيْڤ"
+    },
+    "us": {
+      "ipa": "ˈstændɪŋ ˈweɪv",
+      "ar": "ستَاندِن وِيْڤ"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "overtone",
+    "meaning": "نغمة توافقية عليا",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "physics",
+    "subspecialty_name": "فيزياء",
+    "uk": {
+      "ipa": "ˈəʊvəˌtəʊn",
+      "ar": "أُوڤَتُون"
+    },
+    "us": {
+      "ipa": "ˈoʊvɝˌtoʊn",
+      "ar": "أُوڤِرتُون"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "torque",
+    "meaning": "عزم القوة",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "physics",
+    "subspecialty_name": "فيزياء",
+    "uk": {
+      "ipa": "ˈtɔːk",
+      "ar": "تُوك"
+    },
+    "us": {
+      "ipa": "ˈtɔrk",
+      "ar": "تُورك"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "centrifugal",
+    "meaning": "طارد عن المركز (قوة ظاهرية)",
+    "pos": "adjective",
+    "field": "science",
+    "subspecialty": "physics",
+    "subspecialty_name": "فيزياء",
+    "uk": {
+      "ipa": "ˌsɛntrɪˈfjuːɡəl",
+      "ar": "سِنترِفيُوجَل"
+    },
+    "us": {
+      "ipa": "ˈsɛntrɪfˌjuɡəl",
+      "ar": "سِنترِفيُوجَل"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "angular velocity",
+    "meaning": "السرعة الزاوية",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "physics",
+    "subspecialty_name": "فيزياء",
+    "uk": {
+      "ipa": "ˈænɡjʊlə vəˈlɒsɪti",
+      "ar": "أَنجيُلَه ڤَلُسِتِي"
+    },
+    "us": {
+      "ipa": "ˈæŋɡjəlɝ vəˈlɑsəti",
+      "ar": "أَنجيَلِر ڤَلَاسَتِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "half life",
+    "meaning": "عمر النصف (للتحلل الإشعاعي)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "physics",
+    "subspecialty_name": "فيزياء",
+    "uk": {
+      "ipa": "ˈhɑːf ˈlaɪf",
+      "ar": "هَاف لَايف"
+    },
+    "us": {
+      "ipa": "ˈhæf ˈlaɪf",
+      "ar": "هَاف لَايف"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "photon energy",
+    "meaning": "طاقة الفوتون",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "physics",
+    "subspecialty_name": "فيزياء",
+    "uk": {
+      "ipa": "ˈfəʊtɒn ˈɛnədʒi",
+      "ar": "فُوتُن إِنَدجِي"
+    },
+    "us": {
+      "ipa": "ˈfoʊˌtɑn ˈɛnɝdʒi",
+      "ar": "فُوتَان إِنِردجِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "wavefunction",
+    "meaning": "دالة موجية (في ميكانيكا الكم)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "physics",
+    "subspecialty_name": "فيزياء",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "superposition",
+    "meaning": "تراكب الحالات الكمية",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "physics",
+    "subspecialty_name": "فيزياء",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "tunneling",
+    "meaning": "نفق كمّي",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "physics",
+    "subspecialty_name": "فيزياء",
+    "uk": {
+      "ipa": "ˈtʌnəlɪŋ",
+      "ar": "تَنَلِن"
+    },
+    "us": {
+      "ipa": "ˈtənəlɪŋ",
+      "ar": "تَنَلِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "reynolds number",
+    "meaning": "رقم رينولدز (لنوع السريان)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "physics",
+    "subspecialty_name": "فيزياء",
+    "uk": null,
+    "us": {
+      "ipa": "ˈrɛnəldz ˈnəmbɝ",
+      "ar": "رِنَلدز نَمبِر"
+    },
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "bernoulli",
+    "meaning": "مبدأ برنولي (للضغط والسرعة)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "physics",
+    "subspecialty_name": "فيزياء",
+    "uk": null,
+    "us": {
+      "ipa": "bɝˈnuli",
+      "ar": "بِرنُولِي"
+    },
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "thermal conductivity",
+    "meaning": "الموصلية الحرارية",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "physics",
+    "subspecialty_name": "فيزياء",
+    "uk": {
+      "ipa": "ˈθɜːməl kɒndəkˈtɪvɪti",
+      "ar": "ثِيمَل كُندَكتِڤِتِي"
+    },
+    "us": {
+      "ipa": "ˈθɝməl ˌkɑnˌdəkˈtɪvəti",
+      "ar": "ثِرمَل كَاندَكتِڤَتِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
     "word": "molecule",
     "meaning": "جُزيء",
     "pos": "noun",
@@ -206596,6 +209293,315 @@
   {
     "word": "avogadro",
     "meaning": "عدد أفوجادرو (ثابت كيميائي)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "chemistry",
+    "subspecialty_name": "كيمياء",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "catalyst",
+    "meaning": "عامل حفّاز",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "chemistry",
+    "subspecialty_name": "كيمياء",
+    "uk": {
+      "ipa": "ˈkætəˌlɪst",
+      "ar": "كَاتَلِست"
+    },
+    "us": {
+      "ipa": "ˈkætələst",
+      "ar": "كَادَلَست"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "stoichiometry",
+    "meaning": "حسابات النسب الكيميائية",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "chemistry",
+    "subspecialty_name": "كيمياء",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "enthalpy change",
+    "meaning": "التغير في المحتوى الحراري",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "chemistry",
+    "subspecialty_name": "كيمياء",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "gibbs energy",
+    "meaning": "طاقة جبس الحرة (تلقائية التفاعل)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "chemistry",
+    "subspecialty_name": "كيمياء",
+    "uk": null,
+    "us": {
+      "ipa": "ˈɡɪbz ˈɛnɝdʒi",
+      "ar": "جِبز إِنِردجِي"
+    },
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "rate constant",
+    "meaning": "ثابت سرعة التفاعل",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "chemistry",
+    "subspecialty_name": "كيمياء",
+    "uk": {
+      "ipa": "ˈreɪt ˈkɒnstənt",
+      "ar": "رِيْت كُنستَنت"
+    },
+    "us": {
+      "ipa": "ˈreɪt ˈkɑnstənt",
+      "ar": "رِيْت كَانستَنت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "equilibrium constant",
+    "meaning": "ثابت الاتزان الكيميائي",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "chemistry",
+    "subspecialty_name": "كيمياء",
+    "uk": {
+      "ipa": "ˌiːkwɪˈlɪbriəm ˈkɒnstənt",
+      "ar": "إيكوِلِبرِيَم كُنستَنت"
+    },
+    "us": {
+      "ipa": "ˌikwəˈlɪbriəm ˈkɑnstənt",
+      "ar": "إيكوَلِبرِيَم كَانستَنت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "le chatelier",
+    "meaning": "مبدأ لوشاتيليه (إزاحة الاتزان)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "chemistry",
+    "subspecialty_name": "كيمياء",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "buffer capacity",
+    "meaning": "سعة المحلول المنظم",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "chemistry",
+    "subspecialty_name": "كيمياء",
+    "uk": {
+      "ipa": "ˈbʌfə kəˈpæsɪti",
+      "ar": "بَفَه كَپَاسِتِي"
+    },
+    "us": {
+      "ipa": "ˈbəfɝ kəˈpæsəti",
+      "ar": "بَفِر كَپَاسَتِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "endpoint",
+    "meaning": "نقطة نهاية المعايرة",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "chemistry",
+    "subspecialty_name": "كيمياء",
+    "uk": {
+      "ipa": "ˈɛndpɔɪnt",
+      "ar": "إِندپُوينت"
+    },
+    "us": {
+      "ipa": "ˈɛndˌpɔɪnt",
+      "ar": "إِندپُوينت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "indicator",
+    "meaning": "كاشف لوني لتغير الـ pH",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "chemistry",
+    "subspecialty_name": "كيمياء",
+    "uk": {
+      "ipa": "ˈɪndɪˌkeɪtə",
+      "ar": "إِندِكِيْتَه"
+    },
+    "us": {
+      "ipa": "ˈɪndəˌkeɪtɝ",
+      "ar": "إِندَكِيْدِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "aliphatic",
+    "meaning": "مركب أليفاتي (غير عطري)",
+    "pos": "adjective",
+    "field": "science",
+    "subspecialty": "chemistry",
+    "subspecialty_name": "كيمياء",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "ester",
+    "meaning": "إستر (مركب عضوي)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "chemistry",
+    "subspecialty_name": "كيمياء",
+    "uk": {
+      "ipa": "ˈɛstə",
+      "ar": "إِستَه"
+    },
+    "us": {
+      "ipa": "ˈɛstɝ",
+      "ar": "إِستِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "aldehyde",
+    "meaning": "ألدهيد",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "chemistry",
+    "subspecialty_name": "كيمياء",
+    "uk": {
+      "ipa": "ˈældɪˌhaɪd",
+      "ar": "أَلدِهَايد"
+    },
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "ketone",
+    "meaning": "كيتون",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "chemistry",
+    "subspecialty_name": "كيمياء",
+    "uk": {
+      "ipa": "ˈkɛtəʊn",
+      "ar": "كِتُون"
+    },
+    "us": {
+      "ipa": "ˈkitoʊn",
+      "ar": "كِيتُون"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "carboxylic acid",
+    "meaning": "حمض كربوكسيلي",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "chemistry",
+    "subspecialty_name": "كيمياء",
+    "uk": null,
+    "us": {
+      "ipa": "kɑrbɔkˈsɪlɪk ˈæsəd",
+      "ar": "كَاربُوكسِلِك أَسَد"
+    },
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "functional group",
+    "meaning": "مجموعة وظيفية في الجزيء",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "chemistry",
+    "subspecialty_name": "كيمياء",
+    "uk": {
+      "ipa": "ˈfʌŋkʃənəl ˈɡruːp",
+      "ar": "فَنكشَنَل جرُوپ"
+    },
+    "us": {
+      "ipa": "ˈfəŋkʃənəl ˈɡrup",
+      "ar": "فَنكشَنَل جرُوپ"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "electronegativity",
+    "meaning": "السالبية الكهربائية",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "chemistry",
+    "subspecialty_name": "كيمياء",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "ionization",
+    "meaning": "تأين (فقد أو كسب إلكترون)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "chemistry",
+    "subspecialty_name": "كيمياء",
+    "uk": {
+      "ipa": "ˌaɪənaɪˈzeɪʃən",
+      "ar": "آيَنَايزِيْشَن"
+    },
+    "us": {
+      "ipa": "ˌaɪənəˈzeɪʃən",
+      "ar": "آيَنَزِيْشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "chelation",
+    "meaning": "تكوين معقّد حلقي مع أيون معدني",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "chemistry",
+    "subspecialty_name": "كيمياء",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "precipitant",
+    "meaning": "مادة مرسبة",
     "pos": "noun",
     "field": "science",
     "subspecialty": "chemistry",
@@ -207827,6 +210833,312 @@
       "ar": "دُورمَنسِي"
     },
     "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "vacuole",
+    "meaning": "فجوة عصارية داخل الخلية",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "biology",
+    "subspecialty_name": "أحياء وعلوم حياة",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "lysosome",
+    "meaning": "ليسوسوم (تحطيم الفضلات الخلوية)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "biology",
+    "subspecialty_name": "أحياء وعلوم حياة",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "golgi apparatus",
+    "meaning": "جهاز جولجي",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "biology",
+    "subspecialty_name": "أحياء وعلوم حياة",
+    "uk": null,
+    "us": {
+      "ipa": "ˈɡoʊldʒi ˌæpɝˈætəs",
+      "ar": "جُولدجِي أَپِرَادَس"
+    },
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "endoplasmic reticulum",
+    "meaning": "الشبكة الإندوبلازمية",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "biology",
+    "subspecialty_name": "أحياء وعلوم حياة",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "plasma membrane",
+    "meaning": "الغشاء البلازمي",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "biology",
+    "subspecialty_name": "أحياء وعلوم حياة",
+    "uk": {
+      "ipa": "ˈplæzmə ˈmɛmbreɪn",
+      "ar": "پلَازمَه مِمبرِيْن"
+    },
+    "us": {
+      "ipa": "ˈplæzmə ˈmɛmˌbreɪn",
+      "ar": "پلَازمَه مِمبرِيْن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "cytoskeleton",
+    "meaning": "الهيكل الخلوي",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "biology",
+    "subspecialty_name": "أحياء وعلوم حياة",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "flagellum",
+    "meaning": "سوط للحركة (في البكتيريا)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "biology",
+    "subspecialty_name": "أحياء وعلوم حياة",
+    "uk": {
+      "ipa": "fləˈdʒɛləm",
+      "ar": "فلَدجِلَم"
+    },
+    "us": {
+      "ipa": "fləˈdʒɛləm",
+      "ar": "فلَدجِلَم"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "cilium",
+    "meaning": "هُدب خلوي",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "biology",
+    "subspecialty_name": "أحياء وعلوم حياة",
+    "uk": {
+      "ipa": "ˈsɪliəm",
+      "ar": "سِلِيَم"
+    },
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "histology",
+    "meaning": "علم الأنسجة",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "biology",
+    "subspecialty_name": "أحياء وعلوم حياة",
+    "uk": {
+      "ipa": "hɪˈstɒlədʒi",
+      "ar": "هِستُلَدجِي"
+    },
+    "us": {
+      "ipa": "hɪˈstɑlədʒi",
+      "ar": "هِستَالَدجِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "anatomy",
+    "meaning": "علم التشريح",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "biology",
+    "subspecialty_name": "أحياء وعلوم حياة",
+    "uk": {
+      "ipa": "əˈnætəmi",
+      "ar": "أَنَاتَمِي"
+    },
+    "us": {
+      "ipa": "əˈnætəmi",
+      "ar": "أَنَادَمِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "physiology",
+    "meaning": "علم وظائف الأعضاء",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "biology",
+    "subspecialty_name": "أحياء وعلوم حياة",
+    "uk": {
+      "ipa": "ˌfɪzɪˈɒlədʒi",
+      "ar": "فِزُِلَدجِي"
+    },
+    "us": {
+      "ipa": "ˌfɪziˈɑlədʒi",
+      "ar": "فِزِيَالَدجِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "genetics",
+    "meaning": "علم الوراثة",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "biology",
+    "subspecialty_name": "أحياء وعلوم حياة",
+    "uk": {
+      "ipa": "dʒɛˈnɛtɪks",
+      "ar": "دجِنِتِكس"
+    },
+    "us": {
+      "ipa": "dʒəˈnɛtɪks",
+      "ar": "دجَنِتِكس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "genomics",
+    "meaning": "علم الجينوم",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "biology",
+    "subspecialty_name": "أحياء وعلوم حياة",
+    "uk": {
+      "ipa": "dʒɛˈnɒmɪks",
+      "ar": "دجِنُمِكس"
+    },
+    "us": {
+      "ipa": "ˌdʒiˈnoʊmɪks",
+      "ar": "دجِينُومِكس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "proteomics",
+    "meaning": "علم البروتينات",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "biology",
+    "subspecialty_name": "أحياء وعلوم حياة",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "microbiome",
+    "meaning": "الميكروبيوم (مجتمع الميكروبات النافعة)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "biology",
+    "subspecialty_name": "أحياء وعلوم حياة",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "biofilm",
+    "meaning": "غشاء حيوي بكتيري",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "biology",
+    "subspecialty_name": "أحياء وعلوم حياة",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "spores",
+    "meaning": "جراثيم / أبواغ نباتية أو فطرية",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "biology",
+    "subspecialty_name": "أحياء وعلوم حياة",
+    "uk": {
+      "ipa": "ˈspɔːz",
+      "ar": "سپُوز"
+    },
+    "us": {
+      "ipa": "ˈspɔrz",
+      "ar": "سپُورز"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "pollen",
+    "meaning": "حبوب اللقاح",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "biology",
+    "subspecialty_name": "أحياء وعلوم حياة",
+    "uk": {
+      "ipa": "ˈpɒlən",
+      "ar": "پُلَن"
+    },
+    "us": {
+      "ipa": "ˈpɑlən",
+      "ar": "پَالَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "xylem",
+    "meaning": "نسيج الخشب (نقل الماء في النبات)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "biology",
+    "subspecialty_name": "أحياء وعلوم حياة",
+    "uk": {
+      "ipa": "ˈzaɪləm",
+      "ar": "زَايلَم"
+    },
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "phloem",
+    "meaning": "نسيج اللحاء (نقل الغذاء في النبات)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "biology",
+    "subspecialty_name": "أحياء وعلوم حياة",
+    "uk": {
+      "ipa": "ˈfləʊm",
+      "ar": "فلُوم"
+    },
+    "us": null,
+    "needs_review": true,
     "meaning_reviewed": true
   },
   {
@@ -209078,6 +212390,330 @@
     "meaning_reviewed": true
   },
   {
+    "word": "subset",
+    "meaning": "مجموعة جزئية",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "mathematics",
+    "subspecialty_name": "رياضيات وإحصاء",
+    "uk": {
+      "ipa": "ˈsʌbsɛt",
+      "ar": "سَبسِت"
+    },
+    "us": {
+      "ipa": "ˈsəbˌsɛt",
+      "ar": "سَبسِت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "union",
+    "meaning": "اتحاد مجموعتين",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "mathematics",
+    "subspecialty_name": "رياضيات وإحصاء",
+    "uk": {
+      "ipa": "ˈjuːniən",
+      "ar": "يُونِيَن"
+    },
+    "us": {
+      "ipa": "ˈjunjən",
+      "ar": "يُونيَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "intersection",
+    "meaning": "تقاطع مجموعتين",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "mathematics",
+    "subspecialty_name": "رياضيات وإحصاء",
+    "uk": {
+      "ipa": "ˌɪntəˈsɛkʃən",
+      "ar": "إِنتَسِكشَن"
+    },
+    "us": {
+      "ipa": "ˌɪntɝˈsɛkʃən",
+      "ar": "إِنتِرسِكشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "cardinality",
+    "meaning": "عدد عناصر المجموعة",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "mathematics",
+    "subspecialty_name": "رياضيات وإحصاء",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "function",
+    "meaning": "دالة رياضية",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "mathematics",
+    "subspecialty_name": "رياضيات وإحصاء",
+    "uk": {
+      "ipa": "ˈfʌŋkʃən",
+      "ar": "فَنكشَن"
+    },
+    "us": {
+      "ipa": "ˈfəŋkʃən",
+      "ar": "فَنكشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "domain",
+    "meaning": "مجال الدالة",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "mathematics",
+    "subspecialty_name": "رياضيات وإحصاء",
+    "uk": {
+      "ipa": "dəˈmeɪn",
+      "ar": "دَمِيْن"
+    },
+    "us": {
+      "ipa": "doʊˈmeɪn",
+      "ar": "دُومِيْن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "range",
+    "meaning": "مدى الدالة",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "mathematics",
+    "subspecialty_name": "رياضيات وإحصاء",
+    "uk": {
+      "ipa": "ˈreɪndʒ",
+      "ar": "رِيْندج"
+    },
+    "us": {
+      "ipa": "ˈreɪndʒ",
+      "ar": "رِيْندج"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "bijection",
+    "meaning": "تقابل (دالة أحادية وشاملة)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "mathematics",
+    "subspecialty_name": "رياضيات وإحصاء",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "inverse",
+    "meaning": "معكوس (دالة أو مصفوفة)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "mathematics",
+    "subspecialty_name": "رياضيات وإحصاء",
+    "uk": {
+      "ipa": "ˈɪnvɜːs",
+      "ar": "إِنڤِيس"
+    },
+    "us": {
+      "ipa": "ˌɪnˈvɝs",
+      "ar": "إِنڤِرس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "transpose",
+    "meaning": "مدوّر المصفوفة",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "mathematics",
+    "subspecialty_name": "رياضيات وإحصاء",
+    "uk": null,
+    "us": {
+      "ipa": "trænˈspoʊz",
+      "ar": "ترَانسپُوز"
+    },
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "orthogonality",
+    "meaning": "تعامد متجهات أو دوال",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "mathematics",
+    "subspecialty_name": "رياضيات وإحصاء",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "topology",
+    "meaning": "الطوبولوجيا (هندسة الأشكال المرنة)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "mathematics",
+    "subspecialty_name": "رياضيات وإحصاء",
+    "uk": {
+      "ipa": "təˈpɒlədʒi",
+      "ar": "تَپُلَدجِي"
+    },
+    "us": {
+      "ipa": "təˈpɔlədʒi",
+      "ar": "تَپُولَدجِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "number theory",
+    "meaning": "نظرية الأعداد",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "mathematics",
+    "subspecialty_name": "رياضيات وإحصاء",
+    "uk": {
+      "ipa": "ˈnəmbə ˈθiəri",
+      "ar": "نَمبَه ثِيَرِي"
+    },
+    "us": {
+      "ipa": "ˈnəmbɝ ˈθiɝi",
+      "ar": "نَمبِر ثِيِرِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "combinatorics",
+    "meaning": "علم التركيبات والعد",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "mathematics",
+    "subspecialty_name": "رياضيات وإحصاء",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "recursion",
+    "meaning": "استدعاء ذاتي / تعريف تكراري",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "mathematics",
+    "subspecialty_name": "رياضيات وإحصاء",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "induction",
+    "meaning": "الاستقراء الرياضي",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "mathematics",
+    "subspecialty_name": "رياضيات وإحصاء",
+    "uk": {
+      "ipa": "ɪnˈdʌkʃən",
+      "ar": "إِندَكشَن"
+    },
+    "us": {
+      "ipa": "ˌɪnˈdəkʃən",
+      "ar": "إِندَكشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "contradiction",
+    "meaning": "البرهان بالتناقض",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "mathematics",
+    "subspecialty_name": "رياضيات وإحصاء",
+    "uk": {
+      "ipa": "ˌkɒntrəˈdɪkʃən",
+      "ar": "كُنترَدِكشَن"
+    },
+    "us": {
+      "ipa": "ˌkɑntrəˈdɪkʃən",
+      "ar": "كَانترَدِكشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "bayes theorem",
+    "meaning": "نظرية بايز (الاحتمال الشرطي)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "mathematics",
+    "subspecialty_name": "رياضيات وإحصاء",
+    "uk": null,
+    "us": {
+      "ipa": "ˈbeɪz ˈθɪrəm",
+      "ar": "بِيْز ثِرَم"
+    },
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "conditional probability",
+    "meaning": "الاحتمال الشرطي",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "mathematics",
+    "subspecialty_name": "رياضيات وإحصاء",
+    "uk": {
+      "ipa": "kənˈdɪʃənəl ˌprɒbəˈbɪlɪti",
+      "ar": "كَندِشَنَل پرُبَبِلِتِي"
+    },
+    "us": {
+      "ipa": "kənˈdɪʃənəl ˌprɑbəˈbɪləˌti",
+      "ar": "كَندِشَنَل پرَابَبِلَتِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "expected value",
+    "meaning": "القيمة المتوقعة",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "mathematics",
+    "subspecialty_name": "رياضيات وإحصاء",
+    "uk": {
+      "ipa": "ɛkˈspɛktɪd ˈvæljuː",
+      "ar": "إِكسپِكتِد ڤَاليُو"
+    },
+    "us": {
+      "ipa": "ɪkˈspɛktəd ˈvælju",
+      "ar": "إِكسپِكتَد ڤَاليُو"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
     "word": "crust",
     "meaning": "القشرة الأرضية",
     "pos": "noun",
@@ -210290,6 +213926,357 @@
     "meaning_reviewed": true
   },
   {
+    "word": "plate boundary",
+    "meaning": "حدّ فاصل بين صفيحتين تكتونيتين",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "geology",
+    "subspecialty_name": "جيولوجيا وعلوم الأرض",
+    "uk": {
+      "ipa": "ˈpleɪt ˈbaʊndəri",
+      "ar": "پلِيْت بَاوندَرِي"
+    },
+    "us": {
+      "ipa": "ˈpleɪt ˈbaʊndɝi",
+      "ar": "پلِيْت بَاوندِرِي"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "convergent",
+    "meaning": "تقاربي (تصادم صفائح)",
+    "pos": "adjective",
+    "field": "science",
+    "subspecialty": "geology",
+    "subspecialty_name": "جيولوجيا وعلوم الأرض",
+    "uk": {
+      "ipa": "kənˈvɜːdʒənt",
+      "ar": "كَنڤِيدجَنت"
+    },
+    "us": {
+      "ipa": "kənˈvɝdʒənt",
+      "ar": "كَنڤِردجَنت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "divergent",
+    "meaning": "تباعدي (انفصال صفائح)",
+    "pos": "adjective",
+    "field": "science",
+    "subspecialty": "geology",
+    "subspecialty_name": "جيولوجيا وعلوم الأرض",
+    "uk": {
+      "ipa": "daɪˈvɜːdʒənt",
+      "ar": "دَايڤِيدجَنت"
+    },
+    "us": {
+      "ipa": "daɪˈvɝdʒənt",
+      "ar": "دَايڤِردجَنت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "transform fault",
+    "meaning": "صدع تحوّلي (انزلاق أفقي)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "geology",
+    "subspecialty_name": "جيولوجيا وعلوم الأرض",
+    "uk": {
+      "ipa": "trænsˈfɔːm ˈfɒlt",
+      "ar": "ترَانسفُوم فُلت"
+    },
+    "us": {
+      "ipa": "ˈtrænsfɔrm ˈfɔlt",
+      "ar": "ترَانسفُورم فُولت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "alluvium",
+    "meaning": "رواسب نهرية غرينية",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "geology",
+    "subspecialty_name": "جيولوجيا وعلوم الأرض",
+    "uk": {
+      "ipa": "əˈluːviəm",
+      "ar": "أَلُوڤِيَم"
+    },
+    "us": {
+      "ipa": "ˌæˈluviəm",
+      "ar": "أَلُوڤِيَم"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "moraine",
+    "meaning": "ركام جليدي",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "geology",
+    "subspecialty_name": "جيولوجيا وعلوم الأرض",
+    "uk": {
+      "ipa": "məˈreɪn",
+      "ar": "مَرِيْن"
+    },
+    "us": {
+      "ipa": "mɝˈeɪn",
+      "ar": "مِرِيْن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "stalactite",
+    "meaning": "صواعد وهوابط كهوف (هوابط)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "geology",
+    "subspecialty_name": "جيولوجيا وعلوم الأرض",
+    "uk": {
+      "ipa": "ˈstæləkˌtaɪt",
+      "ar": "ستَالَكتَايت"
+    },
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "stalagmite",
+    "meaning": "صواعد كهوف",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "geology",
+    "subspecialty_name": "جيولوجيا وعلوم الأرض",
+    "uk": {
+      "ipa": "ˈstæləɡˌmaɪt",
+      "ar": "ستَالَجمَايت"
+    },
+    "us": {
+      "ipa": "ˈstæləɡˌmaɪt",
+      "ar": "ستَالَجمَايت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "geode",
+    "meaning": "تجويف صخري مملوء بالبلورات",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "geology",
+    "subspecialty_name": "جيولوجيا وعلوم الأرض",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "obsidian",
+    "meaning": "حجر السج (زجاج بركاني)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "geology",
+    "subspecialty_name": "جيولوجيا وعلوم الأرض",
+    "uk": {
+      "ipa": "ɒbˈsɪdiən",
+      "ar": "أُبسِدِيَن"
+    },
+    "us": {
+      "ipa": "əbˈsɪdiən",
+      "ar": "أَبسِدِيَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "pumice",
+    "meaning": "حجر خفاف بركاني",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "geology",
+    "subspecialty_name": "جيولوجيا وعلوم الأرض",
+    "uk": {
+      "ipa": "ˈpjuːmɪs",
+      "ar": "پيُومِس"
+    },
+    "us": {
+      "ipa": "ˈpəməs",
+      "ar": "پَمَس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "marble",
+    "meaning": "رخام (صخر متحول)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "geology",
+    "subspecialty_name": "جيولوجيا وعلوم الأرض",
+    "uk": {
+      "ipa": "ˈmɑːbəl",
+      "ar": "مَابَل"
+    },
+    "us": {
+      "ipa": "ˈmɑrbəl",
+      "ar": "مَاربَل"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "slate",
+    "meaning": "إردواز (صخر متحول صفائحي)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "geology",
+    "subspecialty_name": "جيولوجيا وعلوم الأرض",
+    "uk": {
+      "ipa": "ˈsleɪt",
+      "ar": "سلِيْت"
+    },
+    "us": {
+      "ipa": "ˈsleɪt",
+      "ar": "سلِيْت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "dolomite",
+    "meaning": "دولوميت (صخر ومعدن كربوناتي)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "geology",
+    "subspecialty_name": "جيولوجيا وعلوم الأرض",
+    "uk": {
+      "ipa": "ˈdɒləˌmaɪt",
+      "ar": "دُلَمَايت"
+    },
+    "us": {
+      "ipa": "ˈdoʊləˌmaɪt",
+      "ar": "دُولَمَايت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "calcite",
+    "meaning": "كالسيت (معدن كربونات الكالسيوم)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "geology",
+    "subspecialty_name": "جيولوجيا وعلوم الأرض",
+    "uk": {
+      "ipa": "ˈkælsaɪt",
+      "ar": "كَالسَايت"
+    },
+    "us": {
+      "ipa": "ˈkælˌsaɪt",
+      "ar": "كَالسَايت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "pyrite",
+    "meaning": "بيريت (ذهب الحمقى)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "geology",
+    "subspecialty_name": "جيولوجيا وعلوم الأرض",
+    "uk": {
+      "ipa": "ˈpɪraɪt",
+      "ar": "پِرَايت"
+    },
+    "us": {
+      "ipa": "ˈpaɪraɪt",
+      "ar": "پَايرَايت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "halite",
+    "meaning": "هاليت (ملح صخري)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "geology",
+    "subspecialty_name": "جيولوجيا وعلوم الأرض",
+    "uk": {
+      "ipa": "ˈhælaɪt",
+      "ar": "هَالَايت"
+    },
+    "us": {
+      "ipa": "ˈhælaɪt",
+      "ar": "هَالَايت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "gypsum",
+    "meaning": "جبس طبيعي",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "geology",
+    "subspecialty_name": "جيولوجيا وعلوم الأرض",
+    "uk": {
+      "ipa": "ˈdʒɪpsəm",
+      "ar": "دجِپسَم"
+    },
+    "us": {
+      "ipa": "ˈdʒɪpsəm",
+      "ar": "دجِپسَم"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "dip",
+    "meaning": "زاوية ميل الطبقة الصخرية",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "geology",
+    "subspecialty_name": "جيولوجيا وعلوم الأرض",
+    "uk": {
+      "ipa": "ˈdɪp",
+      "ar": "دِپ"
+    },
+    "us": {
+      "ipa": "ˈdɪp",
+      "ar": "دِپ"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "strike",
+    "meaning": "اتجاه خط مضرب الطبقة",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "geology",
+    "subspecialty_name": "جيولوجيا وعلوم الأرض",
+    "uk": {
+      "ipa": "ˈstraɪk",
+      "ar": "سترَايك"
+    },
+    "us": {
+      "ipa": "ˈstraɪk",
+      "ar": "سترَايك"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
     "word": "climate change",
     "meaning": "تغيّر المناخ",
     "pos": "noun",
@@ -211455,6 +215442,336 @@
     "us": {
       "ipa": "ˈsidlɪŋ",
       "ar": "سِيدلِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "watershed management",
+    "meaning": "إدارة أحواض تجميع المياه",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "environmental",
+    "subspecialty_name": "علوم البيئة والزراعة",
+    "uk": {
+      "ipa": "ˈwɔːtəˌʃɛd ˈmænɪdʒmənt",
+      "ar": "وُوتَشِد مَانِدجمَنت"
+    },
+    "us": {
+      "ipa": "ˈwɑtɝˌʃɛd ˈmænədʒmənt",
+      "ar": "وَادِرشِد مَانَدجمَنت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "stormwater",
+    "meaning": "مياه الأمطار والسيول",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "environmental",
+    "subspecialty_name": "علوم البيئة والزراعة",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "runoff",
+    "meaning": "جريان سطحي للمياه",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "environmental",
+    "subspecialty_name": "علوم البيئة والزراعة",
+    "uk": {
+      "ipa": "ˈrʌnɒf",
+      "ar": "رَنُف"
+    },
+    "us": {
+      "ipa": "ˈrəˌnɔf",
+      "ar": "رَنُوف"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "greywater",
+    "meaning": "مياه رمادية (مياه غسيل معاد استخدامها)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "environmental",
+    "subspecialty_name": "علوم البيئة والزراعة",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "composting",
+    "meaning": "تحويل المخلفات لسماد عضوي",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "environmental",
+    "subspecialty_name": "علوم البيئة والزراعة",
+    "uk": {
+      "ipa": "ˈkɒmpɒstɪŋ",
+      "ar": "كُمپُستِن"
+    },
+    "us": {
+      "ipa": "ˈkɑmˌpoʊstɪŋ",
+      "ar": "كَامپُوستِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "incineration",
+    "meaning": "حرق النفايات لإنتاج طاقة أو التخلص",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "environmental",
+    "subspecialty_name": "علوم البيئة والزراعة",
+    "uk": {
+      "ipa": "ɪnˌsɪnəˈreɪʃən",
+      "ar": "إِنسِنَرِيْشَن"
+    },
+    "us": {
+      "ipa": "ˌɪnˈsɪnɝˌeɪʃən",
+      "ar": "إِنسِنِرِيْشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "bioremediation",
+    "meaning": "معالجة بيئية حيوية بالميكروبات",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "environmental",
+    "subspecialty_name": "علوم البيئة والزراعة",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "phytoremediation",
+    "meaning": "معالجة التربة الملوثة بالنباتات",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "environmental",
+    "subspecialty_name": "علوم البيئة والزراعة",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "carbon sink",
+    "meaning": "بالوعة كربون (غابة أو محيط يمتص CO₂)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "environmental",
+    "subspecialty_name": "علوم البيئة والزراعة",
+    "uk": {
+      "ipa": "ˈkɑːbən ˈsɪŋk",
+      "ar": "كَابَن سِنك"
+    },
+    "us": {
+      "ipa": "ˈkɑrbən ˈsɪŋk",
+      "ar": "كَاربَن سِنك"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "carbon offset",
+    "meaning": "تعويض الانبعاثات الكربونية",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "environmental",
+    "subspecialty_name": "علوم البيئة والزراعة",
+    "uk": {
+      "ipa": "ˈkɑːbən ˈɒfsɛt",
+      "ar": "كَابَن أُفسِت"
+    },
+    "us": {
+      "ipa": "ˈkɑrbən ˈɔfˌsɛt",
+      "ar": "كَاربَن أُوفسِت"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "emissions trading",
+    "meaning": "تجارة انبعاثات الكربون",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "environmental",
+    "subspecialty_name": "علوم البيئة والزراعة",
+    "uk": {
+      "ipa": "ɪˈmɪʃənz ˈtreɪdɪŋ",
+      "ar": "إِمِشَنز ترِيْدِن"
+    },
+    "us": {
+      "ipa": "ɪˈmɪʃənz ˈtreɪdɪŋ",
+      "ar": "إِمِشَنز ترِيْدِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "biodiversity loss",
+    "meaning": "فقدان التنوع الحيوي",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "environmental",
+    "subspecialty_name": "علوم البيئة والزراعة",
+    "uk": {
+      "ipa": "ˌbaɪəʊdaɪˈvɜːsɪti ˈlɒs",
+      "ar": "بَايُودَايڤِيسِتِي لُس"
+    },
+    "us": {
+      "ipa": "ˌbaɪoʊdaɪˈvɝsəti ˈlɔs",
+      "ar": "بَايُودَايڤِرسَتِي لُوس"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "habitat fragmentation",
+    "meaning": "تجزؤ الموطن الطبيعي",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "environmental",
+    "subspecialty_name": "علوم البيئة والزراعة",
+    "uk": {
+      "ipa": "ˈhæbɪˌtæt ˌfræɡmənˈteɪʃən",
+      "ar": "هَابِتَات فرَاجمَنتِيْشَن"
+    },
+    "us": {
+      "ipa": "ˈhæbəˌtæt ˌfræɡmənˈteɪʃən",
+      "ar": "هَابَتَات فرَاجمَنتِيْشَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "overgrazing",
+    "meaning": "الرعي الجائر",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "environmental",
+    "subspecialty_name": "علوم البيئة والزراعة",
+    "uk": {
+      "ipa": "ˌəʊvəˈɡreɪzɪŋ",
+      "ar": "أُوڤَجرِيْزِن"
+    },
+    "us": {
+      "ipa": "ˈoʊvɝˌɡreɪzɪŋ",
+      "ar": "أُوڤِرجرِيْزِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "overfishing",
+    "meaning": "الصيد الجائر للأسماك",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "environmental",
+    "subspecialty_name": "علوم البيئة والزراعة",
+    "uk": {
+      "ipa": "ˌəʊvəˈfɪʃɪŋ",
+      "ar": "أُوڤَفِشِن"
+    },
+    "us": {
+      "ipa": "ˈoʊvɝˌfɪʃɪŋ",
+      "ar": "أُوڤِرفِشِن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "soil erosion",
+    "meaning": "تعرية وجرف التربة الزراعية",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "environmental",
+    "subspecialty_name": "علوم البيئة والزراعة",
+    "uk": {
+      "ipa": "ˈsɔɪl ɪˈrəʊʒən",
+      "ar": "سُويل إِرُوچَن"
+    },
+    "us": {
+      "ipa": "ˈsɔɪl ɪˈroʊʒən",
+      "ar": "سُويل إِرُوچَن"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "cover crop",
+    "meaning": "محصول غطاء لحماية التربة",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "environmental",
+    "subspecialty_name": "علوم البيئة والزراعة",
+    "uk": {
+      "ipa": "ˈkʌvə ˈkrɒp",
+      "ar": "كَڤَه كرُپ"
+    },
+    "us": {
+      "ipa": "ˈkəvɝ ˈkrɑp",
+      "ar": "كَڤِر كرَاپ"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "intercropping",
+    "meaning": "الزراعة البينية (أكثر من محصول معًا)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "environmental",
+    "subspecialty_name": "علوم البيئة والزراعة",
+    "uk": null,
+    "us": null,
+    "needs_review": true,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "precision agriculture",
+    "meaning": "الزراعة الدقيقة (بالحساسات والبيانات)",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "environmental",
+    "subspecialty_name": "علوم البيئة والزراعة",
+    "uk": {
+      "ipa": "prɪˈsɪʒən ˈæɡrɪˌkʌltʃə",
+      "ar": "پرِسِچَن أَجرِكَلتشَه"
+    },
+    "us": {
+      "ipa": "priˈsɪʒən ˈæɡrɪˌkəltʃɝ",
+      "ar": "پرِيسِچَن أَجرِكَلتشِر"
+    },
+    "needs_review": false,
+    "meaning_reviewed": true
+  },
+  {
+    "word": "drip tape",
+    "meaning": "خراطيم الري بالتنقيط",
+    "pos": "noun",
+    "field": "science",
+    "subspecialty": "environmental",
+    "subspecialty_name": "علوم البيئة والزراعة",
+    "uk": {
+      "ipa": "ˈdrɪp ˈteɪp",
+      "ar": "درِپ تِيْپ"
+    },
+    "us": {
+      "ipa": "ˈdrɪp ˈteɪp",
+      "ar": "درِپ تِيْپ"
     },
     "needs_review": false,
     "meaning_reviewed": true

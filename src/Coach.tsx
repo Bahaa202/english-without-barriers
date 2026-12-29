@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import Toast from "./Toast";
+import CertificateModal from "./CertificateModal";
 
 type Cup = {
   id: string;
@@ -18,7 +19,7 @@ type TestAttempt = {
 
 const GRAMMAR_TOTAL = 26;
 const PRON_TOTAL = 8;
-const INTERVIEW_TOTAL = 62;
+const INTERVIEW_TOTAL = 75;
 
 function estimateCefr(grammarPassed: number, hasStrongTest: boolean): { level: string; label: string } {
   if (grammarPassed >= 24 && hasStrongTest) return { level: "C2", label: "إتقان متقدم" };
@@ -63,6 +64,7 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
   const [draft, setDraft] = useState("");
   const [popup, setPopup] = useState<string | null>(null);
   const [showDash, setShowDash] = useState(false);
+  const [showCert, setShowCert] = useState(false);
   const [streakInfo] = useState(updateStreak);
   const prevSavedCount = useRef(saved.length);
 
@@ -293,6 +295,9 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
         <button type="button" className="btn-ghost" onClick={() => setShowDash(v => !v)} aria-expanded={showDash}>
           {showDash ? "▲ إخفاء لوحة التقدّم" : "📊 لوحة التقدّم ونقاط الضعف"}
         </button>
+        <button type="button" className="btn-ghost" onClick={() => setShowCert(true)}>
+          🎓 اعرض شهادتك (PDF)
+        </button>
         <button type="button" className="btn-ghost" onClick={exportProgress}>
           ⬇ تصدير تقدمك
         </button>
@@ -354,6 +359,24 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
           </div>
           <p className="dash-footnote">ملاحظة أمانة: المستوى التقديري والتوصيات بتتحسب محليًا بقواعد واضحة (Rule-Based) من سجل جهازك بدون AI مدفوع أو إرسال أي بيانات لسيرفر خارجي.</p>
         </section>
+      )}
+
+      {showCert && (
+        <CertificateModal
+          name={name}
+          cefrLevel={cefr.level}
+          cefrLabel={cefr.label}
+          savedCount={n}
+          grammarPassed={grammarPassed}
+          grammarTotal={GRAMMAR_TOTAL}
+          pronDone={pronDone}
+          pronTotal={PRON_TOTAL}
+          interviewDone={interviewDone}
+          interviewTotal={INTERVIEW_TOTAL}
+          bestScore={bestScore}
+          testsCount={testsCount}
+          onClose={() => setShowCert(false)}
+        />
       )}
 
       {popup && (

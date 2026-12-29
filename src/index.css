@@ -1728,6 +1728,99 @@ footer label:has(input:checked) {
 .primary-link:hover { background: var(--brand-hover); }
 :root[data-theme="dark"] .primary-link { color: #091816; }
 
+/* Printable Self-Paced Completion Certificate */
+.cert-modal { width: min(100%, 48rem); }
+.cert-paper {
+  background: #fffdf8;
+  color: #1e293b;
+  border: 6px double #0f766e;
+  border-radius: var(--radius);
+  padding: 0.65rem;
+}
+.cert-inner {
+  border: 1.5px solid #d4af37;
+  border-radius: calc(var(--radius) - 4px);
+  padding: 1.6rem 1.4rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+}
+.cert-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-align: start;
+}
+.cert-brand strong { display: block; font-size: 1.05rem; color: #0f766e; }
+.cert-brand span { display: block; font-size: 0.78rem; color: #64748b; }
+.cert-badge {
+  margin-top: 0.25rem;
+  display: inline-block;
+  padding: 0.3rem 0.9rem;
+  border-radius: 999px;
+  background: #ecfdf5;
+  color: #065f46;
+  font-weight: 800;
+  font-size: 0.9rem;
+  border: 1px solid #a7f3d0;
+}
+.cert-en-title { margin: 0; font-size: 0.85rem; letter-spacing: 0.04em; color: #475569; font-weight: 600; }
+.cert-presents { margin: 0.25rem 0 0; font-size: 0.92rem; color: #334155; }
+.cert-name {
+  margin: 0.15rem 0;
+  font-size: 1.85rem;
+  color: #0f172a;
+  border-bottom: 2px solid #d4af37;
+  padding: 0 1.25rem 0.2rem;
+}
+.cert-desc { margin: 0.15rem 0 0.35rem; font-size: 0.92rem; color: #334155; max-width: 34rem; }
+.cert-stats {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(5.8rem, 1fr));
+  gap: 0.5rem;
+  margin: 0.4rem 0;
+}
+.cert-stats > div {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 0.45rem 0.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+.cert-stats b { font-size: 0.92rem; color: #0f766e; }
+.cert-stats span { font-size: 0.72rem; color: #475569; }
+.cert-meta {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  color: #475569;
+  padding-top: 0.55rem;
+  border-top: 1px dashed #cbd5e1;
+}
+.cert-disclaimer {
+  margin: 0.35rem 0 0;
+  font-size: 0.72rem;
+  color: #64748b;
+  line-height: 1.5;
+  max-width: 38rem;
+}
+@media print {
+  body * { visibility: hidden !important; }
+  .cert-backdrop, .cert-backdrop * { visibility: visible !important; }
+  .no-print { display: none !important; }
+  .cert-backdrop { position: fixed; inset: 0; background: #fff !important; padding: 0; align-items: center; }
+  .cert-modal { border: none; box-shadow: none; width: 100%; max-width: none; max-height: none; padding: 0; }
+  .cert-paper { width: 100%; }
+}
+
 /* Respect user reduced motion settings */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {

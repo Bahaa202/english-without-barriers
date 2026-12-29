@@ -57,6 +57,8 @@ const SENTENCE_TRACKS = [
   ["hr", "الـ HR"],
   ["business", "بيئة العمل"],
   ["medical", "المجال الطبي"],
+  ["engineering", "المجال الهندسي"],
+  ["science", "المجال العلمي"],
 ];
 
 function SentencesTab() {

@@ -69,3 +69,23 @@ catalyst bed,طبقة الحفّاز داخل المفاعل,noun,engineering,ch
 fractionation,تقطير تجزيئي (فصل مشتقات البترول),noun,engineering,chemical
 hydrocarbon,هيدروكربون,noun,engineering,chemical
 desulfurization,إزالة الكبريت (من الوقود),noun,engineering,chemical
+reboiler,غلاية إعادة تسخين أسفل برج التقطير,noun,engineering,chemical
+reflux,إرجاع جزء من المقطر لزيادة الكفاءة,noun,engineering,chemical
+tray column,برج تقطير بصوانٍ,noun,engineering,chemical
+packed column,برج تقطير بحشو داخلي,noun,engineering,chemical
+stripping,انتزاع غاز ذائب من سائل,noun,engineering,chemical
+leaching,استخلاص مادة صلبة بمذيب,noun,engineering,chemical
+flocculation,تلبيد (تجميع الجزيئات الدقيقة لتترسب),noun,engineering,chemical
+coagulation,تخثير كيميائي في معالجة المياه,noun,engineering,chemical
+sedimentation,ترسيب الجزيئات الثقيلة,noun,engineering,chemical
+chlorination,كلورة (تعقيم المياه بالكلور),noun,engineering,chemical
+membrane,غشاء فصل شبه نافذ,noun,engineering,chemical
+fouling,تراكم رواسب تقلل كفاءة المعدات,noun,engineering,chemical
+scaling,تكوّن قشور أملاح صلبة داخل الأنابيب,noun,engineering,chemical
+purging,كسح وتنظيف الأنابيب بغاز خامل,noun,engineering,chemical
+inert gas,غاز خامل (مثل النيتروجين للأمان),noun,engineering,chemical
+viscosity index,مؤشر ثبات اللزوجة مع الحرارة,noun,engineering,chemical
+octane number,رقم الأوكتان (جودة البنزين),noun,engineering,chemical
+cetane number,رقم السيتان (جودة السولار),noun,engineering,chemical
+flare stack,مدخنة شعلة حرق الغازات,noun,engineering,chemical
+containment,حوض احتواء لمنع تسرب الكيماويات,noun,engineering,chemical

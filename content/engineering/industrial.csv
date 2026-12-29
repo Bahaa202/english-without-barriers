@@ -67,3 +67,23 @@ dashboard,لوحة متابعة المؤشرات,noun,engineering,industrial
 ppe,مهمات الوقاية الشخصية (PPE),noun,engineering,industrial
 risk assessment,تقييم المخاطر المهنية,noun,engineering,industrial
 work order,أمر شغل,noun,engineering,industrial
+value added,قيمة مضافة (خطوة يدفع العميل لأجلها),noun,engineering,industrial
+non value added,نشاط غير مضيف للقيمة (هدر),noun,engineering,industrial
+gemba,موقع العمل الفعلي (Gemba),noun,engineering,industrial
+andon,نظام إنذار بصري/صوتي في خط الإنتاج,noun,engineering,industrial
+heijunka,تسوية وتوزيع حجم الإنتاج بثبات,noun,engineering,industrial
+smed,تقليل وقت التبديل لدقائق (SMED),noun,engineering,industrial
+scrap rate,نسبة الهالك من الإنتاج,noun,engineering,industrial
+first pass yield,نسبة الإنتاج السليم من أول مرة,noun,engineering,industrial
+mean time to repair,متوسط زمن الإصلاح (MTTR),noun,engineering,industrial
+mean time between failures,متوسط الزمن بين الأعطال (MTBF),noun,engineering,industrial
+work sampling,أخذ عينات عشوائية لدراسة وقت العمل,noun,engineering,industrial
+line balancing,موازنة أحمال محطات خط الإنتاج,noun,engineering,industrial
+layout planning,تخطيط وتوزيع آلات المصنع,noun,engineering,industrial
+material handling,مناولة ونقل المواد داخل المصنع,noun,engineering,industrial
+cross docking,شحن مباشر من الاستلام للتوزيع بدون تخزين,noun,engineering,industrial
+backorder,طلب متأخر بانتظار توفر المخزون,noun,engineering,industrial
+fill rate,نسبة تلبية الطلبات من المخزون المتاح,noun,engineering,industrial
+service level,مستوى الخدمة وتوفر المنتج,noun,engineering,industrial
+kpi target,القيمة المستهدفة لمؤشر الأداء,noun,engineering,industrial
+corrective action,إجراء تصحيحي لمنع تكرار العيب (CAPA),noun,engineering,industrial

@@ -69,3 +69,23 @@ astrophysics,الفيزياء الفلكية,noun,science,physics
 mechanics,الميكانيكا,noun,science,physics
 elasticity,مرونة المادة,noun,science,physics
 hydrostatic,هيدروستاتيكي (سوائل ساكنة),adjective,science,physics
+capacitor,مكثّف كهربائي,noun,science,physics
+capacitance,سعة كهربائية,noun,science,physics
+dielectric,مادة عازلة كهربائيًا,noun,science,physics
+impedance,معاوقة كهربائية,noun,science,physics
+blackbody,جسم أسود مثالي (في الإشعاع),noun,science,physics
+photoelectric,كهروضوئي (تأثير انبعاث الإلكترونات),adjective,science,physics
+interference,تداخل الموجات,noun,science,physics
+standing wave,موجة موقوفة,noun,science,physics
+overtone,نغمة توافقية عليا,noun,science,physics
+torque,عزم القوة,noun,science,physics
+centrifugal,طارد عن المركز (قوة ظاهرية),adjective,science,physics
+angular velocity,السرعة الزاوية,noun,science,physics
+half life,عمر النصف (للتحلل الإشعاعي),noun,science,physics
+photon energy,طاقة الفوتون,noun,science,physics
+wavefunction,دالة موجية (في ميكانيكا الكم),noun,science,physics
+superposition,تراكب الحالات الكمية,noun,science,physics
+tunneling,نفق كمّي,noun,science,physics
+reynolds number,رقم رينولدز (لنوع السريان),noun,science,physics
+bernoulli,مبدأ برنولي (للضغط والسرعة),noun,science,physics
+thermal conductivity,الموصلية الحرارية,noun,science,physics
