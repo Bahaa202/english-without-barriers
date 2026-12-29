@@ -18,7 +18,7 @@ type TestAttempt = {
 
 const GRAMMAR_TOTAL = 26;
 const PRON_TOTAL = 8;
-const INTERVIEW_TOTAL = 38;
+const INTERVIEW_TOTAL = 45;
 
 function estimateCefr(grammarPassed: number, hasStrongTest: boolean): { level: string; label: string } {
   if (grammarPassed >= 24 && hasStrongTest) return { level: "C2", label: "إتقان متقدم" };

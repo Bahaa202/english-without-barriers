@@ -3,6 +3,7 @@ import { analyzeCvLocally, type CvAnalysis } from "./cvAnalyzer";
 import { extractCvText } from "./extractCvText";
 import Toast from "./Toast";
 import VoiceRecorder from "./VoiceRecorder";
+import { SpeedToggle, speakOnce, speakTwice, useSpeechRate } from "./speechRate";
 
 type InterviewTrackId = "all" | "cv" | "hr" | "it" | "customer-service" | "sales-marketing" | "medical" | "business";
 
@@ -401,6 +402,83 @@ const QUESTIONS: InterviewQ[] = [
     sampleAr: "سلامة المريض دايمًا رقم واحد. هوقف إعطاء الدواء فورًا، وأراجع الروشتة وهوية المريض مرتين، وأرجع للطبيب أو الصيدلي المسؤول بأدب قبل أي إجراء. وبعدين هبلّغ عن الخطأ القريب بشكل بنّاء عشان النظام يبقى أأمن.",
     keyPhrases: ["patient safety always comes first", "double-check the prescription", "near-miss"],
   },
+  {
+    id: "med-6",
+    track: "medical",
+    level: "B2",
+    questionEn: "[Medicine] How do you approach taking a thorough patient history under time pressure?",
+    questionAr: "[طب بشري] إزاي بتاخد تاريخ مرضي شامل من المريض تحت ضغط الوقت؟",
+    tipAr: "ابدأ بسؤال مفتوح قصير، وبعدين امشي بنظام منظم (الشكوى الرئيسية، الأعراض المصاحبة، الأدوية، الحساسية، التاريخ العائلي) وركّز على علامات الخطر (red flags).",
+    sampleEn: "I start with one open-ended question to let the patient describe the main complaint in their own words. Then I follow a structured framework covering onset, duration, red flags, current medications, and allergies. I finish by summarizing key points aloud so nothing critical is missed.",
+    sampleAr: "ببدأ بسؤال مفتوح عشان المريض يوصف شكواه الرئيسية بطريقته. بعدين بمشي بنظام واضح يغطي بداية الأعراض ومدتها وعلامات الخطر والأدوية الحالية والحساسيات. وفي الآخر بلخّص النقاط الأساسية بصوت واضح عشان مفيش تفصيلة خطيرة تقع مني.",
+    keyPhrases: ["open-ended question", "structured framework", "red flags"],
+  },
+  {
+    id: "med-7",
+    track: "medical",
+    level: "B2",
+    questionEn: "[Dentistry] How do you calm a patient who has severe dental anxiety?",
+    questionAr: "[طب أسنان] إزاي بتهدّي مريض عنده خوف شديد من عيادة الأسنان؟",
+    tipAr: "اشرح كل خطوة قبل ما تبدأ، اتفق معاه على إشارة توقّف باليد، وادّيه إحساس بالتحكّم.",
+    sampleEn: "I acknowledge their fear warmly and explain each step before touching anything. We agree on a simple hand signal so they can pause treatment whenever they need a break. Keeping the tone gentle and checking in regularly helps anxious patients feel safe and builds lasting trust.",
+    sampleAr: "بقدّر خوفهم بتعاطف وبشرح كل خطوة قبل ما أبدأ أي إجراء. بنتفق على إشارة بسيطة باليد عشان يقدر يوقف لو احتاج يرتاح. نبرة الصوت الهادية والمتابعة المستمرة بتحسّسه بالأمان وتبني ثقة طويلة المدى.",
+    keyPhrases: ["acknowledge their fear", "hand signal", "builds lasting trust"],
+  },
+  {
+    id: "med-8",
+    track: "medical",
+    level: "B2",
+    questionEn: "[Pharmacy] How do you counsel a patient starting a new medication with possible side effects?",
+    questionAr: "[صيدلة] إزاي بتشرح لمريض دواء جديد ليه أعراض جانبية محتملة؟",
+    tipAr: "الجرعة والتوقيت والالتزام أولًا، وبعدين الأعراض الشائعة البسيطة مقابل العلامات اللي تستدعي التواصل فورًا.",
+    sampleEn: "I cover the essentials clearly: why the medicine was prescribed, the exact dose and timing, and how long to take it. I mention common mild side effects calmly alongside warning signs that require medical review. Checking if they have allergies or take other drugs helps prevent dangerous interactions.",
+    sampleAr: "بوضّح الأساسيات ببساطة: سبب الدواء، الجرعة والتوقيت بالظبط، ومدة الاستخدام. بذكر الأعراض الجانبية البسيطة الشائعة بهدوء مع علامات الخطر اللي تستدعي مراجعة الطبيب. ومراجعة الحساسيات والأدوية الأخرى بتمنع أي تفاعلات خطيرة.",
+    keyPhrases: ["exact dose and timing", "mild side effects", "dangerous interactions"],
+  },
+  {
+    id: "med-9",
+    track: "medical",
+    level: "B2",
+    questionEn: "[Veterinary] How do you explain a treatment plan and costs sensitively to a pet owner?",
+    questionAr: "[طب بيطري] إزاي بتشرح خطة العلاج والتكاليف بلباقة وتعاطف لصاحب حيوان أليف؟",
+    tipAr: "ابدأ بصحة الحيوان وحالته، وبعدين اعرض خيارات علاج واضحة ومتدرّجة بتكلفة شفافة بدون ضغط.",
+    sampleEn: "I begin by showing genuine care for their pet and explaining the diagnosis clearly without jargon. Then I present realistic treatment options with transparent cost estimates and expected outcomes, allowing the owner time to ask questions and choose what fits best.",
+    sampleAr: "ببدأ بإظهار اهتمام حقيقي بالحيوان وشرح التشخيص بوضوح ومن غير تعقيد. بعدين بعرض خيارات علاج واقعية بتكلفة واضحة ونتيجة متوقعة، وبسيب لصاحب الحالة وقت يسأل ويختار الأنسب.",
+    keyPhrases: ["genuine care", "transparent cost estimates", "expected outcomes"],
+  },
+  {
+    id: "med-10",
+    track: "medical",
+    level: "B2",
+    questionEn: "[Physiotherapy] How do you motivate a patient to stick with home exercises between sessions?",
+    questionAr: "[علاج طبيعي] إزاي بتشجّع المريض يلتزم بتمارين البيت بين الجلسات؟",
+    tipAr: "اربط التمرين بهدف حياتي يهمّه (يمشي من غير ألم، يرجع شغله)، وخلي الخطة قصيرة وواقعية.",
+    sampleEn: "I tie every exercise directly to a personal goal the patient cares about, such as walking pain-free or returning to work. I keep the routine short and achievable, demonstrate each movement clearly, and track small weekly wins so they can actually feel their progress.",
+    sampleAr: "بربط كل تمرين بهدف شخصي يهم المريض، زي إنه يمشي من غير ألم أو يرجع شغله. بخلي الروتين قصير وقابل للتطبيق، وبورّيه الحركة عملي بوضوح، وبنتابع التقدّم الأسبوعي الصغير عشان يحسّ بالفرق بنفسه.",
+    keyPhrases: ["personal goal", "short and achievable", "small weekly wins"],
+  },
+  {
+    id: "med-11",
+    track: "medical",
+    level: "B2",
+    questionEn: "[Nursing] How do you manage conflicting priorities when caring for several patients at once?",
+    questionAr: "[تمريض] إزاي بترتّب الأولويات لو عندك كذا مريض محتاج رعاية في نفس الوقت؟",
+    tipAr: "قيّم العلامات الحيوية والخطورة الفورية (ABC)، بلّغ المشرف لو الضغط عالي، ووثّق كل حاجة في وقتها.",
+    sampleEn: "I assess each patient's stability first, prioritizing airway, breathing, circulation, and sudden changes in vital signs. I organize routine tasks like medications in efficient rounds, delegate appropriately to support staff, and escalate early whenever patient safety could be affected.",
+    sampleAr: "بقيّم استقرار كل مريض الأول، مع أولوية لمجرى التنفس والدورة الدموية وأي تغيّر مفاجئ في العلامات الحيوية. بنظّم المهام الروتينية زي الأدوية في جولات مرتّبة، وبوزّع اللي ينفع يتفوّض، وببلّغ بدري لو في أي ضغط ممكن يأثر على السلامة.",
+    keyPhrases: ["sudden changes in vital signs", "efficient rounds", "escalate early"],
+  },
+  {
+    id: "med-12",
+    track: "medical",
+    level: "B2",
+    questionEn: "[Labs & Radiology] How do you ensure accuracy and handle a critical lab result?",
+    questionAr: "[تحاليل وأشعة] إزاي بتضمن دقة النتائج وبتتصرّف إزاي مع نتيجة تحليل حرجة؟",
+    tipAr: "مراجعة الهوية والجودة (QC) أولًا، التحقق من العيّنة، والإبلاغ الفوري الموثّق للطبيب المعالج (read-back).",
+    sampleEn: "I follow strict quality control checks, verify patient identifiers on every sample, and inspect for collection errors before releasing any result. If a value falls in the critical range, I re-check the run immediately and notify the ordering physician right away with documented read-back confirmation.",
+    sampleAr: "بتبع إجراءات جودة صارمة، وبراجع بيانات المريض على كل عيّنة وأفحص أي أخطاء في السحب قبل إصدار النتيجة. ولو ظهرت قيمة في المدى الحرج، بعيد التحليل فورًا وببلّغ الطبيب المعالج مباشرة مع توثيق تأكيد الاستلام (read-back).",
+    keyPhrases: ["strict quality control", "critical range", "read-back confirmation"],
+  },
 
   // --- Business & Management (5) ---
   {
@@ -467,21 +545,10 @@ const SELF_CHECKS = [
   "نطقت الأصوات الصعبة بوضوح (p/b, f/v, th, r)",
 ];
 
-function speakText(text: string, accent: "en-GB" | "en-US", rate: number) {
-  if (!("speechSynthesis" in window)) return;
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = accent;
-  u.rate = rate;
-  const voice = speechSynthesis.getVoices().find(v => v.lang.replace("_", "-") === accent);
-  if (voice) u.voice = voice;
-  speechSynthesis.cancel();
-  speechSynthesis.speak(u);
-}
-
 export default function InterviewSim() {
   const [track, setTrack] = useState<InterviewTrackId>("all");
   const [accent, setAccent] = useState<"en-GB" | "en-US">("en-US");
-  const [slow, setSlow] = useState(false);
+  const [speed, setSpeed] = useSpeechRate();
   const [prepSec, setPrepSec] = useState(30);
   const [idx, setIdx] = useState(0);
   const [timerLeft, setTimerLeft] = useState<number | null>(null);
@@ -600,7 +667,7 @@ export default function InterviewSim() {
   }
 
   function askQuestion() {
-    speakText(current.questionEn, accent, slow ? 0.72 : 0.95);
+    speakOnce(current.questionEn, accent, speed);
     setTimerLeft(prepSec);
   }
 
@@ -621,7 +688,6 @@ export default function InterviewSim() {
 
   const checkedCount = Object.values(checks).filter(Boolean).length;
   const doneInPool = pool.filter(q => completed.includes(q.id)).length;
-  const rate = slow ? 0.72 : 0.95;
 
   return (
     <main>
@@ -779,10 +845,7 @@ export default function InterviewSim() {
           ))}
         </div>
 
-        <label className="slow-toggle">
-          <input type="checkbox" checked={slow} onChange={e => setSlow(e.target.checked)} />
-          نطق بطيء
-        </label>
+        <SpeedToggle speed={speed} onChange={setSpeed} />
       </div>
 
       {/* Active Interview Question Card */}
@@ -803,6 +866,15 @@ export default function InterviewSim() {
           <div className="int-actions">
             <button type="button" className="primary int-ask-btn" onClick={askQuestion}>
               ▶ اسمع السؤال ({accent === "en-GB" ? "UK" : "US"}) وابدأ العداد
+            </button>
+            <button
+              type="button"
+              className="btn-ghost"
+              title="تكرار السؤال مرتين"
+              onClick={() => speakTwice(current.questionEn, accent, speed)}
+              dir="ltr"
+            >
+              ×2
             </button>
             <button type="button" className="btn-ghost" onClick={() => setShowHint(v => !v)}>
               {showHint ? "إخفاء الترجمة والنصيحة" : "💡 ترجمة السؤال ونصيحة سريعة"}
@@ -851,12 +923,18 @@ export default function InterviewSim() {
           {showSample && (
             <div className="int-sample">
               <div className="int-sample-audio">
-                <button type="button" className="uk" onClick={() => speakText(current.sampleEn, "en-GB", rate)}>
-                  <b>UK ▶</b><span>اسمع الإجابة النموذجية بالبريطاني</span>
-                </button>
-                <button type="button" className="us" onClick={() => speakText(current.sampleEn, "en-US", rate)}>
-                  <b>US ▶</b><span>اسمع الإجابة النموذجية بالأمريكي</span>
-                </button>
+                <div className="accent-row" style={{ marginTop: 0 }}>
+                  <button type="button" className="uk" onClick={() => speakOnce(current.sampleEn, "en-GB", speed)}>
+                    <b>UK ▶</b><span>اسمع الإجابة النموذجية بالبريطاني</span>
+                  </button>
+                  <button type="button" className="repeat-btn" title="تكرار UK مرتين" aria-label="تكرار الإجابة UK مرتين" onClick={() => speakTwice(current.sampleEn, "en-GB", speed)} dir="ltr">×2</button>
+                </div>
+                <div className="accent-row" style={{ marginTop: 0 }}>
+                  <button type="button" className="us" onClick={() => speakOnce(current.sampleEn, "en-US", speed)}>
+                    <b>US ▶</b><span>اسمع الإجابة النموذجية بالأمريكي</span>
+                  </button>
+                  <button type="button" className="repeat-btn" title="تكرار US مرتين" aria-label="تكرار الإجابة US مرتين" onClick={() => speakTwice(current.sampleEn, "en-US", speed)} dir="ltr">×2</button>
+                </div>
               </div>
               <p dir="ltr" className="int-sample-en">{current.sampleEn}</p>
               <p className="int-sample-ar">{current.sampleAr}</p>
@@ -865,7 +943,7 @@ export default function InterviewSim() {
                 <small>عبارات قوية تقدر تستخدمها (اضغط لسماع النطق):</small>
                 <div className="subtrack-chips" style={{ marginTop: "0.4rem" }}>
                   {current.keyPhrases.map(p => (
-                    <button key={p} type="button" onClick={() => speakText(p, accent, rate)}>
+                    <button key={p} type="button" onClick={() => speakOnce(p, accent, speed)}>
                       <span dir="ltr">🔊 {p}</span>
                     </button>
                   ))}

@@ -1,16 +1,6 @@
 import { useState } from "react";
 import Toast from "./Toast";
-
-function speakGrammar(text: string, lang: "en-GB" | "en-US") {
-  if (!("speechSynthesis" in window)) return;
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = lang;
-  u.rate = 0.88;
-  const voice = speechSynthesis.getVoices().find(v => v.lang.replace("_", "-") === lang);
-  if (voice) u.voice = voice;
-  speechSynthesis.cancel();
-  speechSynthesis.speak(u);
-}
+import { SpeedToggle, speakOnce, speakTwice, useSpeechRate } from "./speechRate";
 
 export type Lesson = {
   id: string;
@@ -943,6 +933,7 @@ export default function Grammar() {
   const [score, setScore] = useState<number | null>(null);
   const [toastMsg, setToastMsg] = useState<string | null>(null);
   const [videoOpen, setVideoOpen] = useState(false);
+  const [speed, setSpeed] = useSpeechRate();
 
   const levels = ["A1", "A2", "B1", "B2", "C1", "C2"] as const;
   const passedSet = new Set(passedIds);
@@ -1057,7 +1048,10 @@ export default function Grammar() {
         </section>
 
         <section className="lesson-sec">
-          <h3>أمثلة عملية من الشغل والحياة (مع نطق بريطاني وأمريكي)</h3>
+          <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: "0.5rem", marginBottom: "0.5rem" }}>
+            <h3 style={{ margin: 0 }}>أمثلة عملية من الشغل والحياة (مع نطق بريطاني وأمريكي)</h3>
+            <SpeedToggle speed={speed} onChange={setSpeed} />
+          </div>
           {lesson.examples.map(ex => (
             <div className="example-card" key={ex.en}>
               <b dir="ltr">{ex.en}</b>
@@ -1066,18 +1060,36 @@ export default function Grammar() {
                 <button
                   type="button"
                   className="mini-audio uk"
-                  onClick={() => speakGrammar(ex.en, "en-GB")}
+                  onClick={() => speakOnce(ex.en, "en-GB", speed)}
                   aria-label={`Listen British: ${ex.en}`}
                 >
                   UK ▶
                 </button>
                 <button
                   type="button"
+                  className="mini-audio"
+                  onClick={() => speakTwice(ex.en, "en-GB", speed)}
+                  title="تكرار UK مرتين"
+                  aria-label={`Repeat British twice: ${ex.en}`}
+                >
+                  UK ×2
+                </button>
+                <button
+                  type="button"
                   className="mini-audio us"
-                  onClick={() => speakGrammar(ex.en, "en-US")}
+                  onClick={() => speakOnce(ex.en, "en-US", speed)}
                   aria-label={`Listen American: ${ex.en}`}
                 >
                   US ▶
+                </button>
+                <button
+                  type="button"
+                  className="mini-audio"
+                  onClick={() => speakTwice(ex.en, "en-US", speed)}
+                  title="تكرار US مرتين"
+                  aria-label={`Repeat American twice: ${ex.en}`}
+                >
+                  US ×2
                 </button>
               </div>
             </div>
@@ -1095,18 +1107,36 @@ export default function Grammar() {
                 <button
                   type="button"
                   className="mini-audio uk"
-                  onClick={() => speakGrammar(m.right, "en-GB")}
+                  onClick={() => speakOnce(m.right, "en-GB", speed)}
                   aria-label={`Listen correct British: ${m.right}`}
                 >
                   UK ▶
                 </button>
                 <button
                   type="button"
+                  className="mini-audio"
+                  onClick={() => speakTwice(m.right, "en-GB", speed)}
+                  title="تكرار UK مرتين"
+                  aria-label={`Repeat correct British twice: ${m.right}`}
+                >
+                  UK ×2
+                </button>
+                <button
+                  type="button"
                   className="mini-audio us"
-                  onClick={() => speakGrammar(m.right, "en-US")}
+                  onClick={() => speakOnce(m.right, "en-US", speed)}
                   aria-label={`Listen correct American: ${m.right}`}
                 >
                   US ▶
+                </button>
+                <button
+                  type="button"
+                  className="mini-audio"
+                  onClick={() => speakTwice(m.right, "en-US", speed)}
+                  title="تكرار US مرتين"
+                  aria-label={`Repeat correct American twice: ${m.right}`}
+                >
+                  US ×2
                 </button>
               </div>
             </div>
