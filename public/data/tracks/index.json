@@ -8,9 +8,9 @@
       "goal": 5400,
       "count": 5477,
       "needs_review": 639,
-      "unreviewed_meanings": 2279,
+      "unreviewed_meanings": 1779,
       "file": "data/tracks/general.json",
-      "bytes": 1329952
+      "bytes": 1341567
     },
     {
       "id": "customer-service",
