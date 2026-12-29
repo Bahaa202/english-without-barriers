@@ -119,6 +119,36 @@ export const GRAMMAR_LESSONS: Lesson[] = [
     quiz: "___ you ready for the call?|Are|Do|Have;___ she work in marketing?|Does|Is|Has;I ___ agree with that point.|don't|am not|haven't;___ you ever used Linux?|Have|Do|Are;They ___ happy with the result.|are|do|have;___ he call the client yesterday?|Did|Was|Has;We ___ finished the report yet.|haven't|don't|aren't;___ you like working in a team?|Do|Are|Have;The manager ___ not at the office.|is|does|has;___ she finished her shift?|Has|Does|Is",
   },
   {
+    id: "articles",
+    level: "A1",
+    title: "Articles (a / an / the / zero article)",
+    titleAr: "أدوات التعريف والتنكير (a / an / the)",
+    formula: "a + consonant sound | an + vowel sound | the + specific/known noun | Ø + general plural/uncountable",
+    intro:
+      "العربي فيه (الـ) بس ومفيهوش أدوات تنكير! في الإنجليزي أي اسم مفرد معدود لازم ياخد أداة: a قبل صوت ساكن (a job, a user — لاحظ نطق user كأنه يـ)، وan قبل صوت متحرك (an email, an hour — لاحظ h صامتة!). وthe لما تتكلم عن حاجة محددة إنت واللي بتكلمه عارفينها.",
+    formation: {
+      pos: "I got an interview! / The interview is tomorrow. / Engineers love clean code.",
+      neg: "He isn't a manager yet. / We don't add 'the' before general ideas (life, work).",
+      q: "Did you send the updated CV to an HR recruiter?",
+    },
+    whenToUse: [
+      "a / an: أول مرة تذكر اسم مفرد معدود، ومع الوظائف (She is a doctor / He is an engineer).",
+      "the: تاني مرة تذكر الشيء، أو شيء واحد معروف (the internet, the manager, the client we called).",
+      "بدون أداة (zero article): لما تتكلم عن جمع أو غير معدود بشكل عام (Coffee helps me focus / Customers expect fast replies).",
+    ],
+    examples: [
+      { en: "She works as an engineer in a software company.", ar: "هي بتشتغل مهندسة في شركة برمجيات." },
+      { en: "Please check the attachment I sent you.", ar: "من فضلك راجع المرفق اللي بعتّه لك. (محدد = the)" },
+      { en: "Communication is essential for success.", ar: "التواصل أساسي للنجاح. (معنى عام = بدون أداة)" },
+    ],
+    mistakes: [
+      { wrong: "I am software engineer.", right: "I am a software engineer.", why: "الوظيفة المفردة لازم يسبقها a أو an." },
+      { wrong: "It takes a hour to deploy.", right: "It takes an hour to deploy.", why: "القرار بالصوت مش الحرف؛ h في hour صامتة فنبدأ بصوت متحرك." },
+    ],
+    searchQuery: "شرح a an the ادوات التعريف والتنكير بالعربي",
+    quiz: "She is ___ experienced developer.|an|a|the;I sent you ___ email five minutes ago.|an|a|—;___ meeting we booked is at 3 PM.|The|A|An;He works as ___ sales manager.|a|an|—;It takes ___ hour to reach the office.|an|a|the;___ internet is down right now.|The|A|An;I like ___ coffee in the morning (general).|—|a|an;She works at ___ university in Cairo.|a|an|—;We need to hire ___ honest candidate.|an|a|—;___ customers always value fast support.|—|A|An",
+  },
+  {
     id: "past-simple",
     level: "A2",
     title: "Past Simple",
@@ -183,6 +213,96 @@ export const GRAMMAR_LESSONS: Lesson[] = [
     quiz: "I ___ send you the quote right now.|will|am going|going;She ___ study programming next month (planned).|is going to|will to|goes to;We ___ forget your support.|won't|don't|aren't;___ you help me with this ticket?|Will|Do|Are;They ___ to launch next week.|are going|will|going;I promise I ___ be on time.|will|am|go;He ___ take the exam soon.|is going to|will to|are going;The phone is ringing! I ___ answer it.|will|am going to|going to;Are you ___ apply for that role?|going to|will|go;She will ___ the report tomorrow.|finish|finishes|to finish",
   },
   {
+    id: "prepositions-time-place",
+    level: "A2",
+    title: "Prepositions (in / on / at & Workplace)",
+    titleAr: "حروف الجر للوقت والمكان والشغل (in / on / at)",
+    formula: "AT (exact time / point)   |   ON (days / dates / surfaces)   |   IN (months / years / enclosed spaces)",
+    intro:
+      "فكر فيها كهرم من الكبير للصغير: in للفترات والأماكن الكبيرة (شهور، سنين، دول، مدن). on للأيام والتواريخ والسطوح والمنصات (on Monday, on LinkedIn, on the phone). at للساعات الدقيقة والنقاط المحددة (at 9 AM, at the office, at noon).",
+    formation: {
+      pos: "The meeting is at 10 AM on Monday in Cairo.",
+      neg: "I'm not available on Fridays.",
+      q: "Are you working at the office or in another city?",
+    },
+    whenToUse: [
+      "in: الشهور، السنين، الفصول، المدن، الدول (in May, in 2026, in the morning, in Egypt).",
+      "on: الأيام، التواريخ، وسائل التواصل والعمل (on Tuesday, on June 5th, on Zoom, on time).",
+      "at: الساعة الدقيقة، الوجبات، النقاط المحددة (at 3:30 PM, at night, at work, at the moment).",
+    ],
+    examples: [
+      { en: "Our interview is scheduled at 2 PM on Thursday.", ar: "المقابلة محددة الساعة 2 الظهر يوم الخميس." },
+      { en: "I updated my profile on LinkedIn in March.", ar: "حدّثت حسابي على لينكدإن في شهر مارس." },
+      { en: "Please send the report on time.", ar: "من فضلك ابعت التقرير في الموعد المحدد." },
+    ],
+    mistakes: [
+      { wrong: "The call is in Monday at the morning.", right: "The call is on Monday in the morning.", why: "الأيام تاخد on، وفترات اليوم (morning/afternoon) تاخد in (ما عدا at night)." },
+      { wrong: "I will arrive in 5 o'clock.", right: "I will arrive at 5 o'clock.", why: "الساعات المحددة دايمًا بتاخد at." },
+    ],
+    searchQuery: "شرح حروف الجر in on at بالعربي",
+    quiz: "The interview is ___ 10 AM.|at|on|in;We launch the campaign ___ Monday.|on|at|in;She joined the company ___ 2024.|in|on|at;Let's meet ___ Zoom tomorrow.|on|in|at;I usually study English ___ night.|at|in|on;He lives ___ Alexandria.|in|on|at;My birthday is ___ July 12th.|on|in|at;Are you free ___ the morning?|in|on|at;Please call me ___ your earliest convenience.|at|on|in;The file is saved ___ the desktop.|on|in|at",
+  },
+  {
+    id: "comparatives-superlatives",
+    level: "A2",
+    title: "Comparatives & Superlatives",
+    titleAr: "المقارنة والتفضيل (أفضل من / الأفضل)",
+    formula: "Short: -er than / the -est   |   Long: more ... than / the most ...   |   good → better → the best",
+    intro:
+      "في المبيعات والتقارير والمقابلات بتقارن بين خطط أو أداء أو حلول باستمرار: الصفة القصيرة (مقطع واحد زي fast) تاخد er في المقارنة وthe ... est في التفضيل. الصفة الطويلة (زي professional أو expensive) تاخد more ... than وthe most. واحفظ الشواذ: good ← better ← the best، وbad ← worse ← the worst.",
+    formation: {
+      pos: "This plan is cheaper than the old one. / It is the most reliable option.",
+      neg: "This laptop isn't as fast as the new one.",
+      q: "Which tool is better for our team?",
+    },
+    whenToUse: [
+      "المقارنة بين اتنين: -er / more + than (أو للمساواة: as + صفة + as).",
+      "التفضيل بين أكتر من اتنين: the -est / the most.",
+      "ممنوع تجمع more مع -er في نفس الصفة (غلط: more faster).",
+    ],
+    examples: [
+      { en: "Our new support flow is much faster than before.", ar: "نظام الدعم الجديد أسرع بكتير من قبل كده." },
+      { en: "This is the most efficient solution for small teams.", ar: "ده أكتر حل فعّال للفرق الصغيرة." },
+      { en: "Remote work is as productive as working in the office.", ar: "الشغل عن بُعد مثمر زي الشغل في المكتب تمامًا." },
+    ],
+    mistakes: [
+      { wrong: "This server is more faster than the old one.", right: "This server is faster than the old one.", why: "ما ينفعش نجمع more مع er لنفس الصفة." },
+      { wrong: "He is the most best developer here.", right: "He is the best developer here.", why: "التفضيل من good هو the best فقط بدون most." },
+    ],
+    searchQuery: "شرح comparatives and superlatives بالعربي",
+    quiz: "This phone is ___ than that one.|cheaper|more cheap|cheapest;It is the ___ laptop in the store.|fastest|faster|most fast;Customer satisfaction is ___ than last month.|better|gooder|best;This approach is ___ effective for large teams.|more|most|mucher;Today is the ___ day of the project.|busiest|busier|most busy;The new version isn't ___ slow as the old one.|as|than|so much;My commute is ___ than yours.|longer|more long|longest;That was the ___ outage we ever had.|worst|worse|baddest;She explained it ___ clearly than anyone else.|more|most|much;Which candidate is the ___ qualified?|most|more|much",
+  },
+  {
+    id: "quantifiers",
+    level: "A2",
+    title: "Countable, Uncountable & Quantifiers",
+    titleAr: "المعدود وغير المعدود ومحدّدات الكمية",
+    formula: "Countable (many / a few / fewer)   |   Uncountable (much / a little / less)   |   Both (some / any / a lot of)",
+    intro:
+      "ليه بنقول many emails لكن much information؟ لأن الأسماء في الإنجليزي نوعين: معدود له مفرد وجمع (emails, bugs, clients)، وغير معدود يتعامل دايمًا كمفرد (information, advice, feedback, money, time, equipment). اختيار الكمية الصح بيخلّي كلامك طبيعي جدًا!",
+    formation: {
+      pos: "We have a few tasks left. / There is a little time remaining.",
+      neg: "I don't have much experience yet. / We didn't get many replies.",
+      q: "How many clients called today? / How much budget do we have?",
+    },
+    whenToUse: [
+      "many / a few / fewer: مع الجمع المعدود فقط (clients, bugs, meetings).",
+      "much / a little / less: مع غير المعدود فقط (time, work, feedback, money).",
+      "some في الإثبات والطلب المؤدب، وany في النفي والسؤال، وa lot of / plenty of للاثنين.",
+    ],
+    examples: [
+      { en: "We received a lot of positive feedback from users.", ar: "وصلنا كم كبير من الآراء الإيجابية من المستخدمين." },
+      { en: "Do you have any questions about the role?", ar: "هل عندك أي أسئلة عن الوظيفة؟" },
+      { en: "There are only a few spots left in the workshop.", ar: "باقي أماكن قليلة فقط في الورشة." },
+    ],
+    mistakes: [
+      { wrong: "How much tickets are open?", right: "How many tickets are open?", why: "tickets اسم معدود جمع فياخد How many." },
+      { wrong: "I need some advices.", right: "I need some advice.", why: "advice غير معدود ومفيش منه جمع بـ s." },
+    ],
+    searchQuery: "شرح countable uncountable quantifiers بالعربي",
+    quiz: "How ___ candidates applied for the job?|many|much|a little;We don't have ___ time before the deadline.|much|many|a few;Do you have ___ questions for us?|any|a few of|much;She gave me ___ very helpful advice.|some|an|many;There are ___ bugs left to fix today.|a few|a little|much;He has ___ experience in digital marketing.|a little|a few|many;We need to spend ___ money on ads this month.|less|fewer|many;How ___ water should I drink daily?|much|many|few;There were ___ people at the conference.|a lot of|much|a little;I have ___ emails to answer before noon.|many|much|little",
+  },
+  {
     id: "present-perfect",
     level: "B1",
     title: "Present Perfect vs Past Simple",
@@ -245,6 +365,66 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       url: "https://www.youtube.com/watch?v=2qceNc2222g",
     },
     quiz: "___ you repeat the question, please?|Could|Are|Do;She ___ speak three languages.|can|cans|can to;You ___ check the logs first.|should|shoulds|should to;I ___ be a few minutes late.|might|am might|mights;___ I have your order number?|May|Do|Am;He must ___ on time.|arrive|arrives|to arrive;You ___ share your password with anyone.|shouldn't|don't should|aren't;___ you like to start next week?|Would|Do|Have;They ___ fix it without access.|can't|don't can|aren't;She might ___ the job offer.|accept|accepts|accepting",
+  },
+  {
+    id: "subject-verb-agreement",
+    level: "B1",
+    title: "Subject-Verb Agreement",
+    titleAr: "توافق الفاعل والفعل (أساس الكتابة السليمة)",
+    formula: "Singular subject → singular verb (-s / is / has)   |   Plural subject → plural verb (are / have)",
+    intro:
+      "كتير من الأخطاء المحرجة في الـ CV والإيميلات بتحصل لما جملة تكون طويلة فتتوه بين الفاعل الحقيقي وكلمة تانية جنبه! دايمًا ابحث عن الفاعل الأساسي قبل ما تختار is/are أو has/have أو الـ s. كمان كلمات زي everyone وeach وnobody وinformation دايمًا مفرد!",
+    formation: {
+      pos: "Everyone is ready. / The list of tasks is long. / Neither Sara nor Ali has replied.",
+      neg: "This information isn't accurate. / None of the software was damaged.",
+      q: "Is each applicant required to bring an ID?",
+    },
+    whenToUse: [
+      "الضمائر غير المحددة دايمًا مفرد: everyone, someone, nobody, each, every, either, neither.",
+      "الكلمات غير المعدودة دايمًا مفرد: information, advice, news, feedback, equipment, software.",
+      "انتبه من الكلمات اللي بتيجي بين الفاعل والفعل (زي of the reports): الفعل بيتبع الكلمة اللي قبل of.",
+    ],
+    examples: [
+      { en: "The feedback from all customers is very positive.", ar: "آراء كل العملاء إيجابية جدًا. (feedback غير معدود = مفرد)" },
+      { en: "Each of the developers has access to the repo.", ar: "كل واحد من المطورين عنده صلاحية للمستودع." },
+      { en: "The reports on the server are up to date.", ar: "التقارير اللي على السيرفر محدّثة. (reports جمع)" },
+    ],
+    mistakes: [
+      { wrong: "The informations are useful.", right: "The information is useful.", why: "information غير معدود: بدون s وياخد is." },
+      { wrong: "Everyone have their own laptop.", right: "Everyone has their own laptop.", why: "everyone يُعامل معاملة المفرد فيأخذ has." },
+    ],
+    searchQuery: "شرح subject verb agreement بالعربي",
+    quiz: "Everyone ___ ready for the sprint review.|is|are|were;The information you sent ___ very helpful.|is|are|have;Each of the managers ___ a clear target.|has|have|are;The list of bugs ___ getting shorter.|is|are|were;Neither the backend nor the frontend ___ down.|is|are|were;Good advice ___ hard to find.|is|are|be;My team ___ working well together this quarter.|is|are been|be;The files inside that folder ___ corrupted.|are|is|has;Nobody ___ allowed to skip security checks.|is|are|were;Several updates ___ scheduled for tonight.|are|is|has",
+  },
+  {
+    id: "gerunds-infinitives",
+    level: "B1",
+    title: "Gerunds vs Infinitives (-ing vs to + V1)",
+    titleAr: "إمتى نستخدم Verb-ing وإمتى to + المصدر؟",
+    formula: "enjoy / avoid / keep / suggest / after preposition + V-ing   |   decide / plan / want / agree / promise + to V1",
+    intro:
+      "دي أكتر قاعدة بتحير في المحادثة السريعة: أقول I enjoy working ولا I enjoy to work؟ القاعدة بسيطة: بعد حروف الجر (in, on, of, for, by, without) دايمًا بنحط ing! وكمان أفعال المشاعر والاستمرار زي enjoy, finish, avoid, keep بتاخد ing. أما أفعال القرار والوعد والمستقبل زي want, plan, decide, promise, agree بتاخد to + المصدر.",
+    formation: {
+      pos: "I enjoy solving bugs. / I decided to apply for the role.",
+      neg: "He avoided mentioning the delay. / We agreed not to rush the launch.",
+      q: "Are you interested in joining our team?",
+    },
+    whenToUse: [
+      "V-ing بعد حروف الجر: interested in learning / good at selling / before sending / look forward to meeting.",
+      "V-ing بعد: enjoy, finish, avoid, keep, mind, suggest, recommend, practice.",
+      "to + V1 بعد: want, need, decide, plan, hope, promise, agree, refuse, offer, learn, afford.",
+    ],
+    examples: [
+      { en: "I look forward to hearing from you soon.", ar: "أتطلع إلى السماع منك قريبًا. (to هنا حرف جر فتأخذ ing!)" },
+      { en: "Thank you for helping me fix the issue.", ar: "شكرًا لمساعدتك في حل المشكلة." },
+      { en: "She decided to switch from sales to product management.", ar: "قررت تنتقل من المبيعات لإدارة المنتجات." },
+    ],
+    mistakes: [
+      { wrong: "I look forward to hear from you.", right: "I look forward to hearing from you.", why: "في التعبير ده to حرف جر وليس للمصدر، فالفعل ياخد ing." },
+      { wrong: "He suggested to postpone the call.", right: "He suggested postponing the call.", why: "الفعل suggest يتبعه Verb-ing (أو that + جملة)، مش to + المصدر." },
+    ],
+    searchQuery: "شرح gerunds and infinitives بالعربي",
+    quiz: "I enjoy ___ with international clients.|working|to work|work;She decided ___ the job offer.|to accept|accepting|accept;Thank you for ___ quickly.|replying|to reply|reply;I look forward to ___ you on Monday.|meeting|meet|to meet;He avoided ___ personal details.|sharing|to share|share;We promised ___ the bug by Friday.|to fix|fixing|fix;Do you mind ___ the link again?|sending|to send|send;She is good at ___ complex topics simply.|explaining|to explain|explain;They agreed ___ the launch until June.|to delay|delaying|delay;Before ___ the email, check the attachment.|sending|to send|send",
   },
   {
     id: "first-conditional",
@@ -342,6 +522,66 @@ export const GRAMMAR_LESSONS: Lesson[] = [
     quiz: "I had my laptop ___ yesterday.|repaired|repair|repairing;We got the contract ___ by a lawyer.|reviewed|review|reviewing;She is ___ her office painted this week.|having|have|had;Did you ___ your CV checked?|have|had|having;They will have the server ___ tonight.|updated|update|updating;He got his passport ___ quickly.|renewed|renew|renewing;We need to have the invoice ___.|approved|approve|approving;I didn't ___ the design changed.|get|got|getting;She has her reports ___ every Friday.|printed|print|printing;You should get your eyes ___.|tested|test|testing",
   },
   {
+    id: "relative-clauses",
+    level: "B2",
+    title: "Relative Clauses (who / which / that / whose / where)",
+    titleAr: "جمل وضمائر الوصل لربط الأفكار باحترافية",
+    formula: "who (person) | which (thing) | that (person/thing) | whose (possession) | where (place)",
+    intro:
+      "بدل ما تتكلم بجمل قصيرة مقطّعة زي «I met a developer. He works in Cairo.»، ضمائر الوصل بتربط الجملتين بسلاسة في جملة واحدة احترافية: «I met a developer who works in Cairo.»! أهم فرق بين العربية والإنجليزية: ما بتكرّرش الضمير (he/it) بعد who أو which.",
+    formation: {
+      pos: "The candidate who passed the test starts Monday. / The tool that saves time is free.",
+      neg: "This isn't the server which crashed yesterday.",
+      q: "Is that the manager whose team doubled sales?",
+    },
+    whenToUse: [
+      "who للعاقل، which لغير العاقل، that للاثنين في الجمل المحدِّدة (بدون فواصل).",
+      "whose للملكية (بمعنى: الذي يخصّه)، وwhere للمكان.",
+      "لو المعلومة إضافية بين فاصلتين (non-defining) بنستخدم who / which فقط وممنوع that.",
+    ],
+    examples: [
+      { en: "I work with engineers who care about code quality.", ar: "أشتغل مع مهندسين بيهتموا بجودة الكود." },
+      { en: "That is the office where we hold our weekly stand-ups.", ar: "ده المكتب اللي بنعمل فيه اجتماعاتنا الأسبوعية." },
+      { en: "The client, whose order arrived late, asked for a discount.", ar: "العميل، اللي طلبه وصل متأخر، طلب خصم." },
+    ],
+    mistakes: [
+      { wrong: "The man who he called me is my boss.", right: "The man who called me is my boss.", why: "في الإنجليزي ما بنكرّرش الفاعل (he) بعد ضمير الوصل who." },
+      { wrong: "Cairo, that is the capital of Egypt, is huge.", right: "Cairo, which is the capital of Egypt, is huge.", why: "بين الفواصل (المعلومة الإضافية) نستخدم which وليس that." },
+    ],
+    searchQuery: "شرح relative clauses ضمائر الوصل بالعربي",
+    quiz: "The engineer ___ fixed the bug got promoted.|who|which|where;This is the report ___ I sent yesterday.|which|who|whose;That's the manager ___ team won the award.|whose|who|which;We visited the city ___ our branch opened.|where|which|who;The app, ___ is free, helps thousands of students.|which|that|who;She is the colleague ___ helped me onboard.|who|whose|where;Is there a time ___ you're free to talk?|when|where|whose;The laptop ___ I bought last week is fast.|that|who|where;Clients ___ pay annually get a 20% discount.|who|which|where;My friend, ___ brother works in IT, referred me.|whose|who|which",
+  },
+  {
+    id: "reported-speech",
+    level: "B2",
+    title: "Reported Speech (Direct & Indirect)",
+    titleAr: "الكلام المنقول لنقل كلام المدير والعميل",
+    formula: "say (that) / tell + someone (that) + Tense Backshift (Present → Past → Past Perfect)",
+    intro:
+      "في الشغل دايمًا بتنقل كلام حد لحد تاني: «العميل قال إنه عايز التحديث بكرة» أو «المدير سأل لو التقرير خلص». في الكلام المنقول بنرجّع الزمن خطوة للخلف (backshift) ونغيّر الضمائر وكلمات الوقت زي today ← that day وtomorrow ← the next day.",
+    formation: {
+      pos: "He said (that) he was busy. / She told me (that) she had sent the file.",
+      neg: "They said they wouldn't miss the deadline.",
+      q: "He asked if I had finished the presentation.",
+    },
+    whenToUse: [
+      "say بدون مفعول شخصي (He said he was ready)، أما tell لازم بعدها شخص (He told me he was ready).",
+      "في الأسئلة المنقولة نستخدم if / whether ونرجّع ترتيب الجملة العادي (فاعل ثم فعل — بدون do/does!).",
+      "للأوامر والطلبات نستخدم told/asked + person + to + V1.",
+    ],
+    examples: [
+      { en: "The client said that he needed the quote the next day.", ar: "العميل قال إنه محتاج عرض السعر اليوم التالي." },
+      { en: "HR asked me whether I could start immediately.", ar: "مسؤول الموارد البشرية سألني لو أقدر أبدأ فورًا." },
+      { en: "My lead told us to test the update before deploying.", ar: "مديري قال لنا نختبر التحديث قبل النشر." },
+    ],
+    mistakes: [
+      { wrong: "He told that he was coming.", right: "He told me that he was coming. (or: He said that...)", why: "الفعل tell لازم ييجي بعده شخص (me / us / the team)." },
+      { wrong: "She asked me where do I live.", right: "She asked me where I lived.", why: "السؤال المنقول بياخد ترتيب الجملة الخبرية العادية بدون do." },
+    ],
+    searchQuery: "شرح reported speech الكلام المنقول بالعربي",
+    quiz: "He said that he ___ busy then.|was|is|am;She ___ me that the meeting was canceled.|told|said|spoke;They said they ___ finish the task the next day.|would|will|are;He asked me if I ___ the email.|had sent|have sent|send;My boss told us ___ late for the demo.|not to be|don't be|to not;She asked where ___ from.|I worked|do I work|did I work;The manager ___ that we needed more time.|said|told|asked me;\"I can help\" → He said he ___ help.|could|can|will;\"Did you test it?\" → She asked ___ I had tested it.|if|did|do;\"We are deploying\" → They said they ___ deploying.|were|are|will be",
+  },
+  {
     id: "mixed-conditionals",
     level: "C1",
     title: "Mixed Conditionals",
@@ -433,7 +673,7 @@ export const GRAMMAR_LESSONS: Lesson[] = [
       channel: "المعلمة آلاء الشريف",
       url: "https://www.youtube.com/watch?v=u9e6gcaIZOo",
     },
-    quiz: "___ I need most right now is practice.|What|It|That;It was the senior engineer ___ fixed the outage.|who|what|which;It ___ until Monday that we got approval.|wasn't|didn't|isn't;What ___ me is her calm tone with angry clients.|impresses|impress|are impressing;It is clear communication ___ builds trust.|that|what|whose;What we decided ___ to postpone the launch.|was|were|did;It was in Cairo ___ we opened our first branch.|that|who|what;All I want ___ a fair chance to prove myself.|is|are|be;It ___ the price that stopped them; it was timing.|wasn't|weren't|didn't;What really matters ___ how fast you learn.|is|are|be",
+    quiz: "___ I need most right now is practice.|What|It|That;It was the senior engineer ___ fixed the outage.|who|what|which;It ___ until Monday that we got approval.|wasn't|didn't|isn't;What ___ me is her calm tone with angry clients.|impresses|impress|are impressing;It is clear communication ___ builds trust.|that|what|whose;What we decided ___ to postpone the launch.|was|were|did;It was in Cairo ___ we opened our first branch.|that|who|what;All I want ___ a fair chance to prove myself.|is|are|be;It ___ the price that stopped them — it was timing.|wasn't|weren't|didn't;What really matters ___ how fast you learn.|is|are|be",
   },
   {
     id: "subjunctive",
@@ -643,8 +883,46 @@ function VideoEmbed({
   );
 }
 
+const LEGACY_ORDER = [
+  "present-simple",
+  "present-continuous",
+  "auxiliary-verbs",
+  "past-simple",
+  "future-forms",
+  "present-perfect",
+  "modal-verbs",
+  "first-conditional",
+  "passive-voice",
+  "causative",
+  "mixed-conditionals",
+  "inversion",
+  "cleft-sentences",
+  "subjunctive",
+  "c2-participle-clauses",
+  "c2-unreal-past",
+  "c2-ellipsis-substitution",
+  "c2-discourse-hedging",
+];
+
+function loadPassedIds(): string[] {
+  try {
+    const raw = localStorage.getItem("grammar_passed_ids");
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (Array.isArray(parsed)) return parsed.filter((x): x is string => typeof x === "string");
+    }
+  } catch {}
+  const legacyCount = Math.max(0, Number(localStorage.getItem("grammar") ?? 0));
+  if (legacyCount > 0) {
+    const migrated = LEGACY_ORDER.slice(0, legacyCount);
+    try { localStorage.setItem("grammar_passed_ids", JSON.stringify(migrated)); } catch {}
+    return migrated;
+  }
+  return [];
+}
+
 export default function Grammar() {
-  const [passed, setPassed] = useState(() => Number(localStorage.getItem("grammar") ?? 0));
+  const [passedIds, setPassedIds] = useState<string[]>(loadPassedIds);
   const [readDone, setReadDone] = useState<string[]>(() => {
     try { return JSON.parse(localStorage.getItem("grammar_read") ?? "[]"); }
     catch { return []; }
@@ -656,6 +934,8 @@ export default function Grammar() {
   const [videoOpen, setVideoOpen] = useState(false);
 
   const levels = ["A1", "A2", "B1", "B2", "C1", "C2"] as const;
+  const passedSet = new Set(passedIds);
+  const nextOpenIdx = lessons.findIndex(l => !passedSet.has(l.id));
 
   const markRead = (id: string) => {
     if (!readDone.includes(id)) {
@@ -671,9 +951,9 @@ export default function Grammar() {
       <main>
         <div className="page-intro">
           <h2>أكاديمية القواعد المتدرّجة (<span dir="ltr" style={{ display: "inline-block", unicodeBidi: "isolate" }}>A1 → C2</span>)</h2>
-          <p>18 درسًا من التأسيس حتى الاحتراف! اقرأ الشرح العربي المبسّط ← علّم «خلصت القراءة» ← اجتز الكويز بـ 7 من 10 عشان يفتحلك الدرس اللي بعده. وبعدها اختبر نفسك في تبويب «اختبارات» باختبارات شاملة (30 أو 45 سؤال بدون وقت، نجاح من 85%).</p>
-          <p className="progress-line">التقدم: {Math.min(passed, lessons.length)} / {lessons.length} دروس مجتازة</p>
-          <progress value={Math.min(passed, lessons.length)} max={lessons.length} />
+          <p>{lessons.length} درسًا شاملًا من التأسيس حتى الاحتراف بدون فجوات! اقرأ الشرح العربي المبسّط ← علّم «خلصت القراءة» ← اجتز الكويز بـ 7 من 10 عشان يفتحلك الدرس اللي بعده. وبعدها اختبر نفسك في تبويب «اختبارات» باختبارات شاملة (30 أو 45 سؤال بدون وقت، نجاح من 85%).</p>
+          <p className="progress-line">التقدم: {passedIds.length} / {lessons.length} دروس مجتازة</p>
+          <progress value={passedIds.length} max={lessons.length} />
         </div>
 
         {levels.map(lvl => {
@@ -698,8 +978,8 @@ export default function Grammar() {
               </h3>
               <div className="lesson-grid">
                 {group.map(({ l, idx }) => {
-                  const locked = idx > passed;
-                  const done = idx < passed;
+                  const done = passedSet.has(l.id);
+                  const locked = !done && nextOpenIdx !== -1 && idx !== nextOpenIdx;
                   return (
                     <button
                       key={l.id}
@@ -830,9 +1110,11 @@ export default function Grammar() {
           setScore(s);
           const name = localStorage.getItem("name") || "بطل";
           if (s >= 7) {
-            if (open >= passed) {
-              localStorage.setItem("grammar", String(open + 1));
-              setPassed(open + 1);
+            if (!passedSet.has(lesson.id)) {
+              const next = [...passedIds, lesson.id];
+              setPassedIds(next);
+              localStorage.setItem("grammar_passed_ids", JSON.stringify(next));
+              localStorage.setItem("grammar", String(next.length));
             }
             setToastMsg(
               s === 10
@@ -862,11 +1144,15 @@ export default function Grammar() {
           {score !== null && score >= 7 && (
             <div className="result-box ok">
               <p><b>{score} من 10</b> — ممتاز! الدرس اللي بعده اتفتح لك 🎉</p>
-              {open < lessons.length - 1 && (
-                <button type="button" onClick={() => { setOpen(open + 1); setPicks({}); setScore(null); setVideoOpen(false); window.scrollTo({ top: 0, behavior: "smooth" }); }}>
-                  ادخل على الدرس التالي ←
-                </button>
-              )}
+              {(() => {
+                const target = lessons.findIndex(l => l.id !== lesson.id && !passedSet.has(l.id));
+                const nextIdx = target !== -1 ? target : open < lessons.length - 1 ? open + 1 : -1;
+                return nextIdx !== -1 ? (
+                  <button type="button" onClick={() => { setOpen(nextIdx); setPicks({}); setScore(null); setVideoOpen(false); window.scrollTo({ top: 0, behavior: "smooth" }); }}>
+                    ادخل على الدرس التالي ←
+                  </button>
+                ) : null;
+              })()}
             </div>
           )}
 

@@ -55,6 +55,7 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
     { id: "g3", emoji: "🥇", tier: "ذهبية", title: "اجتياز اختبار (85% فأعلى)", met: testPassed },
     { id: "d1", emoji: "💎", tier: "ماسية", title: "إتمام 14 درس قواعد", met: grammarPassed >= 14 },
     { id: "d2", emoji: "👑", tier: "إتقان", title: "إتمام 18 درس قواعد", met: grammarPassed >= 18 },
+    { id: "d3", emoji: "🌟", tier: "إتقان شامل", title: "كل القواعد (26 درس)", met: grammarPassed >= 26 },
   ];
 
   const earned = cups.filter(c => c.met);
@@ -125,7 +126,7 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
   let tip = "";
   if (n === 0) tip = "ابدأ بحفظ أول 5 كلمات في مجال شغلك عشان تفتح أول كأس برونزية 🥉.";
   else if (grammarPassed === 0) tip = "ممتاز في الكلمات! جرّب تبويب «القواعد» وابدأ بدرس Present Simple.";
-  else if (grammarPassed < 3) tip = `قطعت شوط حلو في القواعد (${grammarPassed}/18). كمّل درس جديد النهارده!`;
+  else if (grammarPassed < 3) tip = `قطعت شوط حلو في القواعد (${grammarPassed}/26). كمّل درس جديد النهارده!`;
   else tip = `أداءك قوي جدًا! فاضلك ${nextMilestone - n} كلمة للوصول لـ ${nextMilestone} كلمة محفوظة.`;
 
   function exportProgress() {
@@ -135,6 +136,7 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
       name: localStorage.getItem("name") ?? "",
       saved: JSON.parse(localStorage.getItem("saved") ?? "[]"),
       grammar: Number(localStorage.getItem("grammar") ?? 0),
+      grammar_passed_ids: JSON.parse(localStorage.getItem("grammar_passed_ids") ?? "[]"),
       grammar_read: JSON.parse(localStorage.getItem("grammar_read") ?? "[]"),
       pron_done: JSON.parse(localStorage.getItem("pron_done") ?? "[]"),
       ewb_streak: Number(localStorage.getItem("ewb_streak") ?? 0),
@@ -166,6 +168,11 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
       }
       localStorage.setItem("saved", JSON.stringify(parsed.saved));
       localStorage.setItem("grammar", String(Number(parsed.grammar ?? 0)));
+      if (Array.isArray(parsed.grammar_passed_ids)) {
+        localStorage.setItem("grammar_passed_ids", JSON.stringify(parsed.grammar_passed_ids));
+      } else {
+        localStorage.removeItem("grammar_passed_ids");
+      }
       if (Array.isArray(parsed.grammar_read)) localStorage.setItem("grammar_read", JSON.stringify(parsed.grammar_read));
       if (Array.isArray(parsed.pron_done)) localStorage.setItem("pron_done", JSON.stringify(parsed.pron_done));
       if (typeof parsed.ewb_streak === "number") localStorage.setItem("ewb_streak", String(parsed.ewb_streak));
