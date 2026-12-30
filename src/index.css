@@ -1998,9 +1998,15 @@ footer label:has(input:checked) {
 /* Audio Stories Library (UK vs US) */
 .story-picker {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14.5rem), 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.65rem;
   margin-bottom: 1rem;
+}
+@media (max-width: 820px) {
+  .story-picker { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+  .story-picker { grid-template-columns: 1fr; }
 }
 .story-pick-card {
   display: flex;
