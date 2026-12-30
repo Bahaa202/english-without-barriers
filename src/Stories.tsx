@@ -22,7 +22,7 @@ type StoryQuizQ = {
 
 type Story = {
   id: string;
-  level: "A2" | "B1" | "B2" | "C1";
+  level: "A1" | "A2" | "B1" | "B2" | "C1";
   titleEn: string;
   titleAr: string;
   tag: string;
@@ -34,6 +34,105 @@ type Story = {
 };
 
 const STORIES: Story[] = [
+  {
+    id: "school-bus",
+    level: "A1",
+    titleEn: "Before the School Bus",
+    titleAr: "صباح قبل أتوبيس المدرسة",
+    tag: "مبتدئين ومدارس",
+    readTime: "دقيقة ونصف",
+    summaryAr: "قصة بسيطة وممتعة لطلبة المدارس والمبتدئين عن روتين الصباح السريع قبل المدرسة.",
+    sentences: [
+      { en: "Omar wakes up at six thirty every morning.", ar: "عمر بيصحى الساعة ستة ونص كل يوم الصبح." },
+      { en: "He washes his face and brushes his teeth.", ar: "بيغسل وشه وبيغسل سنانه." },
+      { en: "His mother makes a warm cup of milk and a cheese sandwich.", ar: "مامته بتعمله كوباية لبن دافية وسندوتش جبنة." },
+      { en: "Omar puts his blue notebook and green pen inside his bag.", ar: "عمر بيحط كراسته الزرقا وقلمه الأخضر جوه شنطته." },
+      { en: "He says, \"Good morning, Mom! Where are my shoes?\"", ar: "بيقول: «صباح الخير يا ماما! فين جزمتي؟»" },
+      { en: "His little sister points near the door and laughs.", ar: "أخته الصغيرة بتشاور جنب الباب وبتضحك." },
+      { en: "Omar puts on his shoes and grabs his water bottle.", ar: "عمر بيلبس جزمته وياخد إزازة المية بتاعته." },
+      { en: "The yellow school bus stops in front of his house.", ar: "أتوبيس المدرسة الأصفر بيقف قدّام بيته." },
+      { en: "He waves goodbye and smiles at his friends on the bus.", ar: "بيشاور باي وبيبتسم لصحابه في الأتوبيس." },
+    ],
+    vocab: [
+      { word: "wake up", meaning: "يستيقظ" },
+      { word: "brush", meaning: "ينظف بالفرشاة" },
+      { word: "notebook", meaning: "كراسة / دفتر" },
+      { word: "water bottle", meaning: "زجاجة مياه" },
+      { word: "in front of", meaning: "أمام" },
+      { word: "wave", meaning: "يشير بيده / يودّع" },
+    ],
+    quiz: [
+      { q: "What time does Omar wake up?", options: ["At six thirty", "At eight o'clock", "At ten o'clock"], answer: 0 },
+      { q: "Where are Omar's shoes?", options: ["Under his bed", "Near the door", "On the bus"], answer: 1 },
+      { q: "What color is the school bus?", options: ["Blue", "Green", "Yellow"], answer: 2 },
+    ],
+  },
+  {
+    id: "ordering-coffee",
+    level: "A1",
+    titleEn: "Ordering Coffee Clearly",
+    titleAr: "أول طلب قهوة بالإنجليزي",
+    tag: "محادثة يومية",
+    readTime: "دقيقة ونصف",
+    summaryAr: "إزاي تطلب مشروبك أو أكلك بالإنجليزي بلباقة وثقة في جمل قصيرة جدًا.",
+    sentences: [
+      { en: "Hana walks into a quiet cafe near her library.", ar: "هنا بتدخل كافيه هادي قريب من المكتبة." },
+      { en: "She wants to practice ordering in English today.", ar: "هي عاوزة تتدرّب تطلب بالإنجليزي النهاردة." },
+      { en: "The waiter smiles and says, \"Hello! What would you like?\"", ar: "الجرسون بيبتسم ويقول: «أهلًا! تحبي تشربي إيه؟»" },
+      { en: "Hana answers, \"Hi! Can I have one medium coffee with milk, please?\"", ar: "هنا بترد: «أهلًا! ممكن قهوة وسط باللبن، لو سمحت؟»" },
+      { en: "The waiter asks, \"Hot or iced?\"", ar: "الجرسون بيسأل: «سخنة ولا ساقعة؟»" },
+      { en: "She smiles and says, \"Hot, please, and a glass of water.\"", ar: "بتبتسم وتقول: «سخنة لو سمحت، وكوباية مية»." },
+      { en: "\"Sure! That will be fifty pounds,\" he says.", ar: "بيقول: «تمام! الحساب خمسين جنيه»." },
+      { en: "Hana pays, says \"Thank you very much!\", and sits by the window.", ar: "هنا بتدفع، وتقول «شكرًا جدًا!»، وتقعد جنب الشباك." },
+      { en: "She feels happy because it was easy and polite.", ar: "بتحس بسعادة لأن الموقف كان سهل ومهذّب." },
+    ],
+    vocab: [
+      { word: "quiet", meaning: "هادئ" },
+      { word: "waiter", meaning: "جرسون / مقدم طعام" },
+      { word: "medium", meaning: "وسط / متوسط الحجم" },
+      { word: "iced", meaning: "مثلّج / بارد" },
+      { word: "window", meaning: "نافذة / شباك" },
+      { word: "polite", meaning: "مهذّب" },
+    ],
+    quiz: [
+      { q: "What does Hana order to drink?", options: ["Cold orange juice", "One medium hot coffee with milk and water", "Two cups of tea"], answer: 1 },
+      { q: "Where does Hana sit?", options: ["Outside in the car", "Near the door", "By the window"], answer: 2 },
+      { q: "How does she feel afterward?", options: ["Happy", "Angry", "Scared"], answer: 0 },
+    ],
+  },
+  {
+    id: "new-friend-online",
+    level: "A1",
+    titleEn: "A New Friend Online",
+    titleAr: "صديق جديد من بلد تانية",
+    tag: "مبتدئين ومدارس",
+    readTime: "دقيقة ونصف",
+    summaryAr: "حوار لطيف جدًا بين طالب مصري وطالب من بريطانيا للتدريب على التعريف بالنفس والأسئلة البسيطة.",
+    sentences: [
+      { en: "Ali joins a free English study group on Saturday.", ar: "علي بينضم لجروب مذاكرة إنجليزي مجاني يوم السبت." },
+      { en: "He meets Sam, a student from Manchester in the UK.", ar: "بيقابل سام، طالب من مانشستر في بريطانيا." },
+      { en: "Sam says, \"Nice to meet you, Ali! Where are you from?\"", ar: "سام بيقول: «سعيد بلقائك يا علي! أنت منين؟»" },
+      { en: "Ali answers, \"I am from Alexandria, Egypt. I love the sea.\"", ar: "علي بيرد: «أنا من إسكندرية في مصر. بحب البحر»." },
+      { en: "Sam asks, \"What is your favorite subject at school?\"", ar: "سام بيسأل: «إيه أكتر مادة بتحبها في المدرسة؟»" },
+      { en: "\"I like science and math,\" Ali says with a big smile.", ar: "علي بيقول بابتسامة كبيرة: «بحب العلوم والرياضيات»." },
+      { en: "They talk for ten minutes about football, books, and food.", ar: "بيتكلموا عشر دقايق عن الكورة والكتب والأكل." },
+      { en: "Before leaving, they agree to practice again next week.", ar: "قبل ما يمشوا، بيتفقوا يتدرّبوا سوا تاني الأسبوع الجاي." },
+      { en: "Ali writes three new words in his notebook right away.", ar: "علي بيكتب تلات كلمات جديدة في كراسته فورًا." },
+    ],
+    vocab: [
+      { word: "join", meaning: "ينضم إلى" },
+      { word: "meet", meaning: "يقابل" },
+      { word: "favorite", meaning: "مفضّل" },
+      { word: "subject", meaning: "مادة دراسية" },
+      { word: "agree", meaning: "يتفق" },
+      { word: "practice", meaning: "يتدرّب" },
+    ],
+    quiz: [
+      { q: "Where is Sam from?", options: ["Cairo, Egypt", "Manchester, UK", "New York, USA"], answer: 1 },
+      { q: "What are Ali's favorite subjects?", options: ["History and art", "Music and sports", "Science and math"], answer: 2 },
+      { q: "What do they agree to do next week?", options: ["Practice again", "Stop studying", "Buy a book"], answer: 0 },
+    ],
+  },
   {
     id: "first-day",
     level: "A2",
@@ -239,6 +338,107 @@ const STORIES: Story[] = [
       { q: "What did Rami do after landing his remote role?", options: ["Kept his resources secret", "Shared the free resources with younger students", "Stopped learning English"], answer: 1 },
     ],
   },
+  {
+    id: "calm-night-clinic",
+    level: "B2",
+    titleEn: "A Calm Night in the Clinic",
+    titleAr: "نبطشية هادية في العيادة",
+    tag: "المجال الطبي",
+    readTime: "3 دقايق",
+    summaryAr: "قصة عملية لطلبة الطب والتمريض والصيدلة عن التواصل الواضح مع المريض وقت الطوارئ.",
+    sentences: [
+      { en: "During a busy evening shift, Dr. Dina welcomed an older patient who was short of breath and anxious.", ar: "خلال نبطشية مسائية مزدحمة، استقبلت د. دينا مريض كبير في السن بيعاني من ضيق تنفس وقلق." },
+      { en: "Before reaching for any chart, she lowered her voice and reassured him that the team was right beside him.", ar: "قبل ما تبص في أي ملف، خفّضت صوتها وطمّنته إن الفريق كله جنبه." },
+      { en: "She asked clear, focused questions about his symptoms, allergies, and current medications.", ar: "سألته أسئلة واضحة ومركّزة عن الأعراض والحساسية والأدوية اللي بياخدها حاليًا." },
+      { en: "Meanwhile, the nurse checked his vital signs—blood pressure, pulse, oxygen saturation, and temperature.", ar: "وفي نفس الوقت، الممرضة قاست العلامات الحيوية: الضغط والنبض ونسبة الأكسجين والحرارة." },
+      { en: "Noticing low oxygen levels, Dina calmly explained the treatment plan to the patient's daughter in plain words.", ar: "لما لاحظت انخفاض الأكسجين، دينا شرحت خطة العلاج لبنت المريض بكلام بسيط وواضح." },
+      { en: "She avoided heavy medical jargon so the family felt informed rather than frightened.", ar: "تجنّبت المصطلحات الطبية الثقيلة عشان العيلة تحس بالاطمئنان والفهم مش الخوف." },
+      { en: "She also double-checked the exact dosage and allergy history with the pharmacist before administering oxygen and medication.", ar: "وكمان راجعت الجرعة بدقة وتاريخ الحساسية مع الصيدلي قبل إعطاء الدواء والأكسجين." },
+      { en: "Within twenty minutes, the patient's breathing stabilized and his shoulders finally relaxed.", ar: "خلال عشرين دقيقة، تنفّس المريض استقر وأخيرًا ارتاح وهدي." },
+      { en: "Before leaving the shift, Dina handed over a concise summary to the morning resident.", ar: "قبل ما تخلص النبطشية، سلّمت دينا ملخص دقيق لطبيب الصباح." },
+      { en: "Clear communication in medicine saves time, prevents errors, and brings comfort when families need it most.", ar: "التواصل الواضح في المجال الطبي بيوفّر وقت وبيمنع أخطاء وبيدي راحة للمريض وأهله وقت الشدة." },
+    ],
+    vocab: [
+      { word: "short of breath", meaning: "ضيق في التنفس" },
+      { word: "reassured", meaning: "طمأن" },
+      { word: "vital signs", meaning: "العلامات الحيوية" },
+      { word: "jargon", meaning: "مصطلحات تخصصية معقدة" },
+      { word: "dosage", meaning: "الجرعة" },
+      { word: "stabilized", meaning: "استقر" },
+    ],
+    quiz: [
+      { q: "Why did Dr. Dina avoid heavy medical jargon when speaking to the daughter?", options: ["So the family felt informed rather than frightened", "Because she forgot the terms", "To finish faster"], answer: 0 },
+      { q: "Who checked the patient's vital signs?", options: ["The receptionist", "The nurse", "The pharmacist"], answer: 1 },
+      { q: "What did Dina verify with the pharmacist?", options: ["Parking space", "Clinic hours", "Exact dosage and allergy history"], answer: 2 },
+    ],
+  },
+  {
+    id: "concrete-pour",
+    level: "B2",
+    titleEn: "Before the Concrete Pour",
+    titleAr: "مراجعة الموقع قبل صب الخرسانة",
+    tag: "المجال الهندسي",
+    readTime: "3 دقايق",
+    summaryAr: "إزاي مهندس موقع منع غلطة مكلفة قبل الصب بربع ساعة بفضل المراجعة الدقيقة والتواصل الواضح.",
+    sentences: [
+      { en: "At seven in the morning, the first concrete mixer pulled up beside the newly built residential tower.", ar: "الساعة سبعة الصبح، وصلت أول عربية خلاطة خرسانة جنب البرج السكني الجديد." },
+      { en: "Instead of rushing the crew to start pouring, site engineer Khaled performed one final checklist inspection.", ar: "بدل ما يستعجل العمال يبدأوا صب، مهندس الموقع خالد عمل مراجعة نهائية بقائمة الفحص." },
+      { en: "He checked the formwork bracing, verified the steel reinforcement spacing, and confirmed cover blocks were in place.", ar: "راجع تدعيم الشدّة، وتأكد من مسافات حديد التسليح، واتأكد إن بسكوت الغطاء الخرساني راكب." },
+      { en: "Then he spotted something crucial near the corner column: the electrical conduit was resting slightly too close to the main rebar.", ar: "بعدين لاحظ حاجة مهمة جدًا عند عمود الركن: ماسورة الكهرباء كانت قريبة زيادة من أسياخ التسليح الرئيسية." },
+      { en: "He immediately paused the pour and called both the electrical foreman and the structural consultant.", ar: "وقّف الصب فورًا وكلّم مشرف الكهرباء والاستشاري الإنشائي." },
+      { en: "Within ten minutes, the team rerouted the conduit safely and checked the slump test results from the delivery truck.", ar: "في عشر دقايق، الفريق عدّل مسار الماسورة بأمان وراجع نتيجة اختبار الهبوط من عربية الخرسانة." },
+      { en: "All workers wore helmets and safety vests while the vibrator crew prepared to eliminate air pockets.", ar: "كل العمال كانوا لابسين الخوذ والفيستات، وفريق الهزاز جاهز لمنع التعشيش والفراغات." },
+      { en: "The pour proceeded smoothly, and cube samples were labeled carefully for seven- and twenty-eight-day strength tests.", ar: "الصب تم بسلاسة، ومكعبات الاختبار اتكتبت عليها البيانات بدقة لاختبارات 7 و28 يوم." },
+      { en: "Catching a tiny mistake before pouring saved days of repair work and protected the building's long-term safety.", ar: "لقط غلطة صغيرة قبل الصب وفّر أيام إصلاح وحافظ على سلامة المبنى على المدى الطويل." },
+    ],
+    vocab: [
+      { word: "formwork", meaning: "الشِدّة الخشبية أو المعدنية" },
+      { word: "reinforcement", meaning: "حديد التسليح" },
+      { word: "conduit", meaning: "ماسورة تمديد كابلات" },
+      { word: "slump test", meaning: "اختبار هبوط الخرسانة" },
+      { word: "proceeded", meaning: "مضى قدمًا / استمر" },
+      { word: "crucial", meaning: "حاسم / مهم جدًا" },
+    ],
+    quiz: [
+      { q: "What issue did Khaled discover before pouring?", options: ["The truck had no fuel", "An electrical conduit was too close to the main rebar", "The drawings were missing"], answer: 1 },
+      { q: "Why were cube samples labeled carefully?", options: ["For strength tests at 7 and 28 days", "To sell them later", "For decoration"], answer: 0 },
+      { q: "What did pausing for ten minutes achieve?", options: ["Delayed the project for weeks", "Nothing important", "Saved days of repair and protected safety"], answer: 2 },
+    ],
+  },
+  {
+    id: "unexpected-lab-result",
+    level: "C1",
+    titleEn: "The Unexpected Lab Result",
+    titleAr: "النتيجة الغريبة اللي أنقذت البحث",
+    tag: "المجال العلمي C1",
+    readTime: "4 دقايق",
+    summaryAr: "قصة عن الأمانة العلمية والتفكير النقدي لما تطلعلك نتيجة عكس التوقّعات في المعمل.",
+    sentences: [
+      { en: "After six weeks of measuring groundwater salinity along the coast, researcher Laila noticed a sharp anomaly in sample twelve.", ar: "بعد ست أسابيع من قياس ملوحة المياه الجوفية على الساحل، لاحظت الباحثة ليلى قراءة شاذة جدًا في العيّنة رقم 12." },
+      { en: "Her initial temptation was to dismiss the outlier so the final regression chart would look cleaner.", ar: "أول إحساس جالها كان إنها تتجاهل القيمة الشاذة عشان رسم الانحدار يبان أنظف." },
+      { en: "However, remembering her mentor's insistence on scientific integrity, she chose to investigate rather than delete it.", ar: "لكن لما افتكرت إصرار أستاذها على الأمانة العلمية، قررت تفحص السبب بدل ما تمسح القراءة." },
+      { en: "She began by calibrating the conductivity meter, inspecting the blank control, and checking every dilution calculation.", ar: "بدأت بمعايرة جهاز التوصيلية، وفحص العيّنة الفارغة، ومراجعة كل حسابات التخفيف." },
+      { en: "When all instruments passed verification, she collected replicate samples from the exact same well the following morning.", ar: "لما كل الأجهزة نجحت في التحقق، جمعت عينات مكررة من نفس البئر تاني يوم الصبح." },
+      { en: "To her surprise, the elevated reading appeared once again with remarkable consistency.", ar: "والمفاجأة إن القراءة العالية ظهرت تاني بنفس الدقة والاتساق." },
+      { en: "Cross-referencing the site coordinates with geological maps revealed a fractured limestone layer allowing seawater intrusion.", ar: "بمقارنة إحداثيات الموقع بالخرائط الجيولوجية اكتشفت طبقة حجر جيري متشققة بتسمح بتداخل مياه البحر." },
+      { en: "Instead of presenting a polished but incomplete report, Laila delivered a crucial early warning to nearby farms.", ar: "بدل ما تقدّم تقرير شكله حلو لكن ناقص، قدّمت ليلى إنذار مبكر مهم جدًا للمزارع القريبة." },
+      { en: "Her team recommended monitoring schedules and drip irrigation adjustments before soil salinization could escalate.", ar: "فريقها أوصى بجدول مراقبة وتعديلات للري بالتنقيط قبل ما تملّح التربة يزيد." },
+      { en: "In science, the data points that challenge your expectations are often the ones that teach you the most.", ar: "في العلم، النقاط اللي بتخالف توقعاتك هي غالبًا أكتر حاجة بتعلّمك وبتكشف الحقيقة." },
+    ],
+    vocab: [
+      { word: "anomaly", meaning: "شذوذ / قراءة غير معتادة" },
+      { word: "outlier", meaning: "قيمة شاذة عن الباقي" },
+      { word: "integrity", meaning: "نزاهة / أمانة علمية" },
+      { word: "replicate", meaning: "عيّنة مكررة للتحقق" },
+      { word: "intrusion", meaning: "تسلل / تداخل (مثل مياه البحر)" },
+      { word: "escalate", meaning: "يتفاقم / يزداد سوءًا" },
+    ],
+    quiz: [
+      { q: "What did Laila decide to do with the unusual reading in sample twelve?", options: ["Delete it immediately", "Investigate it thoroughly", "Change the number manually"], answer: 1 },
+      { q: "What actually caused the high salinity reading?", options: ["A broken meter", "Salt spilled in the lab", "A fractured limestone layer allowing seawater intrusion"], answer: 2 },
+      { q: "How did her finding help the community?", options: ["It gave nearby farms an early warning to protect their soil", "It delayed all farming forever", "It had no practical use"], answer: 0 },
+    ],
+  },
 ];
 
 function pickVoice(lang: Accent): SpeechSynthesisVoice | undefined {
@@ -269,6 +469,7 @@ function loadAccent(): Accent {
 export default function Stories() {
   const [accent, setAccentState] = useState<Accent>(loadAccent);
   const [speed, setSpeed] = useSpeechRate();
+  const [levelFilter, setLevelFilter] = useState<"all" | Story["level"]>("all");
   const [selectedId, setSelectedId] = useState<string>(STORIES[0].id);
   const [showAr, setShowAr] = useState(true);
   const [playing, setPlaying] = useState(false);
@@ -281,6 +482,7 @@ export default function Stories() {
   const playTokenRef = useRef(0);
   const sentenceRefs = useRef<(HTMLDivElement | null)[]>([]);
 
+  const visibleStories = levelFilter === "all" ? STORIES : STORIES.filter(s => s.level === levelFilter);
   const story = STORIES.find(s => s.id === selectedId) ?? STORIES[0];
   const accentLabel = accent === "en-GB" ? "بريطاني (UK)" : "أمريكي (US)";
   const accentCode = accent === "en-GB" ? "UK" : "US";
@@ -383,14 +585,31 @@ export default function Stories() {
       <div className="page-intro">
         <h2>مكتبة القصص المسموعة (UK vs US)</h2>
         <p>
-          اختار قصة، حدّد اللكنة <strong>الأمريكية (US)</strong> أو <strong>البريطانية (UK)</strong>، واسمعها جملة بجملة مع التظليل المباشر — تقدر تخفي الترجمة عشان تتدرّب على السمع، وبعدين تقرّب المعنى وتجاوب 3 أسئلة فهم!
+          اختار قصة، حدّد اللكنة <strong>الأمريكية (US)</strong> أو <strong>البريطانية (UK)</strong>، واسمعها جملة بجملة مع التظليل المباشر — تقدر تخفي الترجمة عشان تتدرّب على السمع، وبعدين تتدرّب على الكلمات وتجاوب 3 أسئلة فهم!
         </p>
         <p className="progress-line">القصص المكتملة: {doneIds.length} من {STORIES.length}</p>
         <progress value={doneIds.length} max={STORIES.length} />
       </div>
 
+      <div className="int-tracks" style={{ display: "flex", flexWrap: "wrap", gap: "0.45rem" }} role="group" aria-label="تصفية القصص حسب المستوى">
+        {(["all", "A1", "A2", "B1", "B2", "C1"] as const).map(lvl => {
+          const count = lvl === "all" ? STORIES.length : STORIES.filter(s => s.level === lvl).length;
+          return (
+            <button
+              key={lvl}
+              type="button"
+              className={`pill-btn ${levelFilter === lvl ? "active" : ""}`}
+              aria-pressed={levelFilter === lvl}
+              onClick={() => setLevelFilter(lvl)}
+            >
+              {lvl === "all" ? `الكل (${count})` : `${lvl} (${count})`}
+            </button>
+          );
+        })}
+      </div>
+
       <div className="story-picker" role="tablist" aria-label="اختيار القصة">
-        {STORIES.map(s => {
+        {visibleStories.map(s => {
           const active = s.id === story.id;
           const completed = doneIds.includes(s.id);
           return (
