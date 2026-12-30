@@ -206,6 +206,8 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
       ewb_test_history: readArray("ewb_test_history"),
       ewb_theme: localStorage.getItem("ewb_theme") ?? "",
       ewb_speech_rate: localStorage.getItem("ewb_speech_rate") ?? "",
+      ewb_stories_done: readArray("ewb_stories_done"),
+      ewb_story_accent: localStorage.getItem("ewb_story_accent") ?? "",
     };
     const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
     const url = URL.createObjectURL(blob);
@@ -244,6 +246,8 @@ export default function Coach({ saved, total }: { saved: string[]; total: number
       if (Array.isArray(parsed.ewb_test_history)) localStorage.setItem("ewb_test_history", JSON.stringify(parsed.ewb_test_history));
       if (parsed.ewb_theme === "light" || parsed.ewb_theme === "dark") localStorage.setItem("ewb_theme", parsed.ewb_theme);
       if (typeof parsed.ewb_speech_rate === "string" && parsed.ewb_speech_rate) localStorage.setItem("ewb_speech_rate", parsed.ewb_speech_rate);
+      if (Array.isArray(parsed.ewb_stories_done)) localStorage.setItem("ewb_stories_done", JSON.stringify(parsed.ewb_stories_done));
+      if (parsed.ewb_story_accent === "en-GB" || parsed.ewb_story_accent === "en-US") localStorage.setItem("ewb_story_accent", parsed.ewb_story_accent);
       window.location.reload();
     } catch {
       setPopup("حصل خطأ أثناء قراءة الملف. اتأكد إنه ملف JSON سليم.");

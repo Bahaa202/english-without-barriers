@@ -10,6 +10,7 @@ import AssessmentCenter from "./AssessmentCenter";
 import { sentences } from "./content";
 import { SpeedToggle, speakOnce, speakTwice, useSpeechRate } from "./speechRate";
 import AboutModal from "./AboutModal";
+import Stories from "./Stories";
 
 class ErrorBoundary extends Component<{ children: ReactNode }, { hasError: boolean; message: string }> {
   state = { hasError: false, message: "" };
@@ -164,6 +165,7 @@ function Root() {
             {[
               ["words", "الكلمات"],
               ["sentences", "الجمل"],
+              ["stories", "القصص"],
               ["pronunciation", "النطق"],
               ["grammar", "القواعد"],
               ["interview", "إنترفيو"],
@@ -198,6 +200,8 @@ function Root() {
       {tab === "words" && <App />}
 
       {tab === "sentences" && <SentencesTab />}
+
+      {tab === "stories" && <Stories />}
 
       {tab === "pronunciation" && <Pronunciation />}
 
